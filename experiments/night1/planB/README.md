@@ -1,13 +1,20 @@
-# Plan B 独立路线：用表征检索远领域类比（“读”而不是“写”）
-独立研究路线，成功与否都不能补救 S3。以下在看到任何检索结果之前写定（2026-12-23 00:40）。
+# Plan B: retrieving distant analogies with representations (reading, not writing)
 
-**问题：** 只给控制工程问题的题干（不给选项、不给关系名），能否从免疫、生态、神经、经济领域的机制短文中，找到关系相同的那些？
-**查询：** 题干甲版措辞。开发题 32 道选参数，测试题 64 道只跑一次。
-**候选库：** 4 个非控制学科的 144 篇关系短文（每种关系 24 篇）。
-**方法：**
-- hidden_mean：Qwen3-4B 某层，词元平均激活
-- hidden_prompted：在题干后加“解决该问题所需的机制是”，短文后加“上文描述的机制是”，取末位词元激活
-- relation_proj：以上激活投影到 144 篇短文的关系差向量所张成的子空间（只用候选库标签，不用题目标签）
-**对手：** TF-IDF、词嵌入层平均、专用文本向量模型 BAAI/bge-base-en-v1.5。
-**主指标：** 前 5 篇中关系正确的比例（P@5，随机 = 16.7%）。辅助：首位正确率、按关系取平均相似度后的关系判断正确率。
-**通过线：** 测试集 P@5 比最强的文本检索对手高至少 10 个百分点，且配对检验 p < 0.05。
+English translation of [README.zh.md](README.zh.md). This is a separate line of work, and its outcome cannot rescue S3. Everything below was written before any retrieval result was seen (23 December 2026, 00:40).
+
+**Question:** given only the stem of a control engineering problem, without options or relation name, can we find the mechanism passages from immunology, ecology, neuroscience and economics that share its relation?
+
+**Queries:** stems in wording A. 32 development questions for choosing parameters; 64 test questions, run once.
+
+**Candidates:** 144 relation passages from the 4 non-control disciplines, 24 per relation.
+
+**Methods:**
+- hidden_mean: token-averaged activations at one layer of Qwen3-4B.
+- hidden_prompted: add "the mechanism needed to solve this problem is" after the stem and "the mechanism described above is" after each passage, then take the last token's activation.
+- relation_proj: project those activations onto the subspace spanned by the relation difference vectors of the 144 passages. This uses labels from the candidate library only, not from the questions.
+
+**Rivals:** TF-IDF, averaged word embeddings, and the text embedding model BAAI/bge-base-en-v1.5.
+
+**Primary metric:** share of the top 5 passages with the correct relation (P@5; chance is 16.7%). Secondary: top-1 accuracy, and relation accuracy after averaging similarity by relation.
+
+**Pass criterion:** test P@5 at least 10 points above the strongest text retrieval rival, with p < 0.05 in a paired test.

@@ -1,65 +1,65 @@
-# AI 能不能提出不平庸的研究问题：探索实验与选题工具
+# Can AI ask research questions that are not mediocre?
 
-这个仓库保存了一个独立探索项目的代码、数据和结论。项目想弄清两件事：
+Exploratory experiments, plus a workflow for screening research ideas.
 
-1. 能否用技术手段减轻 AI 辅助科研的平庸化。
-2. 能否让 AI 提出不受既有范式束缚的问题。
+This repository holds the code, data and conclusions of an independent exploratory project. It started from two questions:
 
-我们试的办法是“跨领域借用”。**这两个问题目前都没有答案**，仓库里主要是有限的正面结果、失败的尝试和一个可用的选题工具。
+1. Can technical means reduce the mediocrity of AI-assisted research?
+2. Can AI ask questions that are not bound by existing paradigms?
 
-## 主要结论
+The approach we tried was cross-domain borrowing: giving a model knowledge from one field to help it in another. **Neither question is settled.** What you will find here is a few limited positive results, several failed attempts, and one usable tool.
 
-- 给 Qwen3-4B 看另一个领域的答案，能提高它解题的通过率。后续对照显示，提升主要来自看到了方案的组成部分，而不是跨领域对应关系本身。
-- 在储备池计算的提问试验里，跨领域材料没有让问题变好，可用问题反而少 16–24 个百分点。但这几组没有拿到领域内材料，所以不能断定跨领域借用无效。
-- 直接要求模型“质疑前提”，有效挑战多 21–29 个百分点（探索性结果）。
-- AI 声称的“业内共识”不可靠：96 题里只有 50 题的前提有文献支持。因此选题时要先用论文核实前提。
+## Main findings
 
-数字、对照和限制见 [RESULTS.md](RESULTS.md)。
+- Showing Qwen3-4B a worked mechanism from another field raised its pass rate on open-ended design problems. Later controls showed that most of the gain came from seeing the parts of the solution, not from the cross-domain mapping itself.
+- In a question-generation test on reservoir computing, cross-domain material did not help: those groups produced 16–24 percentage points fewer usable, non-duplicate questions. They also received no in-domain material, so this does not show that cross-domain borrowing is useless.
+- Asking the model directly to question a premise raised the rate of effective challenges by 21–29 points (exploratory).
+- An AI's claims about "what the field assumes" are unreliable. Of 96 questions built on such a claim, only 50 had a premise supported by the literature we checked. Check the premise against papers before choosing a topic.
 
-## 选题工具 premise-pilot
+Numbers, controls and limitations are in [RESULTS.md](RESULTS.md).
 
-[tool/premise-pilot/SKILL.md](tool/premise-pilot/SKILL.md) 是一份给 AI 智能体的流程说明。它沿用 ARIS 的出题和查新流程，补上两步：用论文核实每题依赖的前提，再在普通电脑上跑最小实验，通过标准在运行前写定。
+## The tool: premise-pilot
 
-用法：在支持技能的工具里把 `premise-pilot` 文件夹放进技能目录；其他能联网、能运行代码的智能体，直接把 `SKILL.md` 发给它，再附上主题和条件。例如：
+[tool/premise-pilot/SKILL.md](tool/premise-pilot/SKILL.md) is a set of instructions for an AI agent. It keeps the idea-generation and novelty-check steps of ARIS and adds two more: checking each idea's premise against papers, then running a minimal experiment on an ordinary computer, with pass criteria written down before the run.
 
-> 按这份说明执行。主题：某 workshop 的征稿范围。条件：一台普通电脑，只做仿真，两周内出初步结果。
+To use it, put the `premise-pilot` folder in the skills directory of a tool that supports skills. For any other agent that can browse the web and run code, send it `SKILL.md` along with your topic and constraints. For example:
 
-工具完整使用次数还很少，没有和其他选题工具做过系统比较。
+> Follow these instructions. Topic: the call for papers of workshop X. Constraints: one ordinary computer, simulation only, first results within two weeks.
 
-## 目录
+The full workflow has been used only a few times and has not been compared systematically with other tools. The English version is a translation of the Chinese original (`SKILL.zh.md`), which is the version we actually ran.
 
-| 目录 | 内容 |
+## Contents
+
+| Folder | Contents |
 | --- | --- |
-| `tool/premise-pilot` | 选题工具 |
-| `plans` | 第一夜试点和第二轮的实验大纲 |
-| `experiments/night1` | 第一夜：提示、内部表示与注入、检索对照 |
-| `experiments/round2` 至 `round7` | 跨领域解题的六轮实验 |
-| `experiments/ask1` | 储备池计算提问试验，240 题 |
-| `experiments/aris_trial` | ARIS 试用和储备池噪声小实验 |
+| `tool/premise-pilot` | The idea-screening workflow |
+| `plans` | Plans for the first-night pilot and round 2 |
+| `experiments/night1` | First night: prompting, internal representations and injection, retrieval |
+| `experiments/round2` to `round7` | Six rounds on cross-domain problem solving |
+| `experiments/ask1` | Question-generation test on reservoir computing, 240 questions |
+| `experiments/aris_trial` | ARIS trial and small experiments on reservoir noise |
 
-各轮通常有 `bank`（题库）、`code`、`raw`（模型原始输出）和 `grading`（评分与统计）。
+Most rounds contain `bank` (problem sets), `code`, `raw` (model outputs) and `grading` (grades and statistics).
 
-## 重跑
+**Language.** The problem sets and answers in `night1` and rounds 2–7 are mostly in English. The questions in `ask1`, many grading instructions and some code comments are in Chinese. They are left untranslated because they are the exact text the models and graders saw. Files ending in `.zh.md` are the Chinese originals of translated documents.
 
-统计脚本只需要 Python 和 numpy。例如：
+## Rerunning
+
+The statistics scripts need only Python and numpy. For example:
 
 ```bash
 python experiments/ask1/code/an.py
 cd experiments/round7/code && python an7.py
 ```
 
-发布前重跑了第 3 至 7 轮的主统计和 `ask1`。第 4、5、6 轮与 `ask1` 的输出和保存的文件完全一致；第 7 轮数值一致，只是 numpy 的显示格式不同；第 3 轮只重跑了 Claude 评分部分，Neon 部分需先把 `grading/neon3.txt` 复制到 `code/`。
+Before release we reran the main statistics for rounds 3–7 and `ask1`. Rounds 4, 5, 6 and `ask1` reproduced the saved output exactly. Round 7 gave the same numbers with different numpy formatting. For round 3 we reran only the part based on Claude's grades; for the Neon part, first copy `grading/neon3.txt` into `code/`.
 
-重新生成模型输出需要自备 Qwen3-4B 或相应的模型接口。这些脚本是按当时的运行环境写的，`experiments/night1/main/code` 里保留了 `/root/pilot/` 路径，其他生成脚本也可能要改路径，不能保证开箱即用。
+Regenerating model outputs requires your own copy of Qwen3-4B or access to the relevant model API. The scripts were written for our environment at the time: `experiments/night1/main/code` still contains `/root/pilot/` paths, and other generation scripts may need path changes too. Do not expect them to run out of the box.
 
-没有收录的内容：49 MB 的中间激活文件、逐日工作记录、研究者本人的评分。
+Not included: a 49 MB intermediate activation file, daily work logs, and the researcher's own ratings.
 
-## 许可与致谢
+## Licence and credits
 
-本仓库采用 [MIT 许可](LICENSE)。选题工具基于 [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)（作者 wanshuiyin，MIT 许可），见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+Released under the [MIT licence](LICENSE). The tool builds on [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) by wanshuiyin (MIT); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-实验设计、代码、评分和文字大量使用了 Claude，并用另一个模型（材料中称 Neon）复评。内容没有经过同行评审。
-
-## English summary
-
-Exploratory experiments on whether AI can ask less mediocre research questions, plus `premise-pilot`, an agent workflow built on ARIS that checks each idea's premise against the literature and then runs a small CPU pilot with criteria fixed in advance. Neither original question is settled. In our tests, gains from cross-domain examples came mostly from seeing the parts of a solution, and cross-domain material did not improve generated questions (that comparison is confounded). Only 50 of 96 "common assumptions" named by the AI were supported by the papers we checked. Most grading was done by AI, and nothing here is peer reviewed. Most materials are in Chinese.
+Claude was used heavily for experiment design, code, grading and writing, and a second model (called Neon in these files) regraded the results. Nothing here has been peer reviewed.

@@ -1,74 +1,74 @@
-# 结果汇总
+# Results
 
-除非另外说明，“通过率”由两个 AI 分别评分，写成“Claude / Neon”，单位是 %。方括号里是 95% 区间。“探索”表示没有事先写定的正式检验，只能当线索。
+Unless stated otherwise, pass rates are percentages from two separate AI graders, written as "Claude / Neon". Square brackets give 95% intervals. "Exploratory" means there was no formal test fixed in advance, so treat the result as a lead only.
 
-## 第一夜：96 道四选一题
+## First night: 96 four-choice questions
 
-- 不给提示 77.0%，给完整来源提示 73.4%，来源没有帮助。
-- 适合正式检验的目标题只有 3 道，原计划至少 12 道，主检验没法做。
-- 用内部表示区分关系类型达到 99.4%，但只看词汇也有 97.2%，因此不能说明模型内部有抽象关系。
-- 向模型内部注入关系方向后为 61.7%，逐题替换为 77.3%，都不如不处理的 80.1%。内部干预失败。
-- 备用的检索方案为 60.3%，对比较弱的基线 34.7%；但公平对手有 62.5%，直接问模型有 78.6%。
+- With no hint the model scored 77.0%; with the full source text it scored 73.4%. The source did not help.
+- Only 3 questions qualified as targets for the formal test, against a planned minimum of 12, so the main analysis could not be run.
+- Internal representations identified the relation type with 99.4% accuracy, but vocabulary alone reached 97.2%. This is not evidence that the model represents abstract relations.
+- Injecting relation directions into the model gave 61.7% and per-question patching gave 77.3%, both below the 80.1% without intervention. The internal interventions failed.
+- The fallback retrieval method scored 60.3%, against 34.7% for a weak baseline. Fairer rivals reached 62.5%, and simply asking the model reached 78.6%.
 
-## 第二轮：40 道开放题
+## Round 2: 40 open-ended problems
 
-| 条件 | Claude | Neon |
+| Condition | Claude | Neon |
 | --- | --- | --- |
-| 不给来源 | 9.2 | 3.3 |
-| 无关来源 | 15.0 | 0.0 |
-| 四个候选来源 | 32.5 | 13.3 |
-| 正确来源 | 44.2 | 24.2 |
-| 来源加对应关系 | 74.2 | 48.3 |
+| No source | 9.2 | 3.3 |
+| Irrelevant source | 15.0 | 0.0 |
+| Four candidate sources | 32.5 | 13.3 |
+| Correct source | 44.2 | 24.2 |
+| Correct source plus mapping | 74.2 | 48.3 |
 
-正确来源比不给来源高 35.0 点 [21.7, 48.3]，比无关来源高 29.2 点 [14.2, 44.2]。换 Neon 评分仍通过（+20.8、+24.2）。去掉 12 道有歧义的题后，差距降到 11.9 点（p=0.10）。
+The correct source beat no source by 35.0 points [21.7, 48.3] and the irrelevant source by 29.2 points [14.2, 44.2]. Both comparisons also passed with Neon's grades (+20.8 and +24.2). After removing 12 ambiguous problems, the gap fell to 11.9 points (p = 0.10).
 
-## 第三轮（探索）
+## Round 3 (exploratory)
 
-只给对应关系 32.5 / 26.7，来源 41.7 / 30.8，模型自己总结 44.2 / 32.5，自己写对应 50.0 / 39.2，来源加正确对应 65.8 / 53.3。
+Mapping only 32.5 / 26.7; source 41.7 / 30.8; the model's own summary 44.2 / 32.5; the model's own mapping 50.0 / 39.2; source plus correct mapping 65.8 / 53.3.
 
-## 第四轮：80 道新题，确认性检验
+## Round 4: 80 new problems, confirmatory
 
-来源 20.4 / 15.8，正确对应 60.8 / 45.4，打乱的对应 41.7 / 28.7，模型自己写的对应 19.6 / 13.3。正确对应明显更好，但第五轮修正了对原因的解释。
+Source 20.4 / 15.8; correct mapping 60.8 / 45.4; shuffled mapping 41.7 / 28.7; the model's own mapping 19.6 / 13.3. The correct mapping was clearly better, but round 5 changed our explanation of why.
 
-## 第五、六轮（探索）：提升来自哪里
+## Rounds 5 and 6 (exploratory): where the gain comes from
 
-| 条件 | 第五轮 | 第六轮 |
+| Condition | Round 5 | Round 6 |
 | --- | --- | --- |
-| 不给来源 | – | 12.1 / 8.8 |
-| 来源 | 17.9 / 14.2 | 20.0 / 15.8 |
-| 对应关系 | 58.8 / 42.9 | – |
-| 不透露方案的对应关系 | 31.7 / 21.3 | – |
-| 只给方案部件 | 65.8 / 50.8 | 59.2 / 50.8 |
-| 来源加方案部件 | – | 63.3 / 50.8 |
+| No source | – | 12.1 / 8.8 |
+| Source | 17.9 / 14.2 | 20.0 / 15.8 |
+| Mapping | 58.8 / 42.9 | – |
+| Mapping that does not reveal the solution | 31.7 / 21.3 | – |
+| Solution parts only | 65.8 / 50.8 | 59.2 / 50.8 |
+| Source plus solution parts | – | 63.3 / 50.8 |
 
-只列出方案部件就能得到大部分提升，加上来源几乎没有更好。
+Listing the parts of the solution was enough for most of the gain. Adding the source improved it little or not at all.
 
-## 第七轮（探索）：模型能否自己找到部件
+## Round 7 (exploratory): can the model find the parts itself?
 
-- 列部件时路线可行的比例：不给来源 18.3 / 7.5，给来源 34.2 / 18.8，先分析 34.2 / 20.0，先写通用做法 35.0 / 22.9。来源有帮助，“先写做法”没有看到可靠的额外收益。
-- 解题通过率：来源 28.3 / 16.2，加自己列的部件 30.8 / 13.3，先写做法再列部件 32.1 / 18.3，给正确部件 72.9 / 49.6。
-- 在正确与错误的部件清单中二选一，选对 80.2%。模型认得出，但多数时候自己想不到。
+- Share of parts lists with a workable route: no source 18.3 / 7.5; source 34.2 / 18.8; analysis first 34.2 / 20.0; general method first 35.0 / 22.9. The source helped. Writing the method first showed no reliable extra benefit.
+- Pass rate on the problems: source 28.3 / 16.2; plus the model's own parts 30.8 / 13.3; plus its own parts after writing the method 32.1 / 18.3; correct parts given 72.9 / 49.6.
+- Choosing between a correct and an incorrect parts list, the model was right 80.2% of the time. It can recognise the right parts but usually does not come up with them.
 
-## 提问试验 ask1：储备池计算，240 题
+## Question-generation test (ask1): reservoir computing, 240 questions
 
-12 个子题、5 组提示。用跨领域材料的组，不重复的可用问题少 22–24 点（Claude）或 16–18 点（Neon）。这些组没有拿到领域内事实，这是主要混杂。
+The test used 12 subtopics and 5 prompt groups. Groups given cross-domain material produced 22–24 points (Claude) or 16–18 points (Neon) fewer usable, non-duplicate questions. These groups received no in-domain facts, which is the main confound.
 
-探索性比较中，要求“质疑前提”使有效挑战增加 29.2 / 20.8 点。
+In an exploratory comparison, asking the model to question a premise raised effective challenges by 29.2 / 20.8 points.
 
-在 96 道质疑前提的题里，50 道的前提有文献支持，约 35 道说过头或与文献相反，约 11 道来源不足。
+Of 96 questions that challenged a premise, 50 had a premise supported by the literature, about 35 overstated it or contradicted the literature, and about 11 lacked enough sources to tell.
 
-## ARIS 试用与储备池噪声小实验
+## ARIS trial and small experiments on reservoir noise
 
-- ARIS 约 19 分钟出了 17 个想法。其中 14 个依赖某个前提：4 个站得住，7 个说过头或早有反例，3 个依据不足。
-- 在 Lorenz-63、200 节点的设置下：
-  - 单用噪声放大程度预测闭环表现，得分 0.44，不如含噪开环误差的 0.64，原假设不成立。
-  - 无噪误差与放大程度合用得 0.84，含噪误差得 0.60，差的区间是 [0.16, 0.33]。
-  - 方差相同时，跨节点相关的内部噪声使有效预测时间短 31% [26, 35]。
-  - 加噪训练与岭回归差约 4%，落在事先写定的 10% 范围内。
+- ARIS produced 17 ideas in about 19 minutes. Fourteen depended on a premise: 4 held up, 7 were overstated or already had counterexamples, and 3 lacked enough evidence.
+- On Lorenz-63 with 200 nodes:
+  - Noise amplification alone predicted closed-loop performance worse than noisy open-loop error (0.44 against 0.64), so the original hypothesis was rejected.
+  - Noise-free error combined with amplification scored 0.84, against 0.60 for noisy error; the interval for the difference was [0.16, 0.33].
+  - At equal variance, time-correlated internal noise shortened the valid prediction time by 31% [26, 35].
+  - Training with noise and ridge regression differed by about 4%, within the 10% margin set in advance.
 
-## 限制
+## Limitations
 
-- 大部分评分由 AI 完成，盲评不完全。部分评分者能自动看到项目背景。
-- 解题实验主要只用了一个小模型 Qwen3-4B，提问试验只覆盖一个领域。
-- 各轮题目和提示不同，不要跨轮直接比较数字。
-- 小实验只在写明的设置下成立，不是正式发现。
+- AI did most of the grading, and blinding was incomplete. Some graders could automatically see project background.
+- The problem-solving experiments used mainly one small model, Qwen3-4B, and the question-generation test covered one field.
+- Problems and prompts changed between rounds, so do not compare numbers across rounds.
+- The small experiments hold only for the settings described. They are not formal findings.

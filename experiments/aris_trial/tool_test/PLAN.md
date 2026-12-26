@@ -1,5 +1,11 @@
-# 工具试跑：三个小实验（跑之前写定，2026-12-26 18:30 UTC）
-共同设置：Lorenz-63，dt=0.02，回声状态网络 200 个节点，超参数随机抽取，种子与上次试跑不同。VPT 是有效预测时长，单位为李雅普诺夫时间。自助抽样 2000 次，单位是储备池。
-A（I13 改写）：无噪开环误差加放大得分，是否比单用含噪开环误差更能预测含噪闭环 VPT？300 个新储备池，噪声 0.001。系数用旧的 300 个储备池拟合，直接用于新储备池，不重新拟合。秩相关高出 0.05 以上且 95% 区间不含 0，为支持；低于 -0.05 且区间不含 0，为反对；其余证据不足。
-B（I08）：方差相同时，内部噪声的相关时间会不会改变闭环 VPT？100 个储备池，AR(1) 噪声，稳态标准差 0.001，相关时间 0、3、10、30、100、300 步。最大与最小的平均 VPT 之差占白噪声 VPT 的 15% 以上，且“相关时间 30 步减白噪声”的配对差 95% 区间不含 0，为支持；所有相关时间与白噪声的差都在 5% 以内，且区间都在正负 10% 以内，为反对；其余证据不足。
-C（I06）：把加噪训练和岭回归调到各自验证集一步误差最好时，闭环表现是否相同？100 个储备池，训练时加内部噪声，标准差 1e-5 到 1e-2 共 7 档，岭系数 1e-10 到 1e-2 共 9 档；测试时无内部噪声。另比较各自按验证集闭环 VPT 选参的结果。主比较用后者：平均 VPT 配对差的绝对值大于 10% 且 95% 区间不含 0，为“二者不等价”；差的区间全在正负 10% 以内，为“在此设置下可互换”；其余证据不足。
+# Tool test: three small experiments (written before the run, 26 December 2026, 18:30 UTC)
+
+English translation of [PLAN.zh.md](PLAN.zh.md).
+
+**Common setup:** Lorenz-63, dt = 0.02, echo state networks with 200 nodes, random hyperparameters, seeds different from the previous trial. VPT is valid prediction time in Lyapunov times. 2000 bootstrap samples over reservoirs.
+
+**A (I13, revised):** does noise-free open-loop error plus the amplification score predict noisy closed-loop VPT better than noisy open-loop error alone? 300 new reservoirs, noise 0.001. Coefficients are fitted on the old 300 reservoirs and applied to the new ones without refitting. Supported if rank correlation is higher by more than 0.05 and the 95% interval excludes 0; rejected if below -0.05 and the interval excludes 0; otherwise insufficient evidence.
+
+**B (I08):** at equal variance, does the correlation time of internal noise change closed-loop VPT? 100 reservoirs, AR(1) noise, stationary standard deviation 0.001, correlation times 0, 3, 10, 30, 100 and 300 steps. Supported if the gap between the largest and smallest mean VPT exceeds 15% of the white-noise VPT and the 95% interval of the paired difference "30 steps minus white noise" excludes 0. Rejected if every correlation time is within 5% of white noise with intervals within ±10%. Otherwise insufficient evidence.
+
+**C (I06):** when noise training and ridge regression are each tuned for the best one-step validation error, do they perform the same in closed loop? 100 reservoirs; 7 levels of internal training noise from 1e-5 to 1e-2; 9 ridge values from 1e-10 to 1e-2; no internal noise in testing. A second comparison tunes each method by closed-loop VPT on the validation set, and this is the primary one. "Not equivalent" if the mean paired VPT difference exceeds 10% in absolute value and the 95% interval excludes 0; "interchangeable in this setting" if the whole interval lies within ±10%; otherwise insufficient evidence.

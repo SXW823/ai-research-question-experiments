@@ -1,7 +1,15 @@
-# I13 最小实验（跑之前写定，2026-12-26）
-问题：带内部噪声时，哪些训练好的回声状态网络会在闭环预测中最先失效？ARIS 的想法是“局部噪声放大得分”比开环误差更能预测。
-设置：Lorenz-63，dt=0.02；N=200；300 组随机超参数（谱半径 0.1–1.4，输入缩放 0.05–1.5，泄漏率 0.2–1，岭系数 1e-9–1e-3，密度 0.02–0.2）；训练 5000 步，无噪；测试时每步在节点更新后加标准差 0.001 的高斯噪声；20 个起点。
-指标：有效时长 VPT（归一化误差首次超过 0.4，单位李雅普诺夫时间）的平均值。
-预测量：(a) 含同样内部噪声的开环一步误差；(b) 无噪开环误差；(c) 沿教师强制状态的闭环雅可比把噪声放大一个李雅普诺夫时间后的读出方差（取对数）。
-判定：比较 |Spearman|。c 比 a、b 中较好者高出 0.1 以上，且 300 个储备池自助抽样的 95% 区间不含 0，算支持；低于 -0.1 且区间不含 0，算反对；其余写证据不足。
-结果会改变什么：支持，则以后筛选储备池应加这项得分；反对或无差别，则用便宜的开环误差就够，不必算雅可比。
+# I13 minimal experiment (written before the run, 26 December 2026)
+
+English translation of [PLAN.zh.md](PLAN.zh.md).
+
+**Question:** with internal noise, which trained echo state networks fail first in closed-loop prediction? The ARIS idea is that a local noise-amplification score predicts this better than open-loop error.
+
+**Setup:** Lorenz-63, dt = 0.02; N = 200; 300 random hyperparameter sets (spectral radius 0.1–1.4, input scaling 0.05–1.5, leak rate 0.2–1, ridge 1e-9–1e-3, density 0.02–0.2). Training uses 5000 noise-free steps. In testing, Gaussian noise with standard deviation 0.001 is added after each node update; 20 starting points.
+
+**Metric:** mean valid prediction time (VPT), the time until normalised error first exceeds 0.4, in Lyapunov times.
+
+**Predictors:** (a) open-loop one-step error with the same internal noise; (b) noise-free open-loop error; (c) log readout variance after amplifying the noise for one Lyapunov time with the closed-loop Jacobian along teacher-forced states.
+
+**Decision:** compare |Spearman|. Supported if c exceeds the better of a and b by more than 0.1 and the 95% bootstrap interval over the 300 reservoirs excludes 0. Rejected if the difference is below -0.1 and the interval excludes 0. Otherwise insufficient evidence.
+
+**What the result changes:** if supported, reservoir screening should add this score. If rejected or no different, the cheap open-loop error is enough and the Jacobian is unnecessary.

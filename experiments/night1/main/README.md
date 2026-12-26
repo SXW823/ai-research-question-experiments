@@ -1,0 +1,1 @@
+Shared-vector injection and per-question patching are both exploratory. The raw data are in `raw` (`s3_test*.jsonl`, `s3_planB_patch_*.jsonl`). Their conclusions do not count towards the main S3 test.

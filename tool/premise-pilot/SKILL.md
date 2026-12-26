@@ -1,79 +1,79 @@
 ---
 name: "premise-pilot"
-description: "批量找科研方向并筛选：沿用 ARIS 出题和查新，再用论文核实前提，并在普通电脑上跑最小实验。用户输入 workshop 主题、研究方向或一批想法，想知道哪些值得做时使用。"
+description: "Generate and screen research directions in batches: use ARIS for ideas and novelty checks, verify each premise against papers, then run minimal experiments on an ordinary computer. Use when the user gives a workshop topic, a research direction or a set of ideas and wants to know which are worth pursuing."
 ---
 
-# 选题、核实前提、最小实验
+# Ideas, premise checks, minimal experiments
 
-在 ARIS（github.com/wanshuiyin/Auto-claude-code-research-in-sleep，MIT 许可，作者 wanshuiyin）的出题流程上，补两步：用论文核实前提，在 CPU 上跑最小实验。目标是让研究者很快看清哪些题站得住、哪些有空白、结果会改变什么判断。不要替研究者决定兴趣。
+This workflow builds on the idea-generation process of ARIS (github.com/wanshuiyin/Auto-claude-code-research-in-sleep, MIT licence, by wanshuiyin). It adds two steps: verifying premises against papers, and running minimal experiments on a CPU. The aim is to let the researcher see quickly which ideas hold up, where the gaps are, and which judgement each result would change. Do not decide the researcher's interests for them.
 
-## 输入
+## Input
 
-主题、workshop 征稿说明，或一批现成的想法。可选条件：设备、时间、只做仿真、想要的题数。没写时按“一台普通电脑、没有显卡、两周内有初步结果”处理，并在结果里写明这个假设。
+A topic, a workshop call for papers, or a set of existing ideas. Optional constraints: hardware, time, simulation only, number of ideas wanted. If none are given, assume one ordinary computer, no GPU, and first results within two weeks, and state that assumption in the output.
 
-## 第 1 步：出题（沿用 ARIS）
+## Step 1: Generate ideas (from ARIS)
 
-1. 用户已给想法时，跳到第 2 步。
-2. 能用 ARIS 的 idea-creator 就用它。没安装但能读公开 GitHub 仓库时，只读取 skills/idea-creator/SKILL.md 和 skills/novelty-check/SKILL.md，把它们当流程说明；不运行它的安装脚本，不改全局设置。
-3. ARIS 要求的外部评审模型不可用时，说明情况。只有用户同意，才换成别的付费服务。没有外部评审时继续出题，并标明“没有外部评审”。
-4. 读不到 ARIS 时，先查 10 篇左右近期论文，再从五个角度各出两三题：方法迁移、互相矛盾的结果、没人检验过的假设、没试过的规模、没人问过的诊断问题。
-5. 每题记录：最终目的（帮谁解决什么困难）、问题、假设、依赖的前提、最小实验、预期结果。合并重复的题。默认保留 8 到 12 题。
+1. If the user already has ideas, go to step 2.
+2. Use ARIS's idea-creator if it is available. If it is not installed but you can read public GitHub repositories, read only skills/idea-creator/SKILL.md and skills/novelty-check/SKILL.md and treat them as process descriptions. Do not run its install scripts or change global settings.
+3. If the external review model ARIS asks for is unavailable, say so. Switch to another paid service only with the user's consent. Without external review, continue and label the output "no external review".
+4. If you cannot read ARIS, look up about 10 recent papers, then write two or three ideas from each of five angles: transferring a method, contradictory results, untested assumptions, untried scales, and diagnostic questions nobody has asked.
+5. For each idea record: the ultimate purpose (whose difficulty it addresses), the question, the hypothesis, the premise it depends on, the minimal experiment, and the expected result. Merge duplicates. Keep 8 to 12 ideas by default.
 
-## 第 2 步：用论文核实前提
+## Step 2: Verify the premise against papers
 
-对每题写出它依赖的那句“大家普遍这样认为或这样做”，然后分开回答两个问题：
+For each idea, write down the "people generally believe or do this" statement it depends on. Then answer two questions separately:
 
-- **它真的流行吗？** 至少找两篇论文，确认有人明确这样说或这样做。
-- **它被检验过吗？** 找直接检验它的论文，记下条件、结果和团队，再专门搜索反例。流行不等于检验充分。
+- **Is it really common?** Find at least two papers that explicitly say or do it.
+- **Has it been tested?** Find papers that test it directly and note the conditions, results and teams. Then search specifically for counterexamples. Being common does not mean being well tested.
 
-归入一类：
+Assign one category:
 
-| 类别 | 标准 | 处理 |
+| Category | Standard | Action |
 | --- | --- | --- |
-| 验证充分 | 多个独立团队直接检验，结论一致 | 除非能指出证据没有覆盖的具体条件，否则放弃 |
-| 有条件成立 | 检验过，已有明确边界或反例 | 把题目改成针对边界 |
-| 沿用但少检验 | 确实常见，没找到直接检验 | 优先 |
-| 并不存在 | 文献没有这样说，或说法正好相反 | 改写前提；改完没有问题可问就放弃 |
-| 证据不足 | 来源不够 | 保留，写明缺什么 |
+| Well verified | Several independent teams tested it directly and agree | Drop, unless you can name a specific condition the evidence does not cover |
+| Holds conditionally | Tested, with known limits or counterexamples | Rewrite the idea to target the limits |
+| Used but rarely tested | Clearly common, and no direct test found | Prioritise |
+| Does not exist | The literature does not say this, or says the opposite | Rewrite the premise; drop the idea if no question remains |
+| Insufficient evidence | Not enough sources | Keep, and state what is missing |
 
-只引用实际打开过的论文，并写明读的是全文、部分还是摘要。没查到就写“没有查到”，不能写成“没人做过”。题目自己列出的相关论文也要查，它们有时正好推翻题目的前提。
+Cite only papers you actually opened, and say whether you read the full text, part of it, or the abstract. If you found nothing, write "none found", never "nobody has done this". Check the related papers an idea itself lists as well: sometimes they refute its premise.
 
-## 第 3 步：查新和价值
+## Step 3: Novelty and value
 
-每题列出最接近的论文，以及它没有回答的部分。已有论文回答了同一个主要问题时，标为“已做过”。只差数据集或节点数，不算新问题。
+For each idea, list the closest papers and what they leave unanswered. If a paper already answers the same main question, mark the idea "already done". A different dataset or node count alone does not make a new question.
 
-再写出三种结果各会改变什么判断：符合预期、与预期相反、看不出差别。三种都不改变任何判断的题，放弃。
+Then write which judgement each of three outcomes would change: as expected, opposite to expected, and no visible difference. Drop any idea for which none of the three changes a judgement.
 
-## 第 4 步：最小实验
+## Step 4: Minimal experiments
 
-选前提类别为“沿用但少检验”或“有条件成立”、没有做过、并且能在 CPU 上几分钟跑完的前 1 到 3 题。没有代码环境时，只写方案。
+Choose the top 1 to 3 ideas whose premise is "used but rarely tested" or "holds conditionally", that have not been done, and that run on a CPU in a few minutes. If you have no code environment, write the plan only.
 
-**运行前写好 PLAN.md，之后不改标准：**
+**Write PLAN.md before running, and do not change its criteria afterwards:**
 
-- 主要问题和唯一的主要指标。
-- 对照。必须包括现成的、便宜的、信息量相当的做法，并给它同等的调参机会。
-- 独立样本是什么（例如不同随机种子的模型，而不是同一模型的不同时间点）和样本数。
-- “支持”“反对”“证据不足”各自的数字标准，包含有实际意义的最小差别和 95% 区间。
-- 会让结果作废的情况。
+- The main question and a single primary metric.
+- The controls. Include an existing, cheap alternative that uses a comparable amount of information, and give it the same tuning opportunity.
+- What counts as an independent sample (for example, models with different random seeds, not different time points of one model), and how many there are.
+- Numerical criteria for "supported", "rejected" and "insufficient evidence", including the smallest difference that matters in practice and a 95% interval.
+- Conditions that would invalidate the result.
 
-**运行：**
+**Running:**
 
-1. 先用很小的规模测速和查错，这部分数据不进入结果。
-2. 控制在几分钟内。要更久时，先告诉用户预计时间。
-3. 安装软件、付费调用、使用显卡或在用户电脑上长时间运行之前，先得到用户同意。
-4. 检查选中的参数是否落在搜索范围的边缘。如果常落在边缘，写明调参范围不够。
-5. 按事先的标准判定。区间太宽写“证据不足”，不要写成“没有效果”，也不要因此淘汰题目。
-6. 看过结果后想到的新说法，只能算线索。要用全新的种子或数据，先写新标准，再测一次。
+1. First run at a very small scale to measure speed and find bugs. Do not include this data in the results.
+2. Keep the run to a few minutes. If it needs longer, tell the user the estimated time first.
+3. Get the user's consent before installing software, making paid calls, using a GPU, or running for a long time on their computer.
+4. Check whether the selected parameters fall at the edge of the search range. If they often do, state that the tuning range was too narrow.
+5. Judge by the criteria set in advance. If the interval is too wide, write "insufficient evidence". Do not write "no effect", and do not drop the idea for that reason.
+6. Any new claim you think of after seeing the results is only a lead. Write new criteria first, then test it once with fresh seeds or data.
 
-## 第 5 步：输出
+## Step 5: Output
 
-先用一两句话说最值得做的是哪几题、为什么，再给一张表：
+Start with one or two sentences saying which ideas are most worth doing and why. Then give a table:
 
-| 题目 | 最终目的 | 前提类别 | 最接近的论文 | 小实验结果 | 改变了什么判断 | 建议 |
+| Idea | Ultimate purpose | Premise category | Closest papers | Pilot result | Judgement changed | Recommendation |
 | --- | --- | --- | --- | --- | --- | --- |
 
-“建议”只用：直接做、改了再做、先补证据、放弃。每个放弃都要有具体论文或具体原因，不能只写“感觉价值不大”。
+Use only these recommendations: do it, revise then do it, gather evidence first, drop. Every drop needs a specific paper or a specific reason, not just "seems low value".
 
-表后逐题写：改写后的问题、下一步实验、主要风险。注明小实验只在哪些设置下成立。保存 PLAN.md、代码、原始结果和报告，方便别人重跑。
+After the table, write for each idea: the revised question, the next experiment and the main risks. State the settings in which the pilot holds. Save PLAN.md, the code, the raw results and the report so that others can rerun them.
 
-不要自动写论文，也不要把小实验的结果说成正式发现。
+Do not write a paper automatically, and do not present pilot results as formal findings.
