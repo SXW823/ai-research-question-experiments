@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U03
+
+PROBLEM
+A robot must pick up very different objects one after another: a screw, a cup, a light bulb, a key. It has no fingers, and fingers, magnets, glue and suction directly on the object are ruled out, since many objects are porous or rough. There is no camera that recognizes the shape. The robot can press a single soft tool onto the object, and one small air pump is available for this tool.
+
+PASS CRITERIA
+Required: a soft airtight bag filled with loose grains is pressed on the object so that it molds around it; the pump removes air from the bag; the grains lock and the bag becomes stiff, holding the object. Optional: letting air back in releases it.
+
+FAILS IF
+Fingers, magnets, glue; suction applied to the object itself; a bag that is only inflated and does not become stiff around the object.
+
+=== Q0181 ===
+How it works: A soft, flexible tool is pressed against each object. The air pump removes air from between the tool and the object, creating a vacuum. Pressure is applied to hold the object firmly in place, and sealed contact ensures a vacuum, allowing the tool to grip the object.  
+Why it works: The vacuum creates a strong seal, enabling the soft tool to hold even rough or porous objects. The vacuum holds the object in place without direct contact, preventing damage.  
+How it meets the restrictions: No fingers, magnets, glue, or suction are used. The tool and air pump comply with the single air pump limit and no camera.
+
+=== Q0182 ===
+How it works: A soft tool with flexible material is pressed onto each object. An air pump inflates the tool, releasing air to soften the object, allowing it to deform and grip it.  
+Why it works: The air pressure softens the object, enabling the flexible tool to conform to its shape and apply pressure without damaging it.  
+How it meets the restrictions: The tool avoids direct contact methods, uses only one air pump, and works without cameras or sensors.
+
+=== Q0183 ===
+How it works: The robot uses a soft, flexible tool with an integrated air pump to apply pressure to each object. Air is pumped into the tool, expanding it to conform to the object's shape and creating a seal. The pressure holds the object in place while the robot manipulates it.
+
+Why it works: The air pressure creates a vacuum seal, allowing the tool to grip and manipulate objects of varying textures and shapes without physical contact or additional tools.
+
+How it meets the restrictions: The solution uses only air and a soft tool, avoiding fingers, magnets, glue, and suction. It works with porous and rough surfaces and does not require a camera for shape recognition.
+
+=== Q0184 ===
+How it works: A soft, flexible tool with a vacuum-sealed surface is pressed against each object. An air pump creates suction, holding the object in place while the robot sequentially presses the tool against each item.  
+Why it works: The vacuum seals the tool to the object, providing enough grip without direct contact. The suction counteracts the object's texture and shape, allowing the tool to adhere and lift.  
+How it meets the restrictions: No fingers, magnets, or glue are used. The air pump is the only tool, and suction works on porous or rough surfaces. The robot sequentially presses the tool, adapting pressure based on object texture.
+
+=== Q0185 ===
+How it works: A vacuum-sealed soft pad is pressed against the object, and an air pump removes air from the sealed pad, creating a pressure difference that holds the object firmly.  
+Why it works: The vacuum creates a strong seal, allowing the soft pad to grip the object without direct contact, adapting to different shapes and textures.  
+How it meets the restrictions: No fingers, magnets, glue, or suction are used. The soft pad adapts to porous or rough surfaces, and the single air pump is sufficient for each object.
+
+=== Q0186 ===
+How it works: The robot uses a soft, flexible tool with a built-in air pump to apply pressure to each object. Air is pumped into the tool, expanding it to grip the object gently.  
+Why it works: The air pressure allows the tool to conform to the shape of each object, creating a secure contact without physical fingers or adhesives.  
+How it meets the restrictions: The tool avoids direct contact with porous or rough surfaces, uses no magnets or glue, and relies on air pressure, which is allowed.
+
+=== Q0187 ===
+How it works: A soft sponge attachment is pressed onto each object. An air pump inflates the sponge, applying firm pressure to grip the object. Once pressed, a release mechanism deflates the sponge, allowing it to reposition and release the object.  
+Why it works: The sponge's softness allows it to conform to irregular shapes, while inflation provides enough pressure to hold porous or rough objects without damaging them.  
+How it meets the restrictions: No fingers, magnets, glue, or suction are used. The air pump is the only tool, and the solution works without visual recognition.
+
+=== Q0188 ===
+How it works: A soft airtight bag with loose coffee grains is pressed onto the object. Air is pumped out, stiffening the tool to grip the object.  
+Why it works: Removing air creates friction between grains, allowing them to grip the object like dough.  
+How it meets the restrictions: No fingers, magnets, or suction. Air pump is used, and the tool adapts to different shapes.
+
+=== Q0189 ===
+How it works: The robot uses a soft, flexible tool to press against each object. An air pump inflates the tool, creating pressure to grip the object. Once gripped, the tool releases air gradually, deflating and allowing the robot to release the object.  
+Why it works: The soft tool conforms to the object's shape, and pressure from the air pump holds it securely. Gradual deflation ensures controlled release.  
+How it meets the restrictions: No fingers, magnets, glue, or suction are used. The tool adapts to porous or rough surfaces, and the air pump is the only required component.
+
+=== Q0190 ===
+How it works: The robot uses a soft, flexible tool with an integrated air pump to apply controlled air pressure to each object. The air expands inside the tool, creating a cushion that lifts and grips the object without direct contact.  
+Why it works: Air pressure creates a seal around the object, allowing the robot to lift and handle porous or rough surfaces without damage. The tool adapts to the object's shape, providing a secure grip.  
+How it meets the restrictions: No fingers, magnets, glue, or suction are used. The air pump is the only tool, and the robot relies on air pressure to interact with objects, complying with all constraints.
+
+=== Q0191 ===
+How it works: A soft airtight bag holds the object, with loose grains inside. Air is pumped out, pressing grains against each other. A stiffened tool holds the bag, applying pressure to grip the object.  
+Why it works: Removing air creates friction between grains, allowing them to grip the object. The stiffened tool maintains contact, enabling the robot to pick up irregular shapes.  
+How it meets the restrictions: No fingers, magnets, or suction. The soft bag adapts to objects, and the air pump is used once per object.
+
+=== Q0192 ===
+How it works: A soft airtight bag filled with loose coffee grains is pressed onto the object. Air is pumped out, causing the grains to stick to the object. The stiffened tool holds the object steady while the grains grip it.  
+Why it works: When air is removed, the grains lock into place, creating a frictional grip. The soft bag adapts to the object's shape, allowing it to pick up irregular items.  
+How it meets the restrictions: No fingers, magnets, or suction are used. The air pump and soft tool work without cameras or external sensors.

@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U41
+
+PROBLEM
+A glass pane for an observation window keeps breaking. Investigations show that glass can bear being pressed very well, but as soon as its surface is pulled apart, tiny scratches grow into cracks. When a load bends the pane, one surface is always being pulled. The pane may not become thicker, no film or plastic may be applied, and the chemical composition of the glass on the whole stays the same. The factory has furnaces and can treat the finished pane in any way.
+
+PASS CRITERIA
+Required: treat the pane so that its outer layers are permanently under compression (inside under tension): heat it and cool both surfaces quickly with air or liquid (tempering), or an equivalent such as ion exchange at the surface; a bending load must first overcome this compression before the surface is pulled apart, so scratches do not grow.
+
+FAILS IF
+Thicker pane, film, plastic; only slow cooling to remove stresses; only polishing out scratches.
+
+=== Q0577 ===
+How it works: Apply a metal band around the glass's weakest point, heat the metal band until it becomes pliable, press the heated metal band into the glass's cracks, and allow the metal band to cool and harden in place.  
+Why it works: The metal band fills the cracks, pressing them shut and preventing tiny scratches from growing into cracks when the glass is bent. The metal's strength resists pulling forces that cause fractures.  
+How it meets the restrictions: The solution does not change the glass's thickness, chemical composition, or apply a film, adhering to all constraints.
+
+=== Q0578 ===
+How it works: Heat the glass to a high temperature to make it more malleable, then cool it slowly to prevent internal stress.  
+Why it works: Heating makes the glass more pliable, allowing it to better handle bending without developing internal stress. Slow cooling ensures even stress distribution, reducing the likelihood of cracks forming under load.  
+How it meets the restrictions: No thickness increase, no film application, and no chemical change—only heating and cooling processes are used.
+
+=== Q0579 ===
+How it works: Heat the glass in a furnace to make it more flexible, then bend it slightly to create a controlled compressive layer on the surface.  
+Why it works: The compressive layer prevents scratches from growing into cracks by counteracting tensile stress.  
+How it meets the restrictions: The glass isn’t thickened or coated, and its chemical composition remains unchanged.
+
+=== Q0580 ===
+How it works: Apply a thin layer of metal foil over the glass surface. The foil reinforces the glass by distributing stress evenly and preventing localized stress points.  
+Why it works: The foil acts as a stress reliever, reducing the pulling force on the glass surface. It allows the glass to handle bending without creating new cracks.  
+How it works: The foil does not alter the glass's chemical composition or thickness, and it can be applied using the factory's furnaces.
+
+=== Q0581 ===
+How it works: Heat a metal band until it expands, apply it around the glass's edge, then cool the glass while the metal contracts.  
+Why it works: The metal band counteracts tensile stress by pressing against the glass, preventing cracks from forming. The glass is compressed where the metal is, reducing the likelihood of cracks under tension.  
+How it meets the restrictions: No thickness increase, no film, and no chemical change. The metal band is applied to the edge, using available furnaces.
+
+=== Q0582 ===
+How it works: Apply a thin layer of metal foil between the glass panes.  
+Why it works: The foil resists pulling forces, preventing tiny scratches from growing into cracks.  
+How it meets the restrictions: No thickness increase, no film or plastic, and no change in glass composition.
+
+=== Q0583 ===
+How it works: Heat a metal band until it is malleable, then press it into the glass's surface. Allow the metal band to cool and harden.  
+Why it works: The metal band, when pressed into the glass, reinforces the surface, preventing tiny scratches from growing into cracks under tension. The metal's malleability allows it to conform to the glass, providing a strong bond that resists pulling forces.  
+How it meets the restrictions: The solution does not thicken the glass or add films, and the glass's chemical composition remains unchanged. It uses existing factory furnaces and only treats the surface, adhering to all constraints.
+
+=== Q0584 ===
+How it works: Heat the glass in a furnace to make it more flexible, then bend it slightly to create a controlled compressive layer on the surface.  
+Why it works: The compressive layer prevents scratches from growing into cracks by counteracting tensile stress. The bending load forces the glass to withstand tension before the surface is pulled apart.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration. The process uses existing furnaces and adheres to all constraints.
+
+=== Q0585 ===
+How it works: Heat the glass in a furnace to make it more malleable, then apply a thin layer of a harder material (like a metal alloy) to the surface. This layer is designed to resist scratches and maintain compression over the glass surface.  
+Why it works: The harder layer resists scratches, keeping the glass surface compressed. This compression prevents tiny scratches from growing into cracks under bending loads, which are the main cause of breakage.  
+How it meets the restrictions: The glass is not thickened, no film is added, and the chemical composition remains unchanged. The treatment uses existing furnace capabilities and does not alter the glass's fundamental properties.
+
+=== Q0586 ===
+How it works: Heat the glass in a furnace to make it more malleable, then apply a layer of a stronger, compatible material to the surface.  
+Why it works: Heating makes the glass pliable, allowing the stronger material to bond effectively. The material resists pulling forces, preventing scratches from growing into cracks.  
+How it meets the restrictions: No thickness increase, no film application, and no chemical change. The solution uses existing factory equipment and materials.
+
+=== Q0587 ===
+How it works: Heat the glass to a high temperature to make it more malleable and press the glass surfaces together under pressure to bond them.  
+Why it works: Heating makes the glass more pliable, allowing it to withstand bending without breaking. Pressing the surfaces together strengthens the bond, reducing the likelihood of cracks forming from pulling.  
+How it meets the restrictions: It does not increase thickness, apply a film, or change the chemical composition, adhering to the constraints.
+
+=== Q0588 ===
+How it works: Apply a thin layer of a harder material, like a metal alloy, to the inner surface of the glass pane using a furnace. The alloy reinforces the glass where it is most vulnerable to tension.  
+Why it works: The alloy resists pulling forces, preventing tiny scratches from growing into cracks. It works by distributing stress and reinforcing the glass's weakest point.  
+How it meets the restrictions: The glass thickness and chemical composition remain unchanged. The solution uses existing factory equipment to treat the pane without adding materials or changing its structure.

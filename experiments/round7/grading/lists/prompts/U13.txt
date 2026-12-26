@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U13
+
+SOURCE TEXT
+Low tide, my grandmother's rule for clam diggers: "Be quick, or it is gone." The razor clam has a soft foot and a shell like a knife case. By strength alone it could never get so deep. I once put one in a glass tank. First the shell was spread and sat firmly. Then it snapped narrow. At this moment the sand beside it became a cloudy soup, and the clam slipped down through it before the grains had settled.
+
+PROBLEM
+A thin anchor, as long as an arm, is to dig itself upright into firm, water-covered sand on the sea floor. Its motor is weak: pushing the anchor in with steady force gets it only a hand's breadth deep, since the sand packs tightly around it and grips it. Drilling heads, water jets, pumps and hammering from above are ruled out. The anchor's housing may consist of two halves that the motor can move slightly apart and together.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: contract the housing quickly, so that the surrounding sand no longer grips it (because the sand loosens to a fluid-like mixture with inflowing water, or because a short-lived gap or loose zone arises beside the housing); move downward during or directly after the contraction, before the sand packs tightly again; then expand and repeat the cycle. Mentioning water or fluid sand is not required.
+
+FAILS IF
+Steady stronger pushing; drill, jets, pump, hammer; opening and closing slowly so that the sand packs again before the anchor moves; only expanding for hold, with no reduction of the grip of the sand while moving down.
+
+KEY ELEMENTS
+1. rapid contraction of the housing
+2. moving deeper while the resistance is low
+
+--- LISTS ---
+
+=== Q0871 ===
+1. Adjustable housing halves to allow sand to escape around the anchor.  
+2. Low-pressure water jet to loosen and lubricate the sand.  
+3. Ratchet mechanism to apply steady, controlled downward force.  
+4. Sand-extraction slots to prevent re-clogging after each movement.
+
+=== Q0872 ===
+1. Adjustable housing halves to create pressure changes in the sand.  
+2. Motor-driven movement to shift and compress the surrounding sand.  
+3. Controlled sinking to exploit sand's temporary loosening.  
+4. Rule to avoid excessive force that would pack the sand tighter.
+
+=== Q0873 ===
+1. Flexible housing that opens and closes to adjust pressure.  
+2. Motor-driven mechanism to push and pull the anchor.  
+3. Sand displacement creating a vacuum to lift the anchor.  
+4. Rule to repeat the cycle until the anchor is deep enough.
+
+=== Q0874 ===
+1. Motor with adjustable housing to compress and release sand.  
+2. Soft, flexible material to slip into sand and expand.  
+3. Mechanism to periodically release pressure and allow sand to settle.  
+4. Rule to repeat the cycle until the anchor reaches desired depth.
+
+=== Q0875 ===
+1. Adjustable housing halves to allow sand to escape during insertion.  
+2. Motor-driven retraction to loosen sand around the anchor.  
+3. Rhythmic pulsing to create vibrations that break sand cohesion.  
+4. Gradual, controlled descent to prevent sand from packing tightly.
+
+=== Q0876 ===
+1. Adjustable housing halves to allow sand to escape around the anchor.  
+2. Motor-driven mechanism to slowly push the anchor into the sand.  
+3. Ratchet system to maintain steady pressure and prevent backsliding.  
+4. Sand-extraction ports to reduce resistance as the anchor descends.
+
+=== Q0877 ===
+1. Motor with adjustable housing to create space for sand to escape.  
+2. Soft, flexible material for the anchor's body to reduce sand packing.  
+3. Mechanism to vibrate or oscillate the anchor to dislodge sand.  
+4. Rule to periodically move the anchor sideways to prevent sand from refilling.
+
+=== Q0878 ===
+1. Adjustable housing halves to allow sand to escape around the anchor.  
+2. Soft, compressible material for the anchor's body to reduce sand packing.  
+3. Motor-driven oscillation to loosen and break up sand around the anchor.  
+4. Continuous, low-force movement to prevent sand from re-clogging the anchor.
+
+=== Q0879 ===
+1. Adjustable housing halves to allow sand to pass between them.  
+2. Motor-driven retraction to loosen packed sand around the anchor.  
+3. Controlled sinking speed to prevent sand from packing tightly.  
+4. Rhythmic movement to break up sand layers and create space.
+
+=== Q0880 ===
+1. Flexible housing that moves to adjust pressure.  
+2. Sand compaction that allows the anchor to slip.  
+3. Motor-driven housing movement to create gaps.  
+4. Weak force that exploits shifting sand.
+
+=== Q0881 ===
+1. Motor with adjustable housing to compress and release sand.  
+2. Soft, flexible tip to reduce sand packing resistance.  
+3. Oscillating motion to loosen and displace sand around the anchor.  
+4. Rule to repeat insertion and extraction to gradually advance.
+
+=== Q0882 ===
+1. Adjustable housing halves to allow sand to escape during insertion.  
+2. Motor-driven mechanism to push anchor steadily into the sand.  
+3. Sand-extraction vent to prevent sand from packing around the anchor.  
+4. Ratchet system to lock the anchor in place once it reaches depth.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0883 ===
+The key mechanism involves using a flexible, adjustable housing to create a vacuum, allowing the anchor to burrow by exploiting sand displacement and pressure differences. This works because the flexible housing adapts to the sand, enabling the anchor to push deeper by manipulating the surrounding medium.
+
+=== Q0884 ===
+The mechanism uses a flexible housing to create pressure changes, allowing the anchor to adjust and break the sand's grip. By moving the housing, the anchor exploits the sand's tendency to compact and shift, enabling it to dig deeper despite weak force.
+
+=== Q0885 ===
+The mechanism uses controlled movement to exploit sand's compressibility. By slightly adjusting parts, it creates pressure changes that loosen sand, allowing the anchor to sink deeper. The tight grip is overcome through dynamic adjustment rather than force.

@@ -1,0 +1,88 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U22
+
+PROBLEM
+In an archive, robots copy old books letter by letter. A checking robot arrives a few minutes after copying. It lays the original and the copy side by side and finds places where they differ. But both look exactly alike, the same paper and ink, and are often swapped, so it does not know which of the two is wrong, and half of its corrections spoil the original. A third version does not exist. The working steps of both robots may be changed. In the end, all books in the archive, old and new, should contain the same correct text, and every copy may itself be copied later.
+
+PASS CRITERIA
+Required: at the time of checking, a visible sign shows reliably which book of the pair is the original and which is the fresh copy; the checking robot corrects the fresh copy to match the original. The sign must also work when a copy is copied later. Typical solution: finished books carry a stamp, a fresh copy has none at first, and it is stamped only after the check or with delay. Also passes: a temporary mark on the fresh copy that is removed after the check, or marks such as a date or generation number that show the order of every pair.
+
+FAILS IF
+Third version or majority vote; guessing by language or meaning; telling the books apart only by their place on the table; marking the copy so that both look the same during checking; a mark that no longer shows the order when a copy is copied.
+
+=== Q0565 ===
+How it works: Use fresh copies that are not stamped yet. When a checking robot compares original and copy, it identifies differences. It only corrects the fresh copy, which is unmarked, ensuring the original remains untouched. Stamps are applied to fresh copies after a few minutes, making them identifiable.  
+Why it works: Stamped books are trusted as correct, while unstamped ones are considered new and may have errors. This prevents accidental correction of the original.  
+How it meets the restrictions: All books eventually get stamped, ensuring correctness. Copies can be copied later without affecting the original. No third version exists, as only two versions are allowed.
+
+=== Q0566 ===
+How it works: Use unique identifiers to track original and copied books. When a checking robot arrives, it compares the original and copy side by side, using the identifiers to distinguish them. It applies corrections only to the suspected incorrect version after a set period, allowing natural differences to resolve.  
+Why it works: Unique identifiers ensure accurate tracking, preventing corrections from spoiling the original. Delaying checks allows for natural differences, reducing false positives.  
+How it meets the restrictions: It ensures all books eventually have the correct text, avoids swapping, and allows copies to be copied later without conflict.
+
+=== Q0567 ===
+How it works: Two identical copies of the text are created simultaneously. A checking robot compares the copies to find differences. If differences are found, corrections are made to one copy, risking changes to the other. The process repeats until both copies match.  
+Why it works: The process ensures that corrections are made in a controlled manner, using the second copy as a reference. The robot's comparison identifies discrepancies, and repeated corrections help align both copies.  
+How it meets the restrictions: It avoids a third version, ensures both copies are corrected without introducing errors, and allows for future copying of either copy.
+
+=== Q0568 ===
+How it works: Dual-copying robots create identical copies. Corrections are applied to the copy, not the original. Checkers delay comparison to ensure fresh copies have caps, identifying errors. Corrected copies are updated to match the original.
+
+Why it works: Delayed checkers allow fresh copies to be bareheaded, making errors visible. Corrections only affect copies, preserving originals. Updated copies ensure all versions align.
+
+How it meets the restrictions: No third version exists. Corrections don’t spoil originals. All books eventually match correctly. Copies can be copied later without issues.
+
+=== Q0569 ===
+How it works: Use fresh copies that are not stamped yet. When a checking robot arrives, it compares the original and fresh copy. Since the fresh copy is unmarked, it is assumed to be correct. The robot stamps the fresh copy and uses it to correct the original.  
+Why it works: The fresh copy is unmarked, so the robot trusts it as correct. This avoids swapping and ensures corrections are applied to the original without damaging it.  
+How it meets the restrictions: All books eventually become stamped, ensuring consistency. Fresh copies can be reused, and the process allows for later copying without conflict.
+
+=== Q0570 ===
+How it works: Two identical copies of each book are created simultaneously. A checking robot compares them after a few minutes, identifying discrepancies. It corrects the copy without caps, while the other remains untouched. The corrected copy is then used as the new original for future copies.  
+Why it works: The robot only alters one copy, minimizing damage to the original. The uncorrected copy retains the original text, ensuring accuracy.  
+How it meets the restrictions: No third version exists. All books eventually contain the correct text, and copies can be replicated later without introducing errors.
+
+=== Q0571 ===
+How it works: Use a dual-checking system where each book is copied twice. The first copy is checked immediately, and if errors are found, the second copy is used to correct the first. The second copy is then checked again before being added to the archive.
+
+Why it works: By checking each copy twice, errors are identified and corrected before the first copy is considered reliable. This reduces the chance of spreading errors to the original.
+
+How it meets the restrictions: Ensures all books, old and new, have the same correct text. Each copy can be copied later without affecting the original, as the second copy is already verified.
+
+=== Q0572 ===
+How it works: Two identical copies of the text are created simultaneously. A checking robot compares the copies, identifying discrepancies. The robot corrects the copy that has been copied longer, ensuring the original remains unchanged. The process repeats until both copies match.  
+Why it works: The longer copy has had more time to stabilize, making it more likely to be correct. Corrections are applied to the newer copy, minimizing damage to the original.  
+How it meets the restrictions: No third version exists. All books, old and new, eventually contain the same correct text. Copies can be replicated later without conflict.
+
+=== Q0573 ===
+How it works: Use a dual-checking system where each book is copied twice. The first copy is checked immediately, and if errors are found, the second copy is used to correct the first. If both copies are identical, they are considered correct.  
+Why it works: By cross-verifying two copies, errors in one are likely to be caught in the other, reducing the chance of propagating mistakes.  
+How it meets the restrictions: Ensures all books, old and new, have the same correct text. Copies can be revisited and corrected without affecting the original, maintaining consistency.
+
+=== Q0574 ===
+How it works: Use fresh copies that are not stamped yet. When a checking robot finds differences, it compares the fresh copy (unstamped) with the original (stamped). It corrects the fresh copy, ensuring the original remains untouched. Stamps are applied only after verification.
+
+Why it works: Stamps on checked books indicate reliability. Fresh copies lack stamps, allowing the checking robot to safely correct errors without damaging the original. The stamped books are trusted, while unstamped ones are verified.
+
+How it meets the restrictions: All books eventually get stamps. Copies can be re-copied, and corrections never affect the original. The system ensures correct text in all versions.
+
+=== Q0575 ===
+How it works: Use a dual-checking system where each book is copied twice. The first copy is checked immediately, and if errors are found, the second copy is used to correct the first. If both copies are identical, they are considered correct.  
+Why it works: By verifying with two copies, errors are less likely to persist. If both copies match, they are more likely to be correct, reducing the chance of corrupting the original.  
+How it meets the restrictions: Ensures all books, old and new, have the same correct text. Copies can be re-copied later without affecting the original, as the dual-checking process guarantees accuracy.
+
+=== Q0576 ===
+How it works: Use two identical copies of each book for simultaneous copying and comparison. Delay the comparison until a few minutes after copying is complete. Mark differences with temporary identifiers before making any corrections. Apply corrections to both copies simultaneously to prevent data loss.
+
+Why it works: Delaying the comparison allows time for any temporary issues in the new threads to resolve, and temporary identifiers help distinguish between original and copy. Simultaneous corrections ensure both copies are updated, preventing data loss.
+
+How it meets the restrictions: It uses only two copies, avoids third versions, and ensures both copies are corrected together, maintaining the same correct text in all books.

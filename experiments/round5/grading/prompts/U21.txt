@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U21
+
+PROBLEM
+Three hundred robots work in a harbor among robots of other firms and should let only members of their own group into the depot. A fixed password was stolen within days. There is no central computer, no internet, and no fixed secret can be kept for long. The robots of the group meet each other in pairs dozens of times a day and can then exchange a few numbers at close range. Strangers meet them only rarely.
+
+PASS CRITERIA
+Required: each robot carries a code/set of numbers; at meetings, members exchange and mix or average them, so that all have nearly the same code; the code changes gradually (drift/small random changes) and stays common through constant mixing; at the depot, it is compared, and only a sufficiently similar code is admitted. Handing on a regularly renewed code from robot to robot at meetings, only to robots that show the current or a recent code, also counts as exchange and mixing. Excluding robots with an outdated code is a consequence, optional.
+
+FAILS IF
+Fixed password; central server; individual lists of all members only; code that changes separately in each robot without mixing or handing on; a new code that has to come from a central place.
+
+=== Q085 ===
+How it works: Robots exchange and mix numbers at meetings, creating a shared code that drifts slowly.  
+Why it works: The shared code evolves gradually, making it hard to steal or replicate.  
+How it meets the restrictions: No central computer or internet is needed; numbers are exchanged in pairs, and the code changes slowly, adapting to the group's interactions.
+
+=== Q086 ===
+How it works: Robots use a dynamic, evolving code based on repeated pairwise interactions, where they exchange and mix numbers over time.  
+Why it works: The code changes slowly through repeated meetings, making it hard for outsiders to replicate.  
+How it meets the restrictions: No central system is needed; code evolves naturally through interaction, avoiding fixed passwords and external interference.
+
+=== Q087 ===
+How it works: Robots use a rotating, encrypted hash of their group's shared password, updated daily by a central trusted node.  
+Why it works: The hash changes slowly, allowing gradual synchronization among robots, while maintaining uniqueness.  
+How it meets the restrictions: No central computer is needed as hashes are shared during meetings. Passwords are not fixed, and encryption prevents theft.
+
+=== Q088 ===
+How it works: Robots use a dynamic, pairwise exchange of unique, time-varying numerical codes during meetings. Each robot generates a new code daily, which is shared with paired robots.  
+Why it works: The changing codes prevent memorization or theft, as the password is never fixed. Pairwise exchanges ensure only known robots can access the depot.  
+How it meets the restrictions: No central system or internet required. Codes are short-lived, avoiding long-term secrets. Rare stranger meetings minimize unauthorized access.
+
+=== Q089 ===
+How it works: Robots exchange and mix numbers at meetings, creating a shared code that drifts slowly.  
+Why it works: The shared code evolves gradually, making it hard to steal or replicate.  
+How it meets the restrictions: No central computer or internet is needed; numbers are exchanged in person, ensuring security through frequent, small interactions.
+
+=== Q090 ===
+How it works: Robots exchange and mix numbers at meetings, creating a shared, evolving code.  
+Why it works: The common code drifts slowly, making it hard to steal or replicate.  
+How it meets the restrictions: No central computer or internet required; code changes gradually, resisting theft.
+
+=== Q091 ===
+How it works: Robots use chemical markers, like ant pheromones, to identify group members. When two robots meet, they exchange and mix these markers, creating a unique group signature that evolves over time.  
+Why it works: The evolving signature ensures only group members can recognize each other, as strangers cannot replicate the mixture.  
+How it meets the restrictions: No central computer or internet is needed. The dynamic signature resists theft and adapts to frequent meetings, ensuring security without fixed passwords.
+
+=== Q092 ===
+How it works: Robots use a dynamic, ever-changing numerical code generated by a decentralized algorithm, updated frequently based on pairwise interactions.  
+Why it works: The code changes regularly, making it hard for outsiders to guess or track. Pairwise exchanges ensure only known members can share the code.  
+How it meets the restrictions: No central computer or internet required. Code updates via direct robot-to-robot communication, ensuring security without fixed secrets.
+
+=== Q093 ===
+How it works: Robots use a dynamic, evolving code based on repeated pairwise interactions, where they exchange and mix numbers like ants sharing wax.  
+Why it works: The code drifts slowly, making it hard for outsiders to replicate, and small changes prevent easy infiltration.  
+How it meets the restrictions: No central system, no internet, and constant exchange ensure the code adapts, while rare stranger meetings limit breaches.
+
+=== Q094 ===
+How it works: Robots use a dynamic, ever-changing hash based on time and location, exchanged in pairs.  
+Why it works: The hash changes frequently, making it hard to steal or replicate.  
+How it meets the restrictions: No central computer or internet needed; pairwise exchanges ensure security without fixed passwords.
+
+=== Q095 ===
+How it works: Robots use chemical markers applied to their surfaces, which change over time based on environmental factors and interactions.  
+Why it works: The markers drift and mix with others, creating a unique group signature that evolves with the group.  
+How it meets the restrictions: No central system is needed; markers are hard to steal or copy, and frequent interactions maintain the group's identity.
+
+=== Q096 ===
+How it works: Robots use a dynamic scent-based identifier, generated by a unique chemical mixture exchanged during pairwise meetings.  
+Why it works: The mixture evolves over time, ensuring uniqueness and adaptability, similar to ant pheromones.  
+How it meets the restrictions: No central system is needed; the scent changes naturally, resisting theft and ensuring only group members share the same evolving pattern.

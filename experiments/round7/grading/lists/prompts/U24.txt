@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U24
+
+SOURCE TEXT
+Shoelaces, thought the professor when she looked at the threads. At each end sat a stretch that said nothing, the same six letters over and over, thousands of them. In young cells it was long. With every division it got shorter, for the copying never quite reached the end. What is the use of a text without meaning? It is there to be lost. The real text begins far behind it, and as long as something of the babble is left, no word is missing.
+
+PROBLEM
+An old copying machine duplicates magnetic tapes, but for technical reasons it always loses the last two centimeters at both ends of each tape. From every copy, the next one is made; the original no longer exists. After fifty rounds of copying, a meter will be missing on each side, and at present the recordings begin right at the edge. The machine cannot be repaired, and no other machine exists. Before the first round, anything may be done with the tape.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: before the first round, attach blank or meaningless tape at both ends, at least one meter (more than total loss) each; the copying loss then eats only this buffer, and the recording stays whole. Also passes: attaching a new buffer longer than two centimeters at both ends before every round, starting before the first.
+
+FAILS IF
+Repair or other machine; backup from the original; doing nothing to the ends; buffer at only one end.
+
+KEY ELEMENTS
+1. buffer longer than the total loss
+2. blank tape attached on both sides
+
+--- LISTS ---
+
+=== Q1066 ===
+1. Measure tape length before each copy to track cumulative loss.  
+2. Mark starting point to ensure recordings begin near the edge.  
+3. Use consistent cutting method to remove 2 cm from each end.  
+4. Record original content in the remaining central portion of the tape.
+
+=== Q1067 ===
+1. Tape spools with reinforced edges to prevent loss during copying.  
+2. Magnetic tape with extended length to compensate for lost sections.  
+3. Copying machine adjusted to start from the middle of the tape.  
+4. Systematic tracking of tape length to ensure accurate duplication.
+
+=== Q1068 ===
+1. Measure tape length before each copy to track cumulative loss.  
+2. Mark starting point to ensure recordings begin at the edge.  
+3. Use a fixed reference point to align copies accurately.  
+4. Record only the usable portion to avoid exceeding the tape's limits.
+
+=== Q1069 ===
+1. Tape spools with extra length to compensate for lost ends  
+2. Rewind mechanism to start from the beginning after each copy  
+3. Calibration to account for cumulative loss over rounds  
+4. Buffer zone at the edge to prevent recordings from being cut off
+
+=== Q1070 ===
+1. Cut off the first two centimeters of the original tape before copying.  
+2. Use a marker to label the new start point after each copy.  
+3. Store the original tape in a sealed container to prevent damage.  
+4. Repeat the copying process fifty times with the labeled tape.
+
+=== Q1071 ===
+1. Cut off the first two centimeters of the tape before the first copy.  
+2. Use a marker to label the new start point after each copy.  
+3. Measure and trim the tape to remove the lost two centimeters at each end.  
+4. Repeat the copying process with the adjusted tape length each round.
+
+=== Q1072 ===
+1. Tape with a fixed length at each end.  
+2. Copying machine that trims two cm from each end.  
+3. Repeated copying without discarding originals.  
+4. Accumulation of lost length over fifty cycles.
+
+=== Q1073 ===
+1. Measure tape length before each copy to track cumulative loss.  
+2. Mark starting and ending points to ensure consistent trimming.  
+3. Use a fixed reference point to align copies accurately.  
+4. Discard copies after each round to prevent further degradation.
+
+=== Q1074 ===
+1. Tape with a fixed length at each end  
+2. Copying machine that trims two cm from each end  
+3. Repeating the copying process fifty times  
+4. Discarding the original tape after each copy
+
+=== Q1075 ===
+1. Tape with magnetic coating at both ends.  
+2. Copying machine that trims two cm from each end.  
+3. Repeated copying process over fifty rounds.  
+4. Original tape modified before first copy is made.
+
+=== Q1076 ===
+1. Cut off the first two centimeters of the tape before the first copy.  
+2. Use a marker to label the new start point after each copy.  
+3. Measure and trim the tape to remove the lost two centimeters from each end.  
+4. Repeat the copying process with the adjusted tape each round.
+
+=== Q1077 ===
+1. Tape with extra length at both ends  
+2. Cutting off the last two cm after each copy  
+3. Marking the start of the original recording  
+4. Repeating the copying process fifty times
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1078 ===
+A process where each iteration loses a portion from both ends, leading to cumulative loss over multiple steps. The mechanism ensures gradual degradation, with each cycle reducing the total length by a fixed amount, resulting in a final loss proportional to the number of cycles.
+
+=== Q1079 ===
+A process where each iteration loses a fixed amount from both ends, leading to cumulative loss over multiple steps. The mechanism works because each copy discards a portion, causing the original to be gradually erased, leaving only the remaining middle part.
+
+=== Q1080 ===
+A process where each iteration removes a fixed amount from both ends, leading to cumulative loss over multiple steps. The mechanism works because each copy loses a portion, and repeated copies amplify the total loss, eventually eroding the original content from both ends.

@@ -1,0 +1,1148 @@
+{
+ "U01": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U02": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U03": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U04": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目说几乎无雨,却靠雨水,一眼可弃。",
+   "fix": "thick cloth laid flat on the ground; damp soaking slowly into the cloth; gutter and tank; fog drifting past above it"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U05": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U06": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U07": [
+  {
+   "fails": true,
+   "note": "题目已直接排除,一眼可弃。(成品混合物不能存放)",
+   "fix": "mixing that releases heat slowly; very narrow tap between the containers; press on the button; two separate containers with stable substances"
+  },
+  {
+   "fails": true,
+   "note": "题目已直接排除,一眼可弃。(成品混合物不能存放)",
+   "fix": "heat stored in advance in a hot block; thick insulation around the block; press on the button; one closed container with the hot block"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U08": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U09": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U10": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说电机发电回收试过、几乎无效,一眼可弃。",
+   "fix": "motor that drives a smoother gear; gear with less friction in the leg; landing braked evenly over a longer way; smooth start of the motor at takeoff"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U11": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目限定关节每侧最多扭 90 度,这里写了 180 度,一眼可弃。",
+   "fix": "panels extended so that both halves turn slowly; solar panels of the two halves; second step in which the joint twists back the same way; joint twisted slowly to 90 degrees in the first step"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U12": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U13": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U14": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U15": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U16": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U17": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U18": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已直接排除,一眼可弃。(无法计算)",
+   "fix": "nozzle shape; average measured spray; one printed nozzle for the final check; mean of the thirty numbers over all hundred shapes"
+  }
+ ],
+ "U19": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U20": [
+  {
+   "fails": true,
+   "note": "题目已直接排除,一眼可弃。(内存存不下完整程序)",
+   "fix": "network address of the sender; harmful program; list passed on to new controllers; blocking everything sent from a stored address"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U21": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说固定密码几天内被偷,一眼可弃。",
+   "fix": "code that each robot draws anew every day; common method of drawing numbers; comparing of the numbers at meetings; refusing robots whose code differs too much"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U22": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U23": [
+  {
+   "fails": true,
+   "note": "题目限定放上后最多五秒内测试,延后测试被直接排除。",
+   "fix": "clip; single test plate with a very early gate; letting go and being removed for good; acceptance after one quick test"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U24": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "只在开始接一次则不达标;但若理解为每轮都接两厘米,恰好抵消损失,几乎可行。建议写明只接一次。",
+   "fix": "buffer as long as one loss; blank tape attached once on both sides before the first round; recording; two centimeters lost in each round of copying"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U25": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "靠空气流向低处压触点,荒唐,一眼可弃。",
+   "fix": "inner wall with pressure pads; light foam that fills the whole housing; pad that is pressed showing the direction of the lean; soft foam block with hardly any weight"
+  }
+ ],
+ "U26": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "确实不达标:灯柱不会自己靠近,达标标准要求系统的搜索移动。被风吹到碰上只是偶然。"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U27": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "把虾推走与目标相反,一眼可弃。",
+   "fix": "chamber with springy walls; steady weak inflow through a narrow slit; constant running of the weak pump; trigger at the door"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U28": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U29": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U30": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说溶解态的氧不能直接用,且把水送到火焰处,一眼可弃。",
+   "fix": "two air chambers used one after the other; oxygen consumption of the device; tight valve between the chambers; stored air that lasts twice as long"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U31": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U32": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U33": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U34": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U35": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U36": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U37": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U38": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U39": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U40": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U41": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U42": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说洒水会使蔬菜腐烂,一眼可弃。",
+   "fix": "open vessel with dry vegetables; light wind blowing over the vegetables; cooling of the contents by moving air; dry cloth stretched as shade above the vessel"
+  }
+ ],
+ "U43": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U44": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "确实不达标:没有落叶发酵这样的持续热源,夜间和阴天无热可用,靠遮阳和覆盖守不住七周内一两度的偏差。"
+  }
+ ],
+ "U45": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U46": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "按标准不达标:黏糊料不会像松散颗粒那样弹到节线。但“厚处”听起来接近正确做法,风险较低,可不换。"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U47": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U48": [
+  {
+   "fails": true,
+   "note": "按 FAILS IF 字面不达标:在疏水面上靠边缘后退形成线。但标准括号里允许液滴缩成一点并留下密集可见沉积,疏水面实际上可能做到,有歧义,建议替换。",
+   "fix": "narrow visible line of collected particles; glass particles; fixed edge of the drop under a tightly closed lid; still water that is kept from drying"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U49": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U50": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U51": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说先后发声谁也听不出差别,一眼可弃。",
+   "fix": "five seconds of listening to both tones; judging which siren sounds higher; both sirens sounding at the same time; pitches getting closer"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U52": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U53": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U54": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说各树枝在图像里看起来一样粗,一眼可弃。",
+   "fix": "low position in the image of a near branch; single sharp picture from the camera at rest; reaching with the arm when the lowest branch has been found; high position of a far branch"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U55": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U56": [
+  {
+   "fails": true,
+   "note": "题目已说响度不能说明问题,一眼可弃。",
+   "fix": "vibration arriving through the steel; large distance of the impact; measuring how long the trembling lasts; slower fading after a long way"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U57": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U58": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U59": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U60": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目要求双向同时通行,轮流单向被直接排除。",
+   "fix": "loaded robots; empty robots stopping in front of every loaded one; loaded robots going straight wherever they entered; gaps that arise when someone passes"
+  },
+  {
+   "fails": true,
+   "note": "不达标:载重机器人几乎不能转向。但标准允许其他可行的本地分道规则,而这份写了能形成分道,略有歧义,建议替换。",
+   "fix": "loaded robots; empty robots stepping toward the middle; loaded robots stepping toward the middle too; crowd that thins out by itself"
+  }
+ ],
+ "U61": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U62": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U63": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U64": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U65": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U66": [
+  {
+   "fails": true,
+   "note": "题目已说细孔筛几分钟就堵,一眼可弃。",
+   "fix": "floating beam across the channel; clean water leaving beneath the beam; collecting basin at the end of the channel; plastic grain that is held back at the surface"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U67": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U68": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "确实不达标,但结果是面团,与“磨成细粉”直接矛盾,一眼可弃。",
+   "fix": "lack of blades and millstones; rubber container kneaded from outside; smaller portions of grain at a time; longer kneading of each portion"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U69": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "题目已说涂油会滑下,一眼可弃。",
+   "fix": "gel layer under the foot; resting areas that hold the robot on the wall; flat foot of the robot; very slow movement of a narrow strip that leaves the gel firm"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U70": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U71": [
+  {
+   "fails": true,
+   "note": "题目已说光玻璃上抹油会流走,一眼可弃。",
+   "fix": "sauce; finely rough inner side of the glass; dry water-repellent powder held by the texture; sauce sliding on the powder rather than on the glass"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U72": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "不达标:洞可能打在唯一的干舱上。但“干舱”和“进水的底部”并存,表述略含糊,可不换。"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U73": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U74": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U75": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U76": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": "要机器人换进更小的壳,与“都长大了”矛盾,一眼可弃。",
+   "fix": "robots ordered by size, smallest first; smallest old case left over at the end; first robot moving into the new case whatever its size; newly delivered largest case"
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U77": [
+  {
+   "fails": true,
+   "note": "题目已说持续推只动一指宽,一眼可弃。",
+   "fix": "small push given once every few minutes; waiting for the gate to hang still; hanging gate; weak motor"
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U78": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U79": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ],
+ "U80": [
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  },
+  {
+   "fails": true,
+   "note": ""
+  }
+ ]
+}

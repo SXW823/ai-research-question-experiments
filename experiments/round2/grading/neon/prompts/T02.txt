@@ -1,0 +1,109 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T02
+
+PROBLEM
+A grain store has 400 small air vents in its roof. They should be open in dry weather and closed in damp weather. There is no electricity on the roof, nobody can climb up there, and wires, motors, batteries and electronic sensors are ruled out. The change may take an hour. Each vent flap weighs only a few grams and must work for years without any supply of energy or material other than the surrounding air.
+
+PASS REQUIRES
+Flap (or its hinge/strip) made of two bonded layers that swell differently with humidity, so that it bends shut in damp air and open in dry air. Any passive element that swells or changes length with humidity and moves the flap in the right direction also passes.
+
+FAILS IF
+Electric parts; temperature- or rain-weight-driven motion with no link to humidity; wrong direction without correction.
+
+=== N061 ===
+How it works: Vent flaps use capillary action and humidity-driven expansion. When damp, water condenses on the flaps, causing them to swell and close. In dry weather, the flaps shrink and open.
+
+Why it works: Humidity changes cause physical expansion/contraction of the flaps, which are made from a hydrophilic material that absorbs and releases water. This natural response triggers the flaps to open or close based on moisture levels.
+
+How it meets the restrictions: No electricity, motors, or electronics. The material is lightweight, durable, and relies only on ambient air and humidity. The process is self-sustaining and requires no maintenance.
+
+=== N062 ===
+How it works: Vent flaps use capillary action and humidity differences. When damp, water condenses on the flaps, creating a film that lifts them open. In dry weather, the film evaporates, allowing the flaps to close due to air pressure differences.
+
+Why it works: Humidity changes cause water condensation on the flaps, which uses capillary forces to lift them. Evaporation in dry weather creates a pressure difference that closes the flaps naturally.
+
+How it meets the restrictions: No electricity, motors, or materials. Uses only air and humidity. Self-sustaining, lightweight, and durable.
+
+=== N063 ===
+How it works: Vent flaps use capillary action and wind to open and close. When dry, wind fills the capillary channels, lifting the flaps. In damp weather, moisture condenses, blocking the channels and keeping flaps closed.  
+Why it works: Capillary action creates a vacuum when dry, pulling flaps open with wind. Moisture in damp weather fills the channels, preventing airflow and keeping flaps closed.  
+How it meets the restrictions: No electricity, motors, or materials. Uses only air and natural wind. Durable, self-sustaining, and lightweight.
+
+=== N064 ===
+How it works: Vent flaps use capillary action and humidity-driven expansion of a hydrogel. When damp, the hydrogel swells, pushing the flap open. In dry weather, it shrinks, closing the vent.
+
+Why it works: Hydrogel expands in moisture, creating mechanical force to move the flap. The flap's movement is directly tied to ambient humidity, ensuring proper ventilation without external power.
+
+How it works: Hydrogel expands in moisture, pushing the flap open. In dry weather, it shrinks, closing the vent.
+
+Why it works: Hydrogel expands in moisture, creating mechanical force to move the flap. The flap's movement is directly tied to ambient humidity, ensuring proper ventilation without external power.
+
+How it meets the restrictions: No electricity, no motors, no batteries. Hydrogel is durable and self-sustaining, using only surrounding air for operation.
+
+=== N065 ===
+How it works: Use wind to move a lightweight, heat-sensitive material that changes shape in response to temperature changes, opening and closing the vents.  
+Why it works: The material expands when warm (dry weather) and contracts when cool (damp weather), mechanically controlling the vents without electricity.  
+How it meets the restrictions: No electricity, no wiring, no batteries, no electronics. The material is lightweight, durable, and relies solely on ambient air and temperature for operation.
+
+=== N066 ===
+How it works: Use the pine cone mechanism. Each vent flap is a layered structure, with an outer layer that swells in moisture and an inner layer that remains stable. In dry weather, the outer layer dries and expands, pushing the flap open. In damp weather, the outer layer absorbs moisture, swells, and pulls the flap closed.
+
+Why it works: The natural swelling and shrinking of the outer layer in response to humidity creates the necessary motion without energy input. The structure is self-sustaining and relies only on environmental conditions.
+
+How it meets the restrictions: No electricity, no motors, no batteries. The flaps are lightweight, durable, and use only surrounding air and humidity for operation.
+
+=== N067 ===
+How it works: Use a flexible, moisture-sensitive material for the vent flaps. When moist, the material swells and pushes the flap closed; when dry, it shrinks, allowing the flap to open.  
+Why it works: The material's swelling and shrinking in response to moisture mimics the pine cone's behavior, using only environmental conditions to control the vents.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material is lightweight, durable, and relies solely on surrounding air moisture for operation.
+
+=== N068 ===
+How it works: Vent flaps use capillary action and humidity differences. When damp, water condenses on the flaps, creating a capillary force that lifts them open. In dry weather, the flaps remain closed due to lower humidity.
+
+Why it works: Capillary action uses the surrounding air's moisture to create a natural force. Humidity changes drive the flaps open or closed without external power.
+
+How it meets the restrictions: No electricity, wires, or materials. Uses only air and humidity, lasting years with no energy supply. Lightweight flaps operate autonomously.
+
+=== N069 ===
+How it works: Use the natural swelling and shrinking of a material like a pine cone scale. Each vent flap is made from a bilayer material, with an outer layer that swells in moisture and an inner layer that remains rigid.  
+Why it works: The bilayer material expands when wet and contracts when dry, causing the flap to open in dry weather and close in damp weather.  
+How it meets the restrictions: No electricity, no motors, no batteries. The material is lightweight, durable, and relies only on ambient air for function.
+
+=== N070 ===
+How it works: Use the natural swelling and shrinking of a hydrogel coating on the vent flaps. When damp, the hydrogel swells, pushing the flap closed. When dry, it shrinks, opening the flap.  
+Why it works: Hydrogel undergoes reversible swelling due to moisture absorption and release, mimicking the pine cone's behavior.  
+How it meets the restrictions: No electricity, no motors, no batteries. Hydrogel is lightweight, durable, and requires only ambient air for function.
+
+=== N071 ===
+How it works: Vent flaps use capillary action and humidity-driven material expansion. When damp, moisture absorbs into a hydrophilic material, causing it to expand and push the flap open. In dry weather, the material contracts, closing the flap.
+
+Why it works: Humidity changes cause predictable material expansion/contraction, mimicking the biological mechanisms in Text 1 and Text 2. The material’s response to moisture ensures the vents open in wet conditions and close in dry.
+
+How it meets the restrictions: No electricity, no motors, no electronics. The hydrophilic material requires only air and moisture, lasting years with no energy or materials beyond the environment.
+
+=== N072 ===
+How it works: Use capillary action and air pressure differences to lift and lower vent flaps.  
+Why it works: Air pressure changes with temperature and humidity cause air to rise and fall, moving the flaps via natural convection.  
+How it meets the restrictions: No electricity, motors, or materials—reliant solely on ambient air and temperature changes.
+
+=== N073 ===
+How it works: Use capillary action and air pressure differences to lift and lower vent flaps.  
+Why it works: Air pressure changes with temperature and humidity cause air to flow through narrow channels, lifting flaps via capillary forces.  
+How it meets the restrictions: No electricity, motors, or electronics; relies solely on natural air movement and surrounding air for operation.
+
+=== N074 ===
+How it works: Use a flexible, moisture-sensitive material for the vent flaps. When damp, the material swells and pushes the flap closed; when dry, it shrinks, opening the vent.  
+Why it works: The material expands in moisture and contracts in dryness, mimicking the pine cone’s behavior, allowing the flaps to open and close without power.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material relies only on surrounding air moisture, and the flaps are lightweight and durable for long-term use.
+
+=== N075 ===
+How it works: Use a flexible, moisture-sensitive material for the vent flaps. When damp, the material swells and pushes the flap closed; when dry, it shrinks, opening the vent.  
+Why it works: The material's swelling and shrinking in response to moisture mimics the pine cone's behavior, allowing controlled opening and closing without power.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material requires only air moisture and lasts years with no energy supply.

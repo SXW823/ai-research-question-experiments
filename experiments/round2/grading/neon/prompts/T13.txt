@@ -1,0 +1,99 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T13
+
+PROBLEM
+A chemical plant wants to detect faults that have never occurred before. There are thousands of recordings of normal operation, each a short pattern of 50 sensor values, but not a single recording of a fault, and nobody can say what a fault would look like. Experts, physical models and simulated faults are not available. The computer in the plant is small. It can do no more than compare a new pattern with a few hundred stored patterns.
+
+PASS REQUIRES
+Generate random detector patterns, discard all that match any normal recording, keep a few hundred survivors; in operation raise an alarm when a new pattern matches one of the survivors. Another workable approach that uses only normal data and few hundred stored patterns (e.g. storing representative normal patterns and alarming when none is near) also passes. Matching may be loose or on part of the pattern; the answer need not discuss coverage.
+
+FAILS IF
+Requires fault examples, experts, simulations; unspecific "train a machine-learning model" with no statement how it is trained on normal data only and when it alarms.
+
+=== N001 ===
+How it works: Use a self-organizing map (SOM) to cluster normal patterns. New patterns are compared to the map. If a pattern doesn't fit any cluster, it's flagged as potential fault.  
+Why it works: SOM adapts to normal data, identifying anomalies by their deviation from clusters.  
+How it meets the restrictions: Uses only stored normal data, no simulations or models, fits small computer constraints.
+
+=== N002 ===
+How it works: Use a small computer to compare new patterns with stored normal patterns, identifying deviations through statistical anomaly detection.  
+Why it works: Anomalies in sensor data indicate potential faults, as normal patterns are well understood. Deviations suggest unknown faults.  
+How it meets the restrictions: Limited computation matches the small computer's capacity, and no need for expert models or fault simulations.
+
+=== N003 ===
+How it works: Use a small computer to compare new patterns with stored normal patterns, identifying deviations.  
+Why it works: Deviations from normal patterns may indicate faults, even if unknown.  
+How it meets the restrictions: Limited comparisons with stored patterns and no need for external models or data.
+
+=== N004 ===
+How it works: Use a self-organizing map (SOM) to cluster similar normal patterns. New patterns are mapped to the SOM, and if they fall outside the learned clusters, they are flagged as potential faults.  
+Why it works: SOMs adapt to the data's structure, identifying anomalies by their deviation from learned normal patterns, even without prior fault examples.  
+How it meets the restrictions: SOM requires only comparisons to stored patterns, uses minimal memory, and operates on a small computer.
+
+=== N005 ===
+How it works: Use a neural network trained on normal patterns to detect anomalies by identifying deviations from learned norms.  
+Why it works: The network learns to recognize subtle variations, similar to how the body rejects foreign cells.  
+How it meets the restrictions: It uses only stored patterns, avoids complex models, and operates within the computer's capacity.
+
+=== N006 ===
+How it works: Use a small computer to compare new patterns with stored normal patterns, identifying deviations through statistical anomaly detection.  
+Why it works: Anomalies in sensor data indicate potential faults, as normal patterns are well understood. Deviations from the mean or standard deviation suggest unusual behavior.  
+How it meets the restrictions: Limited computation uses simple statistical methods, requiring no complex models or external data. Only stored normal patterns are used, fitting the small computer's capabilities.
+
+=== N007 ===
+How it works: Use a neural network trained on normal operation data to detect anomalies by comparing new patterns to the trained model's expected outputs.  
+Why it works: Anomalies are unlikely to match normal patterns, so the model flags deviations as potential faults.  
+How it meets the restrictions: The model is simple, uses only normal data, and compares new patterns to stored normal data efficiently.
+
+=== N008 ===
+How it works: Use a neural network trained on normal operation data to detect anomalies by comparing new patterns to the trained model's expected behavior.  
+Why it works: Anomalies are unlikely to match training data, so the model highlights deviations, indicating potential faults.  
+How it meets the restrictions: The model is simple, uses only normal data, and compares new patterns to the trained model without storing fault data.
+
+=== N009 ===
+How it works: Use a small computer to generate random detector patterns, similar to defense cells' random feelers. Each pattern is tested against thousands of normal recordings. Patterns that match any normal recording are discarded. Only those that do not match any normal recording are retained. These retained patterns are used to detect new, unknown faults.
+
+Why it works: By generating random patterns and eliminating those that match normal data, the system retains patterns that are likely to detect anomalies, including new faults.
+
+How it meets the restrictions: The computer only compares new patterns with stored normal data, using a small number of retained detector patterns, adhering to its limited processing capability.
+
+=== N010 ===
+How it works: Use a small computer to generate random patterns, similar to how defense cells are produced. Each new pattern is compared against stored normal patterns and randomly generated ones.  
+Why it works: Random patterns mimic the body's production of defense cells, allowing the system to identify anomalies that don't match normal data.  
+How it meets the restrictions: The computer only compares with stored patterns and generates a limited number of random ones, staying within its computational limits.
+
+=== N011 ===
+How it works: Use a small neural network to learn the normal patterns from the thousands of recordings. The network identifies key features that distinguish normal from abnormal data. When a new pattern is input, the network compares it to the learned normal patterns and flags anomalies.
+
+Why it works: The network captures subtle variations in normal data, enabling it to detect deviations that may indicate unseen faults. It learns statistical patterns rather than specific examples, making it effective for unknown faults.
+
+How it meets the restrictions: The network is simple enough to run on a small computer, using only comparisons and learned features, without requiring complex models or external data.
+
+=== N012 ===
+How it works: Use a self-organizing map (SOM) to cluster similar normal patterns. New patterns are compared to the map. If a pattern is far from all clusters, it is flagged as potential fault.  
+Why it works: SOM adapts to the data distribution of normal operations, identifying anomalies by distance from learned patterns.  
+How it meets the restrictions: SOM requires only comparisons to stored patterns, uses minimal memory, and does not need prior fault knowledge.
+
+=== N013 ===
+How it works: Use a neural network trained on normal patterns to detect anomalies by identifying deviations from learned norms.  
+Why it works: The network learns to recognize subtle differences, even without prior examples of faults.  
+How it meets the restrictions: It uses a small model that only compares new patterns with learned norms, not stored faults.
+
+=== N014 ===
+How it works: Use a small computer to train a system that generates random detector patterns, similar to defense cells. Each pattern is tested against thousands of normal recordings. Patterns that match any normal recording are discarded. Only those that don't match are retained. New patterns are tested against these retained patterns.
+
+Why it works: Random patterns mimic the body's defense cells, allowing the system to identify unknown faults by rejecting patterns that match normal data, thus isolating anomalies.
+
+How it meets the restrictions: The system uses only normal data, no external models, and a small computer capable of comparing with a few hundred patterns.
+
+=== N015 ===
+How it works: Use a small computer to train a system that generates random detector patterns, similar to defense cells. Each pattern is tested against thousands of normal recordings. Patterns that match any normal recording are discarded. Only those that don't match are retained. New patterns are tested against these retained patterns.  
+Why it works: Random patterns mimic the body's defense cells, identifying anomalies by exclusion.  
+How it meets the restrictions: Uses only normal data, no external models, and fits the computer's limited capacity.

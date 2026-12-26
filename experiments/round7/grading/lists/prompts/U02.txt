@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U02
+
+SOURCE TEXT
+Notes on a glass case with eggs. All these eggs were laid by the same species of small African bird. One clutch is sky blue with fine scribbles, the next is cream with rusty blotches, a third is olive and plain. Within a clutch the eggs match like buttons on a coat. A cuckoo finch lays its egg in a nest and flies off. Mostly it does not match, because every mother has her own pattern, and she throws out the stranger.
+
+PROBLEM
+Two hundred small cheese makers sell their wheels through one market. A forger copies the common quality stamp perfectly and slips false wheels among the genuine ones. Each cheese maker checks his own shelf every evening by eye, without instruments, databases or codes that must be looked up. The forger can study many wheels at the market, but he produces only one or a few stamps and does not know in advance on whose shelf his wheel will land.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: every cheese maker uses his own distinct mark or pattern, clearly different from the other makers' marks; all his own wheels carry it consistently; he compares wheels with his own pattern and removes those that differ. The forger therefore cannot match all makers with one or a few stamps.
+
+FAILS IF
+A better common stamp for all; electronic codes or databases; a pattern that differs from wheel to wheel of the same maker with no way of knowing it.
+
+KEY ELEMENTS
+1. the maker's own personal mark
+2. removing wheels that do not match the maker's own mark
+
+--- LISTS ---
+
+=== Q0181 ===
+1. Unique identifier etched on each cheese wheel  
+2. Regular rotation of wheels on each shelf  
+3. Visual inspection by cheese makers each evening  
+4. Forger limited to one or a few stamp copies
+
+=== Q0182 ===
+1. Each maker uses a unique, identifiable mark on their wheels.  
+2. Forgers must replicate specific marks to pass as genuine.  
+3. Makers check wheels for matching marks before selling.  
+4. Forgers cannot predict which shelves will receive their wheels.
+
+=== Q0183 ===
+1. Cheese makers inspect their shelves daily by eye.  
+2. Each maker recognizes unique patterns on their wheels.  
+3. Forged wheels lack the specific pattern of the owner.  
+4. Mothers reject foreign eggs that don’t match their clutch.
+
+=== Q0184 ===
+1. Each maker uses a unique, identifiable mark on their wheels.  
+2. Forgers must replicate each mark exactly to pass as genuine.  
+3. Makers check wheels for matching marks before selling.  
+4. Forgers cannot predict which shelf their wheels will end up on.
+
+=== Q0185 ===
+1. Unique pattern on each cheese wheel.  
+2. Cheesemakers check their own shelves daily.  
+3. Forger uses one common stamp for all fakes.  
+4. Mothers reject eggs that don’t match their pattern.
+
+=== Q0186 ===
+1. Unique identifier etched on each wheel's surface  
+2. Regular rotation of wheels among cheese makers  
+3. Inspection of all wheels by a neutral third party  
+4. Publicly posted list of verified stamps and owners
+
+=== Q0187 ===
+1. Unique serial numbers on each wheel's stamp  
+2. Randomized placement of wheels on shelves  
+3. Daily random inspection of a subset of shelves  
+4. Reporting and tracking of suspicious stamps to authorities
+
+=== Q0188 ===
+1. Unique identifier etched on each cheese wheel  
+2. Regular rotation of wheels on each shelf  
+3. Forger’s stamps must be distinguishable from genuine ones  
+4. Cheese makers report mismatches to a central authority
+
+=== Q0189 ===
+1. Use unique, randomly generated stamp patterns for each cheese maker.  
+2. Require cheese makers to inspect all wheels on their shelf daily.  
+3. Implement a system where stamps are linked to specific shelves via visible markers.  
+4. Train cheese makers to detect subtle color or texture differences in stamps.
+
+=== Q0190 ===
+1. Unique identifier on each cheese wheel.  
+2. Visual inspection by cheese makers daily.  
+3. Forger uses common stamps to mimic real ones.  
+4. Mothers reject eggs that don’t match their pattern.
+
+=== Q0191 ===
+1. Use unique, variable stamp patterns for each cheese maker.  
+2. Implement random placement of wheels on shelves.  
+3. Train inspectors to recognize subtle stamp variations.  
+4. Limit forger’s access to stamp designs and production.
+
+=== Q0192 ===
+1. Use unique, randomly generated stamp patterns for each cheese maker.  
+2. Require cheese makers to inspect wheels under consistent lighting conditions.  
+3. Implement a rotation system for checking shelves each evening.  
+4. Train cheese makers to recognize subtle variations in stamp details.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0193 ===
+A system where individual entities identify their own items through unique markers, while impostors use common markers to blend in. The system works because each entity recognizes its own marker, rejecting mismatches.
+
+=== Q0194 ===
+A system where individuals recognize and reject foreign items based on familiar patterns, ensuring authenticity. The mechanism relies on individual inspection and pattern recognition to identify and exclude mismatches.
+
+=== Q0195 ===
+A system where individuals identify items based on unique patterns, rejecting mismatches. This works because each item has a distinct identifier, allowing individuals to recognize and reject foreign items effectively.

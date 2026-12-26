@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U44
+
+PROBLEM
+Seed trays in a remote mountain hut must be kept at 33 degrees for seven weeks, with a deviation of at most one or two degrees, although the weather changes. There is no electricity, no fuel, no fire, and no hot spring. Huge amounts of damp leaves and grass lie around the hut, as well as sand. A gardener is there all day, has a thermometer and a shovel, and nothing else to do.
+
+PASS CRITERIA
+Required: make a large heap of damp rotting leaves/grass, whose decay gives off heat, with the trays in or on it; check the temperature regularly; when too warm, open/remove cover or let air/heat out; when too cold, add cover (sand) or fresh material.
+
+FAILS IF
+Fire, electricity, fuel; heap without control of temperature; insulation only without source of heat.
+
+=== Q601 ===
+How it works: The gardener uses damp leaves and grass to insulate the seed trays, creating a thick layer to retain heat. Sand is piled around the trays to further insulate and absorb excess moisture. The thermometer monitors temperature, and the shovel helps adjust the insulation as needed.
+
+Why it works: Insulation from leaves and sand minimizes heat loss, while the gardener's adjustments maintain the required temperature range. The natural materials provide thermal mass and moisture retention without external energy sources.
+
+How it meets the restrictions: No electricity, fuel, or fire is used. Damp leaves, grass, and sand are available, and the gardener's tools and resources align with the constraints.
+
+=== Q602 ===
+How it works: Use damp leaves and grass as insulation to retain heat, and sand as a heat source. The gardener spreads the leaves around the trays and uses the shovel to mix sand with the leaves, creating a warm bed. A thermometer monitors temperature, and excess heat is released by allowing warm air to escape through gaps.
+
+Why it works: Damp leaves and grass retain moisture and heat, while sand has high thermal mass to store and release heat. The thermometer ensures temperature stays within range, and ventilation prevents overheating.
+
+How it meets the restrictions: No electricity, fuel, or fire is used. Sand and leaves are available, and the gardener has the tools to implement and monitor the system.
+
+=== Q603 ===
+How it works: The gardener uses the male mallee fowl's method by building a sand heap with damp leaves and grass. He stirs the heap daily to regulate temperature, letting heat escape when it's too warm and retaining heat when it's too cold.  
+Why it works: The organic material insulates and retains heat, while stirring controls temperature. The heap acts as a natural thermal mass.  
+How it meets the restrictions: No electricity, fuel, or fire is used. The materials are available, and the gardener has the tools to maintain the heap.
+
+=== Q604 ===
+How it works: Use damp leaves and grass as insulation to retain heat, and sand as a heat mass to store and release warmth. The gardener uses a shovel to mix the materials and adjust the insulation. A thermometer monitors the temperature.
+
+Why it works: Damp leaves and grass retain moisture, which helps insulate and moderate temperature. Sand absorbs heat during the day and releases it at night, stabilizing the temperature. The thermometer ensures the temperature stays within the desired range.
+
+How it meets the restrictions: No electricity, fuel, or fire is used. Materials are available locally. The gardener’s tools and the thermometer are all that is needed.
+
+=== Q605 ===
+How it works: Use the male mallee fowl's method to create a heat retention heap. Stack damp leaves and grass into a large heap, cover with sand, and use the shovel to adjust the heap, ensuring even heat distribution.  
+Why it works: The organic material decomposes slowly, generating heat, and the sand insulates the heap, maintaining a stable temperature.  
+How it meets the restrictions: No electricity or fuel is needed. Damp leaves and sand are available. The shovel allows manual adjustments, and the heap remains within the desired temperature range.
+
+=== Q606 ===
+How it works: The gardener uses damp leaves and grass to insulate the seed trays, creating a natural insulating layer. Sand is layered on top to further insulate and absorb excess moisture. The thermometer monitors temperature, and the shovel helps remove excess moisture or adjust the insulation as needed.
+
+Why it works: The insulation from leaves and sand minimizes temperature fluctuations, maintaining the required 33°C with minimal deviation. The natural materials provide thermal stability without external energy sources.
+
+How it meets the restrictions: No electricity, fuel, or heat sources are used. Damp leaves and sand are available, and the tools (thermometer and shovel) are provided. The solution is sustainable and fits the remote, resource-limited environment.
+
+=== Q607 ===
+How it works: The gardener uses the male mallee fowl's method by building a sand heap with damp leaves and grass. He stirs the heap daily to regulate temperature, letting heat escape when it's too warm and retaining heat when it's too cold.  
+Why it works: The organic material insulates and retains heat, while stirring controls temperature. The heap acts as a natural thermostat.  
+How it meets the restrictions: No electricity, fuel, or fire is used. The heap is made from available materials, and the gardener uses a shovel and thermometer as required.
+
+=== Q608 ===
+How it works: Use the male mallee fowl's method to create a heat retention heap. Stack damp leaves and grass into a large heap, cover with sand, and use the shovel to manage the heap, keeping it warm.  
+Why it works: The heap retains heat from decomposing organic matter, similar to the mallee fowl's heap, maintaining a stable temperature.  
+How it meets the restrictions: No electricity or fuel is needed; uses available damp leaves, grass, and sand. Shovel is used for heap management, meeting all constraints.
+
+=== Q609 ===
+How it works: Use the male mallee fowl's heap method. Build a large sand heap with damp leaves and grass, covering the seed trays. The heap retains heat from decomposing organic matter, maintaining warmth.  
+Why it works: Decomposing leaves and grass generate heat through microbial activity, similar to the mallee fowl's heap. This natural insulation keeps the temperature stable.  
+How it meets the restrictions: No electricity or fuel needed. Uses available damp leaves, grass, and sand. Shovel is used to manage the heap, ensuring temperature control without violating constraints.
+
+=== Q610 ===
+How it works: The gardener uses damp leaves and grass to insulate the seed trays, creating a natural thermal mass. Sand is layered around the trays to absorb and retain heat. The thermometer monitors temperature, and the shovel adjusts insulation as needed.
+
+Why it works: Insulation from leaves and grass minimizes heat loss, while sand stores and releases heat slowly, maintaining a stable temperature. The gardener adjusts insulation based on temperature readings to counteract weather changes.
+
+How it meets the restrictions: No electricity, fuel, or fire is used. Materials are natural and available. The solution is sustainable and does not require external energy sources.
+
+=== Q611 ===
+How it works: The gardener uses the male mallee fowl's behavior to create a natural heating system. He builds a heap of damp leaves and grass, covering it with sand. He regularly stirs the heap to release steam when it's too warm and adds more leaves when it's too cold, using the shovel.  
+Why it works: The organic material decomposes, generating heat, and the sand insulates it. Stirring regulates temperature by controlling decomposition rate.  
+How it meets the restrictions: No electricity, fuel, or fire is used. Damp leaves and sand are available. The thermometer monitors temperature, and the gardener manually adjusts the system.
+
+=== Q612 ===
+How it works: Use damp leaves and grass as insulation to retain heat, and sand as a heat mass to store and release heat slowly. The gardener uses a shovel to mix the materials and adjust the layer thickness. A thermometer monitors the temperature.  
+Why it works: Insulation reduces heat loss, while sand absorbs heat during the day and releases it at night, stabilizing temperature. The thermometer ensures precise control.  
+How it meets the restrictions: No electricity, fuel, or fire needed. Uses available natural materials. No hot spring or mechanical systems required.

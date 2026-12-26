@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U72
+
+SOURCE TEXT
+An arborist speaks at the felled lime tree. You think a tree heals its wounds. It does not. Look at this slice: here a branch was torn off forty years ago, and rot came in. But look how far it got! Up to this dark line, not a finger farther. In front of the line, crumbs, behind it, sound white wood. The tree has given up a chamber. It has walls everywhere, across, lengthwise, and all round, from the beginning.
+
+PROBLEM
+A long unmanned barge travels in waters with sharp rocks and has already sunk twice because of a single hole. The hole can appear at any spot. Pumps, repair robots, self-sealing materials and a thicker hull are ruled out. The barge carries only as much load as would fill half of its interior. It should bring its load to port even with a hole of any size, and the inside may be divided and arranged as one likes.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: divide the hull by watertight walls into many separate compartments; a hole floods only the one(s) hit; remaining dry compartments have enough buoyancy to keep barge and load afloat. (Filling the free half of the space with closed-cell foam or sealed tanks/buoyancy bodies in many separate units also passes.)
+
+FAILS IF
+Pumps, repair, self-sealing, thicker hull; walls that are not watertight or do not reach high enough; one single undivided space.
+
+KEY ELEMENTS
+1. dry compartments that keep the barge afloat
+2. watertight wall
+
+--- LISTS ---
+
+=== Q0376 ===
+1. Divide the barge into sealed compartments.  
+2. Use flexible, watertight barriers between sections.  
+3. Fill each compartment with buoyant, non-reactive material.  
+4. Ensure all compartments are independently pressurized.
+
+=== Q0377 ===
+1. Divided compartments to isolate and contain water ingress.  
+2. Emergency drainage system to remove accumulated water.  
+3. Reinforced partitions to prevent water from spreading.  
+4. Pre-planned load distribution to minimize structural stress.
+
+=== Q0378 ===
+1. Divided compartments to isolate and contain water leakage.  
+2. Reinforced partitions to prevent water from spreading.  
+3. Emergency drainage system to remove accumulated water.  
+4. Pre-placed absorbent material to soak up and neutralize water.
+
+=== Q0379 ===
+1. Divide the barge into separate compartments sealed from each other.  
+2. Use flexible, watertight barriers between sections.  
+3. Load only half the barge’s interior to maintain stability.  
+4. Ensure all compartments can function independently in case of a leak.
+
+=== Q0380 ===
+1. Divided compartments to isolate and contain water ingress.  
+2. Emergency airlocks to seal off affected sections.  
+3. Modular sections that can be detached and replaced.  
+4. Pre-placed buoyancy materials in critical load areas.
+
+=== Q0381 ===
+1. Divide the barge into compartments sealed by watertight doors.  
+2. Install pressure equalization valves between compartments.  
+3. Use flexible, buoyant material for load securing.  
+4. Ensure all compartments are filled to the brim with water.
+
+=== Q0382 ===
+1. Divided compartments to isolate damaged sections.  
+2. Reinforced partitions to prevent water from spreading.  
+3. Emergency drainage system to remove accumulated water.  
+4. Load redistribution mechanism to balance weight across intact sections.
+
+=== Q0383 ===
+1. Install a flexible, pressure-resistant inner chamber to contain water.  
+2. Use modular compartments to isolate and manage water ingress.  
+3. Deploy automatic drainage systems to remove accumulated water.  
+4. Implement a redundant structural framework to prevent collapse.
+
+=== Q0384 ===
+1. Divided compartments to isolate the hole from the load.  
+2. Waterproof seals between sections to prevent water ingress.  
+3. Load secured in a separate, airtight section above the hull.  
+4. Reinforced floor to support weight even with a hole.
+
+=== Q0385 ===
+1. Divided compartments to isolate and contain water.  
+2. Watertight seals between sections to prevent leakage.  
+3. Buoyant materials in critical load areas for stability.  
+4. Redundant support structures to maintain integrity.
+
+=== Q0386 ===
+1. Install a flexible, pressure-resistant membrane over the interior hull.  
+2. Use modular compartments to isolate and contain water ingress.  
+3. Deploy automated drainage systems to remove accumulated water.  
+4. Implement a redundant buoyancy system with air bladders.
+
+=== Q0387 ===
+1. Install a flexible, pressure-resistant inner shell to contain water.  
+2. Use modular compartments to isolate and manage water ingress.  
+3. Deploy automated drainage systems to remove accumulated water.  
+4. Implement a buoyancy compensation system to maintain stability.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0388 ===
+The key mechanism is creating a structure that isolates the damaged area, preventing it from affecting the rest. By dividing the interior, the hole's impact is contained, allowing the rest of the barge to remain functional and safe, ensuring the load can still be transported.
+
+=== Q0389 ===
+The key mechanism involves creating a structure that can isolate and contain damage, allowing the remaining part to function independently. By dividing the interior into sections, the barge can continue operating even if one section is compromised, ensuring the load is still delivered to port.
+
+=== Q0390 ===
+The key mechanism is creating a system where the barge's interior is divided into compartments that can isolate damage. This ensures that a hole in one area doesn't compromise the entire structure, allowing the barge to remain afloat and deliver its load safely despite any single hole.

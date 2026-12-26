@@ -1,0 +1,86 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U17
+
+PROBLEM
+A camera is fixed to the ceiling of a windowless round hall that turns very slowly, about once a day, around a vertical axis. Through a round opening it looks straight down at a floor far below with thousands of light specks, which do not turn. Nobody knows which point in the image lies on the axis of rotation. The camera has no compass, no gyroscope and no map of the specks, and the specks all look alike. It can store images and has a whole night of time.
+
+PASS CRITERIA
+Required: take pictures over a longer time and compare them (or a long exposure); specks appear to move along circular arcs; the point that stays still, or the common center of all arcs, is the axis of rotation.
+
+FAILS IF
+Compass, gyroscope, known map; a single picture; taking the image center or the brightest speck.
+
+=== Q349 ===
+How it works: The camera takes sequential images of the specks and calculates the relative motion between them. Since the hall rotates slowly, the specks that appear to move in a circular pattern are identified as the ones that stay still relative to the floor. The center of this circular motion is the axis of rotation.
+
+Why it works: The specks are fixed relative to the floor, so their apparent motion in the images reveals the rotation direction and axis. The camera can detect the consistent circular movement of the specks, which indicates the axis.
+
+How it meets the restrictions: It uses only the specks' motion, no external references, and stores images to analyze motion over time, satisfying all constraints.
+
+=== Q350 ===
+How it works: The camera takes continuous images, tracking the movement of light specks over time. It identifies specks that return to the same position in consecutive images, indicating they are on the rotation axis.  
+Why it works: Specks not on the axis move in circular paths, while those on the axis remain stationary. By analyzing speck movement, the camera determines the axis.  
+How it meets the restrictions: No external devices or maps are needed. It uses only the specks' natural motion and stores data over time to calculate the axis.
+
+=== Q351 ===
+How it works: The camera takes pictures over a long time, capturing arcs described by the specks due to the hall's slow rotation. A point on the axis of rotation remains stationary.  
+Why it works: The specks' arcs form concentric circles, and the stationary point is the axis. By analyzing the arcs, the camera identifies the central point.  
+How it meets the restrictions: It uses only stored images, no external devices, and identifies the axis through pattern analysis of specks' movement.
+
+=== Q352 ===
+How it works: The camera takes continuous images, tracking the movement of light specks over time. It calculates the speck that returns to the same position in consecutive images, identifying the rotation axis.  
+Why it works: The speck that remains stationary relative to the camera indicates the axis of rotation due to the slow, uniform motion of the hall.  
+How it meets the restrictions: No compass or map is needed; the solution relies on relative motion of specks, which are indistinguishable but trackable over time.
+
+=== Q353 ===
+How it works: The camera captures images over time, tracking the movement of light specks. As the hall rotates, the specks appear to shift in a circular pattern. By analyzing the arcs formed by the specks in consecutive images, the camera identifies the axis of rotation as the line equidistant from all arcs.
+
+Why it works: The consistent rotation causes specks to trace arcs around the axis. The axis is where arcs are symmetrically distributed, allowing the camera to determine it without external references.
+
+How it meets the restrictions: It uses only stored images, no external sensors, and identifies the axis through pattern analysis of specks, complying with all constraints.
+
+=== Q354 ===
+How it works: The camera takes sequential images over time, tracking the movement of light specks. As the hall rotates, the specks appear to shift in a consistent pattern. The camera identifies the speck that remains stationary relative to the images, which must be on the axis of rotation.
+
+Why it works: The axis of rotation is the only point that does not move relative to the rotating hall. By analyzing the motion of specks across images, the camera can determine the stationary speck, identifying the axis.
+
+How it meets the restrictions: It uses only the camera's ability to store images and analyze speck motion, without needing compasses, gyroscopes, or external maps.
+
+=== Q355 ===
+How it works: The camera takes pictures over a long time, capturing arcs described by the specks. It identifies the point on the axis of rotation by finding the speck that remains stationary in all images.  
+Why it works: The axis of rotation is the only point that doesn’t move as the hall turns. Specks not on the axis form arcs, while the true axis point stays fixed.  
+How it meets the restrictions: It uses only stored images, no external tools, and identifies the axis by analyzing speck movement, matching the problem’s constraints.
+
+=== Q356 ===
+How it works: The camera takes pictures over a long time, capturing arcs described by the specks. It identifies the point on the axis of rotation by finding the speck that remains stationary in all images.  
+Why it works: The axis of rotation is the only point that doesn’t move as the hall turns. Specks not on the axis form arcs, while the correct point stays still.  
+How it meets the restrictions: It uses only stored images, no external devices, and identifies the axis by analyzing speck movement, not appearance.
+
+=== Q357 ===
+How it works: The camera captures images over time, tracking the movement of light specks. As the hall rotates, the specks appear to shift in a circular pattern. By analyzing the arcs formed by the specks in successive images, the camera identifies the axis of rotation as the center of these arcs.
+
+Why it works: The rotation causes specks to trace arcs around the axis. The center of each arc corresponds to the axis. By finding the common center of all arcs, the camera determines the axis.
+
+How it meets the restrictions: It uses only stored images, no external devices, and relies on speck movement, which is observable without needing to identify specific points.
+
+=== Q358 ===
+How it works: The camera takes sequential images of the specks, tracking their positions over time. It identifies specks that remain in the same relative position across images, which must be on the axis of rotation.  
+Why it works: The hall rotates once a day, so specks on the axis stay still relative to the camera. Others move in circular paths. By detecting stationary specks, the camera determines the axis.  
+How it meets the restrictions: It uses only the specks, no external tools, and stores images over a night to track movement.
+
+=== Q359 ===
+How it works: The camera takes sequential images of the specks, tracking their positions over time. It identifies specks that remain in the same relative position across images, indicating they are on the axis of rotation.  
+Why it works: The hall rotates once a day, so specks on the axis stay still relative to the camera. Others move in circular paths. By analyzing motion, the camera locates the axis.  
+How it meets the restrictions: It uses only the specks' motion, no external tools, and doesn't require knowing which speck is where.
+
+=== Q360 ===
+How it works: The camera takes pictures over a long time, capturing arcs described by the specks. It identifies the point on the axis of rotation by finding the speck that remains stationary in all images.  
+Why it works: The axis of rotation is the only point that doesn’t move as the hall turns. The speck that stays still is the axis.  
+How it meets the restrictions: It uses only stored images, no compass, no map, and no external references, relying on the natural motion of the specks.

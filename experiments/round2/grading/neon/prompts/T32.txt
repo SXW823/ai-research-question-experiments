@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T32
+
+PROBLEM
+A rotating camera on a mast takes pictures one after another, each in a new direction. How many pictures it can take before the battery fails is unknown, perhaps 8, perhaps 200. Whenever it stops, the directions already covered should be spread as evenly as possible around the full circle. Its simple motor can only turn by one fixed angle after each picture, always the same one, which must be set once in advance. Pictures already taken cannot be repeated.
+
+PASS REQUIRES
+Passes: a fixed angle of about 137.5 or 222.5 degrees, the golden angle or golden ratio, or an irrational fraction of the circle with the gap-filling reason.
+
+FAILS IF
+Any other specific number of degrees; variable angles; an angle that depends on a known number of pictures; no specific angle or rule.
+
+=== N136 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new direction is unique and evenly spaced.  
+Why it works: Irrational angles prevent the camera from repeating directions or aligning with previous ones, distributing photos evenly.  
+How it meets the restrictions: The fixed angle is pre-set, and the camera never repeats directions, adhering to the motor's limitation and battery constraints.
+
+=== N137 ===
+How it works: The camera turns by a fixed angle, say 360°/n, where n is the number of pictures. It starts at 0°, then 360°/n, 2×360°/n, etc., ensuring even spacing.  
+Why it works: This method guarantees equal angular spacing between each picture, covering the full circle without overlap.  
+How it meets the restrictions: The fixed angle is set once, and the camera only turns by that angle each time, meeting the motor's capability and avoiding repeated directions.
+
+=== N138 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new direction is unique and evenly spaced.  
+Why it works: Irrational angles prevent the camera from repeating directions or aligning with previous ones, distributing photos uniformly.  
+How it meets the restrictions: The fixed angle is pre-set, and the camera avoids repeating directions by the mathematical properties of irrational numbers.
+
+=== N139 ===
+How it works: The camera rotates by a fixed angle after each picture, chosen such that the angle divides 360 degrees evenly with the number of pictures.  
+Why it works: This ensures that each direction is spaced equally, preventing overlap and maximizing coverage.  
+How it meets the restrictions: The fixed angle is pre-set, and no direction is repeated, satisfying the motor's limitation and uniqueness requirement.
+
+=== N140 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new picture lands in a unique, evenly spaced position.  
+Why it works: Irrational angles prevent the camera from repeating directions, spreading pictures evenly around the circle.  
+How it meets the restrictions: The fixed angle is set once, and each picture is unique, avoiding overlap and battery drain from redundant shots.
+
+=== N141 ===
+How it works: The camera turns by a fixed angle, say 360/n degrees, where n is the number of pictures. It ensures each turn spreads directions evenly by using a modular arithmetic approach.  
+Why it works: The fixed angle ensures uniform spacing, as 360 divided by the angle gives the number of unique positions before repeating.  
+How it meets the restrictions: The motor turns by one fixed angle each time, and directions are evenly spread, avoiding repetition.
+
+=== N142 ===
+How it works: The camera turns by a fixed angle, say 360°/n, where n is the number of pictures. It ensures each new direction is evenly spaced by choosing n as the smallest integer such that 360°/n is irrational relative to 360°, preventing overlap.  
+Why it works: This method ensures even distribution by leveraging irrational rotation, avoiding periodic repetition.  
+How it meets the restrictions: Fixed angle, no repetition, even spread, and no need for complex adjustments.
+
+=== N143 ===
+How it works: The camera rotates by a fixed angle after each picture, chosen such that the angle divides 360 degrees evenly with the number of pictures.  
+Why it works: This ensures that each direction is equally spaced, preventing overlap and maximizing coverage.  
+How it meets the restrictions: The fixed angle is pre-set, and no direction is repeated, satisfying the motor's limitation and the no-repetition rule.
+
+=== N144 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new picture lands in a unique, evenly spaced position.  
+Why it works: Irrational angles prevent the camera from repeating directions, spreading pictures evenly without overlap.  
+How it meets the restrictions: The fixed angle is set once, and each picture is unique, avoiding repetition and ensuring even distribution.
+
+=== N145 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new direction is unique and evenly spaced.  
+Why it works: Irrational angles prevent the camera from repeating directions or aligning with previous ones, maximizing coverage.  
+How it meets the restrictions: The fixed angle is pre-set, and the camera avoids repeating directions by the mathematical properties of irrational numbers.
+
+=== N146 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new picture falls into a unique, evenly spaced position around the circle.  
+Why it works: An irrational angle prevents the camera from repeating directions, spreading the pictures as evenly as possible.  
+How it meets the restrictions: The fixed angle is set once, and each picture is in a new direction, avoiding repetition.
+
+=== N147 ===
+How it works: The camera turns by a fixed angle, say 360°/n, where n is the number of pictures. This ensures each direction is equally spaced.  
+Why it works: Equal spacing guarantees even distribution of directions, meeting the requirement to spread covered directions as evenly as possible.  
+How it meets the restrictions: The fixed angle ensures the motor only turns by one fixed angle after each picture, and no direction is repeated.
+
+=== N148 ===
+How it works: The camera turns by a fixed angle (e.g., 360/n degrees) after each picture, where n is the number of pictures. This ensures each direction is equally spaced.  
+Why it works: The fixed angle divides the circle into equal parts, preventing overlap and ensuring even coverage.  
+How it meets the restrictions: The motor turns by one fixed angle, and no direction is repeated, satisfying all constraints.
+
+=== N149 ===
+How it works: The camera rotates by a fixed angle after each picture, determined by the greatest common divisor (GCD) of 360 degrees and the number of pictures. This ensures even spacing.  
+Why it works: The GCD guarantees that the camera returns to the starting position only after completing full circles, preventing overlap and ensuring even distribution.  
+How it meets the restrictions: The fixed angle is set once, and no picture is repeated, as each direction is uniquely spaced around the circle.
+
+=== N150 ===
+How it works: The camera turns by a fixed angle, say 360°/n, where n is the number of pictures. This ensures each new direction is evenly spaced.  
+Why it works: Equal spacing guarantees even distribution of directions around the circle.  
+How it meets the restrictions: Fixed angle turn and no repetition of directions are satisfied by this method.

@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U64
+
+PROBLEM
+A camera on a jolting off-road vehicle is mounted on a fast motorized joint and should keep pointing steadily at a distant target. At present, a program detects in the picture that the target has slipped and then turns the camera back. This takes a tenth of a second, but the jolts last only a twentieth. So the correction always comes too late. A faster computer and mechanical damping are ruled out. Small, cheap additional sensors may be mounted on the vehicle or camera.
+
+PASS CRITERIA
+Required: a sensor for rotation/movement (gyroscope or similar) measures the jolt directly; its signal goes straight to the joint, which turns the camera in the opposite direction by the same amount, without waiting for the image; the picture may be used for slow fine correction (optional).
+
+FAILS IF
+Faster image processing, damping; correction from the image alone; digital image stabilization afterward only.
+
+=== Q217 ===
+How it works: Install gyroscopes on the vehicle and camera to detect rotational movement in real time.  
+Why it works: Gyroscopes provide immediate feedback on motion, allowing the camera to adjust before the jolt causes the target to shift.  
+How it meets the restrictions: Gyroscopes are small, cheap, and can be mounted easily, meeting the requirement for additional sensors without requiring faster computers or complex damping.
+
+=== Q218 ===
+How it works: Use gyroscopes and accelerometers to detect motion in real time.  
+Why it works: These sensors react faster than the computer can process images, providing immediate feedback to adjust the camera.  
+How it meets the restrictions: They are small, cheap, and can be mounted on the vehicle or camera without major modifications.
+
+=== Q219 ===
+How it works: Use gyroscopes and accelerometers mounted on the camera to detect motion in real time.  
+Why it works: These sensors quickly sense head (and vehicle) movement, allowing immediate adjustment before the image blurs.  
+How it meets the restrictions: They are small, cheap, and can be mounted without major changes to the vehicle or camera.
+
+=== Q220 ===
+How it works: Install rotation sensors behind the camera and vehicle, mimicking the inner ear's vestibular system, to detect rapid head/joint movements. These sensors send immediate signals to a microcontroller, which adjusts the camera's motor in real-time.  
+Why it works: The sensors detect motion before the image is processed, similar to how the inner ear predicts head movement. This allows the camera to adjust before the jolt causes the image to blur.  
+How it meets the restrictions: Sensors are small, cheap, and easy to install. They provide direct, fast feedback, avoiding the need for a faster computer or complex damping systems.
+
+=== Q221 ===
+How it works: Use miniature gyroscopes and accelerometers mounted on the camera to detect motion in real time. These sensors send data to a microcontroller, which calculates the necessary adjustments to keep the camera aligned with the target.  
+Why it works: Gyroscopes detect rotational movement, while accelerometers detect linear motion, allowing the system to predict and correct for movement before it affects the target.  
+How it meets the restrictions: The sensors are small, cheap, and easy to install, fitting the constraints of the problem.
+
+=== Q222 ===
+How it works: Use gyroscopes and accelerometers to detect motion in real time.  
+Why it works: These sensors react faster than the computer, detecting jolts before the image blurs.  
+How it meets the restrictions: They are small, cheap, and can be mounted on the vehicle or camera.
+
+=== Q223 ===
+How it works: Use gyroscopic sensors mounted on the camera to detect rapid movement and adjust the camera's orientation in real time using a fast-acting motorized joint.  
+Why it works: Gyroscopes mimic the inner ear's fluid-filled structures, detecting motion quickly and accurately, while fast motors correct the camera's direction before the vehicle's jolts cause the target to blur.  
+How it meets the restrictions: The solution uses small, cheap sensors and mechanical damping, avoiding the need for a faster computer, which aligns with the problem's constraints.
+
+=== Q224 ===
+How it works: Use miniature gyroscopes mounted on the camera and vehicle to detect rotational movement in real time.  
+Why it works: Gyroscopes react instantly to changes in orientation, allowing the camera to adjust before the jolt causes blur.  
+How it meets the restrictions: They are small, cheap, and can be mounted without major modifications.
+
+=== Q225 ===
+How it works: Use gyroscopes mounted on the vehicle to detect motion before the image is processed.  
+Why it works: Gyroscopes react instantly to movement, allowing the camera to adjust before the jolt affects the image.  
+How it meets the restrictions: They are small, cheap, and can be mounted without major modifications.
+
+=== Q226 ===
+How it works: A gyroscopic stabilizer is mounted on the camera, using angular rate sensors to detect rapid movements. These sensors send data to a microcontroller, which adjusts the camera's orientation in real-time to counteract the jolts.  
+Why it works: The gyroscopic stabilizer mimics the inner ear's rapid response to head movement, allowing the camera to adjust before the vehicle's movement causes the target to blur.  
+How it meets the restrictions: It uses small, cheap sensors and a fast microcontroller, avoiding the need for a faster computer or additional mechanical components.
+
+=== Q227 ===
+How it works: Install gyroscopes on the vehicle and camera to detect motion before image processing.  
+Why it works: Gyroscopes respond instantly to movement, allowing the camera to adjust before the image is processed.  
+How it meets the restrictions: They are small, cheap, and do not require complex computing.
+
+=== Q228 ===
+How it works: Install gyroscopic sensors behind the ear (on the vehicle) to detect head/jolt movement. These sensors trigger the camera motor to adjust before the image is processed.  
+Why it works: Gyroscopes detect motion quickly, similar to the inner ear's fluid rings, allowing the camera to react before the jolt disrupts the image.  
+How it meets the restrictions: Sensors are small, cheap, and mount easily on the vehicle or camera, avoiding the need for faster computers or complex damping.

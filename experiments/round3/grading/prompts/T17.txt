@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T17
+
+PROBLEM
+A mountain hut has one small ventilation hole, and the fan in it can blow in or out. The hut has a soft roof that rises when air is blown in and sinks when air is blown out, so a good part of the air can be exchanged through this one hole. The hut is otherwise airtight. Fresh air is needed, but it is minus 15 degrees outside, and all the warmth leaves with the used air. A second hole or a second duct is not allowed, no heating energy may be used for the incoming air, and closing the hole for long makes the air bad. Things may be placed inside the hole, which is as long as an arm.
+
+PASS CRITERIA
+Put a heat-storing body (ceramic honeycomb, stones, metal mesh) in the hole and reverse the fan periodically: outgoing air warms it, incoming air takes the heat back.
+
+FAILS IF
+Second duct or hole, heating, only reduced ventilation, exchange between two simultaneous streams through separate ducts. (A single hole divided into two channels is a second duct: fail.)
+
+=== Q481 ===
+How it works: A heat exchanger is placed inside the ventilation hole. When air is blown in, it passes through the heat exchanger, which warms it using the outgoing air's heat. When air is blown out, the outgoing air passes through the exchanger, cooling it before exiting.
+
+Why it works: The heat exchanger transfers heat between incoming and outgoing air, retaining warmth in the hut while minimizing heat loss.
+
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and allows efficient air exchange without extra ducts or energy.
+
+=== Q482 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the camel-like nasal passage mechanism. Cold incoming air passes through the heat exchanger, warming the walls, and outgoing warm air releases heat to the walls before exiting.  
+Why it works: The heat exchanger stores heat from the outgoing air, which is then transferred to the incoming air, minimizing warmth loss.  
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and allows efficient air exchange without extra energy or infrastructure.
+
+=== Q483 ===
+How it works: A heat exchanger is placed inside the ventilation hole. When air is blown in, it passes through the heat exchanger, preheating by transferring warmth from the outgoing air.  
+Why it works: The heat exchanger recovers heat from the exhaust air, minimizing warmth loss and ensuring incoming air is warmer, reducing the need for external heating.  
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and allows efficient air exchange without violating the airtightness or ventilation constraints.
+
+=== Q484 ===
+How it works: A heat exchanger is placed inside the ventilation hole. When air is blown in, it passes through the heat exchanger, preheating by transferring warmth from the outgoing air.  
+Why it works: The heat exchanger recovers heat from the exhaust air, reducing the cold air needed from the outside, thus maintaining warmth inside the hut.  
+How it meets the restrictions: It uses no additional heating, operates through the single hole, and avoids introducing new air sources, complying with all constraints.
+
+=== Q485 ===
+How it works: A fan alternates between blowing air in and out through the single ventilation hole. When blowing in, the soft roof rises, allowing cold outside air to enter. When blowing out, the roof sinks, expelling warm, used air.  
+Why it works: The ventilation hole acts like the camel's nasal passages, cooling incoming air and warming outgoing air, minimizing heat loss.  
+How it meets the restrictions: The system uses only one hole, no additional heating, and the soft roof adjusts to exchange air efficiently without violating constraints.
+
+=== Q486 ===
+How it works: A heat exchanger is installed in the ventilation hole, using the camel-like nasal mechanism. Warm exhaust air passes through the exchanger, cooling and releasing moisture, which is then reused by incoming cold air.  
+Why it works: The heat exchanger transfers heat from outgoing air to incoming air, minimizing warmth loss. Moisture is recovered, maintaining efficiency.  
+How it meets the restrictions: No second hole or duct is needed. No heating energy is used for incoming air. The system operates with the single hole, keeping the air fresh without violating constraints.
+
+=== Q487 ===
+How it works: Use the ventilation hole to alternate blowing in and out air, cycling air through the hut to exchange fresh air with used air.  
+Why it works: The soft roof rises when air is blown in and sinks when blown out, allowing efficient air exchange without additional holes.  
+How it meets the restrictions: It uses only one hole, no heating, and cycles air to maintain warmth without adding extra energy.
+
+=== Q488 ===
+How it works: Use the ventilation hole to alternate blowing air in and out, cycling air through the hut to exchange fresh air with used air.  
+Why it works: The cycle mimics the camel's respiratory system, allowing heat and moisture to be recovered and reused, minimizing warmth loss.  
+How it meets the restrictions: Only one hole is used, no additional heating, and air is exchanged efficiently without compromising the airtight seal.
+
+=== Q489 ===
+How it works: A fan alternates between blowing air in and out through the single ventilation hole. When blowing in, the soft roof rises, allowing cold air to enter and warm air to escape. When blowing out, the roof sinks, expelling warm, moist air.  
+Why it works: The roof's movement creates a continuous air exchange, similar to the camel's nasal passages, which cool and reheat air efficiently.  
+How it meets the restrictions: The single hole is used for both directions, no additional holes or heating is required, and the roof mechanism ensures air exchange without losing warmth.
+
+=== Q490 ===
+How it works: Use the ventilation hole to alternate blowing air in and out, cycling air through the hut to exchange fresh air with used air.  
+Why it works: The soft roof rises when air is blown in and sinks when blown out, allowing efficient air exchange without additional holes or heating.  
+How it meets the restrictions: It uses only one hole, no heating, and avoids poor air quality by continuously cycling air.
+
+=== Q491 ===
+How it works: A heat exchanger is installed in the ventilation hole, using the camel-like nasal mechanism. Warm exhaust air passes through the exchanger, cooling and releasing moisture, which is then used to preheat the incoming cold air.  
+Why it works: The heat exchanger transfers heat from the outgoing air to the incoming air, minimizing warmth loss and maintaining indoor temperature.  
+How it meets the restrictions: It uses no additional energy, operates through a single hole, and avoids heating incoming air, meeting all constraints.
+
+=== Q492 ===
+How it works: A heat exchanger is placed inside the ventilation hole. When air is blown in, it passes through the heat exchanger, preheating by transferring warmth from the outgoing air.  
+Why it works: The heat exchanger recovers heat from the exhaust air, minimizing warmth loss and keeping incoming air warmer.  
+How it meets the restrictions: It uses no additional heating, operates through the single hole, and avoids air quality issues by maintaining continuous airflow.
+
+=== Q493 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the same passage as both an inlet and outlet. Cold incoming air passes through the heat exchanger, warming the walls, and outgoing warm air transfers heat to the walls before exiting.  
+Why it works: The heat exchanger stores heat from the outgoing air, which is then used to warm the incoming air, minimizing heat loss.  
+How it meets the restrictions: It uses only the existing hole, no additional ducts, and no external heating, ensuring energy efficiency and compliance with all constraints.
+
+=== Q494 ===
+How it works: A fan alternates between blowing air in and out through the single ventilation hole. When blowing in, the soft roof rises, allowing fresh air in. When blowing out, the roof sinks, expelling used air.  
+Why it works: The ventilation hole acts as a passive air exchange system, similar to the camel's nasal passages, cooling incoming air and expelling warm, moist air.  
+How it meets the restrictions: The single hole is used alternately, no additional holes or ducts are needed, and the fan operates without heating energy.
+
+=== Q495 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the same passage as both inlet and outlet. Cold air enters, warms as it passes through the heat exchanger, and exits, transferring heat to the air leaving the hut.  
+Why it works: The heat exchanger stores heat from the outgoing air, which is then transferred to the incoming cold air, minimizing warmth loss.  
+How it meets the restrictions: It uses only the existing hole, no additional ducts, and no external heating, keeping the system airtight and energy-efficient.

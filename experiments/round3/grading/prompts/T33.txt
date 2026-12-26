@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T33
+
+PROBLEM
+Ninety identical robots stand in a tightly closed row in a flooded channel. The front third should shine red, the middle third white, and the rear third blue. The robots do not know their place in the row, they cannot count, communicate or see beyond their neighbors, and the program is identical for all. If robots are added or removed at the rear, small errors are acceptable. At the front end of the channel, a device may be installed that affects only the water. Each robot can measure the properties of the water around it, such as the concentration of a dissolved substance.
+
+PASS CRITERIA
+Required: (1) the device at the front releases a substance (or creates another water property) whose level falls along the row toward the rear; (2) each robot chooses red, white or blue from the high, middle or low level it measures. Exact limits and the cause of the decrease need not be stated.
+
+FAILS IF
+Counting, communication, individual programs, cameras; no gradient or no threshold rule. (Another water property falling along the channel, such as temperature or sound level, passes.)
+
+=== Q571 ===
+How it works: Install a device at the front that releases a dissolved substance, creating a concentration gradient. Robots at the front detect this gradient and adjust their behavior to match the desired color pattern.  
+Why it works: The concentration gradient guides robots to align with the color zones based on their position relative to the front device.  
+How it meets the restrictions: Robots use only local water measurements, no communication or counting, and the device affects only the front, allowing for small errors at the rear.
+
+=== Q572 ===
+How it works: Install a device at the front that releases a dissolved substance, creating a concentration gradient. Robots measure this concentration and adjust their behavior to match the desired color pattern.  
+Why it works: The concentration gradient provides a reference for robots to determine their position relative to the front. By responding to the substance's concentration, robots can self-organize into the required color zones.  
+How it meets the restrictions: The device only affects the front, robots use only local measurements, and the system allows for small errors at the rear, meeting all constraints.
+
+=== Q573 ===
+How it works: A device at the front of the channel releases a dissolved substance that spreads backward, decreasing in concentration. Robots measure this concentration to determine their position and change color accordingly.  
+Why it works: The concentration gradient guides robots to identify their position in the row, mimicking the protein gradient in the fly's head development.  
+How it meets the restrictions: Robots don’t need to count or communicate; they rely on local water measurements. The front device controls the signal, and errors at the rear are tolerated.
+
+=== Q574 ===
+How it works: Install a device at the front that releases a substance into the water. The substance spreads backward, breaking down as it goes. Each robot measures the concentration, using high levels for red, medium for white, and low for blue.  
+Why it works: The concentration gradient guides robots to interpret their position based on substance levels, mimicking the fly's head, chest, tail distinction.  
+How it meets the restrictions: No counting or communication needed. The front device controls the gradient. Small errors at the rear are acceptable due to substance breakdown.
+
+=== Q575 ===
+How it works: Install a device at the front that releases a chemical gradient, creating a concentration that decreases along the row. Robots measure this concentration to determine their position.  
+Why it works: The gradient provides a measurable signal that robots can use to infer their location relative to the front. Higher concentration indicates closer to the front (red), lower indicates middle (white), and none indicates the rear (blue).  
+How it meets the restrictions: No counting or communication is needed. Robots only interact with neighbors' water, and the system works with small errors at the rear.
+
+=== Q576 ===
+How it works: A device at the front of the channel releases a dissolved substance, creating a concentration gradient that decreases toward the rear. Robots measure this gradient to determine their position.  
+Why it works: The gradient provides a reference for each robot to infer its location, similar to how the protein gradient guides nuclei in the story.  
+How it meets the restrictions: Robots cannot communicate or count, but they can measure water properties. The device only affects the front, and errors are acceptable at the rear.
+
+=== Q577 ===
+How it works: A device at the front releases a chemical gradient that spreads backward, creating a concentration decrease from front to back. Robots measure this gradient to determine their position.  
+Why it works: The gradient provides a spatial reference, allowing robots to infer their location based on concentration levels, similar to the protein gradient in the story.  
+How it meets the restrictions: Robots don’t need to communicate or count; they only measure water properties. The front device ensures the gradient, and errors at the rear are acceptable.
+
+=== Q578 ===
+How it works: Install a device at the front that releases a dissolved substance. Robots at the front detect it and start a chemical reaction that spreads backward, creating a concentration gradient.  
+Why it works: The gradient allows robots to infer their position based on substance concentration, matching the required color pattern.  
+How it meets the restrictions: No counting or communication needed; the system is robust to small errors and works with identical robots.
+
+=== Q579 ===
+How it works: Install a device at the front of the channel that releases a concentrated dissolved substance. Robots measure this concentration and adjust their color based on proximity to the front.  
+Why it works: The gradient created by the device mimics the protein gradient in the fly's egg, allowing robots to infer their position relative to the front.  
+How it meets the restrictions: Robots only need to measure water properties, cannot communicate, and do not need to count, aligning with the problem constraints.
+
+=== Q580 ===
+How it works: Install a device at the front that releases a substance into the water. The substance diffuses backward, concentrating at the front, decreasing in the middle, and disappearing at the back. Each robot measures the concentration to determine its color.  
+Why it works: The concentration gradient guides robots to identify their position based on the substance level, mimicking the story's mechanism.  
+How it meets the restrictions: Robots don’t need to count or communicate; they rely on water properties. The device only affects the front, and small errors are tolerated near the rear.
+
+=== Q581 ===
+How it works: Install a device at the front that releases a substance into the water. The substance spreads backward, concentrating at the front, decreasing in the middle, and vanishing at the back. Robots measure concentration to determine color.  
+Why it works: Concentration gradients create distinct regions (red, white, blue) based on robot position. Robots use concentration to infer their location.  
+How it meets the restrictions: No counting or communication needed. Device only affects front. Errors at the rear are tolerated due to gradient decay.
+
+=== Q582 ===
+How it works: Install a device at the front of the channel that releases a concentrated dissolved substance. As robots move along the row, they measure the substance's concentration, which creates a gradient. Robots adjust their color based on the concentration, with high concentration indicating red (front), medium white (middle), and low blue (rear).  
+
+Why it works: The gradient guides robots to self-identify their position relative to the front, mimicking how nuclei detect protein levels.  
+
+How it meets the restrictions: Robots don’t need to communicate or count; they rely on environmental cues. The device only affects the front, and color changes are gradual, allowing for small errors at the rear.
+
+=== Q583 ===
+How it works: Install a device at the front that releases a chemical gradient, creating a concentration that decreases along the row. Robots measure this concentration to determine their position.  
+Why it works: The gradient provides a measurable signal that correlates with position. Robots use it to infer their location and adjust their color accordingly.  
+How it meets the restrictions: No communication or counting is needed. Robots rely on environmental cues, and the system is robust to small errors at the rear.
+
+=== Q584 ===
+How it works: A device at the front of the channel releases a dissolved substance that spreads backward, breaking down as it moves. Robots measure the substance's concentration to determine their position.  
+Why it works: The concentration gradient guides robots to identify their location in the row, mimicking the protein gradient in the fly's development.  
+How it meets the restrictions: Robots don’t need to count or communicate; they rely on water properties. The front device controls the gradient, and small errors are acceptable at the rear.
+
+=== Q585 ===
+How it works: Install a device at the front that releases a dissolved substance, creating a concentration gradient. Robots measure this gradient and adjust their behavior to match the desired color pattern.  
+Why it works: The concentration gradient provides a reference for position, allowing robots to infer their location relative to the front.  
+How it meets the restrictions: Robots use only local measurements, no communication or counting, and the device affects only the water, fitting all constraints.

@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U74
+
+SOURCE TEXT
+Ship's log, 48 degrees south. The albatross has been with us for the ninth day, and I have not seen one beat of its wings. I have been watching for a pattern. It drops down to leeward until its wing tip almost scratches the water. Down there, where it is almost calm, it wheels around. Then it climbs, always straight into the wind, and the higher it gets, the harder the wind blows against it. At the top it wheels around once more.
+
+PROBLEM
+An unpowered glider is to remain in the air over the open sea for days. There are no rising air currents, the waves are flat, and motors, propellers, solar cells and balloons are ruled out. The wind blows steadily, but close to the water it is slow because of friction, and twenty meters higher it is fast. The glider can steer and bank precisely. If it only flies straight, it loses height and lands after two minutes.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: repeated loop: climb facing the wind through the boundary from slow to fast air, so airspeed rises/is maintained despite climbing; turn at the top; dive downwind back into slow air, again gaining airspeed relative to the air; turn close to the water and repeat; energy comes from the difference in wind speed between heights.
+
+FAILS IF
+Motor, rising air, balloon; straight flight; constantly remaining in the upper wind or gliding with the wind (no energy gain); climbing with the wind and diving against it.
+
+KEY ELEMENTS
+1. turn in the fast air followed by the dive downwind
+2. energy coming only from the difference in wind
+3. ascent through increasing wind that keeps up the airspeed
+
+--- LISTS ---
+
+=== Q1171 ===
+1. Use a long, narrow wing for efficient lift and minimal drag.  
+2. Install a variably pitched propeller for adjustable thrust.  
+3. Implement a gyroscopic stabilizer for precise heading control.  
+4. Follow a spiral path to maintain altitude over time.
+
+=== Q1172 ===
+1. Use a wing designed to generate lift from wind shear between low and high altitudes.  
+2. Adjust altitude to exploit faster wind speeds at 20 meters above the water.  
+3. Bank and steer to create a gliding path that gains energy from wind differences.  
+4. Maintain a balance between altitude and speed to prevent loss of height over time.
+
+=== Q1173 ===
+1. Adjust altitude to use faster wind at twenty meters.  
+2. Bank glider to gain speed from lower-altitude wind.  
+3. Steer into wind to maintain lift and delay descent.  
+4. Repeat maneuvers to sustain flight over days.
+
+=== Q1174 ===
+1. Use a long, narrow wing for efficient lift and reduced drag.  
+2. Install a variable incidence tail for precise pitch control.  
+3. Deploy a high aspect ratio wing to maximize lift-to-drag ratio.  
+4. Follow a continuous, optimized glide path to conserve energy.
+
+=== Q1175 ===
+1. Fly low to exploit slow, friction-affected wind near the water.  
+2. Rise to twenty meters to access faster, less-friction wind.  
+3. Use precise steering to maintain a balance between descending and ascending.  
+4. Repeat the cycle to sustain flight over days without energy loss.
+
+=== Q1176 ===
+1. Fly low to harness slow, friction-affected wind near the water.  
+2. Rise to twenty meters to capture faster, less-friction wind.  
+3. Use precise steering to loop between wind layers efficiently.  
+4. Repeat the cycle to maintain altitude over days without energy loss.
+
+=== Q1177 ===
+1. Glider with adjustable wingtips to optimize lift at different altitudes.  
+2. System to climb to twenty meters to access faster wind currents.  
+3. Mechanism to bank and turn precisely to harness wind patterns.  
+4. Rule to cycle between low and high altitudes to maintain altitude.
+
+=== Q1178 ===
+1. Use a wing design that allows efficient gliding at low altitudes.  
+2. Install a system to climb to higher altitudes where wind is stronger.  
+3. Implement precise steering to maintain wind gradient advantage.  
+4. Follow a looping flight pattern to sustain altitude over time.
+
+=== Q1179 ===
+1. Fly low to take advantage of slower, friction-affected wind near the water.  
+2. Climb to higher altitudes where wind is faster and less frictional.  
+3. Use precise steering to maintain a balance between descending and ascending.  
+4. Repeat the cycle of descending and climbing to sustain flight over days.
+
+=== Q1180 ===
+1. Glider with adjustable wing aspect ratio for optimal lift.  
+2. System to detect and follow wind shear layers.  
+3. Mechanism to transition between low and high-altitude flight.  
+4. Routine to cycle between descending and ascending to maintain altitude.
+
+=== Q1181 ===
+1. Adjustable wing surface for precise glide angle control  
+2. Gyroscopic stabilization system for maintaining orientation  
+3. Wind-sensing system to adjust flight path in real time  
+4. Fuel-efficient flight path planning algorithm for long-duration flight
+
+=== Q1182 ===
+1. A wingtip that can scrape the water to gain altitude.  
+2. A mechanism to detect and respond to wind speed changes.  
+3. A system to adjust bank angle for optimal lift.  
+4. A rule to cycle between low and high altitude flights.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1183 ===
+The key mechanism involves using wind differences at different heights. By flying low where the wind is slow and rising to where it is fast, the glider can gain energy, allowing it to stay aloft for days by exploiting wind speed changes with height.
+
+=== Q1184 ===
+The key mechanism involves using wind differences at different heights. By flying low where the wind is slow and climbing to where it is faster, the glider can gain energy, allowing it to stay aloft for days by harnessing wind speed variations.
+
+=== Q1185 ===
+The key mechanism involves using wind differences at different heights. By flying low where the wind is slow and rising to where it is fast, the glider can gain energy, allowing it to stay aloft for days by exploiting wind speed changes with height.

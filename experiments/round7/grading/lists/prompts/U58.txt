@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U58
+
+SOURCE TEXT
+The last piece of cake, a family story. We were two sisters, and there were tears every Sunday. The big one cut, and the bigger half always happened to land on her plate. Then Aunt Resi came to visit. She did not weigh anything, nor did she scold. She said one sentence, and from then on my sister cut with her tongue between her teeth and with a ruler, if there was one. For after the cut, it was I who was allowed to reach out first.
+
+PROBLEM
+Two robots of rival firms have to divide a field for harvesting between them. The parts of the field differ in value, and each robot has its own estimates, which it does not want to reveal and about which it may lie. There is no referee, no common measure and no money for compensation. Afterwards, neither of them should be able to say that by its own estimate it received less than half. There is to be only one short exchange.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: one robot divides the field into two parts that are of equal value by its own estimate; the other one chooses the part that it prefers; the first gets the rest. So each gets at least half by its own estimate without revealing values.
+
+FAILS IF
+Referee, common measure, revealing estimates; the same robot divides and chooses; random allotment or equal area only.
+
+KEY ELEMENTS
+1. other robot choosing its part
+2. robot that divides the field
+3. making both parts equally valuable by its own estimate
+
+--- LISTS ---
+
+=== Q0256 ===
+1. Robots use a physical divider to split the field into two parts.  
+2. Each robot selects a part after the division is made.  
+3. The divider is chosen by a random or agreed-upon method.  
+4. The selection ensures neither robot feels disadvantaged.
+
+=== Q0257 ===
+1. Use a sealed-bid auction mechanism where robots submit bids without revealing their true values.  
+2. Implement a random selection process to assign the field portions based on the bids.  
+3. Ensure all bids are anonymized and evaluated using a neutral third-party algorithm.  
+4. Require both robots to agree on the division before finalizing the allocation to prevent disputes.
+
+=== Q0258 ===
+1. A neutral, measurable reference object like a ruler or stick.  
+2. A single, unambiguous cutting action performed by one party.  
+3. A rule that the cutter must not reveal their private valuation.  
+4. A procedure ensuring both parties receive at least half according to their estimates.
+
+=== Q0259 ===
+1. Use a physical divider like a ruler or string to split the field visually.  
+2. Each robot marks its claimed boundary on the field with a permanent marker.  
+3. The robots simultaneously reveal their marked boundaries to each other.  
+4. The overlapping area is divided equally between the two robots.
+
+=== Q0260 ===
+1. Use a sealed-bid auction mechanism where each robot submits a bid for the entire field.  
+2. The field is divided into equal-area segments with distinct value markers for fair allocation.  
+3. A third-party neutral observer randomly selects segments to assign to each robot.  
+4. Both robots agree to publicly disclose their bids after the division is completed.
+
+=== Q0261 ===
+1. A neutral third party cuts the cake into two pieces.  
+2. Each party selects a piece without knowing the other's valuation.  
+3. The cutter is incentivized to divide evenly to avoid unfairness.  
+4. The selection process ensures both feel their share is at least half.
+
+=== Q0262 ===
+1. Robots use a divider-chooser method with hidden valuations.  
+2. One robot cuts the field into two parts based on its own estimate.  
+3. The other robot selects first to ensure fairness.  
+4. A prearranged rule prevents either from claiming unfair division.
+
+=== Q0263 ===
+1. A trusted third party makes a single statement to enforce the division.  
+2. The third party ensures each robot receives at least half of the field's value.  
+3. The division is carried out based on the third party's impartial judgment.  
+4. The robots agree to accept the division without further dispute.
+
+=== Q0264 ===
+1. Use a physical divider like a string or line to split the field visually.  
+2. Each robot marks its claimed boundary on the field with permanent markers.  
+3. The robots simultaneously reveal their marked boundaries without discussion.  
+4. The actual division is determined by the overlap or intersection of their marked areas.
+
+=== Q0265 ===
+1. A physical divider that splits the field into two equal halves.  
+2. A method for each robot to secretly submit their value estimates.  
+3. A rule that allows one robot to choose which half to take first.  
+4. A mechanism to ensure both robots believe their share is at least half.
+
+=== Q0266 ===
+1. Use a physical divider like a ruler or string to split the field.  
+2. Each robot marks its claimed boundary on the field.  
+3. The robots simultaneously reveal their marked boundaries.  
+4. The overlapping area is divided equally between both robots.
+
+=== Q0267 ===
+1. Use a sealed-bid auction mechanism where each robot submits a bid for the entire field.  
+2. Assign the field based on the bids, ensuring no robot can claim a portion they didn’t bid for.  
+3. Use a third-party validator to check bids for consistency and prevent collusion.  
+4. Implement a post-auction review to verify that neither robot feels they got less than half.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0268 ===
+A method ensures fair division by using a single, trusted action to prevent bias. The key is a neutral step that forces both parties to accept the division as fair, preventing claims of receiving less than half. It relies on mutual agreement and a structured process to ensure equity without revealing private valuations.
+
+=== Q0269 ===
+A method ensures fair division by using a trusted third party to enforce a division that prevents either party from claiming unfairness. The third party's single statement enforces a rule that guarantees each receives at least half, based on the third party's impartial judgment.
+
+=== Q0270 ===
+A method ensures fair division by using a reference point (like a ruler) to enforce equal shares. The key is a single, unambiguous action that prevents bias, ensuring neither party can claim unfairness later. It relies on a neutral, measurable step to guarantee equality without revealing private estimates.

@@ -1,0 +1,97 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T05
+
+PROBLEM
+A rail vehicle sends a pure tone forward and analyzes the echo from obstacles. Its receiver is extremely sensitive, but only in a very narrow band around 80 kilohertz, and it cannot be retuned or replaced. The faster the vehicle drives toward an obstacle, the higher the returning echo becomes, so at normal speed it falls outside the band and nothing is heard. The vehicle may not slow down, and its speed changes all the time. The echo must be heard at every speed. The pitch of the transmitter can be freely adjusted.
+
+PASS CRITERIA
+Required: the transmitted pitch is adjusted according to the current speed, or continuously corrected from the pitch of the echo, so that the echo stays at 80 kilohertz. The direction (lower) need not be stated, but if it is stated it must be right. How the echo is first found need not be mentioned.
+
+FAILS IF
+A single fixed lower pitch without any adjustment to speed or echo; retuning or replacing the receiver; slowing down; raising the pitch; only processing the signal after reception.
+
+=== Q016 ===
+How it works: The transmitter emits a variable frequency tone that adjusts in real-time based on the vehicle's speed. As the vehicle moves faster, the transmitted frequency decreases to counteract the Doppler effect, ensuring the echo returns to the receiver's sensitive band.  
+Why it works: This mimics the bat's adjustment of its call frequency to keep the echo at its preferred pitch, allowing the receiver to detect the echo regardless of speed.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains fixed to the narrow band around 80 kHz, matching the bat's ear structure and sensitivity.
+
+=== Q017 ===
+How it works: The transmitter emits a tone slightly below 80 kHz, allowing the echo from obstacles to fall within the receiver's narrow band even at higher speeds.  
+Why it works: As the vehicle moves faster, the Doppler effect raises the echo frequency. By transmitting a lower frequency, the echo remains within the sensitive band, ensuring detection.  
+How it meets the restrictions: The transmitter's pitch is adjusted freely, avoiding the need to retune or replace the receiver. The vehicle maintains its speed without slowing, and the solution works across all speeds.
+
+=== Q018 ===
+How it works: The transmitter adjusts its frequency downward as the vehicle speed increases. This ensures the echo frequency, which is Doppler-shifted, falls within the narrow band around 80 kHz.  
+Why it works: The Doppler effect causes the echo frequency to increase with speed. Lowering the transmitted frequency compensates for this shift, keeping the echo within the receiver's sensitive band.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains fixed at 80 kHz. No retuning or replacement is needed, satisfying all constraints.
+
+=== Q019 ===
+How it works: The transmitter emits a tone slightly below 80 kHz, allowing the echo from obstacles to fall within the receiver's narrow band even at higher speeds.  
+Why it works: As the vehicle moves faster, the Doppler effect raises the echo frequency. By transmitting a lower frequency, the echo remains within the sensitive band, ensuring detection.  
+How it meets the restrictions: The transmitter's pitch is adjusted freely, avoiding the need to retune or replace the receiver. The vehicle's speed is not slowed, and the solution works across all speeds.
+
+=== Q020 ===
+How it works: The transmitter adjusts its frequency in response to the vehicle's speed, emitting a tone that lowers as the vehicle speeds up. This ensures the echo always falls within the narrow-band receiver's sensitivity around 80 kHz.  
+Why it works: By lowering the transmitted frequency with increasing speed, the Doppler effect shifts the echo back to the desired 80 kHz range, keeping it within the receiver's narrow band.  
+How it meets the restrictions: The transmitter can adjust frequency freely, the receiver remains fixed, and the vehicle cannot slow down, ensuring the echo is always within the sensitive band.
+
+=== Q021 ===
+How it works: The transmitter emits a tone that can be adjusted to match the required frequency. As the vehicle speeds up, the frequency of the echo increases due to the Doppler effect. The transmitter lowers its frequency to compensate, ensuring the echo remains within the receiver's sensitive band.
+
+Why it works: By adjusting the transmitted frequency in response to the vehicle's speed, the system keeps the echo within the 80 kHz range, allowing the receiver to detect it regardless of the vehicle's speed.
+
+How it meets the restrictions: The transmitter can adjust its frequency freely, and the receiver remains unretuned, satisfying all constraints.
+
+=== Q022 ===
+How it works: The transmitter emits a tone that adjusts its frequency in real-time based on the vehicle's speed. As the vehicle moves faster, the transmitted tone lowers in frequency so that the echo returns to 80 kHz.  
+Why it works: The narrow-band receiver is tuned to 80 kHz, and by adjusting the transmitted frequency, the Doppler effect ensures the echo always falls within the receiver's sensitivity.  
+How it meets the restrictions: The transmitter can adjust its frequency freely, and the receiver remains fixed at 80 kHz, meeting the requirement of no retuning or replacement.
+
+=== Q023 ===
+How it works: The rail vehicle adjusts its transmitted tone frequency in real-time based on its speed, ensuring the echo frequency matches the receiver's sensitive band.  
+Why it works: This mimics the bat's strategy of adjusting its call frequency to counteract the Doppler shift, keeping the echo within the receiver's narrow band.  
+How it meets the restrictions: The vehicle cannot slow down, so the system continuously adjusts the transmitter frequency to maintain the echo within the 80 kHz range.
+
+=== Q024 ===
+How it works: The transmitter emits a tone slightly below 80 kHz, allowing the echo from obstacles to fall within the receiver's narrow band even at higher speeds.  
+Why it works: As the vehicle moves faster, the Doppler effect raises the echo's frequency. By transmitting a lower frequency, the echo remains within the receiver's sensitivity range.  
+How it meets the restrictions: The transmitter's pitch is adjusted freely, avoiding the need to retune or replace the receiver. The vehicle maintains its speed without slowing down.
+
+=== Q025 ===
+How it works: The transmitter adjusts its frequency in real-time based on the vehicle's speed, ensuring the echo frequency remains within the 80 kHz sensitive band.  
+Why it works: By matching the echo frequency to the receiver's sensitivity range, the system captures the echo regardless of the vehicle's speed.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains fixed, adhering to the constraint of no retuning.
+
+=== Q026 ===
+How it works: The transmitter emits a tone that can be adjusted to match the required frequency. As the vehicle speeds up, the frequency of the echo increases due to the Doppler effect. The transmitter lowers its frequency to compensate, ensuring the echo remains within the receiver's sensitive band.
+
+Why it works: By adjusting the transmitter's frequency in response to the vehicle's speed, the system keeps the echo within the 80 kHz band, allowing the receiver to detect it regardless of the vehicle's speed.
+
+How it meets the restrictions: The transmitter can adjust its frequency freely, and the receiver remains fixed at 80 kHz. This ensures the echo is always within the sensitive band, meeting the requirement to hear the echo at every speed.
+
+=== Q027 ===
+How it works: The transmitter adjusts its frequency in real-time based on the vehicle's speed, ensuring the echo falls within the 80 kHz band.  
+Why it works: This mimics the bat's strategy of adjusting its call frequency to maintain the echo at its preferred pitch, compensating for the Doppler shift caused by motion.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains fixed to the 80 kHz band, allowing detection at all speeds without retuning.
+
+=== Q028 ===
+How it works: The transmitter adjusts its frequency to match the Doppler-shifted echo at all speeds. As the vehicle moves faster, the echo frequency increases, so the transmitter lowers its frequency to keep the echo within the receiver's sensitive band.  
+Why it works: This compensates for the Doppler effect, ensuring the echo remains within the 80 kHz band regardless of speed.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains unchanged, meeting the problem's constraints.
+
+=== Q029 ===
+How it works: The rail vehicle adjusts its transmitted tone frequency in real-time based on its speed, ensuring the echo frequency matches the receiver's sensitive band.  
+Why it works: This mimics the bat's strategy of adjusting its call frequency to counteract the Doppler shift, keeping the echo within the receiver's narrow band.  
+How it meets the restrictions: The vehicle cannot slow down, so the system continuously adjusts the transmitted frequency to maintain the echo within the 80 kHz range.
+
+=== Q030 ===
+How it works: The transmitter adjusts its frequency in real-time based on the vehicle's speed, ensuring the echo frequency remains at 80 kHz. A narrow-band receiver continuously monitors this adjusted frequency.  
+Why it works: By matching the echo frequency to the receiver's sensitivity range through frequency adjustment, the system captures the echo regardless of the vehicle's speed.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains fixed within its narrow band, adhering to the constraints.

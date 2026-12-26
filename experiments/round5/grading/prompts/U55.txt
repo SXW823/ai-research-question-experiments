@@ -1,0 +1,92 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U55
+
+PROBLEM
+A camera is firmly mounted in a wall and must estimate the distance to a small insect in front of it. Neither the camera nor its lens may move, and the insect may sit completely still. The size of the insect is unknown. A second viewpoint, sonar, laser, and special lighting patterns are ruled out. However, the camera may contain several transparent light-sensitive layers one behind the other instead of a single one. The lens gives a sharp image of an object at a given distance only at one depth.
+
+PASS CRITERIA
+Required: use two or more layers at different depths behind the lens; compare how sharp/blurred the same insect is in the layers (or in one known layer relative to the sharp one); the amount of blur or the layer with the sharpest picture shows the distance (after calibration).
+
+FAILS IF
+Moving camera or lens, second viewpoint, sonar, laser; estimate by size; several layers used only for color or brightness.
+
+=== Q157 ===
+How it works: The camera uses multiple stacked light-sensitive layers to capture images at different depths. Each layer focuses on a different distance, creating a depth map.  
+Why it works: By analyzing which layer captures the insect sharply, the camera determines the insect's distance based on the depth of field of each layer.  
+How it meets the restrictions: The camera remains stationary, uses no moving parts, and relies solely on its layered sensors, avoiding the need for external devices or movement.
+
+=== Q158 ===
+How it works: The camera uses multiple transparent light-sensitive layers stacked behind the lens. Each layer captures a slightly blurred image of the insect. The layer that produces the most blurred image corresponds to the insect's distance.  
+
+Why it works: Blurriness increases with proximity, so the most blurred layer indicates the closest focus. The camera identifies the layer with the highest blur to estimate distance.  
+
+How it meets the restrictions: No movement of the camera or lens. Layers are transparent and light-sensitive, meeting the requirement of multiple layers. The insect remains still, so blur remains consistent.
+
+=== Q159 ===
+How it works: The camera uses multiple light-sensitive layers behind the lens. Each layer captures a slightly blurred image of the insect. The blur decreases with distance, so the layer with the sharpest image indicates the insect's distance.  
+Why it works: Blurriness depends on distance, allowing the camera to determine the insect's position based on which layer captures the sharpest image.  
+How it meets the restrictions: No movement of the camera or insect, no external sensors, and multiple layers replace a single lens.
+
+=== Q160 ===
+How it works: The camera uses multiple light-sensitive layers behind the lens, each capturing a slightly blurred image of the insect. The blur decreases with distance, so the layer with the sharpest image indicates the closest depth.  
+Why it works: Blurriness is inversely related to distance. The sharpest image from the correct layer corresponds to the insect's actual depth.  
+How it meets the restrictions: No movement of the camera or insect. Multiple layers replace a single retina, and no external sensors are used.
+
+=== Q161 ===
+How it works: The camera uses multiple light-sensitive layers stacked behind the lens. Each layer captures a slightly blurred image of the insect. The blur decreases with distance, so the layer with the sharpest image corresponds to the insect's distance.
+
+Why it works: Blur depends on distance, so the layer with the least blur indicates the closest focus. By analyzing blur across layers, the camera estimates the insect's distance.
+
+How it meets the restrictions: No movement of the camera or lens, no external sensors, and no size measurement needed. Layers are transparent and light-sensitive, matching the described setup.
+
+=== Q162 ===
+How it works: The camera uses multiple stacked light-sensitive layers, each capturing a blurred image of the insect at different distances. Each layer is tuned to a specific depth, creating a stack of blurred images.
+
+Why it works: The blur amount varies with distance, so the insect's position in the blurred images indicates its depth. By comparing the blur across layers, the camera can estimate the insect's distance.
+
+How it meets the restrictions: The camera remains stationary, uses no moving parts, and relies only on stacked layers, avoiding sonar, laser, or external lighting.
+
+=== Q163 ===
+How it works: The camera uses multiple light-sensitive layers behind the lens. Each layer captures a blurred image of the insect at different distances. The insect's image is sharp in one layer and blurred in others, depending on its distance.
+
+Why it works: The blur amount varies with distance. By comparing the blur in each layer, the camera can determine the insect's distance based on which layer shows the sharpest image.
+
+How it meets the restrictions: No movement of the camera or lens. Layers are transparent and light-sensitive, allowing the camera to estimate distance without external sensors or moving parts.
+
+=== Q164 ===
+How it works: The camera uses multiple transparent light-sensitive layers stacked behind the lens. Each layer captures a slightly blurred image of the insect. The layer that produces the most blurred image corresponds to the insect's distance.  
+
+Why it works: Blurriness increases with proximity, so the most blurred layer indicates the closest distance. The camera identifies the layer with the highest blur to estimate the insect's position.  
+
+How it meets the restrictions: No moving parts, no external sensors, and no change in lighting. The stacked layers allow distance estimation based on blur, adhering to all constraints.
+
+=== Q165 ===
+How it works: The camera uses multiple light-sensitive layers behind the lens. Each layer captures a blurred image of the insect, with the blur amount depending on the distance. The layer that gives a sharp image corresponds to the estimated distance.
+
+Why it works: Blur decreases with distance, so the layer with the sharpest image indicates the insect's distance. This mimics the jumping spider's retina layers, where blur varies with depth.
+
+How it meets the restrictions: The camera remains fixed, no moving parts, and uses only light-sensitive layers. No external sensors or movement, meeting all constraints.
+
+=== Q166 ===
+How it works: The camera uses multiple transparent light-sensitive layers stacked behind the lens. Each layer captures a slightly blurred image of the insect. The layer that shows the insect as most blurred corresponds to the insect's distance.  
+
+Why it works: Blurring increases with proximity. The layer that best captures the insect's image when it is most blurred indicates the closest distance, allowing the camera to estimate the insect's position.  
+
+How it meets the restrictions: No moving parts, no external sensors, and no change in lighting. The stacked layers replace a single retina, adhering to the constraints.
+
+=== Q167 ===
+How it works: The camera uses multiple light-sensitive layers behind the lens. Each layer captures a slightly blurred image of the insect. The blur decreases with distance, so the layer with the sharpest image indicates the insect's distance.  
+Why it works: The blur amount depends on distance, allowing the camera to determine the insect's position based on which layer produces the sharpest image.  
+How it meets the restrictions: The camera remains fixed, uses no moving parts, and relies only on optical layers, adhering to all constraints.
+
+=== Q168 ===
+How it works: The camera uses multiple stacked light-sensitive layers behind the lens. Each layer captures a slightly blurred image of the insect at different depths.  
+Why it works: The blur intensity varies with distance. Close objects are more blurred, while distant objects are sharper. By analyzing blur patterns, the camera estimates the insect's distance.  
+How it meets the restrictions: No movement of the camera or insect. Multiple layers replace a single retina. No external sensors or lighting changes.

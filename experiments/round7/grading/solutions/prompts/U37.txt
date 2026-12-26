@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U37
+
+PROBLEM
+The window of an underwater camera in a warm harbor becomes overgrown with slime, algae and barnacles within three weeks. Wipers wear out, poison and electric current are forbidden, and nobody can dive down for cleaning. The camera must see clearly for a year. The growth always begins with a thin slime on the outermost surface and holds only to that. There is room for up to a few millimeters of material in front of the window, and a small spring drive is available.
+
+PASS CRITERIA
+Required: several thin transparent layers/films (or a supply of film, or slowly dissolving/eroding layer) lie over the window; from time to time the outermost is removed together with all growth, and a clean one appears beneath; number/interval suited to a year (a rough idea is enough).
+
+FAILS IF
+Wipers, poison, electric current, divers; a single permanent layer; only non-stick coating.
+
+=== Q0289 ===
+How it works: A spring drive pushes a thin layer of material away from the camera window, maintaining clear vision.  
+Why it works: The spring drive continuously displaces the slime and algae, preventing buildup. The system allows up to a few millimeters of growth in front of the window, matching the available space.  
+How it meets the restrictions: No diving, wipers, or electrical methods are needed. The solution uses only the available spring drive and avoids contact with the window.
+
+=== Q0290 ===
+How it works: A microfluidic filter system is installed ahead of the camera window, capturing and retaining up to a few millimeters of growth.  
+Why it works: The filter traps debris and organisms before they reach the window, maintaining clarity.  
+How it meets the restrictions: It uses a small spring drive for operation, avoids contact with water, and complies with safety rules against diving or using chemicals.
+
+=== Q0291 ===
+How it works: A timer activates a mechanical scraper mechanism to remove the slime layer every three weeks.  
+Why it works: The scraper removes the outermost slime layer before it hardens, preventing buildup.  
+How it meets the restrictions: No diving, no poison, no electricity, and the small spring drive powers the scraper.
+
+=== Q0292 ===
+How it works: A thin, biocompatible membrane is placed over the camera window, allowing marine organisms to attach to it rather than the window itself. The membrane is designed to shed debris as it accumulates, maintaining a clean surface.  
+Why it works: The membrane mimics the natural shedding process of the tide pool weed, allowing organisms to grow on the membrane but not on the window. As the membrane becomes covered, it releases the debris into the water, keeping the window clear.  
+How it meets the restrictions: The membrane is thin enough to fit within the available space, uses no poison or electricity, and allows non-diving maintenance through the camera’s spring drive.
+
+=== Q0293 ===
+How it works: Use a timed, automated system to clean the window periodically.  
+Why it works: The system removes the thin slime layer before it hardens, preventing algae and barnacles from attaching. The self-cleaning cycle matches the growth pattern, ensuring continuous clarity.  
+How it meets the restrictions: No diving, no poison, no electric current, and the small spring drive supports periodic cleaning without manual intervention.
+
+=== Q0294 ===
+How it works: A thin, transparent film is applied to the outermost surface of the camera window. As slime and algae grow, they stick to the film. A spring-driven mechanism periodically pushes the film outward, shedding the accumulated debris.  
+Why it works: The film mimics the natural shedding process described, allowing the window to stay clean by removing the outer layer before it affects visibility.  
+How it meets the restrictions: The film is thin and transparent, fitting within the available space. The spring drive is small and reliable, ensuring periodic cleaning without needing diving or electrical tools.
+
+=== Q0295 ===
+How it works: Install a mechanical scraper powered by the available spring drive to remove the outermost layer of slime, algae, and barnacles. The scraper is positioned to clear the thin layer before it hardens.  
+Why it works: The scraper removes the outermost layer before it adheres permanently, preventing buildup. The spring drive ensures reliable operation without external power.  
+How it meets the restrictions: No electricity or diving is required. The scraper only removes the thin, outer layer, staying within the allowed few millimeters in front of the window.
+
+=== Q0296 ===
+How it works: A thin, biocompatible membrane is placed over the camera window, allowing organisms to attach and grow on it rather than on the window. As the organisms grow, they shed their outer layers, which are collected and removed by a microfluidic system.  
+Why it works: The membrane prevents direct attachment to the window, and the shedding process naturally clears the surface, maintaining clarity.  
+How it meets the restrictions: The membrane is thin and durable, fits within the millimeter space, and uses a small spring drive for fluid flow. No diving or chemicals are needed.
+
+=== Q0297 ===
+How it works: A thin, transparent film is applied to the window, shedding the slime layer as it wears. A spring drive pushes the film forward, replacing it periodically.  
+Why it works: The outermost film sheds slime, carrying it away. The next film is ready underneath, ensuring the window remains clear.  
+How it meets the restrictions: The film is thin, fits in the available space, and uses the spring drive without needing wipers, poison, or diving.
+
+=== Q0298 ===
+How it works: A spring drive pushes slime and debris out of the window, while the surface is designed to allow thin layers to peel off sequentially.  
+Why it works: The system ensures new layers replace old ones, preventing accumulation. The slime sheds regularly, maintaining clarity.  
+How it meets the restrictions: No diving, no wipers, no electricity—mechanical shedding and surface design work within constraints.
+
+=== Q0299 ===
+How it works: A stack of transparent films is installed in front of the camera window. The outermost film is coated with a material that attracts and holds slime, algae, and barnacles. After a few weeks, the outer film becomes covered and is automatically shed by a mechanical mechanism. The next film in the stack then becomes the new outermost film, repeating the process.  
+
+Why it works: The system mimics the natural shedding process of the tide pool weed, removing buildup without contact or chemicals. Each film layer is designed to trap and release debris sequentially.  
+
+How it meets the restrictions: The stack uses a small spring drive for automatic shedding, fits within the available space, and avoids the need for wipers, poison, or diving.
+
+=== Q0300 ===
+How it works: Use a material that naturally sheds a thin, outer layer periodically. The shedding process removes all accumulated debris and slime.  
+Why it works: The material sheds its outer layer regularly, similar to the red weed, releasing debris and slime. This keeps the window clean without external intervention.  
+How it meets the restrictions: It uses no poison, electric current, or diving. The shedding process is periodic and matches the growth cycle, ensuring clarity for a year.

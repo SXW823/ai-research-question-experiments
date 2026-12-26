@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U23
+
+SOURCE TEXT
+How a guest house keeps out impostors, a fable. The host never asks who you are. He offers you a chair, and you may leave at any time; nobody comes back in by the side door. After a while he leads you to a second room, later to a third. True friends enjoy sitting. Impostors are restless, and in each room some of them get up. In the first room there were many of both. In the last room, where the soup is served, only friends were left.
+
+PROBLEM
+A machine picks out one type of magnetic clip from a mixture. The right clips cling to the test plate for about ten seconds on average, the wrong ones for about three seconds. A clip counts as right if it is still clinging when a gate is tested. For technical reasons a gate must be tested at most five seconds after a clip has been put on a plate, and with one single test too many wrong ones slip through. Any number of plates and gates can be built. Stronger differences between the clips cannot be produced, cameras are ruled out, and many clips are available, so the loss of right ones does not matter.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: several waiting/testing stages one after another; at each stage clips that have let go are removed and cannot return; only those that hold through all stages are accepted; the error is reduced at each stage (multiplies), while loss of right ones is accepted. Every stage must add new waiting time: the clips still clinging are put on a plate again, the same or the next one, and tested again. Several tests within the same five seconds on one plate count as a single test.
+
+FAILS IF
+One single test, even with a longer waiting time than five seconds; cameras; changing the clips; repeated tests where dropped clips get back in.
+
+KEY ELEMENTS
+1. test plate at each stage
+2. letting go and being removed for good
+3. acceptance only after all stages
+
+--- LISTS ---
+
+=== Q0781 ===
+1. Use a timer to measure the duration clips cling to the plate.  
+2. Test clips immediately after placement to ensure timing accuracy.  
+3. Separate clips based on clinging duration using a sensor.  
+4. Discard clips that fail the test within the five-second window.
+
+=== Q0782 ===
+1. Timer triggers gate test after three seconds.  
+2. Test plate holds clips for ten seconds.  
+3. Gate checks clips still clinging to plate.  
+4. Clips that fall off are rejected as wrong.
+
+=== Q0783 ===
+1. Timer to measure cling duration of clips on test plate.  
+2. Gate triggered after five seconds to ensure timely testing.  
+3. Mechanism to separate right clips based on cling time.  
+4. Rule to discard clips that fail the five-second test.
+
+=== Q0784 ===
+1. Timer to measure cling duration of clips on the test plate.  
+2. Gate triggered by a sensor after 5 seconds of clip placement.  
+3. Separate chambers for clips based on cling duration.  
+4. Mechanism to remove clips before the gate test if they fail the time.
+
+=== Q0785 ===
+1. Use a timer to detect when clips have clung long enough.  
+2. Test clips immediately after placement to ensure accuracy.  
+3. Separate clips based on clinging duration using a sensor.  
+4. Discard clips that fail the test within the five-second window.
+
+=== Q0786 ===
+1. Use a sensor to detect when clips cling beyond three seconds.  
+2. Test clips immediately after placement to ensure timely evaluation.  
+3. Separate clips based on cling duration using a timing mechanism.  
+4. Discard clips that fail the test within the five-second window.
+
+=== Q0787 ===
+1. Timer to measure cling duration of clips on test plate.  
+2. Gate triggered after five seconds to ensure timely testing.  
+3. Mechanism to release clips after test to prevent overflow.  
+4. Separator to distinguish right clips based on cling time.
+
+=== Q0788 ===
+1. Timer to measure 5 seconds after clip placement.  
+2. Sensor to detect when a clip still clings to the plate.  
+3. Gate to test clips within the 5-second window.  
+4. Mechanism to remove clips after the test is completed.
+
+=== Q0789 ===
+1. Timer to measure cling duration of clips on test plate.  
+2. Gate triggered after five seconds to ensure timely testing.  
+3. Mechanism to release clips after test to prevent overflow.  
+4. Filter to separate right clips based on cling time.
+
+=== Q0790 ===
+1. Test plates with clips for five seconds to ensure clips stay long enough.  
+2. Use a gate to check if clips remain clinging after testing.  
+3. Remove clips that fall off before the five-second mark.  
+4. Sort clips based on their retention time to identify correct ones.
+
+=== Q0791 ===
+1. Use a timer to detect when clips have clung long enough.  
+2. Test clips immediately after placement to ensure accuracy.  
+3. Separate clips based on clinging duration using a sensor.  
+4. Discard clips that fail the test within the five-second window.
+
+=== Q0792 ===
+1. Timer triggers gate test after three seconds.  
+2. Clips cling longer if they are correct.  
+3. Test plate holds clips for ten seconds.  
+4. Gate checks clips still clinging after five seconds.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0793 ===
+A process separates items based on duration. Items with longer retention are kept, while shorter ones are removed. This works because the difference in retention time allows for effective separation before a limit is reached.
+
+=== Q0794 ===
+A process separates items based on duration. Items with longer retention are kept, while shorter ones are removed. This works because the difference in retention time allows distinction, ensuring only those that stay long enough are accepted.
+
+=== Q0795 ===
+A process separates items based on duration. Those with longer retention stay, while others fall away. This works because the difference in retention time allows for effective separation, ensuring only those that stay are accepted.

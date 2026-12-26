@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U41
+
+PROBLEM
+A glass pane for an observation window keeps breaking. Investigations show that glass can bear being pressed very well, but as soon as its surface is pulled apart, tiny scratches grow into cracks. When a load bends the pane, one surface is always being pulled. The pane may not become thicker, no film or plastic may be applied, and the chemical composition of the glass on the whole stays the same. The factory has furnaces and can treat the finished pane in any way.
+
+PASS CRITERIA
+Required: treat the pane so that its outer layers are permanently under compression (inside under tension): heat it and cool both surfaces quickly with air or liquid (tempering), or an equivalent such as ion exchange at the surface; a bending load must first overcome this compression before the surface is pulled apart, so scratches do not grow.
+
+FAILS IF
+Thicker pane, film, plastic; only slow cooling to remove stresses; only polishing out scratches.
+
+=== Q841 ===
+How it works: Heat the glass pane in a furnace to soften it, then apply a thin layer of a material with a higher coefficient of thermal expansion than glass. This creates a compressive layer on the surface, keeping scratches closed.  
+Why it works: The compressive layer resists tensile stress, preventing scratches from growing into cracks. The higher thermal expansion causes the surface to contract more than the glass, creating compression.  
+How it meets the restrictions: No thickness increase, no film, and no chemical change. The process uses existing factory equipment.
+
+=== Q842 ===
+How it works: An iron hoop is heated and pressed into the glass pane to create a controlled stress layer.  
+Why it works: The heat treatment induces compressive stress on the glass surface, making it more resistant to tensile stress from bending. This mimics the wheelwright's method of using heat to close cracks.  
+How it meets the restrictions: The glass remains the same thickness, no film is added, and chemical composition is unchanged. The treatment is done in furnaces, as allowed.
+
+=== Q843 ===
+How it works: Add an iron hoop in the fire, press it over the glass rim, and pour water on it to create permanent compression.  
+Why it works: The iron hoop induces compression, closing scratches and preventing them from growing into cracks under bending loads.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration—only thermal treatment and compression.
+
+=== Q844 ===
+How it works: Add an iron hoop in the fire, press it over the glass rim, and pour water on it to create permanent compression.  
+Why it works: The iron hoop induces compression, closing the scratches and preventing them from growing into cracks under bending loads.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration—only heat treatment and compression.
+
+=== Q845 ===
+How it works: Heat the glass pane in a furnace to soften it, then press it with a metal mold to create a slight curvature.  
+Why it works: The curvature introduces compression on the outer surface and tension on the inner surface. The compressed surface resists pulling, preventing scratches from growing into cracks.  
+How it meets the restrictions: The pane remains the same thickness, no film or plastic is added, and the glass composition stays unchanged.
+
+=== Q846 ===
+How it works: Apply a thin layer of metal foil over the glass surface. The foil distributes the load across the glass, reducing tensile stress.  
+Why it works: The foil acts as a stress reliever, preventing the glass from being pulled apart. It allows the glass to handle compression better, preventing tiny scratches from growing into cracks.  
+How it works: The foil is applied without changing the glass's thickness or chemical composition, meeting all restrictions.
+
+=== Q847 ===
+How it works: Add an iron hoop in the fire, press it over the glass rim, and pour water on it to create permanent compression.  
+Why it works: The iron hoop induces compression, closing scratches and preventing them from growing into cracks under bending loads.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration—only thermal treatment and compression.
+
+=== Q848 ===
+How it works: Apply a thin layer of metal foil over the glass surface. When the glass is bent, the foil resists pulling by providing a compressive force.  
+Why it works: The foil's compressive force counteracts the tensile stress on the glass surface, preventing tiny scratches from growing into cracks.  
+How it works: The foil is applied without changing the glass's thickness or chemical composition, and it uses existing furnaces for treatment.
+
+=== Q849 ===
+How it works: Heat the glass pane in a furnace to a high temperature, then cool it rapidly to create a tempered glass finish.  
+Why it works: Tempered glass is stronger and more resistant to impact and thermal stress. The rapid cooling creates a surface layer that is compressed, which helps prevent cracks from spreading.  
+How it meets the restrictions: The glass is not thickened, no film is added, and the chemical composition remains unchanged. The treatment uses available furnaces.
+
+=== Q850 ===
+How it works: Apply a thin layer of a harder material, like a metal alloy, to the inner surface of the glass pane using a furnace.  
+Why it works: The harder layer resists scratches and prevents tiny cracks from forming by reducing surface deformation under load.  
+How it meets the restrictions: The glass thickness and chemical composition remain unchanged, and no additional materials are added beyond the alloy layer.
+
+=== Q851 ===
+How it works: Apply an iron hoop treatment to the glass, heating it in a furnace to glow, then cooling it rapidly to create a compressive layer on the surface.  
+Why it works: The compressive layer resists tension, preventing tiny scratches from expanding into cracks. The iron treatment mimics the wood and iron in the story, strengthening the glass through controlled stress.  
+How it meets the restrictions: No thickness increase, no film, and no chemical change—only surface treatment via heat and cooling.
+
+=== Q852 ===
+How it works: Heat the glass pane in a furnace to soften it, then press it with a metal mold to create a slight compression layer on the surface.  
+Why it works: The compression layer resists tensile stress, preventing scratches from growing into cracks. The metal mold applies pressure that hardens the glass surface, making it more resistant to pulling forces.  
+How it meets the restrictions: The glass thickness remains the same, no film or plastic is added, and the chemical composition stays unchanged. The process uses existing factory furnaces.

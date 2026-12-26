@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T18
+
+PROBLEM
+Thirty small water gates in a row along a wall, spaced three meters apart, must open at exactly the same moment. The trigger is a pressure pulse that comes from one end and travels slowly along a thin hose, so that the near gates open long before the far ones. The speed of the pulse cannot be changed. Electronics, clocks and radio are forbidden. Hose is cheap and can be laid in any form.
+
+PASS REQUIRES
+Give each gate its own hose from the starting point with the same total length (surplus hose for near gates laid in loops), or a symmetric branching with equal path lengths, so all pulses arrive simultaneously.
+
+FAILS IF
+Electronics, timers, radio, faster pulse; only triggering from the middle or both ends; a single serial hose.
+
+=== N526 ===
+How it works: Loop the hoses leading to the near gates into long detours, while keeping the hoses to the far gates straight.  
+Why it works: The pressure pulse travels the same distance through each hose, ensuring all gates open simultaneously.  
+How it meets the restrictions: Uses only hoses (no electronics, clocks, or radio), and allows for detours to balance travel time.
+
+=== N527 ===
+How it works: Run hoses in loops around the near gates, while straight hoses lead to the far gates.  
+Why it works: Loops add extra distance for near gates, making the pulse reach them at the same time as the straight hoses for far gates.  
+How it meets the restrictions: Uses only hoses, no electronics or clocks, and ensures all gates open simultaneously.
+
+=== N528 ===
+How it works: Arrange the hose in a serpentine pattern, looping back on itself to equalize the distance each gate receives the pulse.  
+Why it works: The pulse travels the same total length through the hose, ensuring all gates open simultaneously despite being spaced apart.  
+How it meets the restrictions: No electronics, clocks, or radio; hose is used creatively to adjust path length, matching pulse speed.
+
+=== N529 ===
+How it works: Run the hose in a zigzag pattern along the wall, ensuring each gate is equidistant from the start. The pulse travels the same distance through each hose segment, arriving at each gate simultaneously.  
+Why it works: The zigzag layout equalizes the path length for all gates, ensuring the pulse reaches each at the same time despite the hose's slow speed.  
+How it meets the restrictions: No electronics, clocks, or radio; hose is used as required, and the pulse speed is unchanged.
+
+=== N530 ===
+How it works: Loop the hoses leading to the near gates into long detours, while keeping the hoses to the far gates straight.  
+Why it works: The pressure pulse travels the same distance through each hose, ensuring all gates open simultaneously.  
+How it meets the restrictions: Uses only hoses (no electronics, clocks, or radio), and allows for flexible hose layout.
+
+=== N531 ===
+How it works: Arrange the hose in a serpentine pattern, creating a series of loops. The pressure pulse travels through the hose, and each loop reflects the pulse to the next gate.  
+Why it works: The reflection and propagation through the loops ensure each gate receives the pulse at the same time due to the fixed speed and spacing.  
+How it meets the restrictions: No electronics, clocks, or radio; hose is used as specified, and the pulse speed is fixed.
+
+=== N532 ===
+How it works: Arrange the hose in a zig-zag pattern along the wall, creating a series of loops. The pressure pulse travels slower through the loops, ensuring all gates open simultaneously.  
+Why it works: The zig-zag path increases the distance the pulse travels, slowing its speed and balancing the timing for all gates.  
+How it meets the restrictions: Uses only hose and no electronics, clocks, or radio, adhering to the constraints.
+
+=== N533 ===
+How it works: Bend the hose into a series of loops that match the spacing between the gates. Each loop delays the pulse by a fixed time, ensuring all gates receive the pulse simultaneously.  
+Why it works: The loops create equal delays, compensating for the hose's slow speed and ensuring all gates open at the same time.  
+How it meets the restrictions: Uses only hose, no electronics or clocks, and follows the slow pulse speed.
+
+=== N534 ===
+How it works: Arrange the hose in a zig-zag pattern along the wall, creating a series of loops. The pressure pulse travels slower through the loops, ensuring all gates open simultaneously.  
+Why it works: The zig-zag path increases the distance the pulse travels, slowing its speed and balancing the timing for all gates.  
+How it meets the restrictions: No electronics, clocks, or radio are used. The hose is used as required, and the pulse speed is controlled by the path, not altered.
+
+=== N535 ===
+How it works: Arrange the hose in a zigzag pattern, creating a series of loops. The pressure pulse travels through the hose, and each loop acts as a delay. The gates are placed at the ends of each loop, ensuring they open simultaneously.  
+Why it works: The zigzag design introduces controlled delays through the length of the hose, allowing the pulse to reach each gate at the same time despite different distances.  
+How it meets the restrictions: No electronics, clocks, or radio are used. The hose is used as specified, and the pulse speed is fixed, ensuring compliance with all constraints.
+
+=== N536 ===
+How it works: Bend the hose into a series of loops, each loop connected to a gate. The pressure pulse travels through the hose, and each loop delays the pulse slightly, ensuring all gates open at the same time.  
+Why it works: The loops create equal delays for the pulse, compensating for the hose's length and ensuring synchronization.  
+How it meets the restrictions: Uses only hose, no electronics or clocks, and allows for custom hose layout.
+
+=== N537 ===
+How it works: Arrange the hose in a zigzag pattern, creating a series of loops. The pressure pulse travels through the hose, and each loop reflects the pulse to the next gate.  
+Why it works: The zigzag design ensures the pulse is evenly distributed, with each gate receiving the pulse at the same time due to the equal path length.  
+How it meets the restrictions: No electronics, clocks, or radio; hose is used as specified, and pulse speed is constant.
+
+=== N538 ===
+How it works: Arrange the hose in a zigzag pattern along the wall, creating a series of loops. The pressure pulse travels through the hose, and due to the zigzag path, the pulse reaches each gate simultaneously.  
+Why it works: The zigzag design equalizes the distance the pulse travels, ensuring all gates receive the pulse at the same time despite being spaced apart.  
+How it meets the restrictions: No electronics, clocks, or radio are used. The hose is used as specified, and the pulse speed is not altered.
+
+=== N539 ===
+How it works: Arrange the hose in a serpentine pattern, looping back on itself to equalize the travel distance for all gates.  
+Why it works: The pulse travels the same total length through each hose segment, ensuring all gates open simultaneously.  
+How it meets the restrictions: No electronics, clocks, or radio; hose is used as required, and pulse speed is unchanged.
+
+=== N540 ===
+How it works: Arrange the hose in a series of parallel loops, each loop connecting a gate to the trigger. Each loop is designed to have the same length, ensuring the pulse arrives at each gate simultaneously.  
+Why it works: By equalizing the path lengths through parallel loops, the pulse travels the same distance to each gate, ensuring they open at the same time.  
+How it meets the restrictions: Uses only hose and no electronics, clocks, or radio, adhering to all constraints.

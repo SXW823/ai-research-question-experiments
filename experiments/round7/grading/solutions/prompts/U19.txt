@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U19
+
+PROBLEM
+Workers in a tunnel rely on a gas detector that sounds a siren when gas appears. Last month the detector was broken for a week, and nobody noticed, for a broken detector is just as silent as a working one in clean air. The workers can hear the device but not see it, and they have no time to check it. Radio and a second detector are not available. Loudspeaker and electronics of the device may be changed.
+
+PASS CRITERIA
+Required: the device gives a soft regular sound as long as it is working (tied to actual working order) and the air is clean; if the sound stops, the workers know that there is no protection and react/leave. Stating that the sound is made only while the detector works, or that it stops when the detector fails, is enough; how the circuit does this is optional. The siren for gas stays clearly different or the stop itself is the alarm.
+
+FAILS IF
+Only a louder siren; a second detector; checks by people; a sign that is only visible; a sound only when a fault is detected by the broken device itself.
+
+=== Q0901 ===
+How it works: Install a vibration sensor near the gas detector to detect movement when gas is present.  
+Why it works: The sensor detects the mechanical vibration caused by the siren when gas is detected, which is consistent and distinguishable from normal tunnel activity.  
+How it meets the restrictions: It does not require visual inspection, does not need radio or electronics changes, and works silently, aligning with the detector’s silent behavior in both clean and gas conditions.
+
+=== Q0902 ===
+How it works: Install a silent, regular sound generator that emits a consistent tone when the gas detector is active. The sound is inaudible to humans but detectable by the device.  
+Why it works: The sound generator mimics the detector's normal operation, allowing workers to confirm the device is functioning without relying on visual cues or external communication.  
+How it meets the restrictions: No radio or external devices are needed. The solution uses existing electronics and does not require additional time for checks.
+
+=== Q0903 ===
+How it works: Install a siren that emits a distinct sound when gas is detected and connect it to the gas detection system.  
+Why it works: The siren provides an audible alert even when the detector is broken, ensuring workers are notified of gas presence.  
+How it meets the restrictions: The siren is placed where it is audible but not visible, and no radio or second detector is needed.
+
+=== Q0904 ===
+How it works: Install a siren in an audible location away from the tunnel and train workers to listen for the siren during shifts.  
+Why it works: The siren provides an auditory alert when gas is detected, ensuring workers are notified even if they cannot see the detector.  
+How it meets the restrictions: It does not require radio or a second detector, avoids modifying the device’s electronics, and ensures the siren is placed where it can be heard clearly.
+
+=== Q0905 ===
+How it works: Install a visible, audible alarm system near the gas detector.  
+Why it works: The alarm system ensures workers can both see and hear the detector, making its status immediately apparent even if the siren is disabled.  
+How it meets the restrictions: It uses existing electronics and does not require radio or a second detector, adhering to the problem's constraints.
+
+=== Q0906 ===
+How it works: Install a vibration sensor near the gas detector to detect movement caused by the siren.  
+Why it works: The siren's vibration is unique and can be distinguished from other sounds, allowing the sensor to trigger an alert.  
+How it meets the restrictions: No visual or auditory checks are needed, and the solution does not require radio, electronics changes, or additional equipment.
+
+=== Q0907 ===
+How it works: Install a quiet, regular sound generator that emits a consistent tone when the gas detector is active. The sound is soft and periodic, similar to the meerkat's peeping.  
+Why it works: The sound is subtle enough not to distract workers but noticeable enough to indicate the detector is functioning. It mimics the natural, continuous sound of the meerkats, making it less likely to be ignored.  
+How it meets the restrictions: The solution uses existing infrastructure, does not require radio or additional equipment, and avoids altering the device’s electronics, staying within the given constraints.
+
+=== Q0908 ===
+How it works: Install a quiet, regular sound generator that emits a soft, consistent tone when the gas detector is active. This sound mimics the peeping of the meerkat, alerting workers to the device’s operation.  
+Why it works: The sound is subtle enough not to distract workers but noticeable enough to indicate the detector is functioning. It works in silence like the meerkat’s peep, ensuring workers know the device is operational without visual confirmation.  
+How it meets the restrictions: No radio or second detector is needed. The sound generator is easy to install and does not require additional time for checks, fitting the workers’ limited availability.
+
+=== Q0909 ===
+How it works: Install a vibration sensor near the gas detector to detect movement when gas is present.  
+Why it works: The vibration sensor will detect the mechanical movement of the siren when gas is detected, even if the detector is silent.  
+How it meets the restrictions: No visual or auditory cues are needed, no additional equipment is required, and it works with the existing setup.
+
+=== Q0910 ===
+How it works: Install a visible alarm light that flashes when the detector sounds the siren.  
+Why it works: The light provides a visual signal, allowing workers to detect the alarm even if they cannot hear the siren.  
+How it meets the restrictions: It uses existing electronics and does not require radio, a second detector, or significant changes to the tunnel setup.
+
+=== Q0911 ===
+How it works: Install a visible alarm light that flashes when the gas detector sounds the siren.  
+Why it works: The light provides a visual cue for workers to notice the siren, even if they cannot see the detector.  
+How it meets the restrictions: It uses existing electronics, does not require radio or a second detector, and is easily implemented without major changes.
+
+=== Q0912 ===
+How it works: Use silent siren alerts when gas is detected, paired with lookout positions to monitor for signs of trouble.  
+Why it works: The siren is silent when the detector is broken, so it alerts workers without relying on the detector’s sound. Lookouts can spot issues visually, ensuring safety even if the detector is non-functional.  
+How it meets the restrictions: No radio or second detector is needed. The solution uses existing infrastructure, only requiring changes to the siren and lookout protocol.

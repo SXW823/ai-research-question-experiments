@@ -1,0 +1,111 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T28
+
+PROBLEM
+Fifty identical robots look after a greenhouse. Tasks such as watering, weeding and airing arise irregularly, and the need for each can be perceived by every robot, for example from the dryness of the soil. At present, all fifty rush to the same task as soon as the need passes the set limit, and then they block each other. There is no radio, no leader and no fixed assignment. If some robots fail, others should take over automatically.
+
+PASS CRITERIA
+Give each robot a different (e.g. random) limit for the need of each task, so that at low need only a few most sensitive robots start and more join only if need keeps rising. Probabilistic response rising with need passes. Waiting a random time and then checking again whether the need still exists or the place is already occupied also passes.
+
+FAILS IF
+Same limit for all, radio, leader, fixed assignment; no explanation of why not all start at once.
+
+=== Q181 ===
+How it works: Use decentralized task allocation with priority-based decision-making. Each robot evaluates the current state of the greenhouse and assigns priority to tasks based on urgency and resource availability.  
+Why it works: This mimics the behavior of the shared flat and bumblebees, where individuals act based on thresholds and local information, avoiding congestion and ensuring efficient task distribution.  
+How it meets the restrictions: No central control is needed, no fixed assignments, and robots can autonomously take over when others fail, ensuring robustness and adaptability.
+
+=== Q182 ===
+How it works: Use a decentralized task allocation system where each robot evaluates the current state of the greenhouse and assigns itself to the most urgent task based on sensor data. Robots prioritize tasks dynamically and move to the task with the highest priority.
+
+Why it works: This system mimics the behavior of bees, where each individual acts based on local conditions. It avoids congestion by allowing robots to self-organize and adapt to changing needs, ensuring efficient resource use.
+
+How it meets the restrictions: No central control is needed, no communication delays, and robots can reassign tasks automatically if some fail, ensuring continuity and adaptability.
+
+=== Q183 ===
+How it works: Use a decentralized task allocation system where each robot independently assesses the environment and performs tasks based on predefined thresholds.  
+Why it works: Robots use local sensors to detect task needs, triggering action without centralized control, mimicking the bumblebee behavior described.  
+How it meets the restrictions: No external communication or leader is needed; robots autonomously switch tasks if failures occur, ensuring continuous operation.
+
+=== Q184 ===
+How it works: Use a decentralized task allocation system where each robot evaluates the environment and assigns itself to the most critical task based on real-time data. Robots prioritize tasks using a dynamic priority queue, updating their priorities as conditions change.
+
+Why it works: This system mimics the behavior of bees, where each individual acts based on local conditions, avoiding congestion and ensuring efficient resource use. It allows for flexible, adaptive responses to changing needs.
+
+How it meets the restrictions: No central control is needed, no communication delays, and robots can autonomously take over if others fail, ensuring continuity and efficiency.
+
+=== Q185 ===
+How it works: Robots use decentralized task allocation with priority queues. Each robot continuously monitors environmental sensors and enters a queue for the highest-priority task. When a task is assigned, robots take turns executing it, ensuring no blockage.
+
+Why it works: Priority queues allow efficient task distribution without central control. Robots prioritize based on urgency, reducing conflicts and ensuring tasks are handled in order of need.
+
+How it meets the restrictions: No radio or leader is needed. Failed robots are automatically removed from queues, and others take over without manual intervention. Task priorities adapt to changing conditions.
+
+=== Q186 ===
+How it works: Robots use decentralized task allocation with priority queues. Each robot continuously monitors environmental sensors and assigns tasks based on urgency. When a task is assigned, robots communicate via a mesh network to avoid conflicts.
+
+Why it works: Priority queues ensure tasks are handled in order of need, while mesh networking allows dynamic reassignment without central control. This prevents blocking and ensures efficient task distribution.
+
+How it meets the restrictions: No radio is needed as mesh networking is used. No leader or fixed assignment exists, as tasks are dynamically assigned. Failed robots are replaced automatically via queue reassignment.
+
+=== Q187 ===
+How it works: Robots use environmental sensors to detect task needs (e.g., soil moisture, air quality) and autonomously decide which task to perform based on predefined thresholds. Each robot has a unique priority or threshold for tasks, avoiding conflicts. If a robot fails, others adjust by recalculating task priorities and redistributing responsibilities.  
+
+Why it works: Decentralized decision-making prevents congestion and ensures tasks are handled efficiently. Individual thresholds reduce conflicts, while dynamic task redistribution ensures system resilience.  
+
+How it meets the restrictions: No central control, no fixed assignments, no communication overhead. Failure is handled automatically through adaptive task allocation.
+
+=== Q188 ===
+How it works: Use decentralized swarm robotics with local decision-making based on sensor input. Each robot assesses environmental conditions (e.g., soil moisture, temperature) and takes action without central control. When a task is needed, robots autonomously assign themselves to it, avoiding congestion by following simple rules.
+
+Why it works: Decentralized coordination mimics the behavior of bumblebees, ensuring efficient task distribution. Robots only act when conditions are met, preventing unnecessary movement and blocking.
+
+How it meets the restrictions: No central control, no fixed assignments, and no radio. Fault tolerance is achieved through dynamic task reassignment, ensuring continuity if some robots fail.
+
+=== Q189 ===
+How it works: Use decentralized task assignment with priority-based decision-making. Each robot evaluates the environment and assigns itself to the most urgent task based on sensor data.  
+Why it works: This mimics the behavior of the shared flat and bumblebees, where individuals act based on thresholds and local information, avoiding congestion.  
+How it meets the restrictions: No central control, no fixed roles, and robots autonomously take over if others fail, ensuring flexibility and resilience.
+
+=== Q190 ===
+How it works: Use a decentralized task allocation system where each robot evaluates the current state of the greenhouse and selects the most urgent task based on priority. Robots use a consensus algorithm to avoid conflicts, ensuring only one robot performs a task at a time.  
+Why it works: The algorithm ensures tasks are handled efficiently without centralized control, preventing blockages. It mimics the behavior of bees, where each follows its own threshold for action.  
+How it meets the restrictions: No radio or leader is needed. Robots autonomously adjust to failures by re-evaluating tasks and taking over as needed.
+
+=== Q191 ===
+How it works: Use a decentralized task allocation system where each robot independently decides which task to perform based on local sensor data, such as soil moisture. When a task is initiated, a robot marks it as "in progress" and others avoid it until it's done.  
+Why it works: This mimics the behavior of the bees, where each takes action based on local conditions and avoids conflict by waiting for a task to be completed.  
+How it meets the restrictions: No central control, no fixed assignments, and robots automatically take over if one fails, ensuring continuous greenhouse maintenance.
+
+=== Q192 ===
+How it works: Use a decentralized task allocation system where each robot has a unique threshold for each task. When a task's need exceeds a robot's threshold, it takes over the task, and others wait until their threshold is met.  
+Why it works: This mimics the bee behavior described, where each has its own limit. Robots only act when their individual threshold is reached, preventing conflicts and ensuring tasks are handled efficiently.  
+How it meets the restrictions: No radio or leader is needed. Robots automatically take over if others fail, and tasks are assigned based on individual thresholds, ensuring no fixed assignment.
+
+=== Q193 ===
+How it works: Use a decentralized task allocation system where each robot has a unique threshold for each task. When a task's need exceeds a robot's threshold, it takes over the task, and others pause. If a robot fails, its task is reassigned to the next available robot with the lowest threshold.
+
+Why it works: This mimics the bee behavior described, where each has an individual threshold. It prevents congestion by allowing only one robot to act per task, ensuring efficient resource use and avoiding conflicts.
+
+How it meets the restrictions: No central control, no fixed assignments, and no radio communication. Tasks are dynamically assigned based on individual thresholds, ensuring redundancy and automatic task takeover when robots fail.
+
+=== Q194 ===
+How it works: Use a decentralized task allocation system where each robot has a unique threshold for task initiation. When a task need is detected, only the robot with the lowest threshold above the need level activates, reducing conflicts.
+
+Why it works: By assigning individual thresholds, robots avoid simultaneous activation, preventing blockage. The unique threshold ensures only one robot acts per task, maintaining efficiency.
+
+How it meets the restrictions: No central control or communication is needed. Robots autonomously decide based on their own thresholds, ensuring scalability and resilience if some fail.
+
+=== Q195 ===
+How it works: Robots use decentralized task assignment with priority queues. Each robot continuously monitors environmental sensors and assigns tasks based on urgency. When a task is assigned, robots move to it, but only one robot handles it at a time, using a consensus algorithm to resolve conflicts.
+
+Why it works: The system ensures efficient task distribution by dynamically prioritizing tasks and resolving conflicts without central control. Consensus algorithms prevent blocking by allowing robots to coordinate and take turns.
+
+How it meets the restrictions: No radio or leader is needed; tasks are assigned based on need, and failed robots are replaced by others through dynamic reassignment.

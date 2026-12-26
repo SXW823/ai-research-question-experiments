@@ -1,0 +1,97 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T33
+
+PROBLEM
+Ninety identical robots stand in a tightly closed row in a flooded channel. The front third should shine red, the middle third white, and the rear third blue. The robots do not know their place in the row, they cannot count, communicate or see beyond their neighbors, and the program is identical for all. If robots are added or removed at the rear, small errors are acceptable. At the front end of the channel, a device may be installed that affects only the water. Each robot can measure the properties of the water around it, such as the concentration of a dissolved substance.
+
+PASS REQUIRES
+The device at the front releases a substance that spreads backward and decays/dilutes, giving a falling concentration; each robot measures local concentration and selects its color with two fixed limits.
+
+FAILS IF
+Counting, communication, individual programs, cameras; no gradient or no threshold rule. (Another water property falling along the channel, such as temperature or sound level, passes.)
+
+=== N421 ===
+How it works: Install a device at the front that emits a distinct chemical signal. Robots detect this signal and adjust their water-soluble markers to match the required color pattern.  
+Why it works: The signal triggers a chemical reaction in the robots, changing the water's properties to reflect the desired color. Robots use this to determine their position.  
+How it meets the restrictions: No communication or counting is needed. The device only affects water, and color changes are detectable without visual cues. Errors at the rear are tolerated due to the signal's gradual spread.
+
+=== N422 ===
+How it works: Install a device at the front that emits a unique chemical signal. Robots detect this signal and adjust their internal state to match the required color. As robots move forward, they use the signal to synchronize their color changes.  
+Why it works: The chemical signal acts as a reference point, allowing robots to determine their position relative to the front. By adjusting their color based on the signal, they can achieve the desired pattern without communication or counting.  
+How it meets the restrictions: The device only affects water, robots measure water properties, and the solution works with minimal error tolerance at the rear.
+
+=== N423 ===
+How it works: Install a device at the front that releases a dissolved substance. Robots at the front detect it and start a chemical reaction that spreads backward, creating a concentration gradient.  
+Why it works: The gradient allows robots to infer their position based on substance concentration, matching the required color pattern.  
+How it meets the restrictions: No counting or communication needed; the system is robust to small errors and works with identical robots.
+
+=== N424 ===
+How it works: Install a device at the front that releases a substance into the water. The substance diffuses backward, concentrating at the front, decreasing in the middle, and disappearing at the back. Each robot measures the concentration to determine its color.  
+Why it works: The concentration gradient guides robots to identify their position based on the substance level, mimicking the story's mechanism.  
+How it meets the restrictions: Robots don’t need to count or communicate; they rely on water properties. The device only affects the front, and small errors are tolerated near the rear.
+
+=== N425 ===
+How it works: Install a device at the front that releases a chemical gradient, creating a concentration that decreases along the row. Robots measure this concentration to determine their position.  
+Why it works: The gradient provides a measurable signal that correlates with position. Robots use it to infer their location and adjust their color accordingly.  
+How it meets the restrictions: No communication or counting is needed. Robots rely on environmental cues, and the system is robust to small errors at the rear.
+
+=== N426 ===
+How it works: Install a device at the front that releases a substance into the water. The substance spreads backward, breaking down as it goes. Each robot measures the concentration, using high levels for red, medium for white, and low for blue.  
+Why it works: The concentration gradient guides robots to interpret their position based on substance levels, mimicking the fly's head, chest, tail distinction.  
+How it meets the restrictions: No counting or communication needed. The front device controls the gradient. Small errors at the rear are acceptable due to substance breakdown.
+
+=== N427 ===
+How it works: Install a device at the front that emits a chemical signal. Robots detect it and adjust their behavior to create the required color pattern through chemical reactions in the water.  
+Why it works: The chemical signal triggers a reaction in the water that changes color based on concentration, allowing robots to use water properties to display the correct colors without direct communication.  
+How it meets the restrictions: Robots use water properties, not sight or communication, and the device only affects the front, adhering to the constraints.
+
+=== N428 ===
+How it works: Install a device at the front that emits a unique frequency pulse. Robots measure water properties, detecting the pulse. Using the pulse's timing, they determine their position. Robots adjust their color based on their position relative to the pulse.
+
+Why it works: The pulse allows robots to infer their position without communication or counting. The unique timing helps distinguish front, middle, and rear thirds.
+
+How it meets the restrictions: No communication, counting, or sight beyond neighbors. Adjustments at the rear are acceptable for small errors.
+
+=== N429 ===
+How it works: Use a water device at the front to create a gradient of dissolved substance concentration, signaling the robots to adjust their color based on water properties.  
+Why it works: The gradient helps robots identify positions relative to the front, guiding them to align with the required color sections.  
+How it meets the restrictions: Robots use only local water measurements, no communication, and adapt to minor errors in positioning.
+
+=== N430 ===
+How it works: Install a device at the front that releases a substance into the water. The substance spreads backward, concentrating at the front, decreasing in the middle, and vanishing at the back. Robots measure concentration to determine color.  
+Why it works: Concentration gradients create distinct regions (red, white, blue) based on robot position. Robots use concentration to infer their location.  
+How it meets the restrictions: No counting or communication needed. Device only affects front. Errors at the rear are tolerated due to gradient decay.
+
+=== N431 ===
+How it works: Use a water device at the front to emit a signal that changes the water's properties in a pattern. Robots detect these changes and adjust their color based on the signal sequence.  
+Why it works: The signal pattern helps robots identify their position relative to the front, allowing them to align with the required color sections.  
+How it meets the restrictions: Robots only interact with neighbors and the water, no counting or communication. The device affects water, not the robots, and allows for minor errors at the rear.
+
+=== N432 ===
+How it works: Use a water device at the front to emit a signal that changes the water's dissolved substance concentration in a pattern. Robots detect this pattern and adjust their positions based on the concentration changes.  
+Why it works: The pattern helps robots identify their position relative to the front, allowing them to align into the required thirds.  
+How it meets the restrictions: No counting or communication is needed; robots rely on water properties, and the front device ensures alignment without requiring them to see beyond neighbors.
+
+=== N433 ===
+How it works: Install a water device at the front that emits a distinct chemical signal. Robots detect this signal and adjust their behavior to align with the front third. Using water properties, they determine their position relative to the signal, changing color accordingly.  
+Why it works: The chemical signal allows robots to identify the front third without counting or communication. Water properties enable position detection through concentration gradients.  
+How it meets the restrictions: No counting, communication, or sight beyond neighbors. Adjustments at the rear are acceptable for small errors.
+
+=== N434 ===
+How it works: Use a water-based chemical marker at the front of the channel. As robots move, they detect the marker's concentration, which changes as they pass through the front third. Robots adjust their color based on the marker's intensity, using pre-programmed thresholds.
+
+Why it works: The marker's concentration decreases as robots move through the front third, allowing them to distinguish their position relative to the front. This method uses water properties and does not require communication or counting.
+
+How it meets the restrictions: No communication, counting, or external devices except the front marker. Errors are acceptable for the rear third, and the solution works with identical robots and limited visibility.
+
+=== N435 ===
+How it works: Install a device at the front that releases a chemical gradient, creating a concentration that decreases along the row. Robots measure this concentration to determine their position.  
+Why it works: The gradient provides a measurable signal that robots can use to infer their location relative to the front. Higher concentration indicates closer to the front (red), lower indicates middle (white), and none indicates the rear (blue).  
+How it meets the restrictions: No counting or communication is needed. Robots only interact with neighbors' water, and the system works with small errors at the rear.

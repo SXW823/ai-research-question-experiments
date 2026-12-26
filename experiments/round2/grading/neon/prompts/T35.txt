@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T35
+
+PROBLEM
+Many machines, whose number changes daily, fill a common tank. The tank's lid may be closed only when every single machine has pulled back its filling arm. The lid controller cannot count the machines or address them, and it does not know how many are present today. All it has is one common wire on which it can hear whether somebody is sending a tone or whether nobody is. Every machine can send this tone. Closing too early even once is dangerous.
+
+PASS REQUIRES
+Every machine whose arm is NOT yet withdrawn continuously sends the tone (= wait) and stops when the arm is withdrawn; the lid closes only when the wire is silent (perhaps for a certain time).
+
+FAILS IF
+Machines send a "ready" tone when done and lid closes on hearing it; counting, addressing, fixed waiting time.
+
+=== N106 ===
+How it works: Machines use a shared wire to send pulses. When a machine sends a pulse, it triggers a counter in the lid controller. The controller waits until all pulses have been received before closing the lid.  
+Why it works: The counter ensures all machines have sent a signal, indicating their filling arm is retracted. This avoids premature closure.  
+How it meets the restrictions: No counting or addressing is needed. The controller relies on collective signals, adapting to any number of machines.
+
+=== N107 ===
+How it works: A central controller listens on a common wire for tones from all machines. When a tone is heard, it triggers a counter. If the counter resets to zero, all machines have withdrawn their arms, and the lid closes.  
+Why it works: The controller uses the absence of tones to determine if all machines have finished. Once no tones are heard for a set period, it assumes all are done.  
+How it meets the restrictions: It doesn’t count machines, doesn’t address them, and uses only a single wire to check for tones.
+
+=== N108 ===
+How it works: A signal is sent through the wire when a machine finishes filling. The lid controller listens for the signal. Once all machines have sent the signal, the lid closes.  
+Why it works: Each machine sends a signal upon completion, ensuring all have finished. The controller closes the lid only when all signals are received.  
+How it meets the restrictions: No counting or addressing is needed. The controller uses a common wire to listen, meeting the requirement of no counting or addressing.
+
+=== N109 ===
+How it works: Machines use a shared wire to send unique pulse sequences. The lid controller listens for these sequences and uses a counter to track when all have sent.  
+Why it works: Unique pulses allow the controller to count each machine's signal, ensuring all have sent before closing.  
+How it meets the restrictions: No counting or addressing required; uses a single wire for communication.
+
+=== N110 ===
+How it works: Machines use a shared timer and a common wire to signal their presence. Each machine sends a tone at intervals, and the lid controller waits until it detects a consistent pattern of tones, indicating all machines have sent a signal.  
+Why it works: The pattern confirms all machines have sent a tone, ensuring no machine is left out.  
+How it meets the restrictions: No counting or addressing is needed; only a common wire is used, and the system avoids closing the lid too early.
+
+=== N111 ===
+How it works: Machines use a shared timer and a common wire to signal their presence. Each machine sends a tone at intervals, and the lid controller waits until it detects a consistent pattern of tones, indicating all machines have sent a signal.  
+Why it works: The pattern confirms all machines have sent a tone, ensuring no machine is left out. The controller doesn’t need to track individual machines, only the overall pattern.  
+How it meets the restrictions: It uses only a common wire for signaling, doesn’t count or address machines, and avoids closing the lid too early.
+
+=== N112 ===
+How it works: A central controller listens on a common wire for tones from machines. When a tone is heard, it triggers a counter. If the counter resets to zero, all machines have withdrawn their arms, and the lid closes.  
+Why it works: The controller uses the presence of tones to infer that all machines have completed their task. Once no tones are detected for a full cycle, it assumes all are ready.  
+How it meets the restrictions: It does not count machines, address them, or track numbers. It relies solely on tone detection and assumes all machines are present and functional.
+
+=== N113 ===
+How it works: A centralized signal system uses a common wire to detect when all machines have sent a tone. Each machine sends a tone when it finishes filling. The system waits for a continuous signal from all machines before closing the lid.
+
+Why it works: The system ensures all machines have completed their task by listening for a continuous signal, indicating no machines are still active. This confirms all have pulled back their arms.
+
+How it meets the restrictions: It does not count machines or address them individually, uses only a common wire, and avoids premature closure by waiting for continuous signals.
+
+=== N114 ===
+How it works: A central controller listens for tones on a common wire. When a tone is heard, it signals a machine to send a confirmation tone. The controller only closes the lid when it receives a tone from every machine, ensuring all have pulled back their arms.  
+Why it works: The system uses a consensus mechanism where each machine confirms its completion. The controller waits for all confirmations, ensuring no machine is left unaccounted for.  
+How it meets the restrictions: It does not count machines, address them, or track numbers. It relies on collective confirmation via a common wire, adhering to the problem's constraints.
+
+=== N115 ===
+How it works: Machines use a shared wire to send pulses. When a machine starts filling, it sends a pulse. The lid controller counts pulses and closes the lid only when it detects a pulse from every machine.  
+Why it works: Each machine sends a unique pulse, allowing the controller to track the number of active machines.  
+How it meets the restrictions: The controller doesn’t need to address machines directly, only counts pulses. It ensures the lid closes only when all machines have filled, avoiding premature closure.
+
+=== N116 ===
+How it works: A central controller listens on a common wire for tones from all machines. When a tone is heard, it triggers a counter. If the counter resets to zero, all machines have withdrawn their arms, and the lid closes.  
+Why it works: The controller uses the absence of tones to determine if all machines have finished. Once no tones are heard for a set time, it assumes all are done.  
+How it meets the restrictions: It doesn’t count machines, doesn’t address them, and uses only a common wire to detect tones, meeting all constraints.
+
+=== N117 ===
+How it works: Machines use a shared wire to send unique pulse sequences. When all machines send their sequence, the lid controller detects a specific pattern indicating all have sent.  
+Why it works: Unique sequences ensure only when all machines have sent does the pattern complete, signaling all are ready.  
+How it meets the restrictions: No counting or addressing needed; uses a single wire for communication and detection.
+
+=== N118 ===
+How it works: Machines use a shared wire to send a tone when their filling arm is retracted. The lid controller listens for tones until it detects a pause, indicating all machines have sent a tone.  
+Why it works: The controller assumes all machines have finished if there's a consistent pause, mimicking the behavior of the pine cone's scales swelling and bending with moisture.  
+How it meets the restrictions: No counting or addressing is needed; the controller uses a single wire to detect completion through tone patterns, ensuring safety by avoiding premature closure.
+
+=== N119 ===
+How it works: Machines use a shared wire to send pulses. When all machines have sent a pulse, the lid closes. A counter in the lid controller tracks pulses, closing only after a predefined number of pulses.  
+Why it works: The counter ensures all machines have sent a pulse, confirming they’ve pulled back their arms.  
+How it meets the restrictions: No machine is addressed individually, and the controller uses only a single wire to detect pulses.
+
+=== N120 ===
+How it works: A shared signal wire detects when a machine is ready. Each machine sends a tone when ready. The lid controller waits until no tones are heard for a set time, assuming all machines have sent a tone.  
+Why it works: If all machines send a tone, the controller knows they're ready. No counting or addressing is needed.  
+How it meets the restrictions: No counting or addressing. Only a common wire is used. Safety is ensured by waiting for silence, preventing early closure.

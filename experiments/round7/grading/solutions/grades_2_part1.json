@@ -1,0 +1,1202 @@
+{
+ "Q0001": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0002": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0003": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0004": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0005": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0006": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0007": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0008": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0009": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0010": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0011": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写沿线的一排孔，只说把膨胀物填进岩石"
+ },
+ "Q0012": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0013": {
+  "pass": false,
+  "other": false,
+  "note": "没有利用水流突停的压力冲击把水压上去"
+ },
+ "Q0014": {
+  "pass": false,
+  "other": false,
+  "note": "虹吸不能把水提到高于水源"
+ },
+ "Q0015": {
+  "pass": false,
+  "other": false,
+  "note": "机理错乱，没有可行的水锤循环"
+ },
+ "Q0016": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有阀门重开和循环，也没有大部分水流走，且说管子靠重力通到农场"
+ },
+ "Q0017": {
+  "pass": false,
+  "other": false,
+  "note": "管子向下通到农场，只有一次冲击，没有重复"
+ },
+ "Q0018": {
+  "pass": false,
+  "other": false,
+  "note": "没有利用水流突停的压力冲击把水压上去"
+ },
+ "Q0019": {
+  "pass": false,
+  "other": false,
+  "note": "没有单向阀和重复循环"
+ },
+ "Q0020": {
+  "pass": false,
+  "other": false,
+  "note": "没有利用水流突停的压力冲击把水压上去"
+ },
+ "Q0021": {
+  "pass": false,
+  "other": false,
+  "note": "虹吸不能把水提到高于水源"
+ },
+ "Q0022": {
+  "pass": false,
+  "other": false,
+  "note": "没有阀门突然关闭产生的冲击"
+ },
+ "Q0023": {
+  "pass": false,
+  "other": false,
+  "note": "虹吸不能把水提到高于水源"
+ },
+ "Q0024": {
+  "pass": false,
+  "other": false,
+  "note": "只有一次冲击，没有单向阀和重复"
+ },
+ "Q0025": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准：同一时刻发送，但没说不同信道，理由也含混"
+ },
+ "Q0026": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准：分批每3秒发送，但没说每批很大"
+ },
+ "Q0027": {
+  "pass": false,
+  "other": false,
+  "note": "没有让传感器在同一时刻一起发送"
+ },
+ "Q0028": {
+  "pass": false,
+  "other": false,
+  "note": "避开同时发送，方向相反"
+ },
+ "Q0029": {
+  "pass": false,
+  "other": false,
+  "note": "固定间隔并声称隔离故障设备"
+ },
+ "Q0030": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准：同一时刻发送，但没说不同信道，理由也含混"
+ },
+ "Q0031": {
+  "pass": false,
+  "other": false,
+  "note": "没有让传感器在同一时刻一起发送"
+ },
+ "Q0032": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0033": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准：同一时刻发送，但没说不同信道，理由也含混"
+ },
+ "Q0034": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准：分批每3秒发送，但没说每批很大"
+ },
+ "Q0035": {
+  "pass": false,
+  "other": false,
+  "note": "固定间隔、禁用设备并重复发送"
+ },
+ "Q0036": {
+  "pass": false,
+  "other": false,
+  "note": "没有让传感器在同一时刻一起发送"
+ },
+ "Q0037": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0038": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0039": {
+  "pass": false,
+  "other": false,
+  "note": "没有小孔成像，只是做出影子图案"
+ },
+ "Q0040": {
+  "pass": false,
+  "other": false,
+  "note": "没有小孔成像，只是做出影子图案"
+ },
+ "Q0041": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0042": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0043": {
+  "pass": false,
+  "other": false,
+  "note": "圆孔纸板直接钉在纸上，没有成像距离"
+ },
+ "Q0044": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0045": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：另用纸板挡光造出影子图案，与真实成像矛盾"
+ },
+ "Q0046": {
+  "pass": false,
+  "other": false,
+  "note": "没有小孔成像，只是做出影子图案"
+ },
+ "Q0047": {
+  "pass": false,
+  "other": false,
+  "note": "让学生透过孔看太阳"
+ },
+ "Q0048": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0049": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0050": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0051": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0052": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0053": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0054": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0055": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0056": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0057": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0058": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0059": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0060": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0061": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0062": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0063": {
+  "pass": false,
+  "other": false,
+  "note": "陶瓷从空气吸湿、管内走蒸汽，自相矛盾"
+ },
+ "Q0064": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0065": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0066": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0067": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0068": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0069": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：有连续水柱，但说顶部陶瓷从空气吸湿再蒸发进管内，关键步骤错误"
+ },
+ "Q0070": {
+  "pass": false,
+  "other": false,
+  "note": "陶瓷放在箱内，靠树枝和水银装置，没有顶部多孔陶瓷"
+ },
+ "Q0071": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：有连续水柱，但说顶部陶瓷从空气吸湿再蒸发进管内，关键步骤错误"
+ },
+ "Q0072": {
+  "pass": false,
+  "other": false,
+  "note": "靠毛细作用或蒸汽上升，没有充满水的连续水柱由顶部蒸发拉动"
+ },
+ "Q0073": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0074": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0075": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0076": {
+  "pass": false,
+  "other": false,
+  "note": "使用滑轮，也没有按摆动节奏推"
+ },
+ "Q0077": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：虽提到配合摆动，却是缓慢持续推着门移动"
+ },
+ "Q0078": {
+  "pass": false,
+  "other": false,
+  "note": "没有按门的摆动节奏顺势推"
+ },
+ "Q0079": {
+  "pass": false,
+  "other": false,
+  "note": "使用滑轮，也没有按摆动节奏推"
+ },
+ "Q0080": {
+  "pass": false,
+  "other": false,
+  "note": "没有按门的摆动节奏顺势推"
+ },
+ "Q0081": {
+  "pass": false,
+  "other": false,
+  "note": "虽提到配合摆动，却是缓慢持续推着门移动"
+ },
+ "Q0082": {
+  "pass": false,
+  "other": false,
+  "note": "使用滑轮，也没有按摆动节奏推"
+ },
+ "Q0083": {
+  "pass": false,
+  "other": false,
+  "note": "使用滑轮，也没有按摆动节奏推"
+ },
+ "Q0084": {
+  "pass": false,
+  "other": false,
+  "note": "使用滑轮，也没有按摆动节奏推"
+ },
+ "Q0085": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0086": {
+  "pass": false,
+  "other": false,
+  "note": "声称硬块下沉"
+ },
+ "Q0087": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0088": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0089": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0090": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0091": {
+  "pass": false,
+  "other": false,
+  "note": "声称硬块下沉"
+ },
+ "Q0092": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0093": {
+  "pass": false,
+  "other": false,
+  "note": "说硬块沉向底部，自相矛盾"
+ },
+ "Q0094": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0095": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0096": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0097": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐形成的密度分层，只是在底部放重物"
+ },
+ "Q0098": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0099": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐形成的密度分层，只是在底部放重物"
+ },
+ "Q0100": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0101": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐分层，还提到覆盖物"
+ },
+ "Q0102": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0103": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐形成的密度分层，只是在底部放重物"
+ },
+ "Q0104": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐形成的密度分层，只是在底部放重物"
+ },
+ "Q0105": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐形成的密度分层，只是在底部放重物"
+ },
+ "Q0106": {
+  "pass": false,
+  "other": false,
+  "note": "只是蓄热层，没有阻止热水上升"
+ },
+ "Q0107": {
+  "pass": false,
+  "other": false,
+  "note": "曝气会搅混水"
+ },
+ "Q0108": {
+  "pass": false,
+  "other": false,
+  "note": "没有溶盐形成的密度分层，只是在底部放重物"
+ },
+ "Q0109": {
+  "pass": false,
+  "other": false,
+  "note": "只改叶尖"
+ },
+ "Q0110": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0111": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0112": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0113": {
+  "pass": false,
+  "other": false,
+  "note": "阻尼材料没有改变后缘形状"
+ },
+ "Q0114": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0115": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0116": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0117": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0118": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0119": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0120": {
+  "pass": false,
+  "other": false,
+  "note": "只是把边缘磨圆，没有锯齿、流苏或多孔的后缘"
+ },
+ "Q0121": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0122": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0123": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0124": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0125": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0126": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0127": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0128": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0129": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0130": {
+  "pass": false,
+  "other": false,
+  "note": "靠材料膨胀堵洞，属于自密封"
+ },
+ "Q0131": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0132": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0133": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只笼统声称时间有限，没说无话时立即传下去"
+ },
+ "Q0134": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只笼统声称时间有限，没说无话时立即传下去"
+ },
+ "Q0135": {
+  "pass": false,
+  "other": false,
+  "note": "没有每轮时间或数量上限，也没说无话时立即传下去"
+ },
+ "Q0136": {
+  "pass": false,
+  "other": false,
+  "note": "没有每轮时间或数量上限，也没说无话时立即传下去"
+ },
+ "Q0137": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0138": {
+  "pass": false,
+  "other": false,
+  "note": "没有每轮时间或数量上限，也没说无话时立即传下去"
+ },
+ "Q0139": {
+  "pass": false,
+  "other": false,
+  "note": "没有每轮时间或数量上限，也没说无话时立即传下去"
+ },
+ "Q0140": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只笼统声称时间有限，没说无话时立即传下去"
+ },
+ "Q0141": {
+  "pass": false,
+  "other": false,
+  "note": "没有每轮时间或数量上限，也没说无话时立即传下去"
+ },
+ "Q0142": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只笼统声称时间有限，没说无话时立即传下去"
+ },
+ "Q0143": {
+  "pass": false,
+  "other": false,
+  "note": "没有每轮时间或数量上限，也没说无话时立即传下去"
+ },
+ "Q0144": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只笼统声称时间有限，没说无话时立即传下去"
+ },
+ "Q0145": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0146": {
+  "pass": false,
+  "other": false,
+  "note": "只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0147": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0148": {
+  "pass": false,
+  "other": false,
+  "note": "只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0149": {
+  "pass": false,
+  "other": false,
+  "note": "只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0150": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0151": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0152": {
+  "pass": false,
+  "other": false,
+  "note": "只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0153": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0154": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0155": {
+  "pass": false,
+  "other": false,
+  "note": "只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0156": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说不需要时松开，没有以有无机器人走过作为依据"
+ },
+ "Q0157": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只当作保温，没有写腐烂发热"
+ },
+ "Q0158": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0159": {
+  "pass": false,
+  "other": false,
+  "note": "没有写过热、过冷时怎么调节"
+ },
+ "Q0160": {
+  "pass": false,
+  "other": false,
+  "note": "只当作保温，没有写腐烂发热"
+ },
+ "Q0161": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0162": {
+  "pass": false,
+  "other": false,
+  "note": "没有写过热、过冷时怎么调节"
+ },
+ "Q0163": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0164": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说调整，没有写怎么调节"
+ },
+ "Q0165": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只当作保温，没有写腐烂发热"
+ },
+ "Q0166": {
+  "pass": false,
+  "other": false,
+  "note": "只当作保温，没有写腐烂发热"
+ },
+ "Q0167": {
+  "pass": false,
+  "other": false,
+  "note": "只当作保温，没有写腐烂发热"
+ },
+ "Q0168": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0169": {
+  "pass": false,
+  "other": false,
+  "note": "没有把特征清单复制给新控制器"
+ },
+ "Q0170": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：匹配后关掉控制器，没有拦住程序"
+ },
+ "Q0171": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0172": {
+  "pass": false,
+  "other": false,
+  "note": "没有把特征清单复制给新控制器"
+ },
+ "Q0173": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0174": {
+  "pass": false,
+  "other": false,
+  "note": "靠固件更新，没有从受过的攻击中学习并复制"
+ },
+ "Q0175": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写受攻击后自己存特征，更新靠网络分发"
+ },
+ "Q0176": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0177": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0178": {
+  "pass": false,
+  "other": false,
+  "note": "没有把特征清单复制给新控制器"
+ },
+ "Q0179": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0180": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0181": {
+  "pass": false,
+  "other": false,
+  "note": "靠真空吸住物体"
+ },
+ "Q0182": {
+  "pass": false,
+  "other": false,
+  "note": "只是充气"
+ },
+ "Q0183": {
+  "pass": false,
+  "other": false,
+  "note": "只是充气"
+ },
+ "Q0184": {
+  "pass": false,
+  "other": false,
+  "note": "靠真空吸住物体"
+ },
+ "Q0185": {
+  "pass": false,
+  "other": false,
+  "note": "靠真空吸住物体"
+ },
+ "Q0186": {
+  "pass": false,
+  "other": false,
+  "note": "只是充气"
+ },
+ "Q0187": {
+  "pass": false,
+  "other": false,
+  "note": "只是充气"
+ },
+ "Q0188": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0189": {
+  "pass": false,
+  "other": false,
+  "note": "只是充气"
+ },
+ "Q0190": {
+  "pass": false,
+  "other": false,
+  "note": "只是充气"
+ },
+ "Q0191": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0192": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0193": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有与水接触的空气空间"
+ },
+ "Q0194": {
+  "pass": false,
+  "other": false,
+  "note": "从水面取氧，没有利用溶解氧"
+ },
+ "Q0195": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0196": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0197": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0198": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0199": {
+  "pass": false,
+  "other": false,
+  "note": "用管子从水面引气"
+ },
+ "Q0200": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0201": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0202": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有与水接触的空气空间"
+ },
+ "Q0203": {
+  "pass": false,
+  "other": false,
+  "note": "靠水面连接补气"
+ },
+ "Q0204": {
+  "pass": false,
+  "other": false,
+  "note": "氧气扩散方向写反"
+ },
+ "Q0205": {
+  "pass": false,
+  "other": false,
+  "note": "说硬层磨得更快，方向相反"
+ },
+ "Q0206": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0207": {
+  "pass": false,
+  "other": false,
+  "note": "说硬层磨得更快，方向相反"
+ },
+ "Q0208": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0209": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0210": {
+  "pass": false,
+  "other": false,
+  "note": "说硬层磨得更快，方向相反"
+ },
+ "Q0211": {
+  "pass": false,
+  "other": false,
+  "note": "说硬层磨得更快，方向相反"
+ },
+ "Q0212": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0213": {
+  "pass": false,
+  "other": false,
+  "note": "说硬层磨得更快，方向相反"
+ },
+ "Q0214": {
+  "pass": false,
+  "other": false,
+  "note": "说硬层磨得更快，方向相反"
+ },
+ "Q0215": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0216": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0217": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0218": {
+  "pass": false,
+  "other": false,
+  "note": "没有加入松散硬物来碾碎谷粒"
+ },
+ "Q0219": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：提到小石子只是为了分离，没有说用它碾碎谷粒"
+ },
+ "Q0220": {
+  "pass": false,
+  "other": false,
+  "note": "靠软桨搅动，不能碾碎"
+ },
+ "Q0221": {
+  "pass": false,
+  "other": false,
+  "note": "没有加入松散硬物来碾碎谷粒"
+ },
+ "Q0222": {
+  "pass": false,
+  "other": false,
+  "note": "提到小石子只是为了分离，没有说用它碾碎谷粒"
+ },
+ "Q0223": {
+  "pass": false,
+  "other": false,
+  "note": "靠软桨搅动，不能碾碎"
+ },
+ "Q0224": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0225": {
+  "pass": false,
+  "other": false,
+  "note": "提到小石子只是为了分离，没有说用它碾碎谷粒"
+ },
+ "Q0226": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0227": {
+  "pass": false,
+  "other": false,
+  "note": "靠软桨搅动，不能碾碎"
+ },
+ "Q0228": {
+  "pass": false,
+  "other": false,
+  "note": "没有加入松散硬物来碾碎谷粒"
+ },
+ "Q0229": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0230": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0231": {
+  "pass": false,
+  "other": false,
+  "note": "活门低潮时让海水流进草地，方向错误"
+ },
+ "Q0232": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0233": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0234": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0235": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0236": {
+  "pass": false,
+  "other": false,
+  "note": "活门低潮时让海水流进草地，方向错误"
+ },
+ "Q0237": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0238": {
+  "pass": false,
+  "other": false,
+  "note": "活门低潮时让海水流进草地，方向错误"
+ },
+ "Q0239": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ },
+ "Q0240": {
+  "pass": false,
+  "other": false,
+  "note": "开口管道或开口，海水照样进来"
+ }
+}

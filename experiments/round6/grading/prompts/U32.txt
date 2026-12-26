@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U32
+
+PROBLEM
+A large, slowly turning fan ventilates a sleeping hall. It moves the right amount of air, but it hisses, and measurements show that the noise arises at the straight, sharp rear edges of the blades, where the streams of air from the upper and lower side meet suddenly. The number of revolutions, the size and number of blades may not be changed. Silencers, casing and electronic counter-sound are ruled out.
+
+PASS CRITERIA
+Required: change the rear (trailing) edge of the blades, making it fringed, serrated, brush-like or porous and flexible; so the air streams mix gradually rather than abruptly at one straight line, which lowers the noise.
+
+FAILS IF
+Slower speed, other size/number of blades, silencer, casing, counter-sound; change only to the front edge; sharper straight edge.
+
+=== Q421 ===
+How it works: Replace the straight, sharp rear edges of the fan blades with fringed or serrated edges.  
+Why it works: The fringed edges allow the air streams from the upper and lower sides to meet gradually, reducing noise by minimizing sudden air turbulence.  
+How it meets the restrictions: The change does not alter the number of revolutions, blade size, or number of blades, and avoids adding silencers or electronic counter-sound.
+
+=== Q422 ===
+How it works: Replace the straight, sharp rear edges of the fan blades with fringed or serrated edges.  
+Why it works: The fringed edges gradually meet air streams, reducing sudden noise by allowing smoother air flow.  
+How it meets the restrictions: No changes to the number of revolutions, blade size, or use of silencers.
+
+=== Q423 ===
+How it works: Add rounded edges to the rear of the blades.  
+Why it works: Rounded edges reduce turbulence and noise by allowing air streams to merge smoothly, minimizing sudden pressure changes.  
+How it meets the restrictions: The modification does not alter the number of revolutions, blade size, or number of blades, and avoids adding silencers, casings, or electronics.
+
+=== Q424 ===
+How it works: Modify the blade edges to be rounded and tapered, mimicking the owl feather's soft edge.  
+Why it works: Rounded edges reduce sudden air disruption, minimizing hissing by allowing smooth airflow merging.  
+How it meets the restrictions: No changes to revolutions, blade size, or number. No silencers, casing, or electronics used.
+
+=== Q425 ===
+How it works: Replace the straight, sharp rear edges of the fan blades with a fringed or serrated edge.  
+Why it works: The fringed or serrated edge gradually breaks the airflow, reducing sudden meeting of air streams and minimizing noise.  
+How it meets the restrictions: No changes to the number of revolutions, blade size, or number of blades. No silencers, casing, or electronic counter-sound are used.
+
+=== Q426 ===
+How it works: Add a series of small, angled vanes along the rear edge of the blades to smooth the air flow where the upper and lower streams meet.  
+Why it works: The vanes break up the sudden airflow collision, reducing turbulence and noise caused by the sharp edges.  
+How it meets the restrictions: The vanes do not alter the number of revolutions, blade size, or number of blades, and do not involve silencers, casings, or electronics.
+
+=== Q427 ===
+How it works: Add a series of small, angled baffles along the blade's rear edge to disrupt the sudden meeting of air streams.  
+Why it works: The baffles break up the high-speed air jets, reducing turbulence and noise at the blade tips.  
+How it meets the restrictions: Baffles do not alter the number of revolutions, blade size, or require external components.
+
+=== Q428 ===
+How it works: Replace the straight, sharp rear edge of the fan blades with a fringed or serrated edge.  
+Why it works: The fringed or serrated edge breaks the sudden meeting of air streams, reducing noise through gradual meeting of air streams.  
+How it meets the restrictions: No changes to the number of revolutions, blade size, or number of blades. No silencers, casing, or electronic counter-sound are used.
+
+=== Q429 ===
+How it works: Replace the straight, sharp rear edges of the fan blades with a fringed or serrated edge.  
+Why it works: The fringed or serrated edge breaks the sudden meeting of air streams, reducing noise through gradual airflow mixing.  
+How it meets the restrictions: No changes to the number of revolutions, blade size, or structure; silencers and electronics are not used.
+
+=== Q430 ===
+How it works: Add a rounded edge to the fan blades using a flexible material that softens the air stream transition.  
+Why it works: The rounded edge reduces sudden air stream meeting, minimizing noise by allowing gradual air interaction.  
+How it meets the restrictions: No changes to revolutions, size, or number of blades; uses existing structure without adding silencers or electronics.
+
+=== Q431 ===
+How it works: Add rounded edges to the fan blades.  
+Why it works: Rounded edges reduce sudden air meeting, minimizing hissing noise.  
+How it meets the restrictions: No changes to revolutions, size, or number of blades; no silencers or electronics.
+
+=== Q432 ===
+How it works: Replace the straight, sharp rear edges of the fan blades with fringed or serrated edges.  
+Why it works: The fringed edges gradually meet air streams, reducing sudden noise by allowing air to part slowly, as described in the text.  
+How it meets the restrictions: The change does not alter the number of revolutions, blade size, or number of blades, and avoids adding silencers or electronic counter-sound.

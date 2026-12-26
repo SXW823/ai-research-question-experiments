@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U47
+
+PROBLEM
+A closed drum is filled with fine dry powder, and somewhere deep in it are ten hard lumps the size of walnuts. The lumps are about as dense as the powder. They have to be removed, but the powder may not be poured out, sieved, stirred, or made wet, since it is sensitive. The lid at the top can be opened, though only the uppermost layer can be reached. The drum may be moved from outside in any manner.
+
+PASS CRITERIA
+Required: shake/vibrate the drum up and down (repeated jolts); fine powder trickles into gaps beneath the large lumps, so they rise step by step to the top; there they are picked out through the lid.
+
+FAILS IF
+Pouring out, sieving, stirring, wetting; claiming the lumps sink; turning it upside down only once with no shaking.
+
+=== Q553 ===
+How it works: Shake the drum repeatedly to cause the dense lumps to rise toward the top.  
+Why it works: The lumps, being denser than the powder, will settle lower, but repeated shaking moves them upward due to inertia.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. The drum is moved by shaking, and only the uppermost layer is accessed.
+
+=== Q554 ===
+How it works: Vibrate the drum at a frequency that matches the natural resonance of the lumps. This causes the lumps to oscillate and rise toward the top.  
+Why it works: Resonance amplifies the vertical motion of the lumps, lifting them due to their density matching the powder, allowing them to rise and be accessed through the open lid.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. Vibration is safe for the sensitive powder, and the lid allows access to the upper layer where the lumps have risen.
+
+=== Q555 ===
+How it works: Shake the drum repeatedly to cause the dense lumps to rise toward the top. The lumps, being denser, will settle above the fine powder due to gravity. Once they reach the reachable upper layer, they can be removed.  
+Why it works: The lumps are denser than the powder, so shaking causes them to migrate upward. This leverages gravity to separate the lumps from the powder without disturbing the powder.  
+How it meets the restrictions: No powder is poured out, sieved, stirred, or made wet. The drum is shaken, which is allowed, and only the uppermost layer is accessed, complying with all constraints.
+
+=== Q556 ===
+How it works: Use a vacuum pump to create a partial vacuum inside the drum, reducing air pressure. This causes the powder to settle closer to the bottom, pushing the lumps downward.  
+Why it works: Lower pressure forces the less dense powder to compress, sinking the denser lumps closer to the bottom where they can be accessed through the lid.  
+How it meets the restrictions: No powder is poured, sieved, or wetted. The drum is moved as needed, and only the uppermost layer is accessed.
+
+=== Q557 ===
+How it works: Use a vacuum pump to create a partial vacuum inside the drum, reducing air pressure. This causes the powder to settle and the lumps to rise slightly.  
+Why it works: Lower pressure makes the powder compact, pushing the lumps closer to the top.  
+How it meets the restrictions: No powder is poured, sieved, or wetted. The lid is opened to retrieve the lumps.
+
+=== Q558 ===
+How it works: Shake the drum vigorously to cause the lumps to rise toward the top due to their density and the motion-induced fluidization of the powder.  
+Why it works: The lumps, being denser, will settle lower, but shaking creates turbulence that lifts them upward, allowing them to reach the accessible upper layer.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. The drum is moved (shaken) and the lid is opened to retrieve the lumps.
+
+=== Q559 ===
+How it works: Shake the drum repeatedly to cause the lumps to rise due to their density and size.  
+Why it works: The lumps, being denser, sink, but repeated shaking allows them to move upward through the powder, as described in the letter.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. The drum is shaken, which is allowed, and only the uppermost layer is accessed.
+
+=== Q560 ===
+How it works: Shake the drum vigorously to cause the lumps to rise toward the top due to their density.  
+Why it works: The lumps are as dense as the powder, so shaking causes them to settle toward the top over time.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. The drum is moved (shaken), and only the uppermost layer is accessible.
+
+=== Q561 ===
+How it works: Use a vacuum pump to create a partial vacuum inside the drum, causing the powder to settle and the lumps to rise slightly.  
+Why it works: The vacuum reduces air pressure, making the powder denser and the lumps more buoyant, allowing them to move upward.  
+How it meets the restrictions: No powder is poured, sieved, or wetted; the lid is opened to remove the lumps directly.
+
+=== Q562 ===
+How it works: Shake the drum repeatedly to dislodge the lumps, allowing them to rise to the upper layer where they can be removed through the open lid.  
+Why it works: The lumps, being denser than the powder, sink initially but are lifted by shaking. Once near the top, they can be manually removed without disturbing the powder.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. Only the upper layer is accessed, and the drum is moved as needed.
+
+=== Q563 ===
+How it works: Shake the drum repeatedly to cause the lumps to rise due to their density and size.  
+Why it works: The lumps, being denser, settle lower, but repeated shaking allows them to move upward, eventually reaching the top layer.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. The drum is shaken, which is allowed, and only the uppermost layer is accessed.
+
+=== Q564 ===
+How it works: Shake the drum repeatedly to cause the lumps to rise due to their density and size.  
+Why it works: The lumps, being denser, sink, but repeated shaking allows them to move upward through the powder, as described in the letter.  
+How it meets the restrictions: No powder is poured, sieved, or made wet. The drum is shaken, which is allowed, and only the uppermost layer is accessed.

@@ -1,0 +1,24 @@
+hidden_mean dev-chosen layer 16 {4: 0.23, 8: 0.38, 12: 0.48, 16: 0.51, 20: 0.43, 24: 0.46, 28: 0.43, 32: 0.34, 36: 0.35}
+hidden_prompted dev-chosen layer 36 {4: 0.18, 8: 0.19, 12: 0.27, 16: 0.28, 20: 0.26, 24: 0.29, 28: 0.48, 32: 0.53, 36: 0.54}
+relation_proj_mean dev-chosen layer 36 {4: 0.28, 8: 0.46, 12: 0.53, 16: 0.59, 20: 0.45, 24: 0.5, 28: 0.54, 32: 0.53, 36: 0.59}
+relation_proj_prompted dev-chosen layer 32 {4: 0.24, 8: 0.23, 12: 0.31, 16: 0.25, 20: 0.2, 24: 0.36, 28: 0.53, 32: 0.66, 36: 0.62}
+tfidf dev P@5/P@1/rel [0.225 0.281 0.344] test [0.181 0.188 0.234]
+bge dev P@5/P@1/rel [0.275 0.344 0.375] test [0.347 0.406 0.547]
+embedding dev P@5/P@1/rel [0.244 0.25  0.188] test [0.2   0.203 0.297]
+hidden_mean dev P@5/P@1/rel [0.512 0.625 0.625] test [0.466 0.453 0.656]
+hidden_prompted dev P@5/P@1/rel [0.544 0.656 0.531] test [0.541 0.656 0.578]
+relation_proj_mean dev P@5/P@1/rel [0.594 0.625 0.594] test [0.438 0.453 0.438]
+relation_proj_prompted dev P@5/P@1/rel [0.656 0.656 0.625] test [0.603 0.641 0.484]
+{'method': 'relation_proj_prompted', 'chosen_on': 'dev', 'rival': 'bge', 'vs_rival': {'diff': 0.25625, 'ci': [0.153125, 0.35625000000000007], 'p': 4.999750012499375e-05, 'n': 64}, 'vs_chance': {'diff': 0.4364583333333334, 'ci': [0.3427083333333334, 0.5270833333333333], 'p': 4.999750012499375e-05, 'n': 64}, 'passed': True, 'per_rel': {'NF': 0.5636363636363636, 'PF': 0.34, 'RD': 0.41818181818181815, 'HC': 0.8800000000000001, 'CI': 0.6727272727272727, 'RA': 0.7454545454545456}}
+
+=== robustness (post hoc, exploratory) ===
+qwen3emb_instruct dev [0.312 0.375 0.531] test [0.347 0.406 0.641] | main- {'diff': np.float64(0.256), 'ci': array([0.153, 0.359]), 'p': np.float64(0.0), 'n': np.int64(64)} | hidden_prompted- 0.194 0.0005
+qwen3emb_proj dev [0.575 0.562 0.562] test [0.625 0.625 0.625] | main- {'diff': np.float64(-0.022), 'ci': array([-0.144,  0.1  ]), 'p': np.float64(0.768), 'n': np.int64(64)} | hidden_prompted- -0.084 0.2441
+bge_proj dev [0.412 0.406 0.344] test [0.475 0.484 0.484] | main- {'diff': np.float64(0.128), 'ci': array([0.022, 0.234]), 'p': np.float64(0.027), 'n': np.int64(64)} | hidden_prompted- 0.066 0.3488
+generate_then_bge dev [0.331 0.281 0.531] test [0.369 0.453 0.578] | main- {'diff': np.float64(0.234), 'ci': array([0.131, 0.338]), 'p': np.float64(0.0), 'n': np.int64(64)} | hidden_prompted- 0.172 0.0008
+generate_then_bge_proj dev [0.481 0.469 0.5  ] test [0.6   0.609 0.625] | main- {'diff': np.float64(0.003), 'ci': array([-0.128,  0.138]), 'p': np.float64(1.0), 'n': np.int64(64)} | hidden_prompted- -0.059 0.362
+model picks relation from 6 names {'test': 0.7864583333333333, 'dev': 0.8541666666666667, 'main_minus': {'diff': -0.18333333333333332, 'ci': [-0.2989583333333333, -0.06562499999999999], 'p': 0.0031998400079996, 'n': 64}} {'NF': 0.85, 'PF': 0.72, 'RD': 0.97, 'HC': 0.58, 'CI': 0.71, 'RA': 0.86}
+NF01 The general mechanism involves using the load cell to measure tension variations along the tape path, which can be correlated with changes in reel diameter and tape thickness to adjust the winding pro ['NF', 'NF', 'NF', 'NF', 'NF', 'NF']
+NF02 The general mechanism involves adjusting the vent's commanded angle to account for the indoor temperature difference, ensuring the actual angle opens correctly despite the forecast's inaccuracy. ['NF', 'NF', 'NF', 'NF', 'NF', 'NF']
+NF03 The problem is solved by balancing heat generation and dissipation to maintain consistent nozzle temperature and ink viscosity, ensuring stable ink flow and uniform line width during printing. ['NF', 'NF', 'NF', 'NF', 'NF', 'NF']
+NF04 To maintain adequate chlorine levels at the consumer end, the system must adjust the chlorine dose based on real-time variations in water demand and organic load. ['NF', 'NF', 'NF', 'NF', 'NF', 'NF']

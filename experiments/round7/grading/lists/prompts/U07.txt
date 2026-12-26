@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U07
+
+SOURCE TEXT
+Page from a boy's insect book. If a toad snaps at this beetle, there is a bang, and a boiling hot spray hits its tongue. How can a beetle carry something like that in its body and not cook itself? It has a storage sac with a liquid that lies quiet for weeks, and next to it a small thick-walled chamber with another substance. Between them sits a muscle, always shut. Only in danger does it open, and the two meet.
+
+PROBLEM
+A rescue capsule must be able to heat itself strongly within two seconds, once, at any moment in the next ten years. Batteries lose their charge in that time, and flames are forbidden. A mixture of chemicals that gives off enough heat exists, but once it is mixed it reacts immediately and cannot be stored. An occupant can do nothing more than press a mechanical button.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: store the reacting substances separately, each stable on its own, divided by a barrier or closed valve; pressing the button mechanically opens or breaks the barrier; they mix and react with heat at once.
+
+FAILS IF
+Storing the finished mixture; batteries, flames; slow reaction without separation of the components.
+
+KEY ELEMENTS
+1. barrier between the containers
+2. two separate containers with stable substances
+
+--- LISTS ---
+
+=== Q0136 ===
+1. Heat-generating chemical mixture in sealed containers  
+2. Mechanical button to trigger chemical mixing and reaction  
+3. Insulated chamber to contain and direct the heat  
+4. Timer to activate the button exactly two seconds after launch
+
+=== Q0137 ===
+1. A heat-resistant container to hold the reactive chemicals safely.  
+2. A timer to delay mixing until the capsule is activated.  
+3. A mechanical button to trigger the chemical reaction precisely.  
+4. Insulation to retain heat and prevent overheating during the reaction.
+
+=== Q0138 ===
+1. Heat-generating chemical mixture in sealed container  
+2. Timer to trigger reaction after two seconds delay  
+3. Insulated housing to retain heat for ten years  
+4. Mechanical button to initiate chemical mixing and reaction
+
+=== Q0139 ===
+1. A heat-resistant container to hold the reactive chemicals safely.  
+2. A timer to delay mixing until the capsule is activated.  
+3. A mechanical button to trigger the chemical reaction precisely.  
+4. Insulation to retain heat and prevent overheating during the reaction.
+
+=== Q0140 ===
+1. A heat-resistant container to hold the reactive chemicals safely.  
+2. A timer to delay mixing until the capsule is activated.  
+3. A mechanical button to trigger the chemical reaction precisely.  
+4. Insulation to retain heat and prevent overheating during the reaction.
+
+=== Q0141 ===
+1. Storage chamber for heat-generating liquid.  
+2. Storage chamber for catalyst or reactant.  
+3. Muscle-like mechanism to mix the two substances.  
+4. Seal to keep contents separate until activation.
+
+=== Q0142 ===
+1. A sealed container holds a heat-generating chemical mixture.  
+2. A trigger mechanism releases the chemicals when pressed.  
+3. Insulation retains heat after the reaction starts.  
+4. A timer ensures the reaction occurs only once.
+
+=== Q0143 ===
+1. A sealed container holds a non-reactive storage chamber for the chemical mixture.  
+2. A pressure-sensitive mechanism triggers the mixing of the two chemicals on demand.  
+3. Insulation surrounds the reaction chamber to contain the heat and prevent premature activation.  
+4. A mechanical button initiates the sequence with a precise, irreversible motion.
+
+=== Q0144 ===
+1. Storage chamber for heat-generating chemical  
+2. Sealed container for reactive substance  
+3. Muscle-activated valve to mix chemicals  
+4. Insulated housing to contain and direct heat
+
+=== Q0145 ===
+1. Timer that triggers the chemical mixture after two seconds.  
+2. Insulated container to contain the reaction and heat.  
+3. Mechanical button to initiate the chemical mixture.  
+4. Quick-release mechanism to safely discharge the heat.
+
+=== Q0146 ===
+1. Storage chamber for heat-generating liquid.  
+2. Thick-walled chamber for reactive substance.  
+3. Muscle-activated separator to mix the substances.  
+4. Mechanically triggered release mechanism.
+
+=== Q0147 ===
+1. Insulated chamber to hold reactive chemicals safely.  
+2. Mechanical button to trigger chemical mixture.  
+3. Heat exchanger to direct and control the heat output.  
+4. Timer to ensure reaction occurs within two seconds.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0148 ===
+A mechanism stores two substances separately, with a muscle that releases them only when needed, causing a rapid reaction that generates heat. This allows controlled, on-demand heating without immediate reaction, enabling safe, one-time use.
+
+=== Q0149 ===
+A mechanism stores two substances in separate chambers, with a muscle that releases them only when needed. The reaction between the substances generates heat quickly and safely, allowing controlled, on-demand heating without continuous power or combustion.
+
+=== Q0150 ===
+A mechanism stores two substances in separate chambers, kept apart by a muscle. When triggered, the muscle releases the substances, causing a rapid reaction that generates heat. This allows controlled, on-demand heating without continuous energy input.

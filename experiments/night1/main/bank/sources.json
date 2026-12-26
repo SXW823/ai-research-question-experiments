@@ -1,0 +1,122 @@
+[
+ {
+  "rel": "NF",
+  "domain": "neuroscience",
+  "text": "In the spinal cord, sensors inside a muscle report the length the muscle actually has, including the effect of any outside pull, and not merely the order that was sent to it. When the muscle has been stretched too far, the report leads to contraction, which shortens it. When it is too short, contraction fades. The response always acts against the change that was sensed."
+ },
+ {
+  "rel": "NF",
+  "domain": "immunology",
+  "text": "During an immune attack, regulatory cells sense the signals present in the affected tissue itself, not the instructions that started the attack. The stronger the activity they find there, the more they calm it. As it subsides, they withdraw. Because their effect is opposite to what they sense, the attack ends up neither too weak nor too violent, even when the germ load changes."
+ },
+ {
+  "rel": "NF",
+  "domain": "ecology",
+  "text": "Where hares are numerous, lynx eat well and multiply, and more lynx reduce the hares. Where hares are rare, lynx decline and hares recover. What matters is the actual number of hares after weather and disease have had their effect. The reaction of the lynx always pushes this number in the direction opposite to its departure from normal."
+ },
+ {
+  "rel": "NF",
+  "domain": "economics",
+  "text": "A central bank looks at the inflation that finally appears in shop prices, after all shocks have passed through the economy, and not only at whether its own interest rate was carried out. If prices rise too fast, it acts to slow them. If they rise too slowly, it acts to speed them up. The action is always opposite to the observed departure."
+ },
+ {
+  "rel": "PF",
+  "domain": "neuroscience",
+  "text": "When the membrane of a nerve fiber is slightly excited, a few sodium channels open. The ions that enter excite the membrane further, and this opens more channels. The effect returns to its own cause and acts in the same direction, so a small beginning grows by itself into a full impulse. No outside signal has to increase meanwhile."
+ },
+ {
+  "rel": "PF",
+  "domain": "immunology",
+  "text": "A trace of clotting enzyme activates helper proteins, and these proteins produce much more of the same enzyme. Every round makes the next one larger. What grows is the very thing that causes the growth, so the clot, once started, completes itself within moments, without the wound having to send a stronger signal."
+ },
+ {
+  "rel": "PF",
+  "domain": "ecology",
+  "text": "Trees in a dry region release moisture that falls as rain, and rain lets more trees grow. More trees release more moisture. The result acts back on its own cause and strengthens it, so a small grove can expand at an increasing pace, although the climate outside has not become any wetter."
+ },
+ {
+  "rel": "PF",
+  "domain": "economics",
+  "text": "Each new member makes a telephone network more useful, and greater usefulness attracts new members. The growth of the network is itself the cause of its further growth. Once started, it speeds up on its own, without additional advertising, because each step makes the next step larger, not smaller."
+ },
+ {
+  "rel": "RD",
+  "domain": "neuroscience",
+  "text": "Several separate nerve pathways can each trigger breathing. They have different origins and different blood supplies, so an injury that destroys one does not touch the others. Any one that remains is strong enough to do the whole job. The animal keeps breathing after a loss that would be fatal if all pathways ran through the same spot."
+ },
+ {
+  "rel": "RD",
+  "domain": "immunology",
+  "text": "A cell carries two kinds of virus sensor built from different proteins. Each kind can start the full alarm alone. A virus that has learned to disable one kind does not thereby disable the other. If both kinds depended on the same protein, a single trick would silence them together, and having two would be of no use."
+ },
+ {
+  "rel": "RD",
+  "domain": "ecology",
+  "text": "On a reef, several fish species each eat enough seaweed to keep the coral free. They differ in the diseases they catch and the places where they sleep. When an illness removes one species, another does the complete job. Had all of them shared the same weakness, the one illness would have ended all grazing."
+ },
+ {
+  "rel": "RD",
+  "domain": "economics",
+  "text": "A manufacturer buys a vital part from two suppliers in different countries. Each could deliver the entire amount. When an earthquake stops one, the other fills all orders. Two suppliers in the same town, or two that can each deliver only half, would not have protected the manufacturer from the stoppage."
+ },
+ {
+  "rel": "HC",
+  "domain": "neuroscience",
+  "text": "The motor cortex decides what a movement should accomplish, such as lifting a cup gently. It does not calculate the force of each muscle fiber. Circuits in the spinal cord receive the aim and handle rapid disturbances themselves, within hundredths of a second. The slow center with the overview says what is wanted, and the fast local circuits work out how."
+ },
+ {
+  "rel": "HC",
+  "domain": "immunology",
+  "text": "Dendritic cells survey the situation and determine which kind of response the body needs. They do not direct the steps of individual cells. T cells receive this aim and settle for themselves, on the spot and at once, when to move, divide or attack. Overview and purpose lie above, and rapid adjustment to local conditions lies below."
+ },
+ {
+  "rel": "HC",
+  "domain": "ecology",
+  "text": "In an ant colony, the state of the brood determines what the colony needs this week. It does not steer any individual ant. The foragers take that need as their aim and respond to obstacles, weather and enemies on their own, within seconds. The slow signal says what should be achieved, and quick local behavior achieves it."
+ },
+ {
+  "rel": "HC",
+  "domain": "economics",
+  "text": "The head office of a company sets the goal for each branch, because only it sees the entire market. It does not dictate each sale. Branch managers, who see their customers every day, adjust prices and staff at once to meet the goal. If roles were exchanged, goals would conflict and reactions would come too late."
+ },
+ {
+  "rel": "CI",
+  "domain": "neuroscience",
+  "text": "Groups of nerve cells that stand for different actions send blocking signals to one another. The more active a group is, the more strongly it blocks the others, not itself. A group with a slight lead weakens its rivals, which then block it less. The lead grows until one group is active and one action is carried out."
+ },
+ {
+  "rel": "CI",
+  "domain": "immunology",
+  "text": "Two types of helper cells each release a substance that stops the growth of the other type but not of their own. The type that is slightly ahead suppresses its rival more than it is suppressed. The difference widens until one type dominates, and the body commits to one clear kind of response, without any outside judge."
+ },
+ {
+  "rel": "CI",
+  "domain": "ecology",
+  "text": "Two plant species release root poisons that harm the other species but not themselves. Where one is slightly denser, it releases more and stunts its neighbor, which then releases less. The small initial advantage grows until the patch belongs to one species. The stronger holds back the weaker, never the reverse."
+ },
+ {
+  "rel": "CI",
+  "domain": "economics",
+  "text": "Two firms in a small town each act directly to take away the other's customers. The firm with a small lead can do more damage to its rival than it suffers, and the rival's ability to strike back fades. Finally one firm remains. The decision results from their direct action on each other, not from an authority above them."
+ },
+ {
+  "rel": "RA",
+  "domain": "neuroscience",
+  "text": "The brain receives a nearly constant supply of energy. When one region works harder, it is given a greater part, and other regions get less by about the same amount. The total does not rise. Which region is favored depends on what matters at the moment, and the reduction falls on regions that are less needed then."
+ },
+ {
+  "rel": "RA",
+  "domain": "immunology",
+  "text": "Bone marrow has a fixed number of places for antibody-producing cells. When cells against a new germ are needed, they receive places, and cells against long-past germs lose as many. The sum is unchanged. More for one always means less for another, and it is the currently less important cells that give way."
+ },
+ {
+  "rel": "RA",
+  "domain": "ecology",
+  "text": "A tree produces a limited amount of sugar per year. In a year when it makes many seeds, it forms less wood. It cannot raise both, because the sum is fixed. The tree shifts the larger portion to what counts most in that year and takes it from what can wait."
+ },
+ {
+  "rel": "RA",
+  "domain": "economics",
+  "text": "A hospital has a fixed yearly budget. If the emergency department must have more, the same sum has to be cut elsewhere, and the cut is placed where it does the least harm. A department cannot simply be promised more while all others keep what they had, since the total would then be exceeded."
+ }
+]

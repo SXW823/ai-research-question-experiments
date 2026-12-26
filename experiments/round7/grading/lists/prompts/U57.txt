@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U57
+
+SOURCE TEXT
+How old is the beam? Douglass laid the slice beside that of a living pine. A single narrow ring says nothing, there were many dry years. But narrow, narrow, wide, narrow, wide, wide, wide, narrow: such a tune does not come twice. He pushed the beam along the pine, ring by ring, until the tunes sang together. Thick beam or thin, it did not matter, only the ups and downs. Then he could read from the living tree in which winter the old one had been cut.
+
+PROBLEM
+Two measuring stations on the same mountain recorded the air pressure once an hour, for years. The clock of the second station was wrong from the beginning, by an unknown number of days and hours, but it ran evenly. Now both records should be joined, exactly to the hour. No event was noted down in both, and the devices show different absolute values as they were set differently. At least for several months both stations were running at the same time.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: shift one record against the other step by step (hour by hour) and compare the pattern of ups and downs (changes, not absolute values) in the overlapping period; the shift with the best match is the clock error; then join them.
+
+FAILS IF
+Comparing absolute values only; comparing a single peak; relying on noted events or the clock; stretching the time.
+
+KEY ELEMENTS
+1. changes of pressure regardless of the absolute value
+2. best match that gives the clock error
+3. shifting one record hour by hour
+
+--- LISTS ---
+
+=== Q0346 ===
+1. Calculate the time difference between the two stations' records.  
+2. Align the records by matching the pattern of pressure changes.  
+3. Adjust the second station's record to match the first's timeline.  
+4. Verify the alignment by comparing key pressure events over time.
+
+=== Q0347 ===
+1. Align pressure records by matching hourly patterns.  
+2. Adjust for time offset using consistent cycles.  
+3. Cross-reference seasonal variations in data.  
+4. Synchronize records by matching recurring events.
+
+=== Q0348 ===
+1. Calculate the time offset between the two clocks using known events.  
+2. Align the records by matching corresponding pressure patterns.  
+3. Correct the second station's timekeeping to match the first.  
+4. Synchronize the records to a common timeline with precise timestamps.
+
+=== Q0349 ===
+1. Calibrate clocks to align time references using known events.  
+2. Use a reference time source to synchronize both stations' records.  
+3. Apply time correction factors to adjust for the second station's error.  
+4. Align data records by shifting the second station's log to correct time.
+
+=== Q0350 ===
+1. Synchronize clocks using a reference time source to align both stations' time records.  
+2. Use a time difference calculator to determine the initial offset between the two stations.  
+3. Align the records by adjusting the second station's data according to the calculated offset.  
+4. Cross-reference data points to ensure accuracy and consistency in the merged records.
+
+=== Q0351 ===
+1. Synchronize clocks using a known time reference to align both stations' time scales.  
+2. Use a time-difference calculation to adjust for the initial clock error.  
+3. Align data records by adjusting timestamps based on the calculated offset.  
+4. Cross-reference pressure readings to identify and correct for any discrepancies.
+
+=== Q0352 ===
+1. Sync the clocks using a known time reference to align the records.  
+2. Identify the offset between the two stations' time records.  
+3. Match the ring patterns to align the pressure records.  
+4. Adjust the records to reflect the correct chronological order.
+
+=== Q0353 ===
+1. Align pressure records by matching hourly intervals and cycles.  
+2. Identify consistent patterns in both stations' data over time.  
+3. Adjust for the known time offset between the two clocks.  
+4. Synchronize the records to a common time reference.
+
+=== Q0354 ===
+1. Calculate the time offset between the two clocks using known events.  
+2. Align the records by matching corresponding pressure patterns.  
+3. Correct the second station's timekeeping to match the first.  
+4. Synchronize the records to a common timeline using reference points.
+
+=== Q0355 ===
+1. Synchronize clocks using a known time reference.  
+2. Align records by identifying a common time interval.  
+3. Adjust for the initial time difference between stations.  
+4. Match pressure readings by aligning ring patterns in the data.
+
+=== Q0356 ===
+1. Align pressure records by matching hourly intervals and patterns.  
+2. Identify repeating cycles to synchronize despite time differences.  
+3. Use consistent measurement rates to track changes over time.  
+4. Adjust for initial offset by comparing periodic data trends.
+
+=== Q0357 ===
+1. Synchronize clocks using a known time reference.  
+2. Align records by calculating time differences.  
+3. Match pressure readings across the time overlap.  
+4. Adjust for the constant clock error in the second station.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0358 ===
+The key mechanism involves comparing rhythmic patterns (like tree rings) to align different records. By matching periodic variations, discrepancies in starting points are resolved, allowing accurate synchronization despite initial differences. This works because consistent, repeating patterns enable alignment regardless of initial offset.
+
+=== Q0359 ===
+The key mechanism involves matching patterns over time to align records, using consistent intervals and identifying repeating cycles to synchronize despite initial discrepancies. This works by recognizing periodic patterns that remain unchanged despite differences in starting points.
+
+=== Q0360 ===
+The key mechanism involves comparing patterns over time to align records, using consistent intervals and identifying matching cycles to synchronize different, offset measurements.

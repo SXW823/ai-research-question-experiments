@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U18
+
+PROBLEM
+A factory needs a spray nozzle for a new thick liquid. The shape is described by thirty numbers, and nobody understands how they influence the spray. Calculation is impossible. However, a machine can print a hundred nozzles a day and automatically measure how well each one sprays. Trying all combinations would take longer than the age of the Earth. Among the first hundred random shapes, a few spray slightly better than the rest.
+
+PASS CRITERIA
+Required: test many shapes; choose the best few; make many new shapes from them with small changes (random or systematic); test again and choose; repeat for many rounds. Combining good shapes is optional. A statistical or learning model fitted to the measured results also passes if it is used to choose the next batch, the batch is printed and measured, and this is repeated for many rounds.
+
+FAILS IF
+Complete search; calculating the spray from theory without printing and measuring; choosing the best of the first hundred and stopping; new completely random shapes every day with no use of the good ones.
+
+=== Q937 ===
+How it works: Use the machine to print and test nozzles, selecting the best few each day and using them to generate new nozzles with small random changes.  
+Why it works: This mimics natural selection, where only the best-performing nozzles are passed on, leading to gradual improvement over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses only the machine's capabilities, and relies on random mutations to evolve better nozzles.
+
+=== Q938 ===
+How it works: Use a machine to print and test nozzles randomly, selecting the best ones to produce the next generation.  
+Why it works: Mimics natural selection, where slight variations lead to better performance over generations.  
+How it meets the restrictions: Avoids exhaustive testing, uses randomness and selection to find optimal shapes efficiently.
+
+=== Q939 ===
+How it works: Use the machine to print and test nozzles, selecting the best few each day and using them to generate slightly modified versions for the next day.  
+Why it works: This mimics natural selection, where small random changes lead to better performance over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses available resources efficiently, and doesn't require understanding the thirty numbers' influence.
+
+=== Q940 ===
+How it works: Use a genetic algorithm to generate and test nozzle shapes. Start with random designs, test their spray performance, and select the best ones. Modify these designs slightly to create new variations, repeating the process until optimal performance is achieved.  
+Why it works: The algorithm mimics natural selection, focusing on improving performance through iteration and small changes, similar to how hooks in the text evolve to fit better.  
+How it meets the restrictions: It avoids exhaustive testing by using random generation and selection, making it feasible within a reasonable time frame.
+
+=== Q941 ===
+How it works: Use a genetic algorithm to generate random nozzle shapes. Evaluate each shape's spray performance, select the best ones, and create new shapes by slightly modifying them. Repeat this process over many generations until a highly effective nozzle is found.  
+Why it works: The algorithm mimics natural selection, allowing it to explore many possibilities efficiently and find optimal solutions through iteration and small changes.  
+How it meets the restrictions: It avoids exhaustive search by focusing on random generation and selection, making it feasible within a reasonable time frame.
+
+=== Q942 ===
+How it works: Use the machine to print and test nozzles daily, selecting the top few each day to produce the next batch.  
+Why it works: Random mutations (small changes) lead to better nozzles over time, mimicking natural selection.  
+How it meets the restrictions: It avoids exhaustive testing, uses available machinery, and relies on gradual improvement.
+
+=== Q943 ===
+How it works: Use a machine to print and test 100 nozzles daily, selecting the top few for reproduction. Each new nozzle is slightly modified from the best ones, mimicking natural selection.  
+Why it works: This process, like evolution, finds optimal shapes through random variation and selective breeding, efficiently narrowing down the best solutions.  
+How it meets the restrictions: It avoids exhaustive calculations, uses only 100 shapes per day, and leverages automated testing to find effective nozzles quickly.
+
+=== Q944 ===
+How it works: Use the machine to print and test nozzles daily, selecting the best ones to produce the next generation of nozzles.  
+Why it works: This mimics natural selection, where small random changes lead to better performance over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses available resources efficiently, and adapts to the liquid's properties.
+
+=== Q945 ===
+How it works: Use the machine to print and test nozzles daily, selecting the best ones to produce offspring nozzles with slight random changes.  
+Why it works: This mimics natural selection, where small random changes lead to better performance over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses available machinery, and doesn't require understanding the thirty numbers' influence.
+
+=== Q946 ===
+How it works: Use a genetic algorithm to generate and test nozzle shapes. Start with random designs, test their spray performance, and select the best ones. Modify these designs slightly to create new variations, repeating the process over many generations.  
+Why it works: Evolutionary algorithms mimic natural selection, allowing the algorithm to converge on optimal solutions through iterative improvement.  
+How it meets the restrictions: It avoids exhaustive search by focusing on promising designs, efficiently exploring the design space without testing all possible combinations.
+
+=== Q947 ===
+How it works: Use a machine to print and test 100 random nozzle shapes daily, selecting the best ones to produce the next generation.  
+Why it works: Mimics natural selection, where small random changes lead to better performance over time.  
+How it meets the restrictions: Avoids exhaustive calculation, uses automation, and focuses on incremental improvement.
+
+=== Q948 ===
+How it works: Use the machine to print and test nozzles daily, selecting the top few each day to produce the next batch.  
+Why it works: This mimics natural selection, where small random changes lead to better performance over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses available resources efficiently, and adapts to the liquid's properties.

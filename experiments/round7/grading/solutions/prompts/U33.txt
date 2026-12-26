@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U33
+
+PROBLEM
+The rudder of a ferry works well at small angles. In tight curves, however, it must be turned so steeply that the water suddenly no longer follows its rear side: the flow breaks away along its entire length at once, and the steering force collapses. The rudder may not become larger, there is no room for a second one, and pumps, moving flaps and higher speed are ruled out. Making the front edge evenly rounder, thicker or sharper has been tried and did not help. Other changes to the front edge are allowed.
+
+PASS CRITERIA
+Required: put a row of rounded bumps, waves, teeth or notches on the front edge; between them, faster streams/vortices are formed that keep the flow attached to the rear side at steeper angles; so the breakaway occurs later and not everywhere at once.
+
+FAILS IF
+Larger or second rudder, pumps, flaps, higher speed; bumps on the rear edge only; roughening without effect on flow; a front edge that is only smoother, rounder, thicker or sharper but still straight.
+
+=== Q0361 ===
+How it works: Add small, evenly spaced bumps along the front edge of the rudder.  
+Why it works: The bumps create turbulence that delays flow separation, allowing water to follow the rear side longer.  
+How it meets the restrictions: Bumps are small, do not require more space, and do not involve larger components or pumps.
+
+=== Q0362 ===
+How it works: Bumps are added to the rudder's front edge.  
+Why it works: The bumps create turbulence that delays flow separation, allowing water to stay attached to the rear side longer.  
+How it meets the restrictions: Bumps are added to the front edge without increasing size, adding a second rudder, or using pumps or higher speed.
+
+=== Q0363 ===
+How it works: Add small rounded protrusions to the rudder front edge and space them evenly to guide water smoothly.  
+Why it works: The protrusions create controlled flow separation, preventing sudden breakdown of the flow along the rear side. The even spacing directs water streams to follow the rudder's surface, maintaining steering force.  
+How it meets the restrictions: It avoids increasing size, adding pumps, or altering flaps, adhering to design constraints.
+
+=== Q0364 ===
+How it works: Bumps are added to the front edge of the rudder.  
+Why it works: The bumps create turbulence that keeps the flow attached to the rear side longer, preventing it from breaking away.  
+How it meets the restrictions: Bumps are allowed, and the rudder remains the same size, avoiding the need for larger components or additional systems.
+
+=== Q0365 ===
+How it works: Add small protrusions along the rudder's front edge, positioned to disrupt water flow separation.  
+Why it works: The protrusions create turbulence that prevents water from separating from the rudder's surface, maintaining steering force during tight turns.  
+How it meets the restrictions: The solution uses durable material for protrusions, tests and adjusts spacing, and doesn’t require increasing size, pumps, or speed.
+
+=== Q0366 ===
+How it works: Add small, evenly spaced protrusions along the front edge of the rudder.  
+Why it works: The protrusions create vortices that stabilize the flow, preventing it from breaking away.  
+How it meets the restrictions: The protrusions are small and evenly spaced, allowing for no increase in size or addition of a second rudder.
+
+=== Q0367 ===
+How it works: Bumps are added to the front edge of the rudder.  
+Why it works: The bumps create turbulence that keeps the flow attached to the rear side longer, preventing it from breaking away.  
+How it meets the restrictions: The bumps are added to the front edge without increasing size, adding a second rudder, or using pumps or higher speed.
+
+=== Q0368 ===
+How it works: Add small, evenly spaced bumps along the front edge of the rudder.  
+Why it works: The bumps create turbulence that delays flow separation, allowing water to follow the rear side longer.  
+How it meets the restrictions: Bumps are small and do not require increasing size, adding components, or changing speed.
+
+=== Q0369 ===
+How it works: Modify flipper shape to maintain rear side water attachment.  
+Why it works: Rounded, thickened edges prevent flow separation by guiding water smoothly along the rear side, even in tight turns.  
+How it meets the restrictions: The change is limited to the front edge, avoiding the need for larger components or additional systems.
+
+=== Q0370 ===
+How it works: Add small bumps to the rudder's front edge to disrupt flow.  
+Why it works: The bumps create turbulence that delays flow separation, maintaining steering force in tight curves.  
+How it meets the restrictions: Bumps are small and even, avoiding size increases or structural changes.
+
+=== Q0371 ===
+How it works: Modify flipper shape to maintain rear-side water attachment.  
+Why it works: The modified flipper shape creates a more gradual curve, allowing water to stay attached to the rear side even at tight angles. This prevents flow separation and maintains steering force.  
+How it meets the restrictions: The change does not alter the size of the rudder, does not add new components, and avoids the use of pumps or higher speed.
+
+=== Q0372 ===
+How it works: Introduce small, evenly spaced bumps along the front edge of the rudder to disrupt flow separation.  
+Why it works: The bumps create vortices that reattach the flow to the rudder surface, preventing sudden detachment.  
+How it meets the restrictions: Bumps are small and evenly spaced, allowing for minimal structural changes and fitting within existing design constraints.

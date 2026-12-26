@@ -1,0 +1,99 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T39
+
+PROBLEM
+A lifting platform is driven by ten motors, which can only be fully on or fully off. The smallest delivers 1 newton, the next ones 2, 3, 5, 8, 13 and so on, and the largest 89 newtons. All of them act on the same shaft. Light glass parts must be lifted with fine steps of force, while with heavy parts coarse steps are acceptable. The controller is only able to output one single graded value between 0 and 100, which all motors receive together. The motors cannot be addressed individually.
+
+PASS CRITERIA
+Give each motor its own fixed switching threshold on the common value, increasing with motor size, so the smallest switch on first and the largest last (and off in reverse order).
+
+FAILS IF
+Individual addressing, variable motor power, all motors switching at the same value, largest first.
+
+=== Q076 ===
+How it works: Use a lookup table mapping graded values to motor combinations, precomputing which motors to activate for each force level.  
+Why it works: The table ensures precise force control for light objects by activating small motors, and coarse control for heavy objects by activating larger ones.  
+How it meets the restrictions: The controller outputs a single value, and motors are not individually addressed, adhering to the system's constraints.
+
+=== Q077 ===
+How it works: Use a neural network to map the single graded input to the optimal combination of motor outputs, learning the relationship between force levels and motor activation.  
+Why it works: The network learns to activate the appropriate motor combinations for fine or coarse force steps, mimicking the nervous system's ability to control muscle fibers differently.  
+How it meets the restrictions: The system uses a single input value, avoids individual motor addressing, and selects from the pre-defined motor forces in a way that matches the required step sizes.
+
+=== Q078 ===
+How it works: Use a weighted sum of motor forces based on the controller's graded value. Assign lower weights to smaller motors and higher weights to larger ones.  
+Why it works: Smaller motors (low threshold) respond to lower controller values, enabling fine control for light objects. Larger motors (high threshold) only activate at higher values, providing coarse force for heavy objects.  
+How it meets the restrictions: Controller outputs a single value, and motors are not individually addressed, adhering to the system's constraints.
+
+=== Q079 ===
+How it works: Use a lookup table that maps the controller's graded output (0–100) to a combination of motor activations, selecting the closest match to the desired force.  
+Why it works: The lookup table enables precise force control by precomputing motor combinations that approximate the controller's output, mimicking the muscle fibers' graded response.  
+How it meets the restrictions: All motors are activated as a group, and the controller only outputs a single value, adhering to the system's constraints.
+
+=== Q080 ===
+How it works: Use a lookup table that maps the controller's graded value to a combination of motor activations based on the Fibonacci sequence. Each controller value corresponds to a specific set of motors to turn on, approximating the desired force.
+
+Why it works: The Fibonacci sequence grows exponentially, allowing coarse steps with larger motors and fine steps with smaller ones. The controller's graded value selects the appropriate combination to achieve the desired force range.
+
+How it meets the restrictions: The controller outputs a single value, and motors are activated in predefined combinations, adhering to the requirement of no individual addressing.
+
+=== Q081 ===
+How it works: Use a lookup table that maps the single graded output (0–100) to specific motor combinations, representing the Fibonacci sequence forces.  
+Why it works: The lookup table ensures that each force value can be achieved by turning on the appropriate combination of motors, mimicking the graded activation of muscle fibers.  
+How it meets the restrictions: The system uses only one output value, and all motors are either on or off, adhering to the problem's constraints.
+
+=== Q082 ===
+How it works: Use a precomputed lookup table that maps each possible force value (0–100) to a unique combination of motor activations, ensuring each force can be represented as a sum of the motor forces.  
+Why it works: The lookup table ensures that any force value can be achieved by activating the appropriate motors, mimicking the text's idea of different fibers contributing to force in varying amounts.  
+How it meets the restrictions: The controller outputs a single value, and all motors are activated as a group, adhering to the constraint that motors cannot be addressed individually.
+
+=== Q083 ===
+How it works: Use a weighted sum of motor forces based on the controller's graded value. Assign lower weights to smaller motors and higher weights to larger ones.  
+Why it works: Smaller motors (low threshold) respond to lower controller values, enabling fine control for light loads. Larger motors (high threshold) require higher values, allowing coarse control for heavy loads.  
+How it meets the restrictions: All motors receive the same graded value, and no individual addressing is needed. The weights ensure the controller's single output achieves the desired force granularity.
+
+=== Q084 ===
+How it works: Use a lookup table that maps the controller's graded value to a combination of motor activations based on the Fibonacci sequence. Each controller value corresponds to a predefined set of motor outputs that sum to the desired force.
+
+Why it works: The Fibonacci sequence grows exponentially, allowing for precise control over small forces with lower motors and coarse control with higher ones. The lookup table ensures smooth transitions and meets the force requirements for both light and heavy loads.
+
+How it meets the restrictions: The controller outputs a single value, which is mapped to precomputed motor combinations. No individual motor is addressed, and all motors act on the same shaft, adhering to the problem constraints.
+
+=== Q085 ===
+How it works: Use a weighted sum of the motor forces, where smaller motors have higher weights. This ensures small forces are prioritized for delicate tasks.  
+Why it works: Smaller motors (with lower force) are weighted more, allowing fine control. Larger motors (with higher force) are weighted less, enabling coarse control when needed.  
+How it meets the restrictions: The controller outputs a single value, and motors are not individually addressed, adhering to the system's constraints.
+
+=== Q086 ===
+How it works: Use a weighted sum of the motor forces, where each motor's contribution is scaled by a coefficient that mimics the "whisper" and "shout" effect described.  
+Why it works: The coefficients allow for fine-grained control over smaller forces and coarse control over larger ones, similar to how different muscle fibers respond to commands.  
+How it meets the restrictions: The controller outputs a single value, and all motors receive it uniformly, adhering to the constraint of no individual addressing.
+
+=== Q087 ===
+How it works: Use a weighted sum of the motor outputs, where each motor's contribution is scaled by its force output. The controller maps the single graded value (0–100) to a weighted sum that approximates the desired force.  
+Why it works: The weighted sum allows fine adjustments for light loads by activating smaller motors, and coarse adjustments for heavy loads by engaging larger motors.  
+How it meets the restrictions: All motors are controlled by a single value, and no motor is individually addressed, adhering to the system's constraints.
+
+=== Q088 ===
+How it works: Use a lookup table that maps the controller's graded value to a combination of motor activations based on the Fibonacci sequence. Each controller value corresponds to a specific set of motors to turn on, approximating the desired force.
+
+Why it works: The Fibonacci sequence grows exponentially, allowing coarse steps with larger motors and fine steps with smaller ones. The controller's graded value selects the appropriate motor combination to achieve the desired force level.
+
+How it meets the restrictions: The controller outputs a single value, and motors are activated in predefined combinations, adhering to the "only on or off" constraint. The Fibonacci sequence ensures both fine and coarse force steps are achievable.
+
+=== Q089 ===
+How it works: Use a neural network to map the single graded output to the optimal combination of motor activations based on the load type.  
+Why it works: The network learns to activate smaller motors for fine control and larger ones for heavy loads, mimicking the physiological analogy.  
+How it meets the restrictions: The system uses a single input value, avoids individual motor control, and selects motor combinations that match the required force precision.
+
+=== Q090 ===
+How it works: Use a weighted sum of motor outputs, where each motor's contribution is scaled by its force value. The controller maps the graded output (0–100) to a weighted sum, ensuring smaller motors contribute more for fine control and larger ones for coarse control.  
+Why it works: The weighted sum allows precise force adjustments by leveraging smaller motors for fine steps and larger ones for heavy loads, mimicking the nervous system's differential activation of muscle fibers.  
+How it meets the restrictions: All motors are either fully on or off, and the controller outputs a single value, adhering to the problem constraints.

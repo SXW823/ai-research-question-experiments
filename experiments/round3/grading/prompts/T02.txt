@@ -1,0 +1,103 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T02
+
+PROBLEM
+A grain store has 400 small air vents in its roof. They should be open in dry weather and closed in damp weather. There is no electricity on the roof, nobody can climb up there, and wires, motors, batteries and electronic sensors are ruled out. The change may take an hour. Each vent flap weighs only a few grams and must work for years without any supply of energy or material other than the surrounding air.
+
+PASS CRITERIA
+Required: a named part of the flap, strip or hinge swells, shrinks, bends or becomes heavier because it takes up moisture from the air (not because of temperature or rain), and this change itself closes the flap in damp air and opens it in dry air. Two bonded layers are one example. Details of the mechanical linkage are not required.
+
+FAILS IF
+Electric parts; temperature- or rain-weight-driven motion with no link to humidity; wrong direction without correction.
+
+=== Q061 ===
+How it works: Use moisture-sensitive materials for the vent flaps. When damp, the material swells, pushing the flap closed; in dry weather, it shrinks, allowing the flap to open.  
+Why it works: The swelling and shrinking behavior of the material responds to humidity levels, mechanically controlling the vent opening.  
+How it meets the restrictions: No electricity, no wiring, no batteries. The material requires only moisture from the air and works autonomously for years.
+
+=== Q062 ===
+How it works: Vent flaps made of a swelling material (like agar) are covered with a non-swelling layer. When damp, the swelling layer absorbs moisture, causing the flap to bend and close. In dry weather, the material dries, allowing the flap to open.
+
+Why it works: The swelling material changes shape with moisture, creating a mechanical response without electricity. The non-swelling layer ensures stability and prevents unwanted movement.
+
+How it meets the restrictions: No electricity, no wiring, no batteries. The materials are lightweight, durable, and rely only on ambient air for function. The system operates passively and lasts years with minimal maintenance.
+
+=== Q063 ===
+How it works: Use moisture-sensitive materials for the vent flaps. When damp, the material swells, pushing the flap closed; in dry weather, it shrinks, allowing the flap to open.  
+Why it works: The swelling and shrinking behavior of the material responds to humidity changes, mechanically controlling the vent opening.  
+How it meets the restrictions: No electricity, no wiring, no batteries. The material requires only moisture from the air and works autonomously for years.
+
+=== Q064 ===
+How it works: Vent flaps made of two layers of flexible material, like a waterproof outer layer and a less responsive inner layer, are used. When moist, the outer layer swells, pushing the inner layer and causing the flap to close. In dry conditions, the outer layer shrinks, allowing the inner layer to expand and open the flap.  
+
+Why it works: The material's response to moisture and dryness causes the flaps to open and close mechanically, mimicking the pine cone's behavior.  
+
+How it meets the restrictions: No electricity, motors, or electronics are needed. The flaps use only the surrounding air and operate without maintenance for years.
+
+=== Q065 ===
+How it works: Use the pine cone mechanism. Each vent flap is a layered structure, with an outer layer that swells in moisture and an inner layer that remains stable. In dry weather, the outer layer dries and expands, pushing the flap open. In damp weather, the outer layer absorbs moisture, swells, and pulls the flap closed.
+
+Why it works: The natural swelling and shrinking of the outer layer in response to humidity creates the necessary motion without energy input. The structure is self-sustaining and relies only on environmental conditions.
+
+How it meets the restrictions: No electricity, no motors, no batteries. The flaps are lightweight, durable, and use only surrounding air and humidity for operation.
+
+=== Q066 ===
+How it works: Use a flexible, moisture-sensitive material for the vent flaps. When moist, the material swells and pushes the flap closed; when dry, it shrinks, allowing the flap to open.  
+Why it works: The material's swelling and shrinking in response to moisture mimics the pine cone's behavior, using only environmental conditions to control the vents.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material is lightweight, durable, and relies solely on surrounding air moisture for operation.
+
+=== Q067 ===
+How it works: Use the natural mechanism of the pine cone's scales, with a two-layer structure that swells in moisture and shrinks in dryness. Each vent flap is made of a moisture-sensitive outer layer and a stable inner layer.  
+Why it works: The outer layer absorbs moisture, causing it to swell and push the inner layer, opening the vent. In dry weather, the outer layer shrinks, allowing the vent to close.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The mechanism uses only the surrounding air and works for years with no maintenance.
+
+=== Q068 ===
+How it works: Vent flaps made of two layers of flexible material, like a waxed paper and a thin plastic, are used. When moist, the outer layer swells, pushing the inner layer outward to close the vent. In dry conditions, the outer layer shrinks, allowing the inner layer to push outward and open the vent.  
+
+Why it works: The swelling and shrinking of the outer layer in response to moisture levels mimics the behavior of the pine cone's scales, creating a mechanical movement without electricity.  
+
+How it meets the restrictions: No electricity, no motors, no wires, and no batteries are needed. The flaps use only the surrounding air and operate for years with minimal maintenance.
+
+=== Q069 ===
+How it works: Vent flaps made of two layers of flexible material, like a waterproof membrane and a breathable fabric, are used. When moist, the inner layer swells, pushing the outer layer outward to close the vent. In dry conditions, the inner layer shrinks, allowing the outer layer to pull inward, opening the vent.  
+
+Why it works: The two-layer system mimics the pine cone's behavior, using natural moisture changes to trigger mechanical movement without external energy.  
+
+How it meets the restrictions: No electricity, no motors, no wiring—only the surrounding air is needed for the mechanism to function.
+
+=== Q070 ===
+How it works: Vent flaps are made of a bilayer material, with an outer layer that swells in moisture and an inner layer that remains unchanged. In dry weather, the outer layer dries and the flap opens; in damp weather, the outer layer swells and the flap closes.  
+Why it works: The moisture-driven swelling and shrinking of the outer layer creates the necessary force to bend the flap, mimicking the pine cone's natural mechanism.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material is lightweight, durable, and relies solely on environmental moisture for operation.
+
+=== Q071 ===
+How it works: Use a flexible, moisture-sensitive material for the vent flaps. When damp, the material swells and pushes the flap closed; when dry, it shrinks, opening the vent.  
+Why it works: The material expands in moisture and contracts in dryness, mimicking the pine cone’s behavior, allowing the flaps to open and close without power.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material relies only on surrounding air moisture, and the flaps are lightweight and durable for long-term use.
+
+=== Q072 ===
+How it works: Use the natural swelling and shrinking of a material like a pine cone scale. Each vent flap is made from a bilayer material, with an outer layer that swells in moisture and an inner layer that remains rigid.  
+Why it works: The bilayer material expands when wet and contracts when dry, causing the flap to open in dry weather and close in damp weather.  
+How it meets the restrictions: No electricity, no motors, no batteries. The material is lightweight, durable, and relies only on ambient air for function.
+
+=== Q073 ===
+How it works: Use a flexible, moisture-sensitive material for the vent flaps. When damp, the material swells and pushes the flap closed; when dry, it shrinks, opening the vent.  
+Why it works: The material's swelling and shrinking in response to moisture mimics the pine cone's behavior, allowing controlled opening and closing without power.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The material requires only air moisture and lasts years with no energy supply.
+
+=== Q074 ===
+How it works: Use the natural mechanism of the pine cone's two-layered scales. Each vent flap is made of a moisture-sensitive material that swells when damp and shrinks when dry, causing the flap to open or close.  
+Why it works: The material's swelling and shrinking behavior mimics the pine cone's response to moisture, allowing the vents to open in dry weather and close in damp weather.  
+How it meets the restrictions: No electricity, motors, or electronics are needed. The mechanism uses only the surrounding air and requires no maintenance or energy supply.
+
+=== Q075 ===
+How it works: Use the natural swelling and shrinking of a hydrogel coating on the vent flaps. When damp, the hydrogel swells, pushing the flap closed. When dry, it shrinks, opening the flap.  
+Why it works: Hydrogel undergoes reversible swelling due to moisture absorption and release, mimicking the pine cone's behavior.  
+How it meets the restrictions: No electricity, no motors, no batteries. Hydrogel is lightweight, durable, and requires only ambient air for function.

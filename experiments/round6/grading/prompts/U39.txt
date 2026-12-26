@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U39
+
+PROBLEM
+A mooring line holds a small raft. The line must be short and stiff in daily use, so that the raft stays in place. A few times a year a violent jerk occurs which tears any stiff line, because it cannot give way. An elastic line would absorb the jerk but lets the raft drift every day, and it throws the raft back like a slingshot. A thicker line does not fit through the eye. Ropes and cords of any sort may be used and worked in any way.
+
+PASS CRITERIA
+Required: lay part of the strong line in folds or loops, fastened together with weaker threads/stitches; these are strong enough for daily loads, so the line is short and stiff; in a jerk the weak ones break one after another before the main line, releasing length and using up energy; the main line stays whole.
+
+FAILS IF
+Thicker or simply elastic line; a single weak link that breaks and frees the raft; all extra length released with no resistance.
+
+=== Q097 ===
+How it works: A composite line made of alternating stiff and elastic segments, tied in loops with weak knots, is used.  
+Why it works: The stiff segments provide daily rigidity, while the elastic segments absorb sudden jerks by unfolding loops and releasing stored energy.  
+How it meets the restrictions: The line remains short and stiff daily, elastic segments handle violent jerks without breaking, and the structure allows it to pass through the eye without thickening.
+
+=== Q098 ===
+How it works: A mooring line is made with a strong main line and thin stitches that break before the main line. The line is folded with extra length to allow for elasticity.  
+Why it works: The thin stitches absorb the jerk, preventing the main line from tearing. The folds allow the line to stretch slightly, absorbing the force without breaking.  
+How it works: The strong main line remains intact, ensuring stiffness for daily use. The elastic folds and stitches handle the violent jerks, meeting the need for both strength and flexibility.
+
+=== Q099 ===
+How it works: A mooring line is made with a strong main line and thin stitches that break before the main line. The line is folded with extra length to allow for elasticity.  
+Why it works: The thin stitches absorb the violent jerk, preventing the main line from tearing. The folds allow the line to stretch slightly, absorbing the force without breaking.  
+How it works: The strong main line remains intact, keeping the raft in place daily. The elastic folds and weak stitches handle the occasional jerk, meeting the need for stiffness and flexibility.
+
+=== Q100 ===
+How it works: Use a combination of a stiff, short mooring line for daily use and an elastic, thicker line for emergencies. The stiff line keeps the raft in place, while the elastic line absorbs sudden jerks.  
+Why it works: The stiff line provides the necessary rigidity for daily stability, and the elastic line handles sudden forces without breaking, absorbing the jerk.  
+How it meets the restrictions: The stiff line is short and stiff, the elastic line is thick enough to absorb force but not too thick to fit through the eye. Both can be used and worked in any way as required.
+
+=== Q101 ===
+How it works: Use a composite rope made of stiff fibers for daily use and elastic fibers for shock absorption.  
+Why it works: The stiff fibers maintain rigidity under normal conditions, while the elastic fibers absorb sudden jerks, preventing tearing.  
+How it meets the restrictions: The composite rope is short and stiff for daily use, elastic for shock absorption, and thick enough to fit through the eye.
+
+=== Q102 ===
+How it works: A composite rope made of alternating stiff and elastic segments is used. Stiff segments provide the necessary shortness and stiffness for daily use, while elastic segments absorb sudden jerks.  
+Why it works: The stiff segments maintain the line's rigidity under normal conditions, and the elastic segments allow for energy absorption during violent jerks, preventing tearing.  
+How it meets the restrictions: The composite design fits through the eye, is made from ropes and cords, and balances stiffness and elasticity as required.
+
+=== Q103 ===
+How it works: A composite line made of alternating stiff and elastic sections, tied in loops with weak knots, is used.  
+Why it works: The stiff sections provide strength and stiffness for daily use, while the elastic sections absorb sudden jerks without breaking. The weak knots allow controlled failure during a jerk, releasing sections gradually.  
+How it meets the restrictions: The line is short and stiff daily, elastic for shocks, and can be tied in loops without needing thick or specialized materials.
+
+=== Q104 ===
+How it works: A combination of a strong main line and thin, elastic stitches are used. The main line is short and stiff for daily use, while the elastic stitches absorb the jerk during violent events.  
+Why it works: The strong main line resists daily stress, while the elastic stitches stretch and absorb the jerk, preventing tearing. The thin stitches break before the main line, protecting it.  
+How it meets the restrictions: The main line is short and stiff, fitting through the eye. Elastic stitches allow for absorption without compromising the line's daily function.
+
+=== Q105 ===
+How it works: Use a combination of a stiff, short steel cable for daily use and a highly elastic, thick cord for emergencies. The steel cable keeps the raft in place under normal conditions, while the elastic cord absorbs sudden jerks.  
+Why it works: The steel cable provides the necessary stiffness and shortness for daily stability, while the elastic cord handles sudden forces without breaking, absorbing the jerk and preventing damage.  
+How it meets the restrictions: The steel cable fits through the eye and is stiff and short. The elastic cord is thick enough to handle emergencies but does not fit through the eye, allowing it to be used separately when needed.
+
+=== Q106 ===
+How it works: A combination of a strong main line and thin, breakable stitches with extra length are used. The main line remains stiff and short, while the thin stitches absorb the jerk by breaking, allowing the line to stretch.  
+Why it works: The strong main line provides the necessary stiffness and strength for daily use. The thin stitches break under the sudden jerk, absorbing the energy and preventing the main line from tearing. The extra length in the stitches allows for controlled stretching.  
+How it meets the restrictions: The main line is short and stiff, fitting through the eye. The elastic stitches absorb the jerk without requiring a thicker line. Ropes and cords are used as specified.
+
+=== Q107 ===
+How it works: A combination of a strong main line and thin, breakable stitches with extra length are used. The main line remains stiff and short, while the thin stitches absorb the jerk by breaking, allowing the line to stretch.  
+Why it works: The strong main line provides the necessary stiffness and strength for daily use. The thin stitches break under stress, absorbing the jerk and preventing tearing. The extra length in the stitches allows for controlled stretching.  
+How it meets the restrictions: The main line is short and stiff, fitting through the eye. The elastic stitches handle the jerk without breaking the main line, and the solution uses only ropes and cords as allowed.
+
+=== Q108 ===
+How it works: A mooring line with folds and extra length is used, with thin stitches that break before the main line.  
+Why it works: The folds and extra length allow the line to absorb the jerk without breaking, while the thin stitches break first, protecting the strong main line.  
+How it meets the restrictions: The line remains short and stiff daily, fits through the eye, and uses ropes and cords as required.

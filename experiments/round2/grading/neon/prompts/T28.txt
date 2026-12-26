@@ -1,0 +1,113 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T28
+
+PROBLEM
+Fifty identical robots look after a greenhouse. Tasks such as watering, weeding and airing arise irregularly, and the need for each can be perceived by every robot, for example from the dryness of the soil. At present, all fifty rush to the same task as soon as the need passes the set limit, and then they block each other. There is no radio, no leader and no fixed assignment. If some robots fail, others should take over automatically.
+
+PASS REQUIRES
+Give each robot a different (e.g. random) limit for the need of each task, so that at low need only a few most sensitive robots start and more join only if need keeps rising. Probabilistic response rising with need passes. Waiting a random time and then checking again whether the need still exists or the place is already occupied also passes.
+
+FAILS IF
+Same limit for all, radio, leader, fixed assignment; no explanation of why not all start at once.
+
+=== N391 ===
+How it works: Robots use a decentralized decision system where each robot evaluates the environment and assigns priority to tasks based on local sensors. When a task is needed, robots calculate their individual contribution and only act if they detect no other robot is already handling the task.  
+Why it works: This mimics biological systems like bee colonies or neural networks, where local decisions lead to coordinated behavior without central control. Each robot acts independently but avoids conflict by checking if another is already engaged.  
+How it meets the restrictions: No radio or leader is needed. Robots automatically take over if others fail, as they continuously assess the environment and adjust their actions accordingly.
+
+=== N392 ===
+How it works: Robots use distributed sensor networks and consensus algorithms to detect task needs. When a task is detected, robots autonomously decide to take it based on local data and peer communication. If a robot fails, others re-evaluate and redistribute the task.
+
+Why it works: Consensus algorithms ensure tasks are assigned efficiently and dynamically. Sensor networks provide real-time data, allowing robots to adapt to changing conditions without centralized control.
+
+How it meets the restrictions: No radio is needed as communication is peer-to-peer. No leader is required as decisions are decentralized. Failure is handled automatically through dynamic task redistribution.
+
+=== N393 ===
+How it works: Use a decentralized task allocation system where each robot evaluates the current state of the greenhouse and selects the most urgent task based on priority. Robots use a consensus algorithm to avoid conflicts, ensuring only one robot performs a task at a time.  
+Why it works: The algorithm ensures tasks are handled efficiently without centralized control, preventing blockages. It mimics the behavior of bees, where each follows its own threshold for action.  
+How it meets the restrictions: No radio or leader is needed. Robots autonomously adjust to failures by re-evaluating tasks and taking over as needed.
+
+=== N394 ===
+How it works: Robots use distributed sensing and consensus algorithms to detect task needs. When a task is needed, robots share sensor data and agree on which task to perform via a decentralized decision-making process. Once a task is assigned, robots collaborate to execute it, dynamically adjusting as needed.
+
+Why it works: Consensus algorithms allow robots to make collective decisions based on shared information, ensuring tasks are handled efficiently without centralized control. This enables flexible, adaptive task allocation.
+
+How it meets the restrictions: No radio or leader is required; robots communicate only when necessary. Failure of some robots is handled by re-evaluating task needs and redistributing work, ensuring continuity.
+
+=== N395 ===
+How it works: Robots use distributed sensing and consensus algorithms to detect task needs. When a task is needed, robots share sensor data and agree on which task to perform via a decentralized decision-making process. Once a task is assigned, robots collaborate to execute it, dynamically adjusting as tasks change.
+
+Why it works: Consensus algorithms allow robots to make collective decisions based on shared information, ensuring efficient task allocation without centralized control. This enables adaptive and flexible responses to changing conditions.
+
+How it works: Robots use distributed sensing and consensus algorithms to detect task needs. When a task is needed, robots share sensor data and agree on which task to perform via a decentralized decision-making process. Once a task is assigned, robots collaborate to execute it, dynamically adjusting as tasks change.
+
+Why it works: Consensus algorithms allow robots to make collective decisions based on shared information, ensuring efficient task allocation without centralized control. This enables adaptive and flexible responses to changing conditions.
+
+How it meets the restrictions: No radio or leader is needed as decisions are made locally and shared. Failure of some robots is handled by re-election of tasks through the consensus process, ensuring redundancy and automatic task takeover.
+
+=== N396 ===
+How it works: Robots use decentralized sensing and communication to detect task needs. When a task is needed, robots calculate their individual contribution and move toward the task with priority based on proximity and capacity.  
+Why it works: This mimics biological systems where individual actions coordinate without central control, ensuring tasks are handled efficiently and dynamically.  
+How it meets the restrictions: No radio or leader is needed; robots autonomously adjust, avoid blocking, and take over if some fail, ensuring resilience and adaptability.
+
+=== N397 ===
+How it works: Robots use distributed sensing and consensus algorithms to evaluate task needs. Each robot continuously monitors environmental data and shares it with others. They vote on the most urgent task, with more weight given to higher-priority tasks. Once a task is chosen, robots coordinate to avoid overlap.
+
+Why it works: Consensus algorithms ensure tasks are assigned based on current needs, preventing conflicts. Voting mechanisms allow for dynamic task selection, adapting to changing conditions.
+
+How it meets the restrictions: No centralized control, no radio communication required (data shared directly), and failure tolerance through distributed decision-making.
+
+=== N398 ===
+How it works: Use a decentralized task allocation system where each robot evaluates the environment and assigns itself to the most critical task based on real-time data. Robots prioritize tasks using a dynamic priority queue, updating their priorities as conditions change.
+
+Why it works: This system mimics the behavior of bees, where each individual acts based on local conditions, avoiding congestion and ensuring efficient resource use. It allows for flexible, adaptive responses to changing needs.
+
+How it meets the restrictions: No central control is needed, no communication delays, and robots can autonomously take over if others fail, ensuring continuity and efficiency.
+
+=== N399 ===
+How it works: Use a decentralized task allocation system where each robot evaluates the current state of the greenhouse and assigns itself to the most urgent task based on sensor data. Robots prioritize tasks dynamically and move to the task with the highest priority.
+
+Why it works: This system mimics the behavior of bees, where each individual acts based on local conditions. It avoids congestion by allowing robots to self-organize and adapt to changing needs, ensuring efficient resource use.
+
+How it meets the restrictions: No central control is needed, no communication delays, and robots can reassign tasks automatically if some fail, ensuring continuity and adaptability.
+
+=== N400 ===
+How it works: Robots use distributed sensing and consensus algorithms to share task needs. When a task is needed, robots compute a consensus on the most critical task and assign roles dynamically.  
+Why it works: Consensus algorithms ensure tasks are prioritized and distributed evenly, preventing blockage. Dynamic role assignment allows flexibility and redundancy.  
+How it meets the restrictions: No central control, no radio, no fixed tasks. Failures are handled by reconsensus, ensuring continuity.
+
+=== N401 ===
+How it works: Use a decentralized task allocation system where each robot has a unique threshold for each task. When a task's need exceeds a robot's threshold, it takes over the task, and others pause. If a robot fails, its task is reassigned to the next available robot with the lowest threshold.
+
+Why it works: This mimics the bee behavior described, where each has an individual threshold. It prevents congestion by allowing only one robot to act per task, ensuring efficient resource use and avoiding conflicts.
+
+How it meets the restrictions: No central control, no fixed assignments, and no radio communication. Tasks are dynamically assigned based on individual thresholds, ensuring redundancy and automatic task takeover when robots fail.
+
+=== N402 ===
+How it works: Robots use distributed sensing and consensus algorithms to share task needs. When a task is needed, robots calculate the task's priority and spread the workload evenly.  
+Why it works: Consensus algorithms ensure tasks are assigned based on current needs and robot availability, preventing congestion.  
+How it meets the restrictions: No central control, no radio, no fixed assignments. Failures are handled by re-evaluating task needs and redistributing work.
+
+=== N403 ===
+How it works: Robots use localized sensors to detect task needs and assign roles based on proximity and current load. Each robot calculates its own task priority and adjusts its actions dynamically.  
+Why it works: This decentralized approach mimics biological systems, where individual responses to local cues prevent congestion. Like bees adjusting to stripe speeds, robots prioritize tasks based on real-time conditions.  
+How it meets the restrictions: No central control or communication is needed. Failure is handled by local reassignment, similar to ants or bees, ensuring continuity without a leader.
+
+=== N404 ===
+How it works: Use a decentralized task allocation system where each robot has a unique threshold for each task. When a task's need exceeds a robot's threshold, it takes over the task, and others wait until their threshold is met.  
+Why it works: This mimics the bee behavior described, where each has its own limit. Robots only act when their individual threshold is reached, preventing conflicts and ensuring tasks are handled efficiently.  
+How it meets the restrictions: No radio or leader is needed. Robots automatically take over if others fail, and tasks are assigned based on individual thresholds, ensuring no fixed assignment.
+
+=== N405 ===
+How it works: Use a decentralized task allocation system where each robot has a unique threshold for task initiation. When a task need is detected, only the robot with the lowest threshold above the need level activates, reducing conflicts.
+
+Why it works: By assigning individual thresholds, robots avoid simultaneous activation, preventing blockage. The unique threshold ensures only one robot acts per task, maintaining efficiency.
+
+How it meets the restrictions: No central control or communication is needed. Robots autonomously decide based on their own thresholds, ensuring scalability and resilience if some fail.

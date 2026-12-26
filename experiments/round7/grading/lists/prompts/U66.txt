@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U66
+
+SOURCE TEXT
+With the manta rays, night dive. They swim with open mouths through the soup, loops, for hours. How do they not choke? In the museum I was allowed to see the filter. The gaps are much bigger than what gets caught! Rows of little slanting plates, like a blind. The water turns sharply and slips through between them. The tiny crab cannot take the turn; it hits the edge of a plate, bounces off, hops on to the next, and so on, back into the throat.
+
+PROBLEM
+Small plastic grains are to be removed from river water that contains much plant matter. Each sieve whose holes are smaller than the grains is clogged within minutes. Rinsing, brushes, changing the filter, centrifuges and chemicals are ruled out. The water flows quickly through a wide channel, and it is enough if most of it comes out clean, while a small remainder with all the grains flows on into a collecting basin. Built-in parts of any shape may be placed in the channel.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: water flows along (not head-on into) a row of slanted plates/slats with gaps larger than the grains; water turns sharply through the gaps to the clean side; grains, due to inertia, cannot follow, bounce off plates and are carried along to the end into the collecting basin; so nothing sits in the gaps and it does not clog.
+
+FAILS IF
+Sieve with holes smaller than the grains and head-on flow; rinsing, brushing, changing; centrifuge; chemicals; merely settling.
+
+KEY ELEMENTS
+1. slats along the channel with wide gaps
+2. clean water leaving through the gaps
+3. plastic grain that cannot follow the turn
+
+--- LISTS ---
+
+=== Q1081 ===
+1. Gravel bed to settle larger grains by gravity  
+2. Fine mesh screen to trap small plastic grains  
+3. Inclined channel to slow water flow and allow settling  
+4. Collection trough to gather trapped grains efficiently
+
+=== Q1082 ===
+1. Narrow gaps in a channel to trap grains.  
+2. Water flow direction to guide particles toward a basin.  
+3. Slanted plates to redirect trapped grains.  
+4. Wide channel to allow most water to pass cleanly.
+
+=== Q1083 ===
+1. Gravel layer at the bottom of the channel to trap larger grains.  
+2. Inclined grid bars to slow water flow and settle particles.  
+3. Sieve with hole size just larger than the grains to filter them.  
+4. Collecting basin at the end to gather the grain-laden water.
+
+=== Q1084 ===
+1. Wide channel to allow fast water flow.  
+2. Filter with large gaps to trap small grains.  
+3. Sloped plates to guide water and particles.  
+4. Collecting basin to gather trapped grains.
+
+=== Q1085 ===
+1. Wide channel to allow rapid water flow without clogging.  
+2. Slanted plates to guide grains toward the collecting basin.  
+3. Smooth edges on plates to prevent grain damage and bounce.  
+4. Collecting basin to trap grains while letting clean water pass.
+
+=== Q1086 ===
+1. Wide, shallow channel to slow water flow and allow settling.  
+2. Inclined grid with spaced bars to trap grains effectively.  
+3. Sloped collection basin to gather trapped grains efficiently.  
+4. Regular manual cleaning of the grid to prevent clogging.
+
+=== Q1087 ===
+1. Narrow slanting plates to trap small grains.  
+2. Wide channel to allow rapid water flow.  
+3. Curved path to guide particles into traps.  
+4. Collecting basin to gather trapped grains.
+
+=== Q1088 ===
+1. Sieve with wide, slanted holes to let water pass while trapping grains.  
+2. Channel with gentle slope to guide water and grains toward the basin.  
+3. Ribs or ridges to redirect grains into the collecting basin.  
+4. Regular cleaning mechanism to remove trapped grains without clogging.
+
+=== Q1089 ===
+1. Gravel bed to settle larger grains by weight  
+2. Wire mesh screen to trap smaller plastic grains  
+3. Inclined channel to slow water flow and allow settling  
+4. Collection trough to gather trapped grains efficiently
+
+=== Q1090 ===
+1. Narrow channels to slow water flow and trap grains.  
+2. Slanted plates to guide grains into a collecting basin.  
+3. Wide, shallow channel to allow most water to pass cleanly.  
+4. Adjustable dividers to control grain flow and separation.
+
+=== Q1091 ===
+1. Inclined plates to guide water and trap grains  
+2. Wide channel to allow rapid water flow  
+3. Collecting basin to gather trapped grains  
+4. Regular cleaning mechanism to prevent clogging
+
+=== Q1092 ===
+1. Sieve with gaps larger than plastic grains  
+2. Inclined plates to guide water flow  
+3. Collecting basin for grain-rich water  
+4. Wide channel to manage rapid water flow
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1093 ===
+A system uses physical barriers to separate particles from water. The barriers have gaps larger than the particles, allowing water to pass while trapping smaller particles. The design ensures most water exits clean, with only a small portion containing particles collected separately. This works because the particles are too large to pass through the gaps.
+
+=== Q1094 ===
+The key mechanism involves using a structure with narrow gaps to trap small particles while allowing most water to pass. The design exploits the difference in movement between the water and the particles, ensuring only the larger, slower particles get caught, while the water flows freely.
+
+=== Q1095 ===
+A system uses physical barriers to separate particles from water. It works by guiding water through a structure with narrow gaps, allowing smaller particles to pass while trapping larger ones. The design exploits the movement of water to direct particles into a collection area, effectively removing them.

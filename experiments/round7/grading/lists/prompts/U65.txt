@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U65
+
+SOURCE TEXT
+"Why do pigeons nod?" my daughter asked in the square. I said, to the music. At home we looked at the video, picture by picture. The pigeon does not nod at all! The head stands in the air as if nailed there, while the body walks on under it. Only when the neck can go back no farther does the head shoot forward, very briefly, and then it is nailed again. Someone let a pigeon walk on a treadmill, and the nodding ceased.
+
+PROBLEM
+A cart drives at constant speed along shelves and is to photograph the labels. The light is weak, so the camera must expose for half a second, and in this time the picture blurs because of the travel. The cart may neither stop nor go slower. Additional light, a more sensitive camera and subsequent calculation are ruled out. The camera sits on a rail on the cart, twenty centimeters long, on which a motor can push it quickly forward and backward.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: during the exposure the camera moves backward on the rail at the speed of the cart, so it stands still relative to the shelf; then it is quickly moved forward to the front end; repeat with next photo.
+
+FAILS IF
+Stopping or slowing, light, sensitive camera, calculation; camera fixed on the cart; moving the camera forward during exposure.
+
+KEY ELEMENTS
+1. quick return to the front end between photos
+2. camera moving backward on the rail so that it stands still relative to the shelf
+
+--- LISTS ---
+
+=== Q0751 ===
+1. Motor-driven rail to move camera back and forth rapidly.  
+2. Synchronized timing system to match cart speed with rail movement.  
+3. High-speed camera with short exposure time for sharp images.  
+4. Mechanical linkage to translate rail motion into camera movement.
+
+=== Q0752 ===
+1. Camera mounted on a rail attached to the cart.  
+2. Rail motor moves camera rapidly back and forth.  
+3. Camera exposure time matches the blur correction cycle.  
+4. Movement cancels out motion blur during exposure.
+
+=== Q0753 ===
+1. Motorized rail to move camera rapidly back and forth.  
+2. Camera mounted on the rail to track the cart's movement.  
+3. Synchronized exposure timing with rail movement.  
+4. Mechanism to counteract blur through precise rail motion.
+
+=== Q0754 ===
+1. Motor-driven rail to move camera rapidly along the 20cm track.  
+2. Synchronized timing to capture the blur into a sharp image.  
+3. Fixed focus lens to maintain clarity during motion.  
+4. Pre-programmed motion pattern to match the cart's speed.
+
+=== Q0755 ===
+1. Motor-driven rail to move camera rapidly back and forth.  
+2. Camera mounted on rail to track the cart's movement.  
+3. Synchronized shutter release with rail movement pattern.  
+4. Precise timing to match cart speed with rail motion.
+
+=== Q0756 ===
+1. Motor-driven rail attached to the camera to move in sync with the cart.  
+2. Synchronized timing mechanism to match cart speed with rail movement.  
+3. Camera lens with a fast shutter to capture motion accurately.  
+4. Feedback system to adjust rail speed in real time based on cart movement.
+
+=== Q0757 ===
+1. Motor-driven rail to move camera rapidly along the 20cm track.  
+2. Synchronized timing to align camera exposure with cart movement.  
+3. Counterweight system to balance and stabilize the rail movement.  
+4. Mechanical linkage to translate rail motion into camera tracking.
+
+=== Q0758 ===
+1. Motor-driven rail to move camera rapidly along the cart.  
+2. Synchronized timing to match cart speed with camera movement.  
+3. Fixed camera position on the rail to maintain focus.  
+4. Precise control to avoid overshooting the label during exposure.
+
+=== Q0759 ===
+1. Motor-driven rail to move camera rapidly back and forth.  
+2. Camera positioned 20 cm from the cart's path for precise focus.  
+3. Synchronized shutter release with rail movement to capture sharp images.  
+4. Pre-programmed timing to align exposure with rail position changes.
+
+=== Q0760 ===
+1. Camera mounted on a rail attached to the cart.  
+2. Rail motor moves camera rapidly back and forth.  
+3. Camera exposure time matches the cart's speed.  
+4. Rapid movement synchronizes with the cart's motion.
+
+=== Q0761 ===
+1. Camera mounted on a rail attached to the cart.  
+2. Rail motor moves camera rapidly back and forth.  
+3. Camera exposure time matches the blur cancellation cycle.  
+4. Movement compensates for the cart's constant speed.
+
+=== Q0762 ===
+1. Motor-driven rail to move camera rapidly along the 20cm track.  
+2. High-speed camera with short exposure time to capture sharp images.  
+3. Synchronized timing to align camera movement with cart speed.  
+4. Fixed mounting to prevent camera from moving during exposure.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0763 ===
+A mechanism uses rapid movement to counteract blur caused by motion. By moving the camera quickly in sync with the motion, the blur is minimized, allowing a clear image despite the movement.
+
+=== Q0764 ===
+A mechanism uses rapid movement to counteract blur caused by motion. By moving the camera quickly back and forth, the blur from the cart's movement is canceled out, allowing a clear image despite the long exposure.
+
+=== Q0765 ===
+A mechanism uses rapid movement to counteract blur caused by motion. By moving the camera quickly back and forth, the blur from the cart's movement is canceled out, allowing a sharp image despite the long exposure.

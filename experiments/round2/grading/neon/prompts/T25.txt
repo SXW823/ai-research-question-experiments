@@ -1,0 +1,99 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T25
+
+PROBLEM
+Thousands of paper-light sensors are to be dropped from an aircraft at a height of 500 meters. Without braking they fall too fast and break. They must also spread over a wide area. Parachutes tangle in the container and are ruled out, as are motors, balloons, folding mechanisms and any moving parts. Every sensor may have one rigid shape of cheap plastic, with the small heavy electronics placed wherever you want.
+
+PASS REQUIRES
+Shape each sensor as a single wing (or few blades) with the heavy electronics at one end/centre offset so that it starts to spin by itself during the fall and the rotating wing slows the descent, allowing wind to spread it. A rigid high-drag shape (cone, dish, shuttlecock) with the electronics at the bottom passes if stable slow descent and drifting with the wind are explained.
+
+FAILS IF
+Parachute, motors, moving parts, balloons; only padding; flat plate with no rotation/lift idea. (A rigid gliding shape passes if stable slow descent is explained.)
+
+=== N466 ===
+How it works: Sensors are coated with a thin, aerodynamic layer of foam and equipped with a delayed-release mechanism. Upon deployment, the foam slows descent via air resistance. The delay ensures the sensor reaches terminal velocity before unfolding.
+
+Why it works: The foam increases drag, reducing fall speed and preventing breakage. The delay allows the sensor to stabilize, ensuring even spread.
+
+How it works: The foam and delay mechanism meet all restrictions—no moving parts, no motors, no parachutes, and no fragile components. The design is cost-effective and reliable.
+
+=== N467 ===
+How it works: Use a paper-light sensor with a single wing-shaped plastic flap at the top. When dropped, the wing creates lift and slows descent through air resistance.  
+Why it works: The wing generates lift and rotational motion, reducing terminal velocity and allowing slow, stable descent.  
+How it meets the restrictions: No moving parts, no motors or folding mechanisms, and the simple wing design ensures wide spread and avoids tangles.
+
+=== N468 ===
+How it works: Each sensor is shaped like a flat, wide disc with a small, steeply angled slit along its edge.  
+Why it works: The slit creates a Venturi effect, slowing descent by accelerating air through the slit, which reduces overall speed.  
+How it works: The design avoids moving parts, uses only plastic, and ensures wide dispersion due to the slit's aerodynamic effect.
+
+=== N469 ===
+How it works: Attach a lightweight, rigid plastic blade to the sensor's edge, mimicking the maple seed's wing. The blade creates lift and rotational motion as the sensor falls.  
+Why it works: The blade generates self-starting rotation, similar to the maple seed, allowing the sensor to spiral downward, increasing the spread area.  
+How it meets the restrictions: No moving parts, no motors, no folding mechanisms. The plastic blade is cheap and rigid, and the heavy electronics are placed at the sensor's end, ensuring stability and wide dispersion.
+
+=== N470 ===
+How it works: Sensors are designed with a hollow, conical shape and a weighted base. When dropped, the weight causes the cone to orient itself with the wide end up, creating air resistance that slows descent. The conical shape ensures even spreading as it falls.
+
+Why it works: The cone's shape and weight create a stable, slow descent, reducing impact speed and spreading the sensors over a wide area. The design minimizes turbulence and ensures consistent performance.
+
+How it meets the restrictions: No moving parts, no parachutes or motors. It uses only rigid, cheap plastic and heavy electronics, fitting all constraints.
+
+=== N471 ===
+How it works: Attach a thin, lightweight plastic blade to the sensor's edge, mimicking the maple seed's wing. The blade creates lift and causes the sensor to spin as it falls.  
+Why it works: The spinning blade generates gyroscopic stability, allowing the sensor to whirl and spread over a wide area, similar to the maple seed's behavior.  
+How it meets the restrictions: The blade is a single rigid plastic shape, no moving parts, no motors or folding mechanisms, and the heavy electronics are placed at the sensor's end, ensuring it falls slowly and spreads widely.
+
+=== N472 ===
+How it works: Use a balloon filled with air inside the plastic sensor. As the sensor falls, the balloon expands, creating upward force that slows descent.  
+Why it works: The expanding balloon generates lift, reducing terminal velocity. Air expansion is controlled to ensure stable, slow descent.  
+How it works: Balloons are lightweight, non-moving, and do not tangle. They provide controlled deceleration without requiring complex mechanisms.
+
+=== N473 ===
+How it works: Each sensor is designed with a conical shape and a hollow interior. When dropped, air enters the cone and expands the internal volume, creating lift. As the sensor falls, the air exits through a small vent at the base, causing the cone to flare outward.  
+
+Why it works: The expansion of air inside the cone generates upward force, slowing the descent. The flaring shape increases the surface area, ensuring wide spread.  
+
+How it works: No moving parts, no parachutes, no motors. The design uses air dynamics to slow fall and spread. It meets all restrictions with a simple, cheap plastic structure.
+
+=== N474 ===
+How it works: Maple seeds with a single wing are used to design the sensors, with the heavy electronics at the end. The wing causes the sensor to spin as it falls, increasing air resistance and slowing descent.  
+Why it works: The spinning motion creates lift and drag, allowing the sensor to fall slowly and spread widely. The spin also prevents tangling.  
+How it meets the restrictions: No moving parts, no motors, no parachutes. The single-wing design is cheap plastic, heavy electronics at the end, and allows wide dispersion.
+
+=== N475 ===
+How it works: Maple seeds are used as templates to create lightweight, wing-like structures attached to the sensors. These wings cause the sensors to tumble and spin as they fall, increasing air resistance and slowing descent.  
+Why it works: The spinning motion generates lift and drag, allowing the sensors to fall slowly and spread widely. The natural shape of the maple seed ensures stability and efficient air resistance.  
+How it meets the restrictions: No moving parts, no motors or folding mechanisms. The wings are made of cheap plastic, and the heavy electronics are placed at the end of the wings, mimicking the maple seed's design.
+
+=== N476 ===
+How it works: Paper-light sensors are designed with a spiral shape that creates air resistance. As they fall, the spiral causes air to flow around them, slowing their descent.  
+Why it works: The spiral increases drag, reducing fall speed and preventing breakage. The shape also ensures a stable, tumbling motion, spreading the sensors over a wide area.  
+How it meets the restrictions: No moving parts, no motors or balloons. The spiral is a rigid, cheap plastic shape, allowing sensors to be packed efficiently in a container.
+
+=== N477 ===
+How it works: Paper-light sensors are designed with a spiral shape that creates air resistance. As they fall, the spiral causes air to flow around them, slowing their descent.  
+Why it works: The spiral shape increases drag, reducing fall speed and preventing breakage. The spiral also causes the sensor to rotate, increasing the spread area.  
+How it meets the restrictions: No moving parts, no motors, no parachutes. The spiral is a single rigid shape made of cheap plastic, allowing for mass production and safe deployment.
+
+=== N478 ===
+How it works: Each sensor has a conical shape with a frustum at the bottom, creating drag. A small, heavy weight is placed at the bottom to ensure stability.  
+Why it works: The conical shape and weight distribution create a stable, slow descent. The frustum increases air resistance, slowing fall and spreading the sensors.  
+How it works: No moving parts, no parachutes, and no external mechanisms. It uses only rigid, cheap plastic and internal weight placement, meeting all restrictions.
+
+=== N479 ===
+How it works: Use a hollow, cone-shaped plastic shell with a small opening at the base. As the sensor falls, air enters through the opening, creating a buoyant force that slows descent.  
+Why it works: The air entering the cone displaces weight, reducing terminal velocity. The shape ensures stable, controlled descent without moving parts.  
+How it works: No moving parts, no tangling, no need for brakes. The design is simple, cheap, and effective for wide area spread.
+
+=== N480 ===
+How it works: Attach a lightweight plastic blade to the sensor's edge, mimicking the maple seed's wing. The blade creates lift and spin during fall, allowing the sensor to spiral downward.  
+Why it works: The blade generates self-starting rotation, similar to the maple seed's wing, which stabilizes the sensor and increases air resistance, slowing descent and spreading it over a wide area.  
+How it meets the restrictions: Uses only plastic and heavy electronics, no moving parts, motors, or folding mechanisms, ensuring reliability and simplicity.

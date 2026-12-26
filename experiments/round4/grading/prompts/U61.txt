@@ -1,0 +1,94 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U61
+
+PROBLEM
+A swarm of two hundred small robots runs along a path over ground full of cracks. Each crack is wider than one robot, but narrower than ten. The robots can hook onto each other and carry several others. They have no radio, no camera and no leader. They can only feel the ground under their own feet, and whether another robot is walking over them, and how often. The bridges should be made where they are needed, and no robot should remain in a bridge that is no longer used.
+
+PASS CRITERIA
+Required: a robot stopping at a gap holds on at the edge, and others climb over and hook on until the gap is spanned; a robot stays in place as long as others frequently walk over it; when nobody walks over it for a certain time, it lets go and moves on.
+
+FAILS IF
+Leader, radio, central plan; bridge parts brought along; no rule for dissolving or dissolving while traffic is still high.
+
+=== Q445 ===
+How it works: Robots form temporary bridges by linking together across cracks, with each robot sensing the ground and others to coordinate movement. When a bridge is no longer needed, robots detach and follow the flow.  
+Why it works: Local sensing and simple rules allow robots to self-organize without centralized control, mimicking ant behavior to efficiently cross gaps.  
+How it meets the restrictions: No external communication or leadership is required; robots use only local feedback to form and dismantle bridges as needed.
+
+=== Q446 ===
+How it works: Robots use tactile sensors to detect cracks and form bridges by hooking onto each other. When a crack is detected, robots align and connect to span it. As traffic increases, more robots join the bridge. If a bridge is no longer needed, robots sense the lack of movement and detach.
+
+Why it works: Tactile feedback allows robots to form and break bridges based on real-time traffic. The system self-organizes without centralized control, using simple local interactions.
+
+How it meets the restrictions: No radio or camera required. Robots only use touch and movement detection. Bridges are formed where needed and robots leave unused bridges.
+
+=== Q447 ===
+How it works: Robots form temporary bridges over cracks by linking together, using their ability to hook onto each other. When a crack is crossed, robots remain on the bridge until it is no longer needed, at which point they release and continue moving.
+
+Why it works: The robots sense the ground and other robots, allowing them to coordinate without communication. By linking over cracks, they create stable bridges that adapt to the environment.
+
+How it meets the restrictions: No radio or leader is needed. Robots only feel the ground and others, and bridges are removed when no longer used, ensuring no robot remains unused.
+
+=== Q448 ===
+How it works: Robots use tactile sensors to detect cracks and form bridges by hooking onto each other. When a crack is detected, robots align and connect to span it. As traffic flows, robots sense the load and adjust connections, shedding links when no longer needed.
+
+Why it works: Tactile feedback allows robots to dynamically form and dismantle bridges based on real-time traffic. This ensures bridges are only built where needed and removed when unused, mimicking the ant behavior in the text.
+
+How it meets the restrictions: No communication or leadership is required; robots rely solely on touch and load sensing. Bridges are formed and dismantled autonomously, ensuring no robot remains in an unused bridge.
+
+=== Q449 ===
+How it works: Robots form temporary bridges over cracks by linking together, with each robot supporting others. When a crack is no longer needed, robots release their grip and move on.  
+Why it works: Robots sense ground and other robots, allowing them to adjust bridge structure dynamically. Release occurs when no longer needed, preventing waste.  
+How it meets the restrictions: No radio or leader required. Robots only use touch and movement sensing. Bridges are formed and dissolved as needed, ensuring no leftover bridges.
+
+=== Q450 ===
+How it works: Robots form temporary bridges by linking together across cracks, with each robot sensing the ground and others to coordinate movement. When a bridge is no longer needed, robots release their hold and continue moving.  
+Why it works: Local sensing and simple rules allow robots to self-organize into bridges without centralized control, mimicking ant behavior.  
+How it meets the restrictions: Robots use only local sensing, no external communication, and dynamically adjust bridges as needed, ensuring no robot remains unused.
+
+=== Q451 ===
+How it works: Robots form temporary bridges across cracks by linking together, with each robot sensing the ground and nearby robots to determine if it should stay or move on. When a bridge is no longer needed, robots release their grip and follow the main flow.  
+Why it works: The system uses local sensing and simple rules to coordinate movement, mimicking ant behavior. Robots adjust dynamically based on environmental feedback, ensuring efficient bridge formation and disassembly.  
+How it meets the restrictions: No external communication or leadership is required. Robots rely solely on physical interaction and sensing, adhering to the constraints of no radio, camera, or leader.
+
+=== Q452 ===
+How it works: Robots form temporary bridges over cracks by hooking onto each other. When a robot detects a crack, it initiates a bridge. Robots behind follow, forming a chain. Once the bridge is no longer needed, robots release their grip and fall, allowing the next group to pass.
+
+Why it works: The system relies on local sensing and simple decision-making. Robots detect cracks and initiate bridges, while others follow. When a bridge is no longer needed, robots release, ensuring no leftover bridges.
+
+How it meets the restrictions: No radio or leader is needed. Robots only sense ground and nearby robots. Bridges are formed where needed and dissolve when unused.
+
+=== Q453 ===
+How it works: Robots use tactile sensors to detect cracks and form bridges by hooking onto each other. When a crack is detected, robots align and connect to span it. As the swarm moves, robots that are no longer needed release their connections, allowing the bridge to disassemble.
+
+Why it works: Tactile feedback allows robots to sense and respond to environmental changes. By dynamically forming and releasing bridges, they adapt to the terrain and maintain efficient movement.
+
+How it meets the restrictions: No communication or leadership is required. Robots only use physical contact and movement data. Bridges are formed where needed and dissolve when unused, ensuring no robot remains in an unused bridge.
+
+=== Q454 ===
+How it works: Robots use tactile sensors to detect cracks and form bridges by hooking onto each other. When a crack is detected, robots align and connect to span it. As traffic flows, robots sense movement and adjust connections, shedding links when no longer needed.
+
+Why it works: Tactile feedback allows robots to sense their environment and form dynamic bridges. Shedding links when unused ensures no robot remains in an unused bridge, mimicking the ant behavior in the text.
+
+How it meets the restrictions: No radio or camera is used, no leader is required. Robots only feel the ground and movement, forming and breaking bridges as needed.
+
+=== Q455 ===
+How it works: Robots use tactile sensors to detect cracks and form bridges by hooking onto each other. When a crack is detected, robots align and connect to span it. As traffic flows, robots adjust by moving forward or disconnecting if the bridge is no longer needed.
+
+Why it works: Tactile feedback allows robots to sense and respond to environmental changes. Dynamic bridge formation and disconnection ensure efficient use of resources and adapt to changing conditions.
+
+How it meets the restrictions: No radio or camera required. Robots rely solely on touch and local interactions. Bridges are formed only where needed and dismantled when unused, ensuring no leftover structures.
+
+=== Q456 ===
+How it works: Robots use tactile sensors to detect cracks and form bridges by hooking onto each other. When a crack is detected, robots align and connect to span it. As traffic flows, robots sense if a bridge is still needed and release themselves if not.
+
+Why it works: Tactile feedback allows robots to dynamically form and dismantle bridges based on real-time traffic. This ensures bridges are only built where needed and removed when unused.
+
+How it meets the restrictions: No radio or camera is used, no leader is required, and robots only use physical contact to form and release bridges, adhering to the constraints.

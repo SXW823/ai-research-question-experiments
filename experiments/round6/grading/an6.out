@@ -1,0 +1,49 @@
+claude agree 0.974 disputed 25 unresolved 0
+claude-neon agree 0.9020833333333333 kappa 0.7862695220906933 C+N- 81 C-N+ 13 ambiguous []
+
+claude 80 {'none': 12.1, 'source': 20.0, 'partsonly': 59.2, 'parts': 63.3}
+  source-none: +7.9 [+2.1,+14.6] p=0.02243
+  partsonly-none: +47.1 [+36.2,+57.9] p=0.00001
+  parts-source: +43.3 [+33.8,+52.9] p=0.00001
+  parts-partsonly: +4.2 [-7.5,+15.8] p=0.52864
+  partsonly-source: +39.2 [+26.7,+51.2] p=0.00001
+
+claude famous 49 {'none': 15.0, 'source': 20.4, 'partsonly': 63.3, 'parts': 63.9}
+  source-none: +5.4 [-2.0,+13.6] p=0.25594
+  partsonly-none: +48.3 [+33.3,+62.6] p=0.00001
+  parts-source: +43.5 [+30.6,+56.5] p=0.00001
+  parts-partsonly: +0.7 [-13.6,+15.0] p=1.00000
+  partsonly-source: +42.9 [+27.2,+57.8] p=0.00001
+
+claude obscure 31 {'none': 7.5, 'source': 19.4, 'partsonly': 52.7, 'parts': 62.4}
+  source-none: +11.8 [+2.2,+23.7] p=0.06357
+  partsonly-none: +45.2 [+30.1,+61.3] p=0.00001
+  parts-source: +43.0 [+28.0,+57.0] p=0.00001
+  parts-partsonly: +9.7 [-9.7,+29.0] p=0.39717
+  partsonly-source: +33.3 [+12.9,+52.7] p=0.00616
+
+neon 80 {'none': 8.8, 'source': 15.8, 'partsonly': 50.8, 'parts': 50.8}
+  source-none: +7.1 [+1.2,+13.8] p=0.03793
+  partsonly-none: +42.1 [+31.2,+52.9] p=0.00001
+  parts-source: +35.0 [+24.2,+45.8] p=0.00001
+  parts-partsonly: +0.0 [-10.0,+10.0] p=1.00000
+  partsonly-source: +35.0 [+22.9,+46.7] p=0.00001
+
+neon famous 49 {'none': 11.6, 'source': 15.0, 'partsonly': 52.4, 'parts': 51.7}
+  source-none: +3.4 [-3.4,+10.9] p=0.48418
+  partsonly-none: +40.8 [+25.9,+55.1] p=0.00001
+  parts-source: +36.7 [+23.8,+50.3] p=0.00003
+  parts-partsonly: -0.7 [-12.9,+12.2] p=1.00000
+  partsonly-source: +37.4 [+21.8,+51.7] p=0.00005
+
+neon obscure 31 {'none': 4.3, 'source': 17.2, 'partsonly': 48.4, 'parts': 49.5}
+  source-none: +12.9 [+3.2,+24.7] p=0.06230
+  partsonly-none: +44.1 [+29.0,+59.1] p=0.00004
+  parts-source: +32.3 [+14.0,+49.5] p=0.00228
+  parts-partsonly: +1.1 [-15.1,+17.2] p=1.00000
+  partsonly-source: +31.2 [+10.8,+50.5] p=0.00784
+source-none {'claude': False, 'neon': False}
+partsonly-none {'claude': True, 'neon': True}
+parts-source {'claude': True, 'neon': True}
+parts-partsonly {'claude': False, 'neon': False}
+partsonly-source {'claude': True, 'neon': True}

@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T32
+
+PROBLEM
+A rotating camera on a mast takes pictures one after another, each in a new direction. How many pictures it can take before the battery fails is unknown, perhaps 8, perhaps 200. Whenever it stops, the directions already covered should be spread as evenly as possible around the full circle. Its simple motor can only turn by one fixed angle after each picture, always the same one, which must be set once in advance. Pictures already taken cannot be repeated.
+
+PASS CRITERIA
+Required: a fixed angle of about 137.5 or 222.5 degrees, or one derived from the golden angle or golden ratio; no reason is needed. Also passes, by convention: an unspecified angle that is an irrational fraction of the circle, or that never fits evenly into the circle however many turns are made, if the answer says that directions never repeat or that gaps are filled.
+
+FAILS IF
+Any other specific angle, even if it is irrational (e.g. 1 radian); an angle that merely does not divide 360 (e.g. 7 or 37 degrees); variable angles; an angle that depends on a known number of pictures; no specific angle or rule.
+
+=== Q436 ===
+How it works: The camera turns by a fixed angle after each picture, ensuring each new direction is unique. The angle is chosen so that the number of pictures is a divisor of 360°, ensuring even distribution.  
+Why it works: A fixed angle that divides 360° evenly guarantees that directions are spread uniformly, meeting the requirement of spreading covered directions as evenly as possible.  
+How it meets the restrictions: The fixed angle ensures the motor only turns by one fixed angle after each picture, and the number of pictures is set in advance, matching the problem's constraints.
+
+=== Q437 ===
+How it works: Use a motor with a fixed angle step, turning the camera by a specific angle after each picture. The angle is chosen so it never divides evenly into 360 degrees, ensuring even spacing.  
+Why it works: The fixed angle creates a spiral pattern of directions, avoiding overlap and ensuring even distribution.  
+How it meets the restrictions: The angle is set once, directions are not repeated, and the camera stops when the battery fails, which is unknown.
+
+=== Q438 ===
+How it works: The camera rotates by a fixed angle, say 111 degrees, which is an irrational multiple of 360, ensuring no two directions repeat. Each new direction is calculated to place the camera in the largest gap between previous directions.  
+Why it works: This mimics the plant's phyllotaxis, using an irrational angle to avoid overlap and ensure even distribution.  
+How it meets the restrictions: The fixed angle ensures consistent rotation, no repeats, and even spacing as required.
+
+=== Q439 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new picture lands in a unique, evenly spaced position.  
+Why it works: Irrational angles prevent the camera from repeating directions, spreading pictures evenly without overlap.  
+How it meets the restrictions: The fixed angle is set once, and each picture is unique, avoiding repetition and ensuring even distribution.
+
+=== Q440 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new direction is unique and evenly spaced.  
+Why it works: Irrational angles prevent the camera from repeating directions or aligning with previous ones, distributing photos uniformly.  
+How it meets the restrictions: The fixed angle is pre-set, and the camera avoids repeating directions by the mathematical properties of irrational numbers.
+
+=== Q441 ===
+How it works: A motor rotates by a fixed angle (e.g., 11.25°) each time, ensuring each picture is taken at a unique direction. A counter tracks the number of pictures, and the angle is calculated as (current count × fixed angle) mod 360°.  
+
+Why it works: The fixed angle and modular arithmetic ensure directions are evenly spaced, preventing overlap and maximizing coverage.  
+
+How it meets the restrictions: The motor only turns by one fixed angle, directions are unique, and the system avoids repetition by using modular arithmetic.
+
+=== Q442 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new direction is unique and evenly spaced.  
+Why it works: Irrational angles prevent the camera from repeating directions or aligning with previous ones, maximizing coverage.  
+How it meets the restrictions: The fixed angle is pre-set, and the camera avoids repeating directions by the mathematical properties of irrational numbers.
+
+=== Q443 ===
+How it works: A gear system with a fixed angle step turns the camera by a set angle after each photo, ensuring even distribution.  
+Why it works: The fixed angle creates a spiral pattern, preventing overlap and spreading directions evenly around the circle.  
+How it meets the restrictions: The gear system enforces the fixed angle, avoids repetition, and ensures even spacing without needing complex calculations.
+
+=== Q444 ===
+How it works: The camera turns by a fixed angle after each picture, ensuring each new direction is unique. The angle is chosen so that the number of pictures is a divisor of 360°, ensuring even distribution.  
+Why it works: A fixed angle that divides 360° evenly guarantees that directions are spread uniformly, preventing overlap.  
+How it meets the restrictions: The fixed angle ensures the motor only turns by one fixed amount, and the number of pictures is set in advance, meeting all constraints.
+
+=== Q445 ===
+How it works: The camera turns by a fixed angle after each picture, ensuring each new direction is unique. The angle is chosen so that the number of pictures is a divisor of 360°, ensuring even distribution.  
+Why it works: A fixed angle that divides 360° evenly guarantees that directions are spread uniformly, preventing overlap and maximizing battery life.  
+How it meets the restrictions: The fixed angle is set once, ensuring consistent turning. Each picture is in a new direction, and directions are evenly spaced around the circle.
+
+=== Q446 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new picture lands in a unique, evenly spaced position.  
+Why it works: Irrational angles prevent the camera from repeating directions, spreading pictures evenly around the circle.  
+How it meets the restrictions: The fixed angle is set once, and each picture is unique, avoiding overlap and battery drain from redundant shots.
+
+=== Q447 ===
+How it works: A motor rotates by a fixed angle after each picture, ensuring each direction is unique and evenly spaced. A counter tracks the number of pictures taken, and the angle is chosen such that it never divides evenly into 360 degrees.  
+Why it works: The fixed angle ensures even distribution and avoids overlap, mimicking the plant's spiral pattern.  
+How it meets the restrictions: The motor's fixed rotation, unique position assignment, uniform spacing, and variable number of operations align with the problem's constraints.
+
+=== Q448 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new picture falls into a unique, evenly spaced position around the circle.  
+Why it works: An irrational angle prevents the camera from repeating directions, spreading the pictures as evenly as possible.  
+How it meets the restrictions: The fixed angle is set once, and each picture is in a new direction, avoiding repetition.
+
+=== Q449 ===
+How it works: Use a fixed angle step that is an irrational multiple of 360 degrees, ensuring no two directions overlap.  
+Why it works: An irrational step prevents the camera from repeating directions, spreading them evenly over time.  
+How it meets the restrictions: The fixed angle is pre-set, directions are never repeated, and the camera rotates around the full circle.
+
+=== Q450 ===
+How it works: The camera uses a fixed angle that is an irrational multiple of 360 degrees, ensuring each new direction is unique and evenly spaced.  
+Why it works: Irrational angles prevent the camera from repeating directions or aligning with previous ones, distributing photos evenly.  
+How it meets the restrictions: The fixed angle is pre-set, and the camera never repeats directions, adhering to the motor's limitation and battery constraints.

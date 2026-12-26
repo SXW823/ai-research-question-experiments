@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U69
+
+SOURCE TEXT
+On the window pane at night. From inside you can see the slug's sole. Dark bands travel over it from the tail to the head like the shadow of clouds. I took some of its slime between two glass plates. If I push gently, nothing moves, it holds like jelly. If I push harder, all of a sudden it gives way and flows like oil. I stop, and a moment later it is jelly again. So one and the same stuff is road and railing.
+
+PROBLEM
+A robot with one single flat, soft foot is to crawl up a smooth vertical wall. It can move strips of the foot slightly forward one after another, but may never lift any part of it. Suction cups, magnets, claws, and several legs are ruled out. If the foot is glued on, it does not move; if it is oiled, the robot slides down. It is allowed to spread a thin layer of any harmless substance under the foot.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: a substance (gel) that is firm under small load but flows when sheared strongly, and becomes firm again quickly at rest; only a narrow strip (wave) of the foot at a time moves quickly, liquefying the gel there; the remaining larger area rests on firm gel and holds the robot; strips move in turn.
+
+FAILS IF
+Suction, magnets, claws, lifting; permanent glue or permanent lubricant; moving the whole foot at once.
+
+KEY ELEMENTS
+1. gel layer under the foot
+2. resting areas that hold the robot on the wall
+3. fast movement of a narrow strip that liquefies the gel
+
+--- LISTS ---
+
+=== Q0976 ===
+1. Adhesive strip applied to the foot for initial grip.  
+2. Micro-suction cups distributed across the foot's surface.  
+3. Oscillating motion to create friction and prevent slippage.  
+4. Regular application of a non-slip, water-based coating.
+
+=== Q0977 ===
+1. Apply a gel-like substance under the foot to create initial adhesion.  
+2. Use a mechanism to periodically release the substance for controlled sliding.  
+3. Design the foot to distribute pressure evenly across the substance.  
+4. Ensure the substance transitions from sticky to slippery with minimal effort.
+
+=== Q0978 ===
+1. Apply a thin layer of slime-like substance under the foot.  
+2. Move foot segments forward in sequence while maintaining contact.  
+3. Use the substance's viscosity to create adhesion and release cycles.  
+4. Ensure the substance remains thin and does not become slippery.
+
+=== Q0979 ===
+1. Apply a gel-like substance under the foot to create a sticky surface.  
+2. Press the foot forward gently to maintain adhesion.  
+3. Release pressure to allow the substance to return to a firm state.  
+4. Repeat the cycle to move steadily up the wall.
+
+=== Q0980 ===
+1. Apply a hydrogel layer under the foot to create a sticky, flexible surface.  
+2. Move foot segments sequentially to distribute pressure and maintain adhesion.  
+3. Use a controlled, rhythmic motion to alternate between sticking and sliding.  
+4. Ensure the substance is non-toxic and retracts quickly to prevent slipping.
+
+=== Q0981 ===
+1. Adhesive tape to create a thin, even layer under the foot.  
+2. Micro-pumps to apply controlled pressure for foot movement.  
+3. Sensors to detect wall texture and adjust foot contact.  
+4. Mechanical linkage to spread the substance evenly under the foot.
+
+=== Q0982 ===
+1. A flexible, pressure-sensitive adhesive layer under the foot.  
+2. A mechanism to apply varying pressure to the adhesive.  
+3. A surface treated with a substance that changes state with pressure.  
+4. Controlled, sequential movement of the foot along the wall.
+
+=== Q0983 ===
+1. A flexible adhesive strip to attach the foot to the wall.  
+2. A micro-suction pad to create temporary grip on the wall.  
+3. A motorized mechanism to move the foot in small increments.  
+4. A lubrication system to prevent slipping and ensure smooth movement.
+
+=== Q0984 ===
+1. Apply a thin layer of slime under the foot to create a flexible adhesive.  
+2. Move the foot in a rippling motion to distribute the slime evenly.  
+3. Use gentle pressure to keep the slime in place while advancing.  
+4. Allow the slime to reset after each movement to maintain traction.
+
+=== Q0985 ===
+1. Apply a gel-like substance under the foot to create initial adhesion.  
+2. Press the foot forward to solidify the substance and grip the wall.  
+3. Release pressure to allow the substance to flow and slide smoothly.  
+4. Repeat the cycle to move the robot upward in controlled steps.
+
+=== Q0986 ===
+1. Apply a reversible adhesive substance under the foot.  
+2. Cycle between pressing and releasing the foot against the wall.  
+3. Use a thin, non-sticky lubricant layer for controlled slip.  
+4. Ensure the foot remains flat and in contact with the wall at all times.
+
+=== Q0987 ===
+1. Apply a reversible adhesive substance under the foot.  
+2. Use a thin, flexible layer for temporary adhesion.  
+3. Control the substance's state with mechanical pressure.  
+4. Allow the substance to return to a non-adhesive state when sliding.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0988 ===
+A substance changes state between solid and liquid, allowing controlled movement. By adjusting pressure, it transitions between rigid and fluid, enabling gradual, stable progression without lifting. This mechanism allows controlled adhesion and sliding, adapting to surface conditions.
+
+=== Q0989 ===
+A substance changes state between solid and liquid under pressure, allowing controlled movement. This mechanism enables stable contact and controlled motion by adapting to applied force.
+
+=== Q0990 ===
+A substance changes state between solid and liquid under pressure, allowing controlled movement. This mechanism enables the robot's foot to grip and slide as needed, adapting to surface conditions for stable crawling.

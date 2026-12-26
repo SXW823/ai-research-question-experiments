@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U73
+
+PROBLEM
+Every winter snow collects on a steep slope above a road. After weeks without an event, a huge avalanche comes down at an unpredictable moment and buries everything. Barriers, tunnels and moving the road are too expensive, and snow cannot be carried away. The road can be closed for an hour at any time. The slope is within sight of a safe place from which small explosive charges can be used.
+
+PASS CRITERIA
+Required: regularly/early trigger small avalanches on purpose, after each notable snowfall and before much snow has collected, with charges from the safe place; the road is closed beforehand and then opened again; thus a large amount never builds up.
+
+FAILS IF
+Barriers, tunnel, moving the road; only warning or waiting; a single blast after a huge amount has already collected as the regular procedure.
+
+=== Q853 ===
+How it works: Small explosive charges are placed at the base of the snow slope. When an avalanche is imminent, a timed detonation is triggered, breaking up the snowpack and reducing the risk of a massive avalanche.  
+Why it works: The controlled explosion weakens the snow structure, preventing a large, uncontrolled slide. It mimics the "lightning stroke" in the text, triggering a controlled release.  
+How it meets the restrictions: It uses small charges, is triggered from a safe distance, and only closes the road for an hour, matching the text’s constraints.
+
+=== Q854 ===
+How it works: Small explosive charges are placed on the slope. They are detonated at chosen times with closed roads and small charges, releasing controlled avalanches.  
+Why it works: Controlled explosions break up the snowpack, reducing the risk of a massive, unpredictable avalanche.  
+How it meets the restrictions: It uses small charges, closes the road for an hour, and avoids expensive infrastructure changes.
+
+=== Q855 ===
+How it works: Small explosive charges are placed at the base of the snow slope. When an avalanche is predicted, a controlled explosion is triggered to release small, manageable avalanches before the large, unpredictable one.  
+Why it works: The controlled explosions break up the snowpack, reducing its stability and preventing a massive avalanche. This method mimics the forester's approach of using small charges to manage the snow.  
+How it meets the restrictions: Explosions are small and controlled, avoiding damage. The process is done at predictable times, ensuring the road remains closed for only an hour, adhering to the constraints.
+
+=== Q856 ===
+How it works: Explosive charges are placed at strategic points on the slope. When an avalanche is detected, charges are detonated to create controlled, small explosions that break up the snow and redirect it away from the road.  
+Why it works: The explosions fragment the snow into smaller, manageable pieces that can be safely redirected. The controlled nature of the explosions prevents large, destructive avalanches.  
+How it meets the restrictions: It uses only small explosions, stays within the one-hour closure limit, and avoids costly infrastructure changes.
+
+=== Q857 ===
+How it works: Small explosive charges are placed at the base of the snow slope. When an avalanche is predicted, the charges are detonated at a controlled time, breaking up the snow and reducing the avalanche's size.  
+Why it works: The controlled explosion weakens the snowpack, preventing a full-scale avalanche. It mimics the "lightning stroke" in the text, triggering a controlled release.  
+How it meets the restrictions: It uses small charges, is done from a safe distance, and only closes the road for an hour, matching the text's constraints.
+
+=== Q858 ===
+How it works: Explosive charges are placed at strategic points on the slope. When an avalanche is detected, charges are detonated to create a controlled explosion that disrupts the snowpack and prevents a full-scale avalanche.  
+Why it works: The controlled explosion weakens the snow structure, reducing the likelihood of a massive avalanche. It is precise and minimizes damage.  
+How it meets the restrictions: It uses only small explosives, is done from a safe distance, and lasts no more than an hour, fitting within the allowed closure time.
+
+=== Q859 ===
+How it works: Small explosive charges are placed at the base of the snow slope. They are detonated at predetermined times during dry periods to release small avalanches, preventing the buildup of snow.  
+Why it works: Controlled explosions break up the snowpack, reducing its weight and stability, which prevents a large, unpredictable avalanche.  
+How it meets the restrictions: Explosions are small and controlled, road closures are limited to one hour, and no major infrastructure is needed.
+
+=== Q860 ===
+How it works: Small explosive charges are placed on the slope. They are detonated at predetermined times, releasing controlled avalanches that prevent a large one from forming.  
+Why it works: Regular small explosions break up the snowpack, reducing its stability and preventing a massive, unpredictable avalanche.  
+How it meets the restrictions: Explosions are done at chosen times with closed roads and small charges, fitting the budget and time constraints.
+
+=== Q861 ===
+How it works: Small explosive charges are placed near the snow-covered slope. When an avalanche is imminent, the charges are detonated at a predetermined time, breaking the snow into smaller, manageable pieces that slide down the slope gradually.  
+Why it works: The controlled explosion weakens the snow structure, reducing the likelihood of a massive, sudden avalanche. It also prevents the snow from accumulating too thickly, which could trigger a larger event.  
+How it meets the restrictions: The charges are set in a safe area, detonated for only an hour, and use small coins as payment, adhering to the cost and time constraints.
+
+=== Q862 ===
+How it works: Small explosive charges are placed on the slope. They are detonated at predetermined times, releasing controlled avalanches that prevent a large one.  
+Why it works: Regular small avalanches reduce snow accumulation and weaken the slope, making it less likely for a massive avalanche to form unexpectedly.  
+How it meets the restrictions: Explosions are timed to close the road for an hour, using small charges that are safe and cost-effective.
+
+=== Q863 ===
+How it works: Small explosive charges are placed at the base of the snow slope. When an avalanche is predicted, a controlled explosion is triggered to release small, manageable avalanches before the large, destructive one.  
+Why it works: The controlled explosions break up the snowpack, reducing its stability and preventing a massive avalanche. This method mimics the forester's approach of using small charges to manage the snow.  
+How it meets the restrictions: It uses small charges, operates within an hour, and does not require expensive infrastructure, aligning with the problem's constraints.
+
+=== Q864 ===
+How it works: Explosive charges are placed at strategic points on the slope. When an avalanche is detected, charges are detonated to create controlled, smaller explosions that break the snow into manageable pieces.  
+Why it works: The explosions weaken the snow structure, reducing the size and speed of the avalanche. This prevents it from reaching the road and minimizes damage.  
+How it meets the restrictions: Explosions are controlled and occur within an hour, as allowed. The solution is cost-effective and uses existing safe locations for detonation.

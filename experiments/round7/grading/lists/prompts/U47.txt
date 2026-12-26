@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U47
+
+SOURCE TEXT
+Letter to the breakfast cereal company. Dear Sirs, I have the suspicion that you put the nuts only on top. In my first bowls there are many of them, and at the end of the bag only crumbs are left. Reply: Dear Madam, we mix thoroughly. But on the truck every bag is jolted for five hundred kilometers. At each bump, small crumbs trickle into the gap under a nut before it can fall back. So it climbs, bump by bump. We cannot prevent it.
+
+PROBLEM
+A closed drum is filled with fine dry powder, and somewhere deep in it are ten hard lumps the size of walnuts. The lumps are about as dense as the powder. They have to be removed, but the powder may not be poured out, sieved, stirred, or made wet, since it is sensitive. The lid at the top can be opened, though only the uppermost layer can be reached. The drum may be moved from outside in any manner.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: shake/vibrate the drum up and down (repeated jolts); fine powder trickles into gaps beneath the large lumps, so they rise step by step to the top; there they are picked out through the lid.
+
+FAILS IF
+Pouring out, sieving, stirring, wetting; claiming the lumps sink; turning it upside down only once with no shaking.
+
+KEY ELEMENTS
+1. lumps rising to the reachable upper layer
+2. repeated shaking of the drum
+
+--- LISTS ---
+
+=== Q0481 ===
+1. Vibrate the drum to loosen lumps from the powder.  
+2. Use a magnetic tool to attract and lift the metal lumps.  
+3. Open the lid to remove the loosened lumps from the top.  
+4. Repeat the process until all lumps are extracted.
+
+=== Q0482 ===
+1. Install a vibration system to loosen lumps from the powder.  
+2. Use a magnetic separator to collect metallic lumps from the powder.  
+3. Create a conical outlet to extract the upper layer of powder and lumps.  
+4. Apply a controlled airflow to lift and separate lumps from the powder.
+
+=== Q0483 ===
+1. Use a magnetic device to attract and lift the lumps from the drum.  
+2. Install a vibration system to shake the lumps to the top layer.  
+3. Open the lid to remove the top layer containing the lumps.  
+4. Seal the drum after removal to prevent powder from escaping.
+
+=== Q0484 ===
+1. Vibrate the drum to loosen lumps from their positions.  
+2. Use a narrow tube to suction loose powder from the top.  
+3. Remove the upper layer of powder to expose lower lumps.  
+4. Shake the drum continuously during removal process.
+
+=== Q0485 ===
+1. Vibrate the drum to loosen lumps from the powder.  
+2. Use a sieve to collect loose lumps from the top layer.  
+3. Shake the drum to separate lumps from the powder.  
+4. Open the lid to remove collected lumps through the sieve.
+
+=== Q0486 ===
+1. Shaking the drum to separate dense lumps from lighter powder.  
+2. Opening the lid to remove the top layer of loose powder.  
+3. Jolting the drum during transport to settle lumps below.  
+4. Ensuring the drum is moved in a way that allows lumps to rise.
+
+=== Q0487 ===
+1. Shaking the drum to move lumps toward the top.  
+2. Opening the lid to remove the upper lumps.  
+3. Using a container to collect the removed lumps.  
+4. Ensuring the drum is moved sufficiently to separate lumps.
+
+=== Q0488 ===
+1. Install a vibration system to shake the drum and dislodge the lumps.  
+2. Use a magnetic separator to collect the metal-coated lumps.  
+3. Create a sloped access opening to retrieve the lumps from the top.  
+4. Seal the drum with a flexible lid to prevent powder from escaping.
+
+=== Q0489 ===
+1. Use a long, thin tool to lift and remove the lumps from the top layer.  
+2. Create a vacuum to draw the powder out through the lid opening.  
+3. Employ a flexible tube to transport the removed lumps outside the drum.  
+4. Repeat the process to ensure all lumps are extracted systematically.
+
+=== Q0490 ===
+1. Shaking the drum to lift dense lumps to the top.  
+2. Opening the lid to remove the upper layer of lumps.  
+3. Using a container that allows top access without spilling.  
+4. Moving the drum to cause continuous shifting of particles.
+
+=== Q0491 ===
+1. A long, narrow tool to reach deep into the drum.  
+2. A container to collect the lumps as they are removed.  
+3. A method to shake the drum to bring lumps closer to the top.  
+4. A rule to prevent disturbing the powder while removing lumps.
+
+=== Q0492 ===
+1. Use a long, narrow tool to lift and extract the lumps from the drum.  
+2. Place the drum on a stable, elevated surface to access the upper layers.  
+3. Move the drum in a controlled manner to position the lumps near the top.  
+4. Open the lid and carefully remove the lumps through the top opening.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0493 ===
+The key mechanism involves shaking or moving an object to cause particles to shift. By moving the drum, the dense lumps rise to the top due to their greater density, allowing them to be removed from the upper layer without disturbing the rest of the powder.
+
+=== Q0494 ===
+The key mechanism involves shaking or moving an object to cause particles to shift. By moving the drum, the dense lumps rise to the top due to their greater density, allowing them to be removed from the upper layer without disturbing the rest of the powder.
+
+=== Q0495 ===
+The key mechanism involves shaking or moving an object to cause particles to shift. By jolting the drum, denser objects settle lower, allowing lighter particles to rise. This separation enables removal of the denser lumps from the top layer without disturbing the rest.

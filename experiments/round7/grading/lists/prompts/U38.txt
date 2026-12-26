@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U38
+
+SOURCE TEXT
+X-rays from the sports doctor. Left arm, right arm, same person, a tennis player for twenty years: the bone of the playing arm is a third thicker. Next picture, an astronaut after six months: the heel bone has become thin like lace. Nobody gives orders. In the bone there are little builders and little eaters, always at work. Where it is bent often, the builders win. Where nothing happens, the eaters clear away. So the bone looks as its life was.
+
+PROBLEM
+A light bridge of metal bars stands in a remote valley. How it will be used is unknown, and traffic changes over the years. It should have as little material as possible, yet be strong where it is needed. A small robot lives permanently on the bridge. It can rework the bars in any way, but only a few grams of metal a day, and it may carry simple measuring instruments for the bar on which it stands. It has no plan of the bridge, no computer model and no contact with engineers.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the robot goes around and measures strain at each bar under real use; where strain is high, it adds material; where strain stays low, it removes material; it keeps doing this permanently, so the structure adapts to changing traffic, by local rule only. Optional: minimum thickness.
+
+FAILS IF
+Central plan, model or engineer; one-time reinforcement; the same thickness everywhere; only adding without removing.
+
+KEY ELEMENTS
+1. filing off metal where strain stays low
+2. high measured strain
+3. applying metal
+
+--- LISTS ---
+
+=== Q0076 ===
+1. Robot continuously monitors bar thickness and stress points.  
+2. Bars are designed with varying thickness at different sections.  
+3. Robot adjusts bar thickness by adding or removing metal as needed.  
+4. Bridge structure allows for easy access to all bars for maintenance.
+
+=== Q0077 ===
+1. Robot uses sensors to detect stress on each bar.  
+2. Bars are made of lightweight, high-strength alloy.  
+3. Robot reinforces stressed areas with small metal additions.  
+4. Bridge structure allows for easy reshaping of individual bars.
+
+=== Q0078 ===
+1. Metal bars arranged to reinforce high-traffic areas.  
+2. Robot that reshapes bars using minimal metal daily.  
+3. Sensors to detect stress and wear on the bridge.  
+4. Rules guiding the robot to add material where needed.
+
+=== Q0079 ===
+1. Robot adjusts bars daily to maintain strength where needed.  
+2. Bars are made of lightweight, high-strength metal alloy.  
+3. Robot uses simple tools to measure and modify bar thickness.  
+4. Bridge design allows for easy reconfiguration of bar sections.
+
+=== Q0080 ===
+1. Sensors to measure stress and vibration in the bars.  
+2. Replacement of worn bars with lighter, stronger alloys.  
+3. Regular inspection of critical joints for corrosion.  
+4. Adjustment of bar spacing based on load measurements.
+
+=== Q0081 ===
+1. Metal bars with varying thickness based on usage.  
+2. Robot that adjusts bar thickness daily.  
+3. Sensors to measure stress on each bar.  
+4. Rule to reinforce high-stress areas only.
+
+=== Q0082 ===
+1. Robot continuously monitors bar thickness and stress points.  
+2. Bars adjust thickness locally based on real-time measurements.  
+3. Metal is recycled from less stressed areas to reinforce needed spots.  
+4. Bridge structure adapts over time to changing traffic patterns.
+
+=== Q0083 ===
+1. Sensors to measure stress and strain on each bar daily.  
+2. Replacement of weakened bars with lighter, stronger alloys.  
+3. Regular inspection of critical joints for wear and corrosion.  
+4. Rotation of bars to distribute stress evenly over time.
+
+=== Q0084 ===
+1. Metal bars with variable thickness in high-stress areas  
+2. Robot that reshapes bars using minimal metal daily  
+3. Sensors to detect stress and wear on bridge bars  
+4. System that redistributes material based on real-time data
+
+=== Q0085 ===
+1. Robot reshapes bars daily to adjust thickness where stress is highest.  
+2. Bars are made of lightweight, high-strength alloy for minimal material.  
+3. Bridge structure allows for modular, removable sections for rework.  
+4. Robot uses embedded sensors to measure stress and guide reshaping.
+
+=== Q0086 ===
+1. Sensors to measure stress and vibration in the bars.  
+2. Replacement bars made from lightweight, high-strength alloy.  
+3. Routine inspection schedule based on sensor data.  
+4. Rule to replace damaged sections immediately after detection.
+
+=== Q0087 ===
+1. Robot adjusts metal bars daily to reinforce high-use areas.  
+2. Bars are arranged to distribute weight evenly and minimize stress.  
+3. Thin, lightweight metal used for all structural components.  
+4. Robot uses simple tools to measure and modify bar thickness on-site.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0088 ===
+The key mechanism is that structures adapt over time based on use: frequently used parts strengthen, while unused parts weaken. This natural adaptation ensures strength where needed and minimizes material use.
+
+=== Q0089 ===
+The key mechanism is that structures adapt by reinforcing areas of high use and reducing material where there is little stress, allowing them to be strong where needed with minimal material. This works because active areas grow stronger, while inactive areas degrade, mirroring natural bone remodeling.
+
+=== Q0090 ===
+The key mechanism is that structures adapt by reinforcing areas of stress and reducing material where there is little use, ensuring strength where needed and minimal material overall. This natural adaptation ensures efficiency and resilience.

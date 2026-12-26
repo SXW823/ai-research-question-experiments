@@ -1,0 +1,202 @@
+{
+ "N541": {
+  "novelty": "done",
+  "url": "https://arxiv.org/pdf/2003.03178",
+  "note": "已比较删去读出权重最大、最小节点及不删，重训读出后闭环长期统计更好，预测时长结论类似；按贡献度选节点只是次要差别"
+ },
+ "N508": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2003.10585",
+  "note": "指出环形储备池的周期性输入权重会降低可控性矩阵的秩，但未研究跳跃间隔对齐及最优谱半径漂移"
+ },
+ "N579": {
+  "novelty": "partial",
+  "url": "https://www.esann.org/sites/default/files/proceedings/legacy/es2008-88.pdf",
+  "note": "研究过读出节点剪枝与岭回归，但未涉及跳跃环按跳跃位置选点，也未考察样本少于节点的情形"
+ },
+ "N817": {
+  "novelty": "done",
+  "url": "https://arxiv.org/html/2405.07670v1",
+  "note": "同强度下直接比较了跨节点相关与独立的内部噪声，相关加性噪声危害最大并给出读出权重解释；未单独扫描测量噪声与谱半径，属次要设置"
+ },
+ "N444": {
+  "novelty": "partial",
+  "url": "https://pdf.arxiv.org/pdf/2006.06218",
+  "note": "用历史状态拼接换节点数已有，但未测最佳谱半径偏移及其随测量噪声的变化"
+ },
+ "N780": {
+  "novelty": "partial",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9030568/",
+  "note": "有多传感器融合回声状态网络的故障检测，但没有删冗余通道和把罕见通道分流到慢节点"
+ },
+ "N188": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/html/2410.10072v1",
+  "note": "已有非平稳数据下在线增删子储备池，但由误差触发，不是分区错峰改连接，也无同步更新对照"
+ },
+ "N646": {
+  "novelty": "done",
+  "url": "https://arxiv.org/pdf/2003.03178",
+  "note": "删去读出权重最大的节点并重训，与删小权重及不删对比，正是该文的核心比较；随机移除对照为次要差别"
+ },
+ "N481": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2104.07939",
+  "note": "模块连接可调节临界点，但对象是传播网络，没有固定核心换辅助子网，也未测储备池任务与抗噪"
+ },
+ "N233": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2101.04223",
+  "note": "比较了单向层级、并联和单一储备池并扫描两层泄漏率，但缺少混合泄漏率随机双向连接这一主要对照"
+ },
+ "N103": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/1405.0296",
+  "note": "比较过简单环与随机储备池的抗噪性，但噪声加在权重上，未比较三类噪声、误差相关性和跳跃连接"
+ },
+ "N389": {
+  "novelty": "done",
+  "url": "https://arxiv.org/pdf/2003.03178",
+  "note": "删强节点、删弱节点、不删三者重训后的闭环比较已做过，结论也已给出"
+ },
+ "N816": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2408.03626",
+  "note": "已仅凭输入区分并排除近线性与饱和的随机特征，但用于混沌预测，未检验极少标注的分类或异常检测"
+ },
+ "N212": {
+  "novelty": "partial",
+  "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2019.00210/pdf",
+  "note": "研究了虚拟节点间隔与速度、容量的权衡，但全用等间隔，未按幅度相关响应时间调整"
+ },
+ "N972": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/html/2505.02522",
+  "note": "有大网络剪到小网络的研究，但按任务误差剪枝，不是无任务双向筛选，也未测记忆容量"
+ },
+ "N221": {
+  "novelty": "none",
+  "url": "",
+  "note": "所列论文和检索均未见针对单路时间抖动动态调整掩码相位的工作"
+ },
+ "N246": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/html/2507.06050v1",
+  "note": "比较了确定性拓扑与随机储备池的误差和波动，但未检验少样本、集成对照及短闭环是否为原因"
+ },
+ "N938": {
+  "novelty": "none",
+  "url": "",
+  "note": "已有按输入变化率调时间尺度的方法，但未见按饱和度缓冲并节流输入的比较"
+ },
+ "N280": {
+  "novelty": "partial",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9197854/",
+  "note": "讨论了器件差异对忆阻储备池影响不大，但没有筛除两端器件，也没有与高精度一致阵列比较"
+ },
+ "N518": {
+  "novelty": "done",
+  "url": "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203",
+  "note": "已比较单延迟与等间隔多延迟，用固定的正负号掩码，多任务上给出何时更优及共振风险；掩码由随机改为规则属次要设置（判断较边缘）"
+ },
+ "N733": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/1705.02643",
+  "note": "研究过储备池对多路输入缺失的鲁棒性，但不涉及随机延迟、分组送入和前置信号缩放"
+ },
+ "N137": {
+  "novelty": "done",
+  "url": "https://ifisc.uib-csic.es/en/publications/speedup-of-an-all-optical-delay-based-reservoir-co/",
+  "note": "固定延迟时间，把输入周期缩到远短于延迟，实验与仿真均显示约提速十倍并考察了预测表现"
+ },
+ "N792": {
+  "novelty": "partial",
+  "url": "https://experts.mcmaster.ca/display/publication64791",
+  "note": "有用侧向抑制解耦储备池的工作，但未涉及突发快脉冲下慢节点同步饱和"
+ },
+ "N971": {
+  "novelty": "done",
+  "url": "https://arxiv.org/pdf/2103.03174v2",
+  "note": "已表明最优超参数随网络实例显著变化，固定一套参数迁移会降低闭环表现，并建议逐网络优化"
+ },
+ "N881": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/1908.02728",
+  "note": "已比较高精度、直接取整和量化重训读出，但未测随训练数据量变化的省数据程度，而这是本题主问"
+ },
+ "N402": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2608.20998",
+  "note": "有无需运行储备池的超参数选择，但需要标注数据，未用脉冲达峰时间，也不选接入比例"
+ },
+ "N801": {
+  "novelty": "none",
+  "url": "",
+  "note": "最近的工作靠输入层设计、状态偏置或循环增益控制来稳定，未见按饱和度延后并暂存输出反馈"
+ },
+ "N339": {
+  "novelty": "partial",
+  "url": "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+  "note": "用过分段状态拼接分类变长信号，但只用固定段数，未研究段数与最优记忆容量的关系"
+ },
+ "N947": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2408.03626",
+  "note": "已仅凭输入排除近线性与饱和特征，但未检验极少标注下节点筛选的样本需求"
+ },
+ "N355": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2104.02577",
+  "note": "比较了整段、固定分段和动态对齐池化，但不是储备池跨受试者脑电，也未控制时间偏移量"
+ },
+ "N397": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2608.22277",
+  "note": "对混沌系统稀有状态加权训练并改善闭环预测，但用深度网络，也不是分区极小化最大误差"
+ },
+ "N635": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2608.04593",
+  "note": "比较了多种储备池剪枝准则，但没有把低活跃节点迁到延迟支路，也未测罕见突变"
+ },
+ "N548": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2504.11981",
+  "note": "延迟型储备池处理多变量信号已有，但只用同步混合掩码，未比较分时输入与通道顺序"
+ },
+ "N171": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/html/2605.28145v1",
+  "note": "提到预热状态分布与训练失配会导致失稳，但未系统比较短冲刷训练后延长测试冲刷的影响"
+ },
+ "N894": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2003.03178",
+  "note": "已有删去大读出权重节点改善稳定性的结果，但未涉及幅值突变、高活跃准则及与降谱半径的比较"
+ },
+ "N613": {
+  "novelty": "partial",
+  "url": "https://www.nature.com/articles/s42005-023-01500-w.pdf",
+  "note": "有按状态门控以保留关键输入的储备池，但未比较宽松与严格阈值的漏留、多留权衡"
+ },
+ "N554": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/pdf/2307.08603",
+  "note": "表明加入延迟状态可降低对超参数的依赖，但未比较临界与强稳定工作点，也未测输入漂移或做实验"
+ },
+ "N400": {
+  "novelty": "partial",
+  "url": "https://arxiv.org/html/2505.05852v2",
+  "note": "有随状态变化读出权重的闭环预测，但目标是多吸引子，未保留局部读出并在罕见突变时接管"
+ },
+ "N868": {
+  "novelty": "none",
+  "url": "",
+  "note": "所列论文和检索均未见用缓存按饱和度控制脑电输入速率的工作"
+ },
+ "N276": {
+  "novelty": "none",
+  "url": "",
+  "note": "所列论文和检索均未见按饱和度放缓注入的有界输入缓冲，多漏率方案机制不同"
+ }
+}

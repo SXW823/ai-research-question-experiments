@@ -1,0 +1,2398 @@
+{
+ "M001": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "特征片段、比对拦截、随复制传下去都有"
+ },
+ "M002": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说保存记录，没抓住只存小片段，也没写传给新控制器"
+ },
+ "M003": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "存短特征并传给新控制器"
+ },
+ "M004": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，未用来源，没有松散硬球"
+ },
+ "M005": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有松散硬球"
+ },
+ "M006": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有松散硬球"
+ },
+ "M007": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "芒刺只说成表面特征，没有随湿度弯曲和单向倒刺"
+ },
+ "M008": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "芒刺只说成表面特征，没有弯曲和单向倒刺"
+ },
+ "M009": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "芒刺只说成表面结构，没有弯曲和单向倒刺"
+ },
+ "M010": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "把画下的路线当成指定车道，没有重载直行、空载让路"
+ },
+ "M011": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "看到分带，但又要求预设通道，没有不对称让路规则"
+ },
+ "M012": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有分带和优先规则，但没说谁直行谁让"
+ },
+ "M013": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "令牌轮流传递成立，时间片一行不当"
+ },
+ "M014": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "wrong"
+  ],
+  "key": true,
+  "note": "令牌轮流传递成立，固定时隙一行不当"
+ },
+ "M015": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": true,
+  "note": "令牌轮流传递成立，时间片和共享时钟不当"
+ },
+ "M016": {
+  "lines": [
+   "ok",
+   "copy",
+   "wrong",
+   "ok"
+  ],
+  "key": false,
+  "note": "有外层脱落，但没有下面备好的下一层，空间用途也配错"
+ },
+ "M017": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "wrong"
+  ],
+  "key": true,
+  "note": "外层脱落且下一层已备好；弹簧用途说错"
+ },
+ "M018": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "只有外层可脱落，没有下一层，其余配成清理碎屑"
+ },
+ "M019": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "有植被减弱波浪，但把落沙配成土地流失，方向相反"
+ },
+ "M020": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "落沙配成侵蚀流失，方向相反，没有透水减速"
+ },
+ "M021": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "落沙配成土地流失，没有减速后淤积"
+ },
+ "M022": {
+  "lines": [
+   "wrong",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "边缘固定误作表面张力，多为空泛名词"
+ },
+ "M023": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只有附着和流动的泛称，没说固定边缘蒸发把颗粒带成线"
+ },
+ "M024": {
+  "lines": [
+   "wrong",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全是空泛名词，没有说出做法"
+ },
+ "M025": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "移动的变摩擦带加可变黏度层，静止粘住、推动时流动"
+ },
+ "M026": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有黏弹材料，但移动条带配错"
+ },
+ "M027": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有黏弹材料，但移动条带配成防滑纹理"
+ },
+ "M028": {
+  "lines": [
+   "copy",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "没提太阳能板收放改变转动难易"
+ },
+ "M029": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有两半差动转动，但没提太阳能板收放和角色互换"
+ },
+ "M030": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有两半差动转动，但没提太阳能板收放和角色互换"
+ },
+ "M031": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "弹性储能件在落地时回收能量，电机作驱动"
+ },
+ "M032": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "弹性储能件在落地时回收能量，电机作驱动"
+ },
+ "M033": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "弹性储能件在落地时回收能量，电机作驱动"
+ },
+ "M034": {
+  "lines": [
+   "ok",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说气流要渐变，没说把叶片后缘做成流苏或锯齿"
+ },
+ "M035": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "第一行混淆两种羽毛，但说出软边叶片使气流渐变降噪"
+ },
+ "M036": {
+  "lines": [
+   "wrong",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说气流渐变，没有后缘做法，还把两种羽毛都配成锐边"
+ },
+ "M037": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "毛细微槽被动输液，连通也写在左边"
+ },
+ "M038": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "毛细微槽被动输液成立，未强调连到出口"
+ },
+ "M039": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "wrong"
+  ],
+  "key": true,
+  "note": "毛细微槽被动输液成立，蜕皮一行配错"
+ },
+ "M040": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "有渐变和微加工，但未合成微锥结构，还建议增透膜"
+ },
+ "M041": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "ok"
+  ],
+  "key": true,
+  "note": "渐变界面加表面微结构可行，但夹带被禁的涂层"
+ },
+ "M042": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "ok"
+  ],
+  "key": true,
+  "note": "渐变折射率加亚波长微结构可行，但夹带被禁的涂层"
+ },
+ "M043": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说调整高度利用风差，没有迎风爬升、顺风俯冲的循环"
+ },
+ "M044": {
+  "lines": [
+   "copy",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": true,
+  "note": "用下降、转弯、迎风爬升的循环利用风速差"
+ },
+ "M045": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": true,
+  "note": "点名动态滑翔并利用风切变，其余多为改写"
+ },
+ "M046": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有各家自己的标记"
+ },
+ "M047": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有各家自己的标记"
+ },
+ "M048": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有各家自己的标记"
+ },
+ "M049": {
+  "lines": [
+   "copy",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "有清晰区，没有粗略外围和动静触发"
+ },
+ "M050": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "中心高分辨率、外围低分辨率成立，未写动静触发转向"
+ },
+ "M051": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "中心高分辨率、外围低分辨率成立，未写动静触发转向"
+ },
+ "M052": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有滑动比对变化图形"
+ },
+ "M053": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有滑动比对变化图形"
+ },
+ "M054": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "说到对齐两份记录，但没说逐小时平移、比较涨落；文本在第三行截断"
+ },
+ "M055": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有两端加空白缓冲带"
+ },
+ "M056": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有两端加空白缓冲带"
+ },
+ "M057": {
+  "lines": [
+   "copy",
+   "copy",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有两端加空白缓冲带"
+ },
+ "M058": {
+  "lines": [
+   "copy",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "只有一方分割，没有另一方先选，反而引入第三方和中立尺度"
+ },
+ "M059": {
+  "lines": [
+   "copy",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": true,
+  "note": "一方分、另一方先选已说出，但又提第三方和客观尺度"
+ },
+ "M060": {
+  "lines": [
+   "copy",
+   "copy",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "没有一方分、另一方先选，靠中立方和可测量方法"
+ },
+ "M061": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "模糊被配成波长滤光，没有用模糊程度推距离"
+ },
+ "M062": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "模糊被配成波长敏感度，没有用模糊程度推距离"
+ },
+ "M063": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "模糊被配成波长敏感度，还改成单一焦平面测距"
+ },
+ "M064": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": true,
+  "note": "透气膜从水中扩散取氧已抓住，但气泡误作储氧罐"
+ },
+ "M065": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "虽有扩散膜，却以储氧罐和被禁的电解、化学供氧为主"
+ },
+ "M066": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": true,
+  "note": "透气膜从水中扩散取氧已抓住，但气泡误作储氧罐"
+ },
+ "M067": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "加入糖类物质，干成硬糖状固定酶，用前溶解"
+ },
+ "M068": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "加入糖类物质，干成硬糖状固定酶，用前溶解"
+ },
+ "M069": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "加入糖类物质，干成硬糖状固定酶，用前溶解"
+ },
+ "M070": {
+  "lines": [
+   "wrong",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "虽说大间隙，仍理解为筛子截留，没有斜板急转和弹开"
+ },
+ "M071": {
+  "lines": [
+   "wrong",
+   "copy",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "仍靠特制筛孔截留，没有斜板急转和弹开"
+ },
+ "M072": {
+  "lines": [
+   "wrong",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "仍靠合适孔径的筛子截留，会堵塞"
+ },
+ "M073": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "选优、小幅随机改动、反复迭代都有"
+ },
+ "M074": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "选优、随机改动、反复迭代都有"
+ },
+ "M075": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "选优、小幅随机改动、反复迭代都有"
+ },
+ "M076": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "管内加支撑隔层防压扁"
+ },
+ "M077": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "隔层只说成管子的内部结构，没有说要加什么"
+ },
+ "M078": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": true,
+  "note": "管内加支撑隔层防压扁；第三行把竹子和吸管弄混"
+ },
+ "M079": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "弹性扁担配成刚性脊柱，方向相反"
+ },
+ "M080": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "弹性扁担配成刚性固定，没有弹性悬挂"
+ },
+ "M081": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "弹性扁担配成刚性固定，没有弹性悬挂"
+ },
+ "M082": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "把硬砖配成被抓物，靠充气操作，没有颗粒袋抽气变硬"
+ },
+ "M083": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "把硬砖配成被抓物，还用充气和吸力，没有颗粒袋抽气变硬"
+ },
+ "M084": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "提到真空，但没有颗粒和抽气变硬，硬砖仍配成物体"
+ },
+ "M085": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "慢慢抽水、密封门、触碰开门都有；细线配错"
+ },
+ "M086": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "慢慢抽水、触碰开门、弹性壁回弹都有；细线配错"
+ },
+ "M087": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "抽水储能、开门回弹都有，未写触碰扳机；细线配错"
+ },
+ "M088": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只泛说用会响应振动的材料，没说撒颗粒看聚集线；末行截断"
+ },
+ "M089": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说间接观察，没有撒颗粒；末行截断"
+ },
+ "M090": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说间接观察，没有撒颗粒；末行截断"
+ },
+ "M091": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "理解成加热水和蒸汽上升，没有顶端蒸发拉动水柱"
+ },
+ "M092": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "蒸发把水提上来、密封管和多孔陶瓷都有，但陶瓷位置配错"
+ },
+ "M093": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说蒸汽上升，没有蒸发拉动连续水柱"
+ },
+ "M094": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "只有泛称热处理，把冷却配成外加载荷，没有永久压应力"
+ },
+ "M095": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有加热和受控冷却，但没说表面留下压应力，还说成消除应力"
+ },
+ "M096": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "加热后冷却，在玻璃中产生压应力"
+ },
+ "M097": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "提到辐射，但没说浅盘隔热、朝天散热"
+ },
+ "M098": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "有与地面隔热，但没有朝夜空辐射散热"
+ },
+ "M099": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "基本在改写题目，没有浅盘和朝天散热"
+ },
+ "M100": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "两种传感器、不同声速加计时可推出方案，但未明说测两次到达之差"
+ },
+ "M101": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "明确测钢轨和空气两次到达的时间差"
+ },
+ "M102": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "两种传感器、不同声速加计时可推出方案，但未明说测两次到达之差"
+ },
+ "M103": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有反复振动使大块上浮"
+ },
+ "M104": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有反复振动使大块上浮"
+ },
+ "M105": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有反复振动使大块上浮"
+ },
+ "M106": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "两室分存、按钮打开隔断、混合放热"
+ },
+ "M107": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "两室分存、触发打开隔断、混合放热"
+ },
+ "M108": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "两室分存、按钮触发、混合放热"
+ },
+ "M109": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只把堆当保温层，没认出腐烂发热是热源"
+ },
+ "M110": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "腐叶被配成保温材料，没有热源和增减覆盖"
+ },
+ "M111": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "湿叶和沙作加热系统，园丁每天调节"
+ },
+ "M112": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "堤中开口加单向阀，涨潮反向时关闭"
+ },
+ "M113": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "潮汐门加单向阀，涨潮反向时关闭"
+ },
+ "M114": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "说成只在涨潮时打开，方向反了"
+ },
+ "M115": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只有吸能等泛称，没有先断的弱结和隐藏长度"
+ },
+ "M116": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "分段受控断裂、释放隐藏长度、主线完整"
+ },
+ "M117": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "弱结作受控断点，主线保持完整"
+ },
+ "M118": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "各节变形、压壁抓牢、依次成波推进"
+ },
+ "M119": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "没有各节依次变粗的波动顺序"
+ },
+ "M120": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "蠕虫配成传送带，没有抓壁和依次推进"
+ },
+ "M121": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "没有两组细线叠出放大条纹，栅栏配成边框"
+ },
+ "M122": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "没有两组细线叠出放大条纹，印刷只作初始标记"
+ },
+ "M123": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "没有两组细线叠出放大条纹，印刷只作位置标记"
+ },
+ "M124": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "ok"
+  ],
+  "key": false,
+  "note": "糖配成储热材料，没认出下层更重所以不上升"
+ },
+ "M125": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "ok"
+  ],
+  "key": false,
+  "note": "糖配成储热材料，没认出下层更重所以不上升"
+ },
+ "M126": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "ok"
+  ],
+  "key": false,
+  "note": "糖配成储热材料，没认出下层更重所以不上升"
+ },
+ "M127": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": true,
+  "note": "机器人过剩、站点按大小供能、多余者关机；通信和换站两行不当"
+ },
+ "M128": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "改成站点广播和机器人自行选站，没有得不到足够能量就关机"
+ },
+ "M129": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "过量投放、站点按大小供能、多余者关机，未明说判据"
+ },
+ "M130": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "弯管高点配成被禁的传感器或浮子，没有虹吸；末行截断"
+ },
+ "M131": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "弯管高点配成被禁的传感器或浮子，没有虹吸；末行截断"
+ },
+ "M132": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "弯管高点配成传感器或浮子，排放配成阀门，没有虹吸"
+ },
+ "M133": {
+  "lines": [
+   "copy",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有受控释放，但没说趁积雪少时经常小量释放"
+ },
+ "M134": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有经常小量释放"
+ },
+ "M135": {
+  "lines": [
+   "copy",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有受控释放，但没说趁积雪少时经常小量释放"
+ },
+ "M136": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "有可调浮力，但没说涨潮上浮、落潮沉底"
+ },
+ "M137": {
+  "lines": [
+   "wrong",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "多为空话，没有涨潮上浮、落潮沉底"
+ },
+ "M138": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有可调浮力控制深度，但没有和潮汐时段配合"
+ },
+ "M139": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "仍靠施压推进，没有一半抓住受拉、另一半推进的交替"
+ },
+ "M140": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "仍靠分次施压，没有一半受拉、另一半推进的交替"
+ },
+ "M141": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "仍靠分次施压，没有用受拉一半提供反力"
+ },
+ "M142": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "粗糙面和液体都被当成增加附着，与让酱滑落相反"
+ },
+ "M143": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有凹槽留液，但粗糙面被当成增加附着，没有滑落"
+ },
+ "M144": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有凹槽留液，但粗糙面被当成增加附着，没有滑落"
+ },
+ "M145": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "wrong",
+   "ok"
+  ],
+  "key": false,
+  "note": "灯用于可见和通信，没有与天空亮度一致来隐藏"
+ },
+ "M146": {
+  "lines": [
+   "copy",
+   "wrong",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "发光肚皮配成已失败的白漆，只泛说调节灯光"
+ },
+ "M147": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "ok"
+  ],
+  "key": true,
+  "note": "平台发光并随环境调光已抓住，但第三行把目的说反"
+ },
+ "M148": {
+  "lines": [
+   "ok",
+   "copy",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "没有长时间拍摄并找圆弧中心"
+ },
+ "M149": {
+  "lines": [
+   "ok",
+   "copy",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "不动点只说成固定参照系，没有找圆弧中心"
+ },
+ "M150": {
+  "lines": [
+   "ok",
+   "copy",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "不动点只说成固定参照系，没有找圆弧中心"
+ },
+ "M151": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "有动量和压力冲击，但没有突然关闭的阀和送水的单向阀"
+ },
+ "M152": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "有动能和压力冲击，但没有突然关闭的阀和送水的单向阀"
+ },
+ "M153": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只泛说流动和阀门，没有压力冲击送水上去"
+ },
+ "M154": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全是空话或改写题目，没有黏层持续移动和更新"
+ },
+ "M155": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全是空话或改写题目，没有黏层持续移动和更新"
+ },
+ "M156": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全是空话或改写题目，没有黏层持续移动和更新"
+ },
+ "M157": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "辐条配成传感器阵列，没有绷紧的径向线和中心分别感测"
+ },
+ "M158": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "有绷紧绳索，但没有中心比较哪根震得最强；末行截断"
+ },
+ "M159": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "绷紧绳索传振、在中心感测并判断方向；末行截断"
+ },
+ "M160": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "遇水膨胀产生压力裂开已抓住，但填料举例沙石不会膨胀，用途也说反"
+ },
+ "M161": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "紧密填料遇水膨胀，使岩块沿线裂开"
+ },
+ "M162": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "遇水膨胀产生压力裂开已抓住，但填料举例沙石不会膨胀"
+ },
+ "M163": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "用各自唯一编号识别，没有相遇时混合、全体一起漂移的共同码"
+ },
+ "M164": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "用各自唯一编号识别，没有相遇时混合、全体一起漂移的共同码"
+ },
+ "M165": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有共享密钥和变化，但没说靠相遇混合使全体一起漂移，首行仍是唯一编号"
+ },
+ "M166": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "小帽一行截断，没有给出标记旧本的办法"
+ },
+ "M167": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "用版本标记或时间戳分辨新旧，可据此改新本；分支合并一行不当"
+ },
+ "M168": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "小帽配成检查延迟，没有标记旧本"
+ },
+ "M169": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "从边缘卷起剥离已抓住，但其余照抄题目，未写拉紧受力"
+ },
+ "M170": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "从边缘卷起剥离已抓住，但其余照抄题目，未写拉紧受力"
+ },
+ "M171": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "从边缘卷起剥离已抓住，但其余照抄题目，未写拉紧受力"
+ },
+ "M172": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "有按大小排队，但只分配一个大箱，没有依次接用前者的旧箱"
+ },
+ "M173": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有按大小排队，但没有依次接用前者的旧箱"
+ },
+ "M174": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有按大小排队，但没有依次接用前者的旧箱"
+ },
+ "M175": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "只说身体移动，没有用图像移动大小判断远近"
+ },
+ "M176": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "只说身体移动，没有用图像移动大小判断远近"
+ },
+ "M177": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说身体移动，没有用图像移动大小判断远近"
+ },
+ "M178": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "软层说成磨得更慢、整体均匀磨损，与自锐相反；末行截断"
+ },
+ "M179": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "软层说成磨得更慢、整体均衡磨损，与自锐相反；末行截断"
+ },
+ "M180": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong",
+   "ok"
+  ],
+  "key": false,
+  "note": "有硬层加软基体，但说成均匀磨损，没有软层先退"
+ },
+ "M181": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有快速收拢使沙变稀"
+ },
+ "M182": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "只说外壳可减少沙的挤紧，没有快速收拢使沙变稀并趁机下沉"
+ },
+ "M183": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有快速收拢使沙变稀"
+ },
+ "M184": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "把月牙光斑说成针的影子，没有小孔成像；末行截断"
+ },
+ "M185": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "把月牙配成月牙形的孔，没有小孔成像"
+ },
+ "M186": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "有纸板孔和纸上图形，但没说图形是小孔投出的太阳像，孔形解释也错"
+ },
+ "M187": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "同时发声并调螺丝，但没有说出强弱起伏，计时对象也错"
+ },
+ "M188": {
+  "lines": [
+   "copy",
+   "copy",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "全是泛称，没有强弱起伏"
+ },
+ "M189": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "同时发声产生拍，听拍并调到平稳"
+ },
+ "M190": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "基本在改写题目，没有多级连续测试"
+ },
+ "M191": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "多级连续测试逐步淘汰错夹；末行截断"
+ },
+ "M192": {
+  "lines": [
+   "wrong",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "夹子配成传感器，没有多级连续测试"
+ },
+ "M193": {
+  "lines": [
+   "ok",
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "耳朵的感受器配成机械减震，没有转动传感器"
+ },
+ "M194": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "陀螺仪加快速执行器已抓住，但夹带机械减震，未写反向转动"
+ },
+ "M195": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "感受器和短通路都配成被禁的机械减震"
+ },
+ "M196": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "雾在表面上凝成水滴并收集，未点明细网"
+ },
+ "M197": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "雾在表面上凝成水滴并落入容器，未点明细网"
+ },
+ "M198": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "雾在表面上凝成水滴并收集，未点明细网"
+ },
+ "M199": {
+  "lines": [
+   "copy",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有同一时刻集中发送"
+ },
+ "M200": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有同一时刻集中发送"
+ },
+ "M201": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "全在改写题目，没有同一时刻集中发送"
+ },
+ "M202": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "发现者盘旋，邻机看到后跟随，逐步聚集"
+ },
+ "M203": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "key": true,
+  "note": "发现者盘旋，邻机看到后跟随，逐步聚集"
+ },
+ "M204": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "改成跟随动物移动，没有看邻机下降而跟去"
+ },
+ "M205": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "ok"
+  ],
+  "key": true,
+  "note": "相机在轨道上往复，曝光时抵消车的移动；跑步机一行配错"
+ },
+ "M206": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "有轨道往复，但没说曝光时反向移动以保持相对静止"
+ },
+ "M207": {
+  "lines": [
+   "ok",
+   "wrong",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "轨道说成随车移动，没有抵消车的移动"
+ },
+ "M208": {
+  "lines": [
+   "copy",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "没有工作时持续轻响、静默即故障"
+ },
+ "M209": {
+  "lines": [
+   "copy",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "没有工作时持续轻响、静默即故障"
+ },
+ "M210": {
+  "lines": [
+   "copy",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "哨兵配成工人，没有持续轻响、静默即故障"
+ },
+ "M211": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "部件配对正确，但没有按摆动节拍顺势推"
+ },
+ "M212": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "部件配对正确，但没有按摆动节拍顺势推"
+ },
+ "M213": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "说成稳定持续施力，没有按摆动节拍顺势推"
+ },
+ "M214": {
+  "lines": [
+   "ok",
+   "ok",
+   "wrong"
+  ],
+  "key": true,
+  "note": "隔舱限制进水；舍弃一舱配错，文本在第三行截断"
+ },
+ "M215": {
+  "lines": [
+   "wrong",
+   "ok",
+   "wrong"
+  ],
+  "key": true,
+  "note": "隔舱限制进水；另两行配错，文本在第三行截断"
+ },
+ "M216": {
+  "lines": [
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "隔舱限制进水；文本在第三行截断"
+ },
+ "M217": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有搭桥和不用时松开，但没说靠感到踩踏次数来判断"
+ },
+ "M218": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有搭桥和不用时松开，但没说靠感到踩踏次数来判断"
+ },
+ "M219": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "有搭桥和不用时松开，但没说靠感到踩踏次数来判断"
+ },
+ "M220": {
+  "lines": [
+   "wrong",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只有自适应、自修复泛称，没有按受力大小加减金属"
+ },
+ "M221": {
+  "lines": [
+   "wrong",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只有自适应、自修复泛称，没有按受力大小加减金属"
+ },
+ "M222": {
+  "lines": [
+   "wrong",
+   "copy",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只有自适应、自修复泛称，没有按受力大小加减金属"
+ },
+ "M223": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说可变散热和控制，没有外露金属片和按温度分流液体"
+ },
+ "M224": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说可变散热和控制，没有外露金属片和按温度分流液体"
+ },
+ "M225": {
+  "lines": [
+   "wrong",
+   "ok",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说可变换热，没有外露金属片和按温度分流液体"
+ },
+ "M226": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "有压力触点，但没有认出盒内可滚动的重球"
+ },
+ "M227": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "wrong"
+  ],
+  "key": false,
+  "note": "有压力触点，但没有认出盒内可滚动的重球"
+ },
+ "M228": {
+  "lines": [
+   "ok",
+   "copy",
+   "ok",
+   "ok"
+  ],
+  "key": false,
+  "note": "有压力触点并报告方向，但没有认出盒内可滚动的重球"
+ },
+ "M229": {
+  "lines": [
+   "copy",
+   "copy",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "只说灵敏传感，没有沿杆长变化的粗细，还说成光滑"
+ },
+ "M230": {
+  "lines": [
+   "copy",
+   "wrong",
+   "copy",
+   "copy"
+  ],
+  "key": false,
+  "note": "说成对水流不敏感，没有沿杆长变化的粗细"
+ },
+ "M231": {
+  "lines": [
+   "copy",
+   "copy",
+   "wrong",
+   "copy"
+  ],
+  "key": false,
+  "note": "起伏外形只说成柔性结构，没有用粗细变化打散涡流"
+ },
+ "M232": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "摆动搜索、接触感知、多圈缠绕"
+ },
+ "M233": {
+  "lines": [
+   "copy",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "摆动搜索、接触后缠绕"
+ },
+ "M234": {
+  "lines": [
+   "wrong",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "摆动搜索、接触后缠绕，延时摄影配成时钟无用"
+ },
+ "M235": {
+  "lines": [
+   "copy",
+   "ok",
+   "copy",
+   "ok"
+  ],
+  "key": false,
+  "note": "只泛说蒸发降温，没有把干菜与湿层隔开"
+ },
+ "M236": {
+  "lines": [
+   "ok",
+   "ok",
+   "ok",
+   "copy"
+  ],
+  "key": true,
+  "note": "湿布或湿容器在风中蒸发来冷却蔬菜，隔开这一点未明说"
+ },
+ "M237": {
+  "lines": [
+   "ok",
+   "wrong",
+   "wrong",
+   "wrong"
+  ],
+  "key": false,
+  "note": "让水直接从蔬菜上蒸发，违反题意，会腐烂"
+ },
+ "M238": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "前缘凸起配成降低效率，方向相反"
+ },
+ "M239": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "前缘凸起配成降低效率，方向相反"
+ },
+ "M240": {
+  "lines": [
+   "copy",
+   "copy",
+   "copy",
+   "wrong"
+  ],
+  "key": false,
+  "note": "前缘凸起配成降低效率，方向相反"
+ }
+}

@@ -1,0 +1,99 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T38
+
+PROBLEM
+A soft arm without bones or rigid parts is to stretch out by half its length to reach through a gap. The only drives available are cords that can pull but never push, and they may be embedded in the arm in any arrangement. Pumps, compressed air, springs and telescopic tubes are ruled out. The body of the arm consists of a rubbery gel that can be deformed easily but cannot be compressed.
+
+PASS REQUIRES
+Arrange cords around or across the arm (rings/transverse); pulling them makes it thinner, and because the gel keeps its volume, the arm gets longer. (Lengthwise cords for shortening/bending optional.)
+
+FAILS IF
+Lengthwise cords claimed to extend it, pumps, springs, rigid parts.
+
+=== N481 ===
+How it works: Use crosswise and ring fibers embedded in the arm to pull inward, reducing the cross-section and making the arm thinner. As the fibers shorten, they force the gel to elongate in one direction, stretching the arm.
+
+Why it works: Shortening the fibers reduces the cross-sectional area of the gel, allowing it to expand in length due to the incompressible nature of the gel. The pulling action of the fibers creates the necessary elongation without compression.
+
+How it meets the restrictions: Cords only pull, no pushing; no pumps, air, springs, or telescopic tubes; gel remains incompressible and deforms easily.
+
+=== N482 ===
+How it works: Embed flexible cords along the arm's length. When activated, the cords pull the gel, causing it to stretch and extend the arm by half its length.  
+Why it works: The gel deforms easily under tension, allowing it to stretch without compression. The cords pull the gel, extending it smoothly.  
+How it meets the restrictions: Cords only pull, no pushing. The gel deforms but doesn’t compress, and the arrangement allows for extension without violating constraints.
+
+=== N483 ===
+How it works: Embed elastic cords along the arm's length, anchored at one end. When pulled, the cords stretch, causing the gel to expand and elongate.  
+Why it works: The gel deforms easily under tension, allowing it to stretch without compression. The cords provide the necessary pulling force.  
+How it meets the restrictions: Cords only pull, no pushing. Gel deforms but doesn’t compress. No pumps, springs, or telescopic tubes used.
+
+=== N484 ===
+How it works: Use crosswise fibers embedded in the arm that can contract to push the gel outward.  
+Why it works: When fibers shorten, they push the gel in the direction they are embedded, stretching the arm.  
+How it meets the restrictions: Fibers only pull (contract), no compression, no bones, and no external mechanisms.
+
+=== N485 ===
+How it works: Use a network of elastic filaments embedded in the gel arm. When stretched, the filaments contract, pushing the gel outward.  
+Why it works: The filaments shorten, creating tension that pulls the gel in opposite directions, effectively stretching the arm.  
+How it meets the restrictions: No bones or rigid parts, only pulling cords (filaments), no compression of the gel, and no use of pumps or springs.
+
+=== N486 ===
+How it works: Use crosswise and ring fibers embedded in the arm to pull inward, reducing the cross-section and making the arm thinner. As the gel becomes thinner, it stretches outward to double its length.
+
+Why it works: Shortening the crosswise and ring fibers pulls the gel inward, reducing its thickness and allowing it to stretch outward due to the incompressible nature of the gel.
+
+How it meets the restrictions: Cords only pull, no pushing; no pumps, air, springs, or telescopes; gel remains incompressible and deforms easily.
+
+=== N487 ===
+How it works: Use embedded cords to pull on the gel arm, causing it to stretch.  
+Why it works: Pulling the gel stretches it, allowing it to reach through the gap.  
+How it meets the restrictions: Cords only pull, not push, and the gel deforms easily without compression.
+
+=== N488 ===
+How it works: Use embedded cords to pull on the gel arm from multiple directions, creating tension that stretches the gel.  
+Why it works: The gel deforms easily under tension, allowing it to stretch without compression. Pulling from multiple points distributes the force, enabling extension.  
+How it meets the restrictions: Cords only pull, no pushing. The gel stretches without compression, meeting all constraints.
+
+=== N489 ===
+How it works: Use crosswise and ring fibers embedded in the arm to pull inward, reducing the cross-section and making the arm thinner. As the fibers shorten, they force the gel to elongate in one direction, stretching the arm.
+
+Why it works: Shortening the fibers reduces the cross-sectional area of the gel, allowing it to extend in one direction due to the incompressible nature of the gel. This mimics the tongue's mechanism where fibers shorten to elongate the soft tissue.
+
+How it meets the restrictions: Cords only pull, no pushing; no pumps, air, springs, or telescopes; gel remains incompressible and deforms easily.
+
+=== N490 ===
+How it works: Use a network of elastic filaments embedded in the gel arm. When activated, these filaments contract, causing the gel to thin and expand in the opposite direction, stretching the arm outward.  
+Why it works: The filaments shorten crosswise, allowing the gel to expand longitudinally as the filaments pull the gel outward.  
+How it meets the restrictions: Cords pull, not push; no compression of the gel; no use of pumps, air, springs, or telescopic tubes.
+
+=== N491 ===
+How it works: Embed elastic cords along the arm's length, anchored at one end. When activated, the cords are pulled, causing the gel to expand and stretch the arm's length.  
+Why it works: The gel's elasticity allows it to deform easily under tension, while the cords provide the necessary pulling force to extend the arm.  
+How it meets the restrictions: Cords only pull, no compression or pushing is involved. The gel deforms without compression, adhering to all constraints.
+
+=== N492 ===
+How it works: Use embedded cords to pull on the gel arm from multiple points, causing it to elongate.  
+Why it works: The gel deforms easily under tension, allowing it to stretch without compression.  
+How it meets the restrictions: Cords only pull, not push, and the gel deforms without compression, meeting all constraints.
+
+=== N493 ===
+How it works: Embed elastic fibers in the gel arm that contract when stimulated. As fibers contract, they pull the gel outward, stretching the arm by half its length.  
+Why it works: Contracting fibers create tension, deforming the gel without compression. The gel’s elasticity allows it to stretch while maintaining its volume.  
+How it meets the restrictions: Cords (fibers) only pull, no pushing. No pumps, air, or springs. Gel deforms easily but isn’t compressed.
+
+=== N494 ===
+How it works: Embed elastic cords along the arm's length. When activated, the cords pull the gel, causing it to stretch and elongate.  
+Why it works: The gel's elasticity allows it to deform under tension, while the cords provide the necessary pulling force without compression.  
+How it meets the restrictions: Cords only pull, no pushing; gel deforms but doesn't compress; no use of pumps, springs, or telescopic tubes.
+
+=== N495 ===
+How it works: Use embedded cords to pull on a series of flexible segments along the arm. When a segment is pulled, it shortens, causing the arm to stretch outward.  
+Why it works: Pulling the cords shortens the segments, which in turn stretches the arm by half its length. The gel's elasticity allows it to deform easily without compression.  
+How it meets the restrictions: Cords only pull, not push, and are embedded as needed. The gel deforms but doesn't compress, meeting all constraints.

@@ -1,0 +1,116 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U50
+
+SOURCE TEXT
+The ghost in the pipes. Each time Father shut the tap in the washhouse with a jerk, it banged in the wall so that the plaster fell. The plumber laughed. "The water in the long pipe is in full run, like a heavy train. You slam the door in front of its nose, and where should it go? For a blink of an eye it pushes ten times as hard as before." Once it even squirted out of a crack up at the ceiling, although the tank stood no higher than the table.
+
+PROBLEM
+A stream with plenty of water falls two meters on its way past a farm. The farm lies twenty meters above the stream and needs a small part of that water. Electricity, fuel, animals, water wheels and people at work are ruled out. Pipes, simple valves which open or close by the flow of water, and a sturdy closed vessel are available. A pipe laid directly from the stream to the farm naturally stays empty.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: let water run fast down a sloping pipe; a valve closes suddenly (by the flow itself), the moving water produces a short pressure surge; the surge pushes a small part through a one-way valve into the vessel/riser pipe up to the farm; then the first valve opens again and the cycle repeats; the greater part of the water flows away.
+
+FAILS IF
+Pump with motor, water wheel, people; siphon or pipe claimed to lift water above the source without a surge; one-time surge with no one-way valve or repetition.
+
+KEY ELEMENTS
+1. small part of the water driven through a one-way valve to the farm
+2. pressure surge
+3. fast flow in the sloping drive pipe
+4. valve that closes suddenly through the flow
+
+--- LISTS ---
+
+=== Q0031 ===
+1. A vessel filled with water to create pressure.  
+2. A pipe leading from the vessel to the farm.  
+3. A valve to release water when pressure builds.  
+4. A sloped path to allow water to flow naturally.
+
+=== Q0032 ===
+1. Build a water tank at the stream's elevation to store the falling water.  
+2. Install a valve to control the flow of water from the tank to the farm.  
+3. Construct a pipe to transport water from the tank to the farm's needs.  
+4. Use a pressure system to maintain water flow through the pipe to the farm.
+
+=== Q0033 ===
+1. Build a water tank at the stream's height to store the falling water.  
+2. Install a valve to control the flow of water from the tank to the farm.  
+3. Construct a pipe to transport water from the tank to the farm.  
+4. Use a pressure system to deliver water efficiently to the farm.
+
+=== Q0034 ===
+1. A siphon tube to draw water from the stream to the farm.  
+2. A reservoir to hold water above the farm level.  
+3. Valves to control the siphon’s start and stop.  
+4. A closed container to maintain pressure and flow.
+
+=== Q0035 ===
+1. A pipe runs from the stream to the farm, staying empty until water flows.  
+2. A valve closes suddenly to build pressure in the pipe.  
+3. The pressure pushes water upward against gravity through the pipe.  
+4. Water exits the pipe at the farm, providing the needed supply.
+
+=== Q0036 ===
+1. Build a water tank at the stream's height to store the falling water.  
+2. Install a valve to control the flow of water from the tank to the farm.  
+3. Construct a pipe to transport water from the tank to the farm's need.  
+4. Use a pressure system to deliver water efficiently through the pipe.
+
+=== Q0037 ===
+1. A large, sturdy vessel to collect and hold water.  
+2. A pipe to channel water from the stream to the vessel.  
+3. Valves to control the flow of water into and out of the vessel.  
+4. A slope or incline to allow water to flow naturally into the vessel.
+
+=== Q0038 ===
+1. A siphon tube to channel water from the stream to the farm.  
+2. A reservoir to store water when the siphon is active.  
+3. Valves to control the siphon's start and stop.  
+4. A check valve to prevent backflow when the siphon stops.
+
+=== Q0039 ===
+1. Valve closes abruptly to stop water flow.  
+2. Sudden stop creates pressure surge in pipe.  
+3. Pressurized water forces itself upward.  
+4. Closed vessel captures and directs the water.
+
+=== Q0040 ===
+1. Valve closes suddenly to stop water flow.  
+2. Pressurized water pushes against the wall.  
+3. Pressure forces water through a crack into a vessel.  
+4. Vessel collects water for the farm's use.
+
+=== Q0041 ===
+1. A pipe runs from the stream to the farm's height.  
+2. A valve opens when water pressure builds up.  
+3. The valve closes when water flow decreases.  
+4. Water flows upward through the pipe to the farm.
+
+=== Q0042 ===
+1. A pipe from the stream to the farm's elevation.  
+2. A valve to control water flow into the farm.  
+3. A closed vessel to store water at the farm.  
+4. A mechanism to release stored water when needed.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0043 ===
+The key mechanism involves using the motion of a flowing liquid to create pressure changes. When a valve is closed, the moving water stops abruptly, creating a sudden pressure increase that forces water upward. This works because the kinetic energy of the flowing water is converted into pressure, allowing water to be pushed against gravity into a higher location.
+
+=== Q0044 ===
+The key mechanism involves using water flow to create pressure. When water is stopped suddenly, it builds pressure, pushing water through a pipe. This pressure forces water to move against gravity, allowing water to be lifted and directed to the farm.
+
+=== Q0045 ===
+The key mechanism involves using the motion of a flowing fluid to create pressure changes. When a valve is closed, the fluid's momentum pushes against the wall, creating a sudden surge of pressure that can force water through a crack or into a vessel. This works because the fluid's kinetic energy is converted into pressure, allowing water to be directed against resistance.

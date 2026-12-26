@@ -1,0 +1,100 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T19
+
+PROBLEM
+A device with two microphones one hand apart must indicate from which of about fifteen directions in front of it a click comes. The arrival times differ by less than a thousandth of a second. The available electronic parts are too slow to measure so short a time. There are, however, cheap wires that delay a signal by a tiny fixed amount per piece, and simple detectors which respond only if two signals arrive at the same moment. Computers and additional microphones are not available.
+
+PASS REQUIRES
+Send left and right signals through chains of delay wires from opposite ends (or with different delay combinations) along a row of about fifteen coincidence detectors; the detector that responds indicates the direction.
+
+FAILS IF
+Measuring time directly, computer, more microphones, loudness only; detectors without different delays.
+
+=== N286 ===
+How it works: Two microphones capture the click. Wires delay signals from each microphone to match the sound's origin. Detectors check for simultaneous signals.  
+Why it works: Delayed signals align when the sound source is directly in front. Detectors trigger only when signals match, indicating the direction.  
+How it meets the restrictions: Uses only wires and detectors, no computers or extra microphones. Delays are tiny and fixed, matching the time difference.
+
+=== N287 ===
+How it works: Two microphones are placed one hand apart. Signals from each microphone are sent along separate wires. One wire runs along a row of cells in one direction, and the other runs in the opposite direction. Detectors check for simultaneous signals. If the sound comes from the left, the signals meet at a specific point in the row.
+
+Why it works: The delay caused by the wires ensures that signals from different directions meet at specific points. Detectors trigger only when signals align, indicating the direction of the click.
+
+How it meets the restrictions: Uses only wires and detectors, no computers or additional microphones. Delays are controlled by wire length, meeting the time difference requirement.
+
+=== N288 ===
+How it works: Connect wires between the microphones to create delays that match the maximum time difference. When a click occurs, the delayed signal from the front microphone aligns with the undelayed signal from the back, triggering the detector.  
+Why it works: The wires introduce a fixed delay, matching the time difference between clicks from different directions. When the click comes from the direction where the delay matches, the signals align.  
+How it meets the restrictions: Uses only wires and detectors, no computers or additional microphones, and achieves the needed precision with simple, cheap components.
+
+=== N289 ===
+How it works: Use wires to create fixed time delays between microphones. Clicks are detected by comparing delayed signals.  
+Why it works: Differences in arrival times are matched by adjusting wire lengths to align signals. Detectors trigger only when signals match.  
+How it meets the restrictions: Wires provide precise, cheap delays. Detectors require no electronics, meeting speed and cost limits.
+
+=== N290 ===
+How it works: Connect wires between the two microphones to delay signals so that the arrival times match the click's direction. Use detectors to identify when signals align.  
+Why it works: Wires adjust signal timing to match the click's direction, and detectors find matching times, mimicking the barn owl's auditory processing.  
+How it meets the restrictions: Uses only wires and detectors, no computers or extra microphones, fitting the available parts and constraints.
+
+=== N291 ===
+How it works: Connect wires of known delay between microphones to match arrival times. Use detectors to find where signals align.  
+Why it works: Wires adjust signal timing to match click arrival times. Detectors identify synchronized signals, indicating the click's direction.  
+How it meets the restrictions: Uses only wires and detectors, no computers or extra microphones. Delays are precise and cheap.
+
+=== N292 ===
+How it works: Connect wires between the two microphones to create delays that match the time difference between clicks from different directions. When a click occurs, the delayed signal from the second microphone aligns with the original signal from the first, triggering the detector.  
+Why it works: The wires introduce controlled delays, matching the time difference between clicks from specific directions, allowing the detector to identify when signals align.  
+How it meets the restrictions: Uses only wires and detectors, no computers or additional microphones, and achieves the required precision with available parts.
+
+=== N293 ===
+How it works: Two delay wires are connected between the microphones and a row of coincidence detectors. Each detector is connected to one wire from each microphone. When a sound arrives, the delay wires adjust the signal timing so that only the detector where the signals align fires.  
+Why it works: The delay wires create a fixed time difference, allowing the coincidence detectors to identify the point where signals match, indicating the sound's direction.  
+How it meets the restrictions: Uses only delay wires and detectors, avoiding expensive components and extra microphones.
+
+=== N294 ===
+How it works: Two delay wires are connected between the microphones and a row of coincidence detectors. Each detector is paired with a specific delay. When a click occurs, the delayed signals align at a detector, indicating the direction.
+
+Why it works: The delay wires create a time difference that matches the sound's arrival time difference. Coincidence detectors trigger only when signals align, pinpointing the direction based on the detector's position.
+
+How it meets the restrictions: Uses only delay wires and detectors, no computers or extra microphones, fitting the budget and component constraints.
+
+=== N295 ===
+How it works: Connect wires between the two microphones to delay signals so that the arrival times match the click's direction. Use detectors to identify when signals align.  
+Why it works: Wires create fixed delays, mimicking the time difference from the click's direction. Detectors find matching signals, indicating the click's origin.  
+How it meets the restrictions: Uses only wires and detectors, no computers or extra microphones, fitting the available parts.
+
+=== N296 ===
+How it works: Use wires to create delays that match the expected time differences between signals from the two microphones. When a click occurs, the delayed signals are routed to detectors, which trigger only if the signals align.  
+Why it works: The time difference between clicks is matched by the wire delays, ensuring detectors activate only when signals arrive simultaneously, indicating the click's direction.  
+How it meets the restrictions: Uses only wires and detectors, avoiding computers and additional microphones, and achieves precise timing with physical delays.
+
+=== N297 ===
+How it works: Use wires to create fixed delays between microphones. Clicks are detected by comparing delayed signals.  
+Why it works: Differences in arrival times are matched by adjusting wire lengths, aligning signals when the click originates in a specific direction.  
+How it meets the restrictions: Wires provide precise, fixed delays; detectors trigger only when signals align, avoiding need for fast electronics.
+
+=== N298 ===
+How it works: Two microphones are placed one hand apart. Signals from a click are sent through wires of different lengths to match arrival times. Detectors check for simultaneous signals.  
+Why it works: Wires delay signals by fixed amounts, aligning arrival times based on sound source direction. Detectors trigger only when signals match, indicating the direction.  
+How it works: Wires delay signals by fixed amounts, aligning arrival times based on sound source direction. Detectors trigger only when signals match, indicating the direction.  
+How it meets the restrictions: Uses only wires and detectors, no computers or extra microphones, meeting cost and speed constraints.
+
+=== N299 ===
+How it works: Connect wires between the two microphones to create a delay network. Adjust wire lengths so that clicks from certain directions cause the signals to align at the detectors.  
+Why it works: Wires introduce fixed delays, matching the time difference between clicks from specific directions. When aligned, detectors trigger.  
+How it meets the restrictions: Uses only wires and detectors, no computers or extra microphones. Delays are precise enough to match the tiny time differences.
+
+=== N300 ===
+How it works: Two delay wires are connected between the microphones and a row of coincidence detectors. Each detector is connected to one microphone via a wire that introduces a fixed delay. When a click occurs, the signals from the microphones travel different paths, and only the detector where the signals arrive simultaneously triggers.
+
+Why it works: The difference in arrival time is compensated by the delay wires, ensuring that signals from the same direction arrive at the same detector. The position of the triggered detector indicates the direction of the click.
+
+How it meets the restrictions: Uses only delay wires and coincidence detectors, which are cheap and simple, without computers or additional microphones.

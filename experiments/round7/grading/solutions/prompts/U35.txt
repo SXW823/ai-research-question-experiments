@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U35
+
+PROBLEM
+A flat camera platform hangs thirty meters above a colony of shy seabirds. The birds look up, see its dark outline against the bright sky, and flee. The platform cannot hang higher or anywhere else. Painting its underside white was not enough, as the underside gets no light and still looks dark. The brightness of the sky changes with clouds and time of day. Electric power and light sensors are available on the platform.
+
+PASS CRITERIA
+Required: the underside carries lamps or a luminous surface; its brightness (and preferably color) is matched to the sky behind it; a light sensor measures the sky above and constantly adjusts it, so that the outline disappears.
+
+FAILS IF
+Only paint or mirrors; permanently constant light without matching; higher or other position; covering that itself is dark.
+
+=== Q0709 ===
+How it works: Install dynamic LED panels on the platform that adjust brightness based on ambient light levels and cloud cover.  
+Why it works: The LEDs mimic the reflective surface of the sea, making the platform appear lighter and less threatening to the birds.  
+How it meets the restrictions: The system uses available power and sensors to adjust brightness, avoiding the need for additional infrastructure or changes to the platform's position.
+
+=== Q0710 ===
+How it works: The platform's underside is equipped with luminous panels that glow when a light sensor detects darkness.  
+Why it works: The panels emit light when it's dark, making the platform's underside bright against the sky, so the birds don't see it as dark.  
+How it meets the restrictions: The system uses available electric power and light sensors, and the panels only activate in darkness, avoiding excessive energy use.
+
+=== Q0711 ===
+How it works: Install motion-sensitive lights on the platform to illuminate its underside.  
+Why it works: The lights activate when birds approach, creating a bright spot that contrasts with the dark platform, encouraging the birds to stay.  
+How it meets the restrictions: The lights use available power and sensors, avoid altering the platform's position, and do not require painting, as the underside is already white.
+
+=== Q0712 ===
+How it works: Use a surface that changes reflectivity with ambient light.  
+Why it works: The surface adjusts to match the surrounding sky's brightness, making the platform less visible to the seabirds. When the sky is bright, the surface reflects more light, blending with the background. When the sky is dark, it becomes less reflective, avoiding glare.  
+How it meets the restrictions: It doesn’t require painting the underside, uses available sensors, and adjusts in real time without altering the platform’s position.
+
+=== Q0713 ===
+How it works: Use reflective material on the platform’s underside to enhance visibility.  
+Why it works: The reflective material increases the platform’s brightness against the sky, making it more visible to the seabirds and reducing their flight response.  
+How it meets the restrictions: The solution does not require changing the platform’s height, painting, or adding timers or sensors, and uses available resources efficiently.
+
+=== Q0714 ===
+How it works: The platform's underside is made luminous using embedded LEDs, controlled by a light sensor to adjust brightness based on sky conditions.  
+Why it works: The glowing underside creates a bright, contrasting background against the dark platform, making the platform less visible to the seabirds.  
+How it meets the restrictions: The system uses available electric power and light sensors, avoids painting, and remains fixed at thirty meters.
+
+=== Q0715 ===
+How it works: Install dynamic LED panels on the platform that adjust brightness based on ambient light levels and cloud cover.  
+Why it works: The LEDs mimic the natural brightness of the sky, making the platform appear lighter from below and less conspicuous to the birds.  
+How it meets the restrictions: The system uses available power and sensors to adjust lighting without altering the platform's position or structure.
+
+=== Q0716 ===
+How it works: Install motion-sensitive lights on the platform to illuminate its underside.  
+Why it works: The lights activate when seabirds detect the platform's outline, making the underside appear bright and white, confusing the birds and preventing them from fleeing.  
+How it meets the restrictions: The lights use available power and sensors, avoid altering the platform's position, and do not require painting, adhering to all constraints.
+
+=== Q0717 ===
+How it works: The platform's underside is equipped with luminous panels that glow when a light sensor detects darkness.  
+Why it works: The panels emit light during low-light conditions, making the platform's underside visible to the birds, preventing them from fleeing.  
+How it meets the restrictions: The system uses available electric power and light sensors, and the panels only activate when needed, avoiding unnecessary energy use.
+
+=== Q0718 ===
+How it works: Install dynamic LED panels on the platform that adjust brightness based on ambient light levels and cloud cover.  
+Why it works: The LEDs mimic the reflective surface of water, making the platform appear lighter and less threatening to the birds.  
+How it meets the restrictions: The system uses available power and sensors to adjust brightness, avoiding the need for additional infrastructure or changes to the platform's position.
+
+=== Q0719 ===
+How it works: Install a bright, white light on the platform's top and adjust it to match changing sky conditions. The light reflects off the platform's surface to create a bright, white outline that contrasts with the sky.  
+Why it works: The light mimics natural sky brightness, making the platform appear bright against the sky, confusing the seabirds and preventing them from fleeing.  
+How it meets the restrictions: The light uses available electric power and sensors, and the platform cannot be moved, so the solution is fixed and compliant.
+
+=== Q0720 ===
+How it works: Use a reflective coating on the platform's underside and adjust its reflectivity based on ambient light levels.  
+Why it works: The reflective coating increases the platform's brightness against the sky, while adjusting reflectivity ensures it remains visible enough to avoid startling the birds.  
+How it meets the restrictions: The solution uses available light sensors and electric power, avoiding the need for additional materials or structural changes.

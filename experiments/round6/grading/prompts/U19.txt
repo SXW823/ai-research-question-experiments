@@ -1,0 +1,79 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U19
+
+PROBLEM
+Workers in a tunnel rely on a gas detector that sounds a siren when gas appears. Last month the detector was broken for a week, and nobody noticed, for a broken detector is just as silent as a working one in clean air. The workers can hear the device but not see it, and they have no time to check it. Radio and a second detector are not available. Loudspeaker and electronics of the device may be changed.
+
+PASS CRITERIA
+Required: the device gives a soft regular sound as long as it is working (tied to actual working order) and the air is clean; if the sound stops, the workers know that there is no protection and react/leave. Stating that the sound is made only while the detector works, or that it stops when the detector fails, is enough; how the circuit does this is optional. The siren for gas stays clearly different or the stop itself is the alarm.
+
+FAILS IF
+Only a louder siren; a second detector; checks by people; a sign that is only visible; a sound only when a fault is detected by the broken device itself.
+
+=== Q457 ===
+How it works: Workers use a quiet, regular sound from the gas detector when it is working, combined with a trained lookout who notices the sound and alerts others.  
+Why it works: The sound is consistent and easily detectable, even when the detector is silent. The lookout can identify the sound and alert workers, ensuring safety.  
+How it meets the restrictions: No radio or second detector is needed. The solution uses existing equipment and relies on human observation, adhering to the constraints.
+
+=== Q458 ===
+How it works: Install a quiet, regular sound generator that operates continuously when the gas detector is active. The sound is subtle but consistent, alerting workers to the device's presence and functionality.  
+Why it works: The sound provides a reliable auditory cue, ensuring workers know the detector is working even if it doesn’t emit a siren. It mimics the normal operation sound, making it easy to recognize.  
+How it meets the restrictions: No radio or second detector is needed. The solution uses existing infrastructure, avoids visual detection, and doesn’t require additional electronics or time for checks.
+
+=== Q459 ===
+How it works: Install a vibration sensor near the detector that triggers an alarm when the device is active.  
+Why it works: The vibration sensor detects movement or activity from the gas detector, providing an audible alert even if the siren is broken.  
+How it works: The sensor is placed in a location where it can detect the detector's vibrations without requiring visual or auditory checks. It meets the restrictions by not needing radio, a second detector, or changes to the loudspeaker or electronics.
+
+=== Q460 ===
+How it works: Install a quiet, regular sound generator that operates continuously when the gas detector is active. The sound is subtle but consistent, alerting workers to the device’s presence and function.  
+Why it works: The sound provides a reliable auditory cue, ensuring workers know the detector is working even if it doesn’t emit a siren.  
+How it meets the restrictions: The sound generator is unobtrusive, doesn’t require radio or electronics changes, and doesn’t interfere with the detector’s function.
+
+=== Q461 ===
+How it works: Install a vibration sensor near the detector that triggers an alarm when the device is not functioning.  
+Why it works: The vibration sensor detects movement or lack thereof, indicating the detector is broken.  
+How it meets the restrictions: No radio or electronics are needed; the solution is silent, invisible, and does not require time to check.
+
+=== Q462 ===
+How it works: Install a vibration sensor near the gas detector to detect movement when gas is present.  
+Why it works: The vibration sensor triggers an alarm when the detector's internal mechanisms move due to gas detection, bypassing the silent failure.  
+How it meets the restrictions: No visual or auditory changes are needed, no external devices are added, and it works with existing infrastructure.
+
+=== Q463 ===
+How it works: Install a vibration sensor near the gas detector to detect movement caused by the siren.  
+Why it works: The siren's vibration is unique and can be detected by the sensor even when the detector is out of sight.  
+How it works: The sensor triggers an alarm or alert to the workers, ensuring they know the detector is active.  
+How it meets the restrictions: No visual or auditory checks are needed, and it doesn't require radio, electronics, or additional equipment.
+
+=== Q464 ===
+How it works: Workers use a quiet, regular sound from the gas detector when it is functioning, which they can hear but not see. When the detector is broken, they rely on a prearranged silent signal, like a peeping meerkat, to indicate danger.  
+Why it works: The sound is consistent and detectable, allowing workers to notice when the detector is working. The meerkat-like signal serves as a silent, reliable alert when the detector is broken.  
+How it meets the restrictions: It uses only audible signals, no radio or electronics changes, and avoids visible cues, fitting the constraints of the environment.
+
+=== Q465 ===
+How it works: Workers use a quiet, regular sound from the gas detector when it is working, which they can hear but not see. When the detector is broken, they notice the absence of this sound and become cautious, stopping work until they confirm the detector is functional.  
+Why it works: The sound provides a reliable auditory cue that workers can detect even when they cannot see the device. Without this sound, they cannot know if the detector is working.  
+How it meets the restrictions: The solution uses only the existing detector and relies on auditory detection, avoiding the need for radio, loudspeaker, or additional equipment. It does not require changing the device’s electronics or adding new systems.
+
+=== Q466 ===
+How it works: Install a vibration sensor near the detector that triggers an alarm when the device is not functioning.  
+Why it works: The vibration sensor detects movement or lack thereof, indicating the detector is broken.  
+How it meets the restrictions: No radio or electronics are needed; it uses physical movement detection, which is silent and unobtrusive.
+
+=== Q467 ===
+How it works: Install a vibration sensor near the detector that triggers an alarm when the device is not functioning.  
+Why it works: The vibration sensor detects movement or lack thereof, indicating the detector is broken.  
+How it meets the restrictions: No radio or electronics are needed; it uses physical movement detection, which is silent and unobtrusive.
+
+=== Q468 ===
+How it works: Install a quiet, regular sound generator that emits a consistent, low-level sound while the gas detector operates. Workers notice the sound instead of the siren, ensuring they are alerted to gas presence.  
+Why it works: The sound generator provides a reliable, constant auditory cue that workers can detect even when the detector is silent. It mimics the siren but is less disruptive.  
+How it meets the restrictions: No radio or second detector is needed. The solution uses existing equipment and does not require additional electronics or time for checks.

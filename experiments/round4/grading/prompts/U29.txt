@@ -1,0 +1,98 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U29
+
+PROBLEM
+An inspection device is to move through a slippery, winding pipe the width of an arm. Wheels, tracks and propellers slip or get stuck, there is no current of water, and a cable cannot pull it. The device consists of a chain of five soft segments. Each segment can do only one thing: become short and thick or long and thin. When thick, it presses firmly against the wall of the pipe.
+
+PASS CRITERIA
+Required: thick segments anchor against the wall while other segments become long and thin and push forward (or short and are pulled up); the thick zone travels along the chain (opposite to the direction of travel, or an equivalent valid sequence), so that at any time at least one segment is anchored; repetition moves the device forward.
+
+FAILS IF
+Wheels, tracks, propellers, cable; all segments changing at the same time; changing thickness without anchoring order.
+
+=== Q745 ===
+How it works: The device uses a chain of five soft segments that alternately become thick and thin, mimicking the worm's movement. When thick, a segment presses against the pipe wall, while the thin segment extends forward, creating a wave-like motion.
+
+Why it works: The alternating thickening and thinning of segments allows the device to move through the pipe by pushing against the walls, similar to how the worm moves through the paper. This motion is continuous and self-propelling.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move without slipping, as they adjust their shape to fit the pipe's winding and slippery surface.
+
+=== Q746 ===
+How it works: The device uses segments that alternate between thick and thin. When thick, they press against the pipe wall, and when thin, they allow the chain to bend and move forward like a worm.
+
+Why it works: The alternating thick and thin segments create a wave-like motion, pushing the device forward without slipping. The segments adapt to the pipe's shape, allowing movement through tight spaces.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move independently, adapting to the pipe's texture and width, avoiding getting stuck or slipping.
+
+=== Q747 ===
+How it works: The device uses a chain of five soft segments that alternately become short and thick or long and thin. When thick, they press against the pipe wall, creating friction. As segments change shape, they push the device forward like a worm moving through soil.
+
+Why it works: The segments' ability to change shape allows them to grip and move along the pipe's surface, mimicking the worm's movement. The alternating thickness creates a wave-like motion that propels the device forward without slipping.
+
+How it meets the restrictions: The device uses no wheels, tracks, or cables, and relies on shape changes for movement, working in a slippery, winding pipe without water currents.
+
+=== Q748 ===
+How it works: The device uses segments that alternate between short and thick, and long and thin, mimicking the worm's movement. When thick, segments press against the pipe wall, and when thin, they extend forward, creating a wave-like motion.
+
+Why it works: This wave-like movement allows the device to move through the pipe without slipping, as each segment adapts to the pipe's shape and texture, similar to the worm's burrowing.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments' ability to change shape allows movement in a slippery, winding pipe without water current or external power.
+
+=== Q749 ===
+How it works: A chain of five flexible segments, each capable of expanding and contracting, is linked together. When a segment expands, it presses against the pipe wall, creating friction to move forward. As it contracts, it pulls the next segment forward, creating a wave-like motion.
+
+Why it works: The segments' ability to change shape allows them to move through the pipe without slipping, using friction against the walls rather than wheels or cables.
+
+How it meets the restrictions: The design avoids wheels, tracks, and cables, uses no water current, and works in a narrow, winding pipe by relying on flexible, shape-changing segments.
+
+=== Q750 ===
+How it works: The device uses segments that alternate between thick and thin. When thick, they press against the pipe wall, and when thin, they allow the chain to bend and move forward like a worm.  
+Why it works: The alternating thickness creates a wave-like motion, pushing the device forward without slipping. The segments adjust to the pipe's curvature.  
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move independently, adapting to the pipe's shape and slipperiness.
+
+=== Q751 ===
+How it works: The device uses a chain of five soft segments that alternately become short and thick or long and thin, mimicking the worm's movement. When thick, each segment presses against the pipe wall, creating friction. The segments move in a wave-like pattern, with one segment thickening while the next becomes thin, pushing the device forward.  
+
+Why it works: The sequential thickening and thinning of segments allow the device to navigate the pipe by creating a wave motion, similar to how the worm moves through the paper. The firm contact with the wall provides the necessary traction without slipping.  
+
+How it meets the restrictions: The device uses no wheels, tracks, or cables, and relies on the segments' shape changes for movement, making it suitable for a slippery, winding pipe with no water current.
+
+=== Q752 ===
+How it works: The device uses a chain of five soft segments that alternately become short and thick or long and thin, mimicking the worm's movement. When thick, segments press against the pipe wall, and when thin, they slide forward.
+
+Why it works: The alternating thickening and thinning creates a wave-like motion, allowing the device to move through the pipe by pushing against the walls, similar to the worm's burrowing.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move without slipping, adapting to the pipe's winding and slippery surface.
+
+=== Q753 ===
+How it works: The device uses a chain of five soft segments that alternately become thick and thin, mimicking the worm's movement. When thick, a segment presses against the pipe wall, while the thin segment extends forward, creating a wave-like motion.
+
+Why it works: This wave-like movement allows the device to move through the pipe without slipping, as each segment adapts to the pipe's curvature and texture, similar to the worm's burrowing.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move independently, avoiding slippage and sticking, and the design works in a slippery, winding pipe with no water current.
+
+=== Q754 ===
+How it works: The device uses segments that alternate between thick and thin. When thick, they press against the pipe wall, and when thin, they allow the chain to bend and move forward like a worm.  
+Why it works: The alternating thick and thin segments create a wave-like motion, pushing the device forward without slipping.  
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move independently, adapting to the pipe’s winding shape and slippery surface.
+
+=== Q755 ===
+How it works: The device uses segments that alternate between short and thick, and long and thin, mimicking the worm's movement. When thick, they press against the pipe wall, and when thin, they slide forward.
+
+Why it works: This wave-like motion allows the device to move through the pipe without slipping, as the thick segments grip the wall and the thin segments push forward, similar to the worm's burrowing.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move independently, adapting to the pipe's winding and slippery surface without relying on water currents.
+
+=== Q756 ===
+How it works: The device uses a chain of five soft segments that alternately shorten and thicken. When thin, a segment presses against the pipe wall, pushing the device forward. As it thickens, it grips the pipe, allowing the next segment to take its place and continue movement.
+
+Why it works: The alternating thickening and thinning mimics the worm's movement, using friction against the pipe wall to move without slipping or getting stuck.
+
+How it meets the restrictions: No wheels, tracks, or cables are needed. The segments move sequentially, adapting to the pipe's winding shape and slippery surface without relying on water currents.

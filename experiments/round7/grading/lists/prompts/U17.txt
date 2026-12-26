@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U17
+
+SOURCE TEXT
+The planetarium for finches. Emlen raised young buntings without a view of the sky. In autumn they were allowed under his artificial stars. He had played a trick on them: his sky circled around the wrong star. When the time of migration came, the birds took that wrong star for north. They had not learned any constellation by heart. Over many nights they had noticed which part of the sky stays put while everything else travels in circles around it.
+
+PROBLEM
+A camera is fixed to the ceiling of a windowless round hall that turns very slowly, about once a day, around a vertical axis. Through a round opening it looks straight down at a floor far below with thousands of light specks, which do not turn. Nobody knows which point in the image lies on the axis of rotation. The camera has no compass, no gyroscope and no map of the specks, and the specks all look alike. It can store images and has a whole night of time.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: take pictures over a longer time and compare them (or a long exposure); specks appear to move along circular arcs; the point that stays still, or the common center of all arcs, is the axis of rotation.
+
+FAILS IF
+Compass, gyroscope, known map; a single picture; taking the image center or the brightest speck.
+
+KEY ELEMENTS
+1. arcs described by the specks in the image
+2. pictures taken over a long time
+
+--- LISTS ---
+
+=== Q0601 ===
+1. Capture sequential images of the specks over time to track their movement.  
+2. Identify specks that remain stationary to determine the rotation axis.  
+3. Use the consistent movement of specks to calculate the rotation rate.  
+4. Align the camera's output based on the detected axis and rotation direction.
+
+=== Q0602 ===
+1. Capture images of the specks at regular intervals.  
+2. Track the position of each speck over time.  
+3. Identify the speck that remains in the same position relative to the camera.  
+4. Align the camera's axis with the stationary speck's position.
+
+=== Q0603 ===
+1. Capture images at regular intervals to track speck movement.  
+2. Use cross-correlation to detect consistent patterns in speck positions.  
+3. Identify the speck that remains stationary across all images.  
+4. Align the camera based on the position of the stationary speck.
+
+=== Q0604 ===
+1. Capture images of the specks at regular intervals over the night.  
+2. Compare the positions of specks across multiple images to find consistent patterns.  
+3. Identify the speck position that remains unchanged in all images as the axis.  
+4. Use the fixed speck to align the camera's reference frame with the hall's rotation.
+
+=== Q0605 ===
+1. Use a fixed reference point in the environment.  
+2. Track the movement of specks over time.  
+3. Identify consistent patterns in their positions.  
+4. Align the camera's axis with the detected pattern.
+
+=== Q0606 ===
+1. Capture images of the specks at regular intervals.  
+2. Track the position of each speck over time.  
+3. Identify the speck that remains in the same position across images.  
+4. Align the camera so the axis of rotation is perpendicular to the speck's position.
+
+=== Q0607 ===
+1. Track the positions of light specks over time to detect consistent movement patterns.  
+2. Use the slow rotation to observe how specks shift relative to each other.  
+3. Identify the speck that remains stationary in the camera's image.  
+4. Align the camera's reference frame with the detected stationary speck.
+
+=== Q0608 ===
+1. Capture images at regular intervals to track movement patterns.  
+2. Identify consistent speck positions to detect fixed reference points.  
+3. Use multiple images to calculate rotational axis direction.  
+4. Align the camera's stored images to determine the fixed axis.
+
+=== Q0609 ===
+1. Camera captures images of stationary light specks on the floor.  
+2. Hall rotates slowly once daily around a vertical axis.  
+3. Camera stores images to track movement of specks over time.  
+4. Specks’ consistent positions help identify the axis of rotation.
+
+=== Q0610 ===
+1. Record the position of light specks over time to detect patterns.  
+2. Use the slow rotation to track the movement of specks relative to the camera.  
+3. Identify the speck that remains stationary as the reference point.  
+4. Align the camera so the stationary speck is centered in the view.
+
+=== Q0611 ===
+1. Capture images at regular intervals to track speck movement.  
+2. Use multiple images to detect consistent patterns in speck positions.  
+3. Identify the speck that moves least between images as the axis point.  
+4. Calculate the rotation axis from the least-moving speck's position.
+
+=== Q0612 ===
+1. Camera records images of light specks over time.  
+2. Hall rotates slowly once per day around a vertical axis.  
+3. Specks remain stationary relative to the floor.  
+4. Camera uses stored images to detect motion and determine axis.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0613 ===
+Animals rely on celestial cues for navigation. In the text, finches use a fixed star for direction, but the artificial star is misplaced, leading them to migrate incorrectly. The key mechanism is using a fixed reference point in a rotating environment to determine direction.
+
+=== Q0614 ===
+Animals rely on celestial cues for navigation. In the text, finches use a fixed star to determine direction, even though it's not the true north. This works because they learn the relative positions of stars, allowing them to orient themselves despite the star's incorrect position.
+
+=== Q0615 ===
+Animals rely on celestial cues for navigation. In the text, finches use a fixed star for direction, but a misaligned star leads them astray. This shows how reliance on a fixed reference point can result in errors if that point is incorrect.

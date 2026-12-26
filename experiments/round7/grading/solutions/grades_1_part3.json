@@ -1,0 +1,1202 @@
+{
+"Q0481": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0482": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0483": {
+"pass": false,
+"other": false,
+"note": "靠降低风速让沙沉积，没有在水中减弱波浪和水流；拿不准"
+},
+"Q0484": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0485": {
+"pass": false,
+"other": false,
+"note": "种沙滩草挡风沙，不是在浅水里减弱波浪让泥沉积"
+},
+"Q0486": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0487": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0488": {
+"pass": false,
+"other": false,
+"note": "用编织垫铺盖海岸地面，不是水中透水的障碍；拿不准"
+},
+"Q0489": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0490": {
+"pass": false,
+"other": false,
+"note": "种沙滩草挡风沙，不是在浅水里减弱波浪让泥沉积"
+},
+"Q0491": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0492": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0493": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0494": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0495": {
+"pass": false,
+"other": false,
+"note": "依赖机械隔栏和预先划分的车道，不是局部规则自行成道"
+},
+"Q0496": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0497": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0498": {
+"pass": false,
+"other": false,
+"note": "依赖机械隔栏和预先划分的车道，不是局部规则自行成道"
+},
+"Q0499": {
+"pass": false,
+"other": false,
+"note": "让笨重的满载者避让空载者，规则自相矛盾，也没有分道"
+},
+"Q0500": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0501": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0502": {
+"pass": false,
+"other": false,
+"note": "让笨重的满载者避让空载者，规则自相矛盾，也没有分道"
+},
+"Q0503": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0504": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0505": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0506": {
+"pass": false,
+"other": false,
+"note": "慢慢旋转并下压，没有抵消反作用的两半交替"
+},
+"Q0507": {
+"pass": false,
+"other": false,
+"note": "没有说明一部分拉住、另一部分推进的交替"
+},
+"Q0508": {
+"pass": false,
+"other": false,
+"note": "一半固定、另一半推入，没有交替进行，走不深；拿不准"
+},
+"Q0509": {
+"pass": false,
+"other": false,
+"note": "一半固定、另一半推入，没有交替进行，走不深；拿不准"
+},
+"Q0510": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0511": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0512": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0513": {
+"pass": false,
+"other": false,
+"note": "弹簧式折叠段靠下压锁定，没有倒刺交替"
+},
+"Q0514": {
+"pass": false,
+"other": false,
+"note": "一半固定、另一半推入，没有交替进行，走不深；拿不准"
+},
+"Q0515": {
+"pass": false,
+"other": false,
+"note": "依赖旋转运动来稳定，会使着陆器打转；拿不准"
+},
+"Q0516": {
+"pass": false,
+"other": false,
+"note": "一半固定、另一半推入，没有交替进行，走不深；拿不准"
+},
+"Q0517": {
+"pass": false,
+"other": false,
+"note": "有螺旋搜索，但没有说缠绕灯柱，只说调整并靠张力固定；拿不准"
+},
+"Q0518": {
+"pass": false,
+"other": false,
+"note": "没有搜索动作，靠另加的抓握结构而非缠绕"
+},
+"Q0519": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0520": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0521": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0522": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0523": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0524": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0525": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0526": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0527": {
+"pass": false,
+"other": false,
+"note": "没有搜索动作，只说碰到以后怎么做；拿不准"
+},
+"Q0528": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0529": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0530": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0531": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0532": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0533": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0534": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0535": {
+"pass": false,
+"other": false,
+"note": "没有说门重新关上；拿不准"
+},
+"Q0536": {
+"pass": false,
+"other": false,
+"note": "没有说门重新关上；拿不准"
+},
+"Q0537": {
+"pass": false,
+"other": false,
+"note": "门先打开、之后才慢慢抽水，没有预先储存负压"
+},
+"Q0538": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0539": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0540": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0541": {
+"pass": false,
+"other": false,
+"note": "没有放在保温层外的散热板，说金属板包住箱子是为了减少散热；拿不准"
+},
+"Q0542": {
+"pass": false,
+"other": false,
+"note": "散热器流量恒定，没有按温度控制，且装在箱内"
+},
+"Q0543": {
+"pass": false,
+"other": false,
+"note": "有按温度调节的阀，但没有保温层外的散热板；拿不准"
+},
+"Q0544": {
+"pass": false,
+"other": false,
+"note": "白天不散热、夜里散热，正好相反，也没有温控"
+},
+"Q0545": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0546": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0547": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0548": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0549": {
+"pass": false,
+"other": false,
+"note": "有按温度调节的阀，但没有保温层外的散热板；拿不准"
+},
+"Q0550": {
+"pass": false,
+"other": false,
+"note": "使用制冷剂回路"
+},
+"Q0551": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0552": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0553": {
+"pass": false,
+"other": false,
+"note": "没有说明用什么办法找出不动的位置"
+},
+"Q0554": {
+"pass": false,
+"other": false,
+"note": "说把板放在有沙的表面上，不是把沙撒在板上；拿不准"
+},
+"Q0555": {
+"pass": false,
+"other": false,
+"note": "靠系绳或拉线观察，不能可靠显示节线，也没有撒颗粒"
+},
+"Q0556": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0557": {
+"pass": false,
+"other": false,
+"note": "靠系绳或拉线观察，不能可靠显示节线，也没有撒颗粒"
+},
+"Q0558": {
+"pass": false,
+"other": false,
+"note": "靠系绳或拉线观察，不能可靠显示节线，也没有撒颗粒"
+},
+"Q0559": {
+"pass": false,
+"other": false,
+"note": "没有说明用什么办法找出不动的位置"
+},
+"Q0560": {
+"pass": false,
+"other": false,
+"note": "靠系绳或拉线观察，不能可靠显示节线，也没有撒颗粒"
+},
+"Q0561": {
+"pass": false,
+"other": false,
+"note": "靠系绳或拉线观察，不能可靠显示节线，也没有撒颗粒"
+},
+"Q0562": {
+"pass": false,
+"other": false,
+"note": "用金属棒敲击找节点，没有撒颗粒"
+},
+"Q0563": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0564": {
+"pass": false,
+"other": false,
+"note": "用柔软材料看哪里不动，办法含糊，没有撒颗粒；拿不准"
+},
+"Q0565": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0566": {
+"pass": false,
+"other": false,
+"note": "标识没有说明能显示哪本是原件，只改可疑的一本；拿不准"
+},
+"Q0567": {
+"pass": false,
+"other": false,
+"note": "制作两份副本互相比对，不能可靠分辨原件"
+},
+"Q0568": {
+"pass": false,
+"other": false,
+"note": "所说的帽子标记含糊矛盾，没有说清何时加标记、如何区分原件；拿不准"
+},
+"Q0569": {
+"pass": false,
+"other": false,
+"note": "把未盖章的新抄本当作正确，反过来改原件"
+},
+"Q0570": {
+"pass": false,
+"other": false,
+"note": "所说的帽子标记含糊矛盾，没有说清何时加标记、如何区分原件；拿不准"
+},
+"Q0571": {
+"pass": false,
+"other": false,
+"note": "抄两份互相核对，等于第三个版本，不能分辨原件"
+},
+"Q0572": {
+"pass": false,
+"other": false,
+"note": "制作两份副本互相比对，不能可靠分辨原件"
+},
+"Q0573": {
+"pass": false,
+"other": false,
+"note": "抄两份互相核对，等于第三个版本，不能分辨原件"
+},
+"Q0574": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0575": {
+"pass": false,
+"other": false,
+"note": "抄两份互相核对，等于第三个版本，不能分辨原件"
+},
+"Q0576": {
+"pass": false,
+"other": false,
+"note": "同时修改两本，没有以原件为准"
+},
+"Q0577": {
+"pass": false,
+"other": false,
+"note": "用金属箍或金属带加固，不能使玻璃表层整体受压"
+},
+"Q0578": {
+"pass": false,
+"other": false,
+"note": "只是缓慢冷却消除应力"
+},
+"Q0579": {
+"pass": false,
+"other": false,
+"note": "只说加热后弯一下，不能形成两面永久压应力，没有快速冷却"
+},
+"Q0580": {
+"pass": false,
+"other": false,
+"note": "加贴金属或硬质覆盖层"
+},
+"Q0581": {
+"pass": false,
+"other": false,
+"note": "用金属箍或金属带加固，不能使玻璃表层整体受压"
+},
+"Q0582": {
+"pass": false,
+"other": false,
+"note": "加贴金属或硬质覆盖层"
+},
+"Q0583": {
+"pass": false,
+"other": false,
+"note": "用金属箍或金属带加固，不能使玻璃表层整体受压"
+},
+"Q0584": {
+"pass": false,
+"other": false,
+"note": "只说加热后弯一下，不能形成两面永久压应力，没有快速冷却"
+},
+"Q0585": {
+"pass": false,
+"other": false,
+"note": "加贴金属或硬质覆盖层"
+},
+"Q0586": {
+"pass": false,
+"other": false,
+"note": "加贴金属或硬质覆盖层"
+},
+"Q0587": {
+"pass": false,
+"other": false,
+"note": "只是加热压合，没有表层压应力"
+},
+"Q0588": {
+"pass": false,
+"other": false,
+"note": "加贴金属或硬质覆盖层"
+},
+"Q0589": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0590": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0591": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0592": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0593": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0594": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0595": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0596": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0597": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0598": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0599": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0600": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0601": {
+"pass": false,
+"other": false,
+"note": "随机时刻引爆，没有说在积雪不多时有规律地引发小雪崩；拿不准"
+},
+"Q0602": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0603": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0604": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0605": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0606": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0607": {
+"pass": false,
+"other": false,
+"note": "等雪崩发生后才引爆"
+},
+"Q0608": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0609": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0610": {
+"pass": false,
+"other": false,
+"note": "等雪崩发生后才引爆"
+},
+"Q0611": {
+"pass": false,
+"other": false,
+"note": "等积雪到临界量才引爆，且引爆后才封路；拿不准"
+},
+"Q0612": {
+"pass": false,
+"other": false,
+"note": "等雪崩发生后才引爆"
+},
+"Q0613": {
+"pass": false,
+"other": false,
+"note": "只有随湿度伸缩，没有单向的倒刺"
+},
+"Q0614": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0615": {
+"pass": false,
+"other": false,
+"note": "刚毛一张一合，但没有说只能向下滑、不能退回；拿不准"
+},
+"Q0616": {
+"pass": false,
+"other": false,
+"note": "靠吸湿产生压力或吸力推动，没有单向抓地"
+},
+"Q0617": {
+"pass": false,
+"other": false,
+"note": "会弯曲，但靠土的质地下滑，没有单向的倒刺"
+},
+"Q0618": {
+"pass": false,
+"other": false,
+"note": "靠吸湿产生压力或吸力推动，没有单向抓地"
+},
+"Q0619": {
+"pass": false,
+"other": false,
+"note": "有单向倒刺，但没有推动木条移动的形变来源；拿不准"
+},
+"Q0620": {
+"pass": false,
+"other": false,
+"note": "靠吸湿产生压力或吸力推动，没有单向抓地"
+},
+"Q0621": {
+"pass": false,
+"other": false,
+"note": "刚毛一张一合，但没有说只能向下滑、不能退回；拿不准"
+},
+"Q0622": {
+"pass": false,
+"other": false,
+"note": "刚毛一张一合，但没有说只能向下滑、不能退回；拿不准"
+},
+"Q0623": {
+"pass": false,
+"other": false,
+"note": "只有随湿度伸缩，没有单向的倒刺"
+},
+"Q0624": {
+"pass": false,
+"other": false,
+"note": "刚毛一张一合，但没有说只能向下滑、不能退回；拿不准"
+},
+"Q0625": {
+"pass": false,
+"other": false,
+"note": "线是横跨整张网的，没有说汇到中心的放射线，不能分清哪一侧；拿不准"
+},
+"Q0626": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0627": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0628": {
+"pass": false,
+"other": false,
+"note": "线是横跨整张网的，没有说汇到中心的放射线，不能分清哪一侧；拿不准"
+},
+"Q0629": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0630": {
+"pass": false,
+"other": false,
+"note": "说中心不需要传感器，没有说明在中心分别测量各条线；拿不准"
+},
+"Q0631": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0632": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0633": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0634": {
+"pass": false,
+"other": false,
+"note": "只有一个传感器，靠频率和幅度猜方向，没有分线信号"
+},
+"Q0635": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0636": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0637": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0638": {
+"pass": false,
+"other": false,
+"note": "用公钥互认，没有交换混合成共同的码"
+},
+"Q0639": {
+"pass": false,
+"other": false,
+"note": "只说见面更新各自独有的码，没有混合成全组共同的码；拿不准"
+},
+"Q0640": {
+"pass": false,
+"other": false,
+"note": "没有说明怎样通过混合或传递形成共同的码"
+},
+"Q0641": {
+"pass": false,
+"other": false,
+"note": "只说见面更新各自独有的码，没有混合成全组共同的码；拿不准"
+},
+"Q0642": {
+"pass": false,
+"other": false,
+"note": "没有说明怎样通过混合或传递形成共同的码"
+},
+"Q0643": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0644": {
+"pass": false,
+"other": false,
+"note": "没有说明怎样通过混合或传递形成共同的码"
+},
+"Q0645": {
+"pass": false,
+"other": false,
+"note": "没有说明怎样通过混合或传递形成共同的码"
+},
+"Q0646": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0647": {
+"pass": false,
+"other": false,
+"note": "靠环境数据和哈希生成，没有混合或传递共同的码"
+},
+"Q0648": {
+"pass": false,
+"other": false,
+"note": "靠各自的特征签名，没有共同混合的码"
+},
+"Q0649": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0650": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0651": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0652": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0653": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0654": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0655": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0656": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0657": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0658": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0659": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0660": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0661": {
+"pass": false,
+"other": false,
+"note": "用疏水表面，边缘会后退，不能形成窄环"
+},
+"Q0662": {
+"pass": false,
+"other": false,
+"note": "靠斜面重力移动颗粒，而颗粒几乎不沉"
+},
+"Q0663": {
+"pass": false,
+"other": false,
+"note": "靠许多微沟槽的毛细作用，没有边缘固定的蒸发外流；拿不准"
+},
+"Q0664": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0665": {
+"pass": false,
+"other": false,
+"note": "靠许多微沟槽的毛细作用，没有边缘固定的蒸发外流；拿不准"
+},
+"Q0666": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0667": {
+"pass": false,
+"other": false,
+"note": "靠斜面重力移动颗粒，而颗粒几乎不沉"
+},
+"Q0668": {
+"pass": false,
+"other": false,
+"note": "靠斜面重力移动颗粒，而颗粒几乎不沉"
+},
+"Q0669": {
+"pass": false,
+"other": false,
+"note": "依赖斜面和多孔材料吸收，没有边缘固定的表面；拿不准"
+},
+"Q0670": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0671": {
+"pass": false,
+"other": false,
+"note": "用疏水表面，边缘会后退，不能形成窄环"
+},
+"Q0672": {
+"pass": false,
+"other": false,
+"note": "多孔表面会吸入液体，没有形成边缘窄线"
+},
+"Q0673": {
+"pass": false,
+"other": false,
+"note": "只是把新壳逐个传到最大者手中，没有依次接用腾出的旧壳"
+},
+"Q0674": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0675": {
+"pass": false,
+"other": false,
+"note": "只是把新壳逐个传到最大者手中，没有依次接用腾出的旧壳"
+},
+"Q0676": {
+"pass": false,
+"other": false,
+"note": "只让最大的得到新壳，没有依次接用旧壳"
+},
+"Q0677": {
+"pass": false,
+"other": false,
+"note": "只让最大的得到新壳，没有依次接用旧壳"
+},
+"Q0678": {
+"pass": false,
+"other": false,
+"note": "没有说清后面的机器人接用前一个腾出的旧壳；拿不准"
+},
+"Q0679": {
+"pass": false,
+"other": false,
+"note": "只是把新壳逐个传到最大者手中，没有依次接用腾出的旧壳"
+},
+"Q0680": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0681": {
+"pass": false,
+"other": false,
+"note": "没有说清后面的机器人接用前一个腾出的旧壳；拿不准"
+},
+"Q0682": {
+"pass": false,
+"other": false,
+"note": "只是把新壳逐个传到最大者手中，没有依次接用腾出的旧壳"
+},
+"Q0683": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0684": {
+"pass": false,
+"other": false,
+"note": "只是把新壳逐个传到最大者手中，没有依次接用腾出的旧壳"
+},
+"Q0685": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0686": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0687": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0688": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0689": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0690": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0691": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0692": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0693": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0694": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0695": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0696": {
+"pass": false,
+"other": false,
+"note": "只有一次测试，没有多级重复等待和测试"
+},
+"Q0697": {
+"pass": false,
+"other": false,
+"note": "一直靠水面并用舵逆流，没有在退潮时沉底"
+},
+"Q0698": {
+"pass": false,
+"other": false,
+"note": "使用锚，并停在水面附近"
+},
+"Q0699": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0700": {
+"pass": false,
+"other": false,
+"note": "说在向下游的潮时走表层，方向相反"
+},
+"Q0701": {
+"pass": false,
+"other": false,
+"note": "说退潮时下沉是为了乘下游水流，关键步骤错误；拿不准"
+},
+"Q0702": {
+"pass": false,
+"other": false,
+"note": "涨潮时下沉、退潮时上浮，方向相反"
+},
+"Q0703": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0704": {
+"pass": false,
+"other": false,
+"note": "涨潮时下沉、退潮时上浮，方向相反"
+},
+"Q0705": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0706": {
+"pass": false,
+"other": false,
+"note": "始终留在表层，落潮时被带向下游"
+},
+"Q0707": {
+"pass": false,
+"other": false,
+"note": "说在向下游的潮时走表层，方向相反"
+},
+"Q0708": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0709": {
+"pass": false,
+"other": false,
+"note": "没有说底面发光并与天空亮度一致，只说模仿海面反光；拿不准"
+},
+"Q0710": {
+"pass": false,
+"other": false,
+"note": "只在变暗时发光，没有与天空亮度匹配"
+},
+"Q0711": {
+"pass": false,
+"other": false,
+"note": "鸟靠近才开灯，亮度不与天空匹配"
+},
+"Q0712": {
+"pass": false,
+"other": false,
+"note": "只靠反光，底面没有光可反射"
+},
+"Q0713": {
+"pass": false,
+"other": false,
+"note": "只靠反光，底面没有光可反射"
+},
+"Q0714": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0715": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0716": {
+"pass": false,
+"other": false,
+"note": "鸟靠近才开灯，亮度不与天空匹配"
+},
+"Q0717": {
+"pass": false,
+"other": false,
+"note": "只在变暗时发光，没有与天空亮度匹配"
+},
+"Q0718": {
+"pass": false,
+"other": false,
+"note": "没有说底面发光并与天空亮度一致，只说模仿海面反光；拿不准"
+},
+"Q0719": {
+"pass": false,
+"other": false,
+"note": "灯装在平台顶部，底面仍然是暗的"
+},
+"Q0720": {
+"pass": false,
+"other": false,
+"note": "只靠反光，底面没有光可反射"
+}
+}

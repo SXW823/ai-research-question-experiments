@@ -1,0 +1,22 @@
+{
+ "U08": {
+  "problem": "新的打乱对应里 peas growing fat together=tightly fitted material that can swell 仍说得通（豆子就是会胀的材料）。这是我上次给的行有误。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: seams of the skull=pressure on the hole walls that splits the block; tightly packed dried peas=starting the slow expansion; pouring water=tightly fitted material that can swell; peas growing fat together=line of drilled holes along which the block is to part"
+ },
+ "U15": {
+  "problem": "P 已不再提恒温阀，G 却仍写“the thermostat valve”，用其他自动温控阀门的答案会判得不一致。",
+  "fix": "Replace G with: Required: mount the bare metal sheet outside the insulation as a radiator; a thermostat valve or any other automatic temperature-controlled valve or flow control sends the liquid through it when it is hot and bypasses it or throttles flow when it is cold, so that it loses little heat."
+ },
+ "U23": {
+  "problem": "G 末句（我上次写的）有误：同一块板上五秒内连测几次，等于只测最后一次，并不会减少错误，却会通过；而在同一块板上等过五秒再测又违反 P。",
+  "fix": "Replace G with: Required: several waiting/testing stages one after another; at each stage clips that have let go are removed and cannot return; only those that hold through all stages are accepted; the error is reduced at each stage (multiplies), while loss of right ones is accepted. Every stage must add new waiting time: the clips still clinging are put on a plate again, the same or the next one, and tested again. Several tests within the same five seconds on one plate count as a single test."
+ },
+ "U33": {
+  "problem": "新 P 里的 “for a straight front edge” 和 “along its length” 提示了答案（前缘不要做成直的）。",
+  "fix": "Replace P with: The rudder of a ferry works well at small angles. In tight curves, however, it must be turned so steeply that the water suddenly no longer follows its rear side: the flow breaks away along its entire length at once, and the steering force collapses. The rudder may not become larger, there is no room for a second one, and pumps, moving flaps and higher speed are ruled out. Making the front edge evenly rounder, thicker or sharper has been tried and did not help. Other changes to the front edge are allowed."
+ },
+ "U38": {
+  "problem": "新 P 的 “work on the bars with metal” 看不出机器人能否去掉材料，但 F 规定只加不减不过。",
+  "fix": "Replace P with: A light bridge of metal bars stands in a remote valley. How it will be used is unknown, and traffic changes over the years. It should have as little material as possible, yet be strong where it is needed. A small robot lives permanently on the bridge. It can rework the bars in any way, but only a few grams of metal a day, and it may carry simple measuring instruments for the bar on which it stands. It has no plan of the bridge, no computer model and no contact with engineers."
+ }
+}

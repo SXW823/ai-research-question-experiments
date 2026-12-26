@@ -1,0 +1,86 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U39
+
+PROBLEM
+A mooring line holds a small raft. The line must be short and stiff in daily use, so that the raft stays in place. A few times a year a violent jerk occurs which tears any stiff line, because it cannot give way. An elastic line would absorb the jerk but lets the raft drift every day, and it throws the raft back like a slingshot. A thicker line does not fit through the eye. Ropes and cords of any sort may be used and worked in any way.
+
+PASS CRITERIA
+Required: lay part of the strong line in folds or loops, fastened together with weaker threads/stitches; these are strong enough for daily loads, so the line is short and stiff; in a jerk the weak ones break one after another before the main line, releasing length and using up energy; the main line stays whole.
+
+FAILS IF
+Thicker or simply elastic line; a single weak link that breaks and frees the raft; all extra length released with no resistance.
+
+=== Q0877 ===
+How it works: A braided abalone fiber is used, with loops and knots mimicking the shell's structure. Each loop acts as a weak point that releases under stress, allowing the line to absorb shocks without breaking.  
+Why it works: The design allows the line to stretch and absorb sudden jerks, preventing tearing, while maintaining stiffness under normal conditions.  
+How it meets the restrictions: The braided fiber is thin enough to fit through the eye, is elastic for shock absorption, and remains stiff daily, keeping the raft in place.
+
+=== Q0878 ===
+How it works: A braided fiber core provides stiffness and strength for daily use, while elastic coatings absorb sudden jerks during violent events.  
+Why it works: The braided core maintains rigidity under normal conditions, preventing the raft from drifting, while the elastic coatings allow the line to stretch and absorb force during jerks, preventing tearing.  
+How it meets the restrictions: The braided core ensures the line remains short and stiff, and the elastic coatings allow it to handle sudden forces without breaking, fitting through the eye without requiring thickening.
+
+=== Q0879 ===
+How it works: The mooring line is made with folded sections that have thin stitches, allowing it to stretch elastically during a jerk. The folds provide extra length, and the weak knots break before the main line tears.  
+Why it works: The folds and knots absorb the sudden force of a jerk, preventing the line from snapping. The elastic stretch allows the line to give way during a jerk without breaking, while the folds keep it short and stiff for daily use.  
+How it meets the restrictions: The design fits through the eye, uses ropes and cords, and balances stiffness for daily use with elasticity for jerks.
+
+=== Q0880 ===
+How it works: A mooring line made of abalone shell-inspired loops and knots is used. The loops and knots allow controlled energy release during jerks.  
+Why it works: The loops and knots fail sequentially under stress, absorbing the jerk without breaking. The material remains stiff for daily use but stretches during jerks.  
+How it meets the restrictions: The line is short and stiff daily, with elastic properties for jerks. It fits through the eye and uses available materials.
+
+=== Q0881 ===
+How it works: A braided fiber core provides stiffness and strength for daily use, while reinforced loops allow controlled slippage during jerks. Adjustable eye rings secure the line to the raft.
+
+Why it works: The braided core maintains stiffness and strength, preventing tearing during daily use. Reinforced loops absorb sudden jerks by allowing controlled slippage, protecting the line from damage. The adjustable eye ring ensures a secure attachment without requiring a thick line.
+
+How it meets the restrictions: The braided core is short and stiff, keeping the raft in place. Reinforced loops handle jerks without breaking. The adjustable eye ring allows secure attachment without needing a thick line.
+
+=== Q0882 ===
+How it works: A line with thin stitches that break before the main line is used, with folds that add extra length and energy absorbed step by step during a jerk.  
+Why it works: The thin stitches break first, allowing the line to absorb the violent jerk without tearing. The folds provide extra length for daily use, keeping the raft stable. Energy is used up gradually during a jerk, preventing sudden failure.  
+How it meets the restrictions: The line remains short and stiff daily, fits through the eye, and uses ropes or cords as required.
+
+=== Q0883 ===
+How it works: A series of interconnected loops and knots, inspired by abalone shell structure, are woven into the mooring line. Each loop acts as a weak point that releases under stress, allowing the line to absorb shocks without breaking.
+
+Why it works: The looped structure allows the line to stretch and absorb sudden jerks, preventing tearing. The knots release sequentially, distributing the force and protecting the line from damage during violent events.
+
+How it meets the restrictions: The design remains short and stiff for daily use, as the loops and knots do not significantly extend the line. It absorbs shocks without breaking, and the structure allows it to fit through the eye without being too thick.
+
+=== Q0884 ===
+How it works: A mooring line composed of flexible segments connected by weak knots, with segments remaining intact under normal tension.  
+Why it works: The weak knots break under stress to absorb force during a jerk, preventing tearing. The structure maintains stiffness daily but allows controlled failure during sudden stress.  
+How it meets the restrictions: The line is short and stiff daily, with weak knots enabling controlled failure during jerks. It fits through the eye and uses ropes/cords as required.
+
+=== Q0885 ===
+How it works: A mooring line with repeating weak knots along its length, made from a looped molecular structure, is designed to break sequentially under stress.  
+Why it works: The loops and knots allow the line to remain stiff under normal conditions but absorb sudden forces by breaking the knots, preventing tearing.  
+How it meets the restrictions: The line stays short and stiff daily, breaks sequentially under violent jerk, and maintains structure without needing thickening or special fitting.
+
+=== Q0886 ===
+How it works: A braided fiber core provides stiffness and strength for daily use, while an elastic coating absorbs sudden jerks during violent events.  
+Why it works: The braided core maintains rigidity under normal conditions, preventing the raft from drifting, while the elastic coating allows the line to stretch and absorb force without tearing.  
+How it meets the restrictions: The elastic coating ensures the line can handle sudden jerks without failure, and the braided core keeps it short and stiff for daily use. The design avoids the need for an adjustable eye splice, as the line is designed for direct use.
+
+=== Q0887 ===
+How it works: The mooring line is made with folded sections that have thin, breakable stitches. During daily use, the line remains short and stiff. When a violent jerk occurs, the thin stitches break sequentially, using up energy step by step, allowing the line to absorb the force without tearing.  
+
+Why it works: The breaks in the stitches act as weak points that absorb the jerk, preventing the main line from snapping. The folds with extra length allow the line to stretch slightly, absorbing the shock.  
+
+How it meets the restrictions: The line remains short and stiff daily. The elastic behavior is controlled by the stitches, not the entire line. It fits through the eye and uses only ropes and cords.
+
+=== Q0888 ===
+How it works: A series of interconnected loops and knots, inspired by abalone shell structure, are woven into the mooring line. Each loop acts as a weak point that opens under stress, allowing the line to absorb sudden jerks without breaking.  
+Why it works: The looped structure allows the line to stretch and absorb force during violent jerks, preventing rupture. The knots ensure the line remains intact and functional under normal use.  
+How it meets the restrictions: The design is short and stiff for daily use, with elastic properties for sudden stress. It can be woven into a single line, avoiding the need for thick or separate components.

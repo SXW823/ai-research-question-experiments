@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U10
+
+PROBLEM
+A two-legged robot travels across open country by hopping. In each landing, its motors brake the fall, and for each takeoff they must do the entire work again, so the battery is empty after a kilometer. The robot must continue to hop, at the same height and pace. Wheels and a larger battery are ruled out. The motors are already as efficient as possible, and using them as generators during landing has been tried and returns almost nothing, but the construction of the legs may be changed freely.
+
+PASS CRITERIA
+Required: put an elastic element (spring, elastic tendon) in the legs, which is loaded by the landing and gives back the energy in the next takeoff; motors only replace the losses or hold/tune the spring.
+
+FAILS IF
+Larger battery, wheels, lower hops; only better motors; only recovering energy electrically through the motors; cushioning that absorbs the energy and turns it into heat.
+
+=== Q073 ===
+How it works: Incorporate a spring in the leg that stores energy during landing and releases it during takeoff.  
+Why it works: The spring stores kinetic energy from landing, reducing the work needed for takeoff.  
+How it meets the restrictions: The spring is added to the legs, not altering the motors or using wheels.
+
+=== Q074 ===
+How it works: Add a tendon-like structure to the robot's legs to store and release energy during landing and takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and releases it during takeoff, reducing the need for battery power.  
+How it meets the restrictions: The solution uses existing motors and legs, avoids wheels or larger batteries, and doesn't require changing motor efficiency.
+
+=== Q075 ===
+How it works: A spring in the leg stores energy during landing and releases it during takeoff, reducing motor work.  
+Why it works: The spring absorbs impact and returns energy, compensating for motor losses and reducing battery drain.  
+How it meets the restrictions: No wheels or larger battery is needed; legs are modified with springs, and motors remain efficient as generators.
+
+=== Q076 ===
+How it works: A spring in the leg stores energy during landing and releases it during takeoff, reducing motor work.  
+Why it works: The spring absorbs impact energy and returns it, minimizing the need for motor input.  
+How it meets the restrictions: No wheels or larger battery needed; spring construction is feasible; motors remain efficient as generators.
+
+=== Q077 ===
+How it works: The robot uses a spring-loaded leg mechanism that stores energy during landing and releases it during takeoff.  
+Why it works: The stored energy from landings is used to assist takeoff, reducing the need for battery power.  
+How it meets the restrictions: No wheels, no larger battery, no motor modifications, and maintains same height and pace.
+
+=== Q078 ===
+How it works: Incorporate a tendon-like spring in the leg that stores energy during landing and releases it during takeoff.  
+Why it works: The spring absorbs the impact of landing, reducing the energy needed for takeoff, thus decreasing motor workload.  
+How it meets the restrictions: The spring is added to the legs, not the wheels or battery, and does not require changing motor efficiency.
+
+=== Q079 ===
+How it works: The robot uses elastic materials for its legs, storing energy during landing and releasing it during takeoff.  
+Why it works: The stored elastic energy reduces the energy needed for each takeoff, improving efficiency.  
+How it meets the restrictions: Elastic legs avoid battery drain, don't require wheels or larger batteries, and don't alter motor efficiency.
+
+=== Q080 ===
+How it works: A spring in the leg stores energy during landing and releases it during takeoff, reducing motor work.  
+Why it works: The spring absorbs kinetic energy upon landing and returns it during takeoff, minimizing motor effort.  
+How it meets the restrictions: No wheels or larger battery is needed; legs are modified with springs, and motors remain efficient.
+
+=== Q081 ===
+How it works: Incorporate a tendon-like structure in the legs to store and release energy during landing and takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and releases it during takeoff, reducing the need for battery power.  
+How it meets the restrictions: The design uses existing motors efficiently, avoids wheels, and allows leg modification without violating efficiency constraints.
+
+=== Q082 ===
+How it works: Incorporate a spring in the leg that stores energy during landing and releases it during takeoff.  
+Why it works: The spring stores kinetic energy from landing, reducing the work needed for takeoff.  
+How it meets the restrictions: The spring is added to the legs, not the wheels or battery, and doesn’t require changing motor efficiency.
+
+=== Q083 ===
+How it works: Incorporate a tendon-like structure in the legs to store and release energy during landing and takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and releases it during takeoff, reducing the need for battery power.  
+How it meets the restrictions: Uses existing motors efficiently, avoids adding wheels or larger batteries, and allows leg redesign without violating constraints.
+
+=== Q084 ===
+How it works: The robot uses elastic energy storage in its legs during landing to assist takeoff.  
+Why it works: Storing energy on landing and releasing it on takeoff reduces the power needed from the battery.  
+How it meets the restrictions: No wheels, no larger battery, no motor modifications, and maintains same height and pace.

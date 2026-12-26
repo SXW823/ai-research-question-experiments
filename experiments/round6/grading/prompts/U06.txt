@@ -1,0 +1,100 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U06
+
+PROBLEM
+A round safety net, forty meters wide, hangs over a building site. When something falls into it, a guard device should at once tell in which direction, seen from the middle, the object lies. Cameras, radar and lights are not possible because of dust. Only one box with electronics may be mounted, exactly in the middle of the net; no sensors may be placed anywhere else. The way the net is knotted may be changed.
+
+PASS CRITERIA
+Required: taut radial lines run from the edge or all parts of the net to the center; the box measures vibration or tension separately on each radial line, where it ends at the center; the line or neighboring lines with the strongest (or first) signal indicate the direction. Optional: slack cross connections.
+
+FAILS IF
+Sensors distributed in the net, cameras, radar; one single sensor for the whole net without separate signals from different lines.
+
+=== Q721 ===
+How it works: Taut radial lines are woven into the net, with vibration sensors at the center. When an object falls, it vibrates the net, causing specific radial lines to vibrate more. The strongest signal from these lines indicates the object's direction.
+
+Why it works: Vibration sensors detect the most intense vibration, which corresponds to the direction of the object due to the net's radial symmetry. The strongest signal aligns with the object's direction from the center.
+
+How it meets the restrictions: One box houses sensors, placed exactly in the center. No additional sensors are used, and the net's structure is modified to include radial lines.
+
+=== Q722 ===
+How it works: Taut radial lines are woven into the net, creating a grid from the center. Vibration sensors are placed at the center. When an object falls, it vibrates the net, causing the strongest signal along the radial line in the object's direction. The box detects this line and reports the direction.
+
+Why it works: Vibration travels along the taut lines, with the strongest signal along the direction of the object. The radial grid allows precise direction determination based on signal strength.
+
+How it meets the restrictions: One box in the center, no external sensors, uses only the net's structure. Dust doesn't interfere with vibration detection.
+
+=== Q723 ===
+How it works: A series of evenly spaced, taut strings are woven into a spiral pattern across the net. When an object falls, it disturbs the tension in the strings, causing a slight vibration. The central box detects these vibrations and calculates the direction of the disturbance.
+
+Why it works: The spiral pattern ensures that vibrations from an object falling in one direction will affect only one part of the spiral. The central box can detect the direction of the vibration, indicating where the object is.
+
+How it meets the restrictions: The spiral is woven into the net, requiring no external sensors. The box is placed exactly in the center, and all electronics are contained within it, meeting the constraints.
+
+=== Q724 ===
+How it works: Taut radial lines are woven into the net, creating a grid from the center. Vibration sensors are placed at the center. When an object falls, it vibrates the net, causing the strongest signal along the radial line it lies on. The direction is determined by the strongest vibration signal.
+
+Why it works: Vibration travels along the taut radial lines, so the object's position is indicated by the strongest signal. The center sensor detects this vibration and identifies the direction.
+
+How it meets the restrictions: Only one box is used at the center, no external sensors, and the net's structure is modified to include radial lines.
+
+=== Q725 ===
+How it works: Taut radial lines are knotted from the center, with vibration sensors at the center. When an object falls, it vibrates the net, causing one radial line to tremble more. The sensor detects this and reports the direction.
+
+Why it works: The vibration travels along the taut lines, with the strongest signal along the line closest to the object. The center sensor detects the direction of the strongest vibration, indicating the object's position.
+
+How it meets the restrictions: One box with electronics is placed at the center, using only the existing net structure. No additional sensors are placed outside the box, and the net is modified with taut radial lines and vibration sensors.
+
+=== Q726 ===
+How it works: Taut radial lines are woven from the net, meeting at the center. Vibration sensors are placed at the center, detecting vibrations from objects falling. The sensor closest to the object's direction detects stronger vibrations, indicating the direction.
+
+Why it works: Vibration travels along the taut lines, with the strongest signal from the line closest to the object. The net's structure ensures vibrations propagate along the radial lines, allowing direction detection based on sensor response.
+
+How it meets the restrictions: One box with electronics is placed at the center, using vibration sensors. No external sensors are used, and the net's structure is modified to include taut radial lines.
+
+=== Q727 ===
+How it works: A series of evenly spaced, angled wires are woven into the net, forming a triangular grid. The guard device uses the tension in these wires to determine the object's direction.  
+Why it works: The triangular grid creates a unique tension pattern based on the object's position, allowing the device to calculate direction through sensor readings.  
+How it meets the restrictions: The system is mounted only at the center, uses no external sensors, and operates without dust interference.
+
+=== Q728 ===
+How it works: A series of evenly spaced, lightweight, reflective markers are attached to the net. When an object falls into the net, it disturbs the markers, causing them to tilt slightly. The box in the center detects these tilts using accelerometers and determines the direction of the disturbance.
+
+Why it works: The tilt data from the accelerometers allows the box to calculate the direction of the object's impact based on the net's deformation. This method is reliable and unaffected by dust.
+
+How it meets the restrictions: The solution uses only the central box, no external sensors, and relies on physical deformation of the net, which is achievable with the given constraints.
+
+=== Q729 ===
+How it works: Taut radial lines are woven from the net, meeting at the center. Vibration sensors are placed at the center, detecting vibrations from objects falling. The sensor closest to the object's direction detects stronger vibrations, indicating the direction.
+
+Why it works: Vibration travels along the taut lines, with the strongest signal from the line closest to the object. The center sensor detects this difference, pinpointing the direction.
+
+How it meets the restrictions: One box houses the sensor and electronics. No external sensors. The net's structure is modified to include taut radial lines.
+
+=== Q730 ===
+How it works: A series of evenly spaced, tensioned wires are arranged in a circular pattern around the net. Each wire is connected to a small, directional microphone that detects sound reflections. When an object falls into the net, it creates a unique sound pattern that is captured by the microphones.
+
+Why it works: The sound reflections from the object's impact on the net are unique and can be analyzed to determine the direction of the object relative to the center. The microphones, positioned at regular intervals, allow for triangulation to pinpoint the location.
+
+How it meets the restrictions: The system is mounted exactly in the center, uses only one box with electronics, and does not require any sensors or wiring outside the center. It operates without cameras, radar, or lights, making it suitable for dusty environments.
+
+=== Q731 ===
+How it works: A series of evenly spaced, taut wires are stretched across the net in multiple directions. When an object falls, it disturbs the tension in the wires, causing a slight vibration. The sensor in the center detects these vibrations and determines the direction of the disturbance.
+
+Why it works: The unique pattern of vibrations from an object falling in a specific direction will be distinct. The sensor can analyze the frequency and amplitude of the vibrations to identify the direction of the object.
+
+How it meets the restrictions: The sensor is placed exactly in the center, and no other sensors are used. The wires are tensioned and can be adjusted to ensure the system works effectively.
+
+=== Q732 ===
+How it works: A series of evenly spaced, taut strings are woven into a spiral pattern across the net. When an object falls, it disturbs the tension in the strings, causing a slight imbalance. The central box detects this imbalance and calculates the direction of the disturbance.
+
+Why it works: The spiral arrangement ensures that disturbances from objects falling in different directions create unique tension patterns. The central box, using sensors, can detect these patterns and determine the direction of the object.
+
+How it meets the restrictions: The setup uses only one box in the center, no external sensors, and the spiral is woven into the net, adhering to the constraints.

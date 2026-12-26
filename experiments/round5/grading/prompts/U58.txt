@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U58
+
+PROBLEM
+Two robots of rival firms have to divide a field for harvesting between them. The parts of the field differ in value, and each robot has its own estimates, which it does not want to reveal and about which it may lie. There is no referee, no common measure and no money for compensation. Afterwards, neither of them should be able to say that by its own estimate it received less than half. There is to be only one short exchange.
+
+PASS CRITERIA
+Required: one robot divides the field into two parts that are of equal value by its own estimate; the other one chooses the part that it prefers; the first gets the rest. So each gets at least half by its own estimate without revealing values.
+
+FAILS IF
+Referee, common measure, revealing estimates; the same robot divides and chooses; random allotment or equal area only.
+
+=== Q625 ===
+How it works: One robot cuts the field into two parts. The other robot chooses first, then the first robot takes the remaining part.  
+Why it works: This ensures neither robot can claim to have received less than half, as the second robot chooses after seeing the division.  
+How it meets the restrictions: No referee, no money, and no lying required. The method guarantees fairness through choice after division, satisfying all constraints.
+
+=== Q626 ===
+How it works: Each robot divides the field into two parts using its own estimate. The first robot selects a part, then the second robot selects the remaining part.  
+Why it works: This method ensures both robots have a claim to the entire field, preventing either from feeling they received less.  
+How it meets the restrictions: No third party is involved, no measurements are shared, and each robot's valuation is kept private. The selection process guarantees neither can claim to have received less than half based on their own estimate.
+
+=== Q627 ===
+How it works: One robot cuts the field into two parts. The other robot selects first, ensuring both receive at least half according to their own estimates.  
+Why it works: The selection ensures neither can claim they got less than half, as the second robot chooses after seeing the division.  
+How it meets the restrictions: No referee, no money, no deception. The process is fair and relies on mutual agreement without revealing estimates.
+
+=== Q628 ===
+How it works: Each robot divides the field into two parts using its own estimate. The first robot selects a part, then the second robot selects the remaining part.  
+Why it works: This method ensures both robots believe they received at least half according to their own valuation, as the second robot cannot choose a smaller part without the first robot having already taken the larger share.  
+How it meets the restrictions: No external referee or measures are needed. Each robot acts based on its own estimate, and the process ensures neither can claim to have received less than half.
+
+=== Q629 ===
+How it works: Each robot independently divides the field into two equal parts based on their own valuation, then exchanges one part with the other.  
+Why it works: By swapping parts, both robots ensure that each believes the other has received at least half according to their own estimate.  
+How it meets the restrictions: No communication beyond the exchange, no external measures, and no revelation of true values. Each robot is satisfied with their own portion.
+
+=== Q630 ===
+How it works: One robot cuts the field into two parts. The other robot chooses first, then the first robot takes the remaining part.  
+Why it works: This ensures neither robot can claim to have received less than half, as the second robot chooses after seeing the division.  
+How it meets the restrictions: No external referee or money is needed. The method prevents lying, as the choice ensures fairness based on the cut.
+
+=== Q631 ===
+How it works: One robot acts as the divider, using its own estimate to cut the field into two parts. The other robot then chooses first, ensuring it gets the more valuable part according to the divider's estimate.  
+Why it works: The divider has incentive to split the field as evenly as possible to avoid getting the less valuable part. The chooser benefits from selecting the better part, preventing disputes.  
+How it meets the restrictions: No external referee or compensation is needed. Each robot’s estimate is private, and neither can claim to have received less than half. The single exchange ensures fairness based on the divider’s assessment.
+
+=== Q632 ===
+How it works: One robot cuts the field into two parts. The other robot chooses first, ensuring neither can claim to have received less than half.  
+Why it works: The choice after the cut prevents either robot from having an incentive to lie about the value of the field.  
+How it meets the restrictions: No referee, no money, and no common measure are needed. The process ensures both receive at least half according to their own estimates.
+
+=== Q633 ===
+How it works: One robot cuts the field into two parts, estimating their values. The other robot chooses first, ensuring it gets the more valuable part according to the first robot's estimate.  
+Why it works: The cutting robot cannot know the other's valuation, so it divides the field to make both parts equally valuable in its own estimate. The choosing robot then selects the part it values more, preventing either from claiming unfairness.  
+How it meets the restrictions: No referee or money is needed. Each robot acts in its own interest, and the process ensures neither can later claim they received less than half based on their own estimate.
+
+=== Q634 ===
+How it works: One robot cuts the field into two parts. The other robot chooses first.  
+Why it works: The cutter has an incentive to divide the field as equally as possible to avoid getting the smaller part. The chooser then selects the larger part, ensuring neither can claim they got less than half.  
+How it meets the restrictions: No communication beyond the cut and choice. No money or measures. Both have no incentive to lie about their estimates. The process ensures fairness without revealing private valuations.
+
+=== Q635 ===
+How it works: One robot cuts the field into two parts, estimating their values. The other robot chooses first, ensuring it gets the part it values more.  
+Why it works: The cutting robot cannot know the other's valuation, so it must estimate to balance values. The choosing robot avoids getting the lower-valued part.  
+How it meets the restrictions: No referee or money is needed. Each robot keeps its valuation private, and neither can claim to have received less than half.
+
+=== Q636 ===
+How it works: One robot cuts the field into two parts. The other robot selects first, ensuring it gets at least half.  
+Why it works: The selection ensures the second robot cannot get less than half, as it chooses after seeing the division.  
+How it meets the restrictions: No lying, no referee, no compensation. The first robot cannot claim less than half because the second robot chose after the cut.

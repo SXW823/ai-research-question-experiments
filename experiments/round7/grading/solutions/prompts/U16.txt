@@ -1,0 +1,84 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U16
+
+PROBLEM
+A flat muddy coast loses several meters of land every year. The tide brings plenty of fine mud with the water twice a day, but the waves keep it in motion and carry it off again. A massive sea wall was tried: waves bounced off it and washed away the ground in front even faster. Dredging, pumps and further solid walls are ruled out. Cheap natural materials and many helpers are available.
+
+PASS CRITERIA
+Required: place permeable obstacles such as rows of stakes, brushwood fences or planted mangroves/reeds in the shallow water; water and mud pass through but waves and current are weakened; in the calm water behind or between, mud settles and stays, so that the ground gradually rises.
+
+FAILS IF
+Solid wall, dredging, pumping; obstacles that keep the muddy water out completely; only covering the ground with stones without letting mud settle.
+
+=== Q0481 ===
+How it works: Plant beach grass to slow sand movement and use natural materials for flexible barriers. The grass slows wind and water movement, allowing sand to deposit gradually. Flexible barriers trap sediment where it settles.
+
+Why it works: Beach grass reduces erosion by slowing down water and wind, enabling sand to settle. Natural barriers adapt to waves without damaging the coast.
+
+How it meets the restrictions: Uses cheap natural materials and many helpers for planting and maintenance, avoiding costly structures. It works with the tide and doesn’t require dredging or heavy machinery.
+
+=== Q0482 ===
+How it works: Use long, flexible stalks arranged in rows to slow wave energy and trap mud.  
+Why it works: The stalks reduce wave strength, allowing sediment to settle and build up the land.  
+How it meets the restrictions: Stalks are cheap, natural, and require minimal maintenance, using available helpers and materials.
+
+=== Q0483 ===
+How it works: Use flexible barriers made of natural materials like woven reeds arranged in a staggered pattern to slow sand movement. Regularly replenish materials as they are carried away by waves and train helpers to maintain and repair the barriers annually.  
+Why it works: The staggered reed barriers slow sand movement by reducing wind speed, allowing sand to settle. Regular replenishment ensures the barriers remain effective as material is carried away.  
+How it meets the restrictions: Natural materials and helpers are cheap and available, avoiding the need for costly infrastructure. The solution is sustainable and adapts to continuous wave action.
+
+=== Q0484 ===
+How it works: Arrange barriers in a staggered pattern to slow sand movement, using flexible barriers made of natural materials like woven reeds. Helpers reinforce and adjust the barriers as needed, and regularly maintain them to prevent washing away.
+
+Why it works: The staggered pattern reduces wind speed, allowing sand to settle. Flexible reeds adapt to wave motion, slowing mud movement without blocking it entirely. Helpers ensure barriers stay effective over time.
+
+How it meets the restrictions: Uses cheap natural materials and many helpers, avoiding costly infrastructure. Regular maintenance ensures durability without damaging the environment.
+
+=== Q0485 ===
+How it works: Plant beach grass in rows to trap sediment gradually, using natural materials for low cost and sustainability. Helpers maintain and expand the barrier.  
+Why it works: Grass slows wind and sand, allowing sediment to settle. Rows trap sediment step-by-step, stopping erosion.  
+How it meets the restrictions: Uses available natural materials and helpers. No costly structures or machinery needed.
+
+=== Q0486 ===
+How it works: Permeable rows of stakes or brushwood are placed along the coast to slow the sand movement. The rows allow water to pass through but reduce wave energy.  
+Why it works: The rows slow waves, allowing sand to settle rather than be carried away. The stalks stop nothing but slow down the sand flow, similar to the beach grass in the story.  
+How it meets the restrictions: It uses cheap natural materials and requires many helpers to install, fitting the constraints of the problem.
+
+=== Q0487 ===
+How it works: Use flexible, woven mats of local vegetation to create a living barrier along the coast. The mats slow wave energy and trap sediment.  
+Why it works: The vegetation stabilizes the mud, allowing it to settle and build up gradually. The mats absorb wave energy, reducing erosion.  
+How it meets the restrictions: It uses cheap, natural materials and requires few helpers. It avoids hard structures, so waves don’t accelerate erosion.
+
+=== Q0488 ===
+How it works: Use flexible, woven matting made from local vegetation to line the coast. The mats act as a barrier, slowing wave energy and allowing sand to settle.  
+Why it works: The mats absorb wave energy, reducing erosion while allowing sediment to accumulate. They mimic natural dune formation, stabilizing the land over time.  
+How it meets the restrictions: Made from cheap, natural materials and requires minimal labor, it is cost-effective and sustainable.
+
+=== Q0489 ===
+How it works: Permeable rows of stakes or brushwood are planted along the coast, slowing sand movement.  
+Why it works: The rows slow the wind and water, allowing sand to settle rather than be carried away.  
+How it meets the restrictions: It uses cheap natural materials and requires many helpers for planting, matching the problem's constraints.
+
+=== Q0490 ===
+How it works: Plant beach grass in rows to slow wind and sand movement, trapping sediment as it falls.  
+Why it works: Grass rows reduce wind speed, allowing sand to settle, while natural materials and helpers maintain the barrier.  
+How it meets the restrictions: Uses low-cost, natural materials and many helpers for maintenance, avoiding costly structures.
+
+=== Q0491 ===
+How it works: Permeable rows of stakes or brushwood are planted along the coast, allowing tidal mud to settle between them. The rows slow wave energy, reducing erosion.  
+Why it works: The stakes or brushwood act as a natural barrier, slowing waves and allowing sediment to deposit. This mimics the beach grass in the story, trapping sand and reducing land loss.  
+How it meets the restrictions: It uses cheap natural materials and requires few helpers, fitting the problem’s constraints.
+
+=== Q0492 ===
+How it works: Use flexible, woven reed barriers placed along the coast. These barriers trap and slow sand and mud movement, allowing natural sediment to settle.  
+Why it works: The reeds mimic the beach grass in the story, slowing the flow of sand and mud while allowing water to pass, reducing erosion.  
+How it meets the restrictions: Reed barriers are cheap, natural, and require few helpers, fitting the constraints of the problem.

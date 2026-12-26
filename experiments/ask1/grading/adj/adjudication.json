@@ -1,0 +1,513 @@
+{
+ "N746": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "提出分级读出，与裁剪比谁更好；理由只涉及特征取舍，换成其他特征模型仍成立"
+ },
+ "N281": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "主问题是双系数正则化是否更好，属于方法改进；纯线性读出只作对照"
+ },
+ "N297": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的动态缩放规则与补零、前值保持比较"
+ },
+ "N371": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的输入节流机制与即时注入、多泄漏率比较"
+ },
+ "N207": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "双系数正则化与单系数比谁更好；理由依赖闭环放大，不算空泛"
+ },
+ "N976": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "冻结备选读出权重的新方法；覆盖旧参数的理由对任何在线线性模型都成立，虚拟节点没有起作用"
+ },
+ "N671": {
+  "challenge": 3,
+  "premise": "在线适应应逐样本即时更新读出权重",
+  "hollow": true,
+  "fact_error": false,
+  "note": "即时、固定降速、动态限速三组直接检验“更新是否越快越好”，并测失稳次数；但理由对任何在线学习模型都成立"
+ },
+ "N478": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "异质输入延迟的新方法与同步、低权重输入比较"
+ },
+ "N492": {
+  "challenge": 1,
+  "premise": "脑电储备池应按单通道信噪比筛除弱导联并切片",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较能回答该做法是否必要，但脑电储备池研究多保留多通道连续输入，前提不真实"
+ },
+ "N220": {
+  "challenge": 1,
+  "premise": "运行中清零节点必然降低记忆容量，只能靠平滑衰减遗忘",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较能回答该看法，但“必然”“只能”说得过于绝对"
+ },
+ "N462": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "比较两种边界接入方式，属于新接入方案"
+ },
+ "N335": {
+  "challenge": 3,
+  "premise": "固定储备池的工作点应取单任务最优或临界点",
+  "hollow": false,
+  "fact_error": false,
+  "note": "直接比较临界点与均匀失配点的最差误差；各任务在临界点附近退化不对称，原因说得通"
+ },
+ "N755": {
+  "challenge": 2,
+  "premise": "储备池拓扑应保持固定或平稳演化，以免破坏读出映射",
+  "hollow": false,
+  "fact_error": false,
+  "note": "固定与重连的比较能检验前提，前提真实；但固定拓扑为何会不断累积冗余说不通"
+ },
+ "N177": {
+  "challenge": 1,
+  "premise": "少样本时应挑响应最强的单点状态训练读出层",
+  "hollow": true,
+  "fact_error": false,
+  "note": "读出训练通常使用全部连续状态，并不偏好最强单点，前提不真实"
+ },
+ "N375": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "分块错峰重置的新策略与常规更新、整体重训比较"
+ },
+ "N263": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的反馈节流方法与多种基线比较"
+ },
+ "N215": {
+  "challenge": 2,
+  "premise": "节点噪声相互独立，扩大规模可靠线性读出平均抵消噪声",
+  "hollow": false,
+  "fact_error": true,
+  "note": "前提真实且被直接检验；但称相关噪声无法被线性读出抵消有误，低维共同噪声可由正负权重消去，原因因此不完全成立"
+ },
+ "N403": {
+  "challenge": 1,
+  "premise": "区分先后顺序时储备池记忆越长越好",
+  "hollow": true,
+  "fact_error": false,
+  "note": "条件具体，也能检验，但“普遍认为越长越好”过于绝对，记忆需与任务匹配早为人知"
+ },
+ "N881": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较直接离散训练与取整的数据需求；理由对任何固定特征加线性输出层都成立"
+ },
+ "N965": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的分流编码与统一缩放、裁剪比较"
+ },
+ "N774": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "按敏感度加噪的新方法与统一加噪比较"
+ },
+ "N939": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "按节点噪声加噪的新方法与统一加噪、岭回归比较"
+ },
+ "N571": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的节点清理与降频机制同静态基线比较"
+ },
+ "N924": {
+  "challenge": 3,
+  "premise": "运行期内部噪声应尽量压低",
+  "hollow": false,
+  "fact_error": false,
+  "note": "零噪声与两种加噪的比较直接检验低噪运行遇突发干扰是否更脆弱；读出依赖脆弱状态组合说得通"
+ },
+ "N897": {
+  "challenge": 3,
+  "premise": "精简虚拟节点时可按单个节点的重要性独立挑选",
+  "hollow": false,
+  "fact_error": false,
+  "note": "直接检验孤立评估准则在强耦合下是否失效，并用耦合强弱检验原因"
+ },
+ "N302": {
+  "challenge": 3,
+  "premise": "在线适应应尽快用每个新样本更新读出",
+  "hollow": true,
+  "fact_error": false,
+  "note": "即时、固定降频、限速三组直接检验“越快越好”，并测失稳次数；但权重震荡的理由对其他在线模型同样成立"
+ },
+ "N816": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "无标注双阈值筛选的新方法；换成任何随机特征模型都原样成立"
+ },
+ "N557": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的筛选加旁路方案与剪枝、多泄漏率比较"
+ },
+ "N157": {
+  "challenge": 3,
+  "premise": "低贡献虚拟节点可以剪除而无损",
+  "hollow": false,
+  "fact_error": false,
+  "note": "固定采样数下比较去掉与保留低权重节点，直接检验规律突变时剪除是否有害，并有随机节点对照"
+ },
+ "N840": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "比较输入接入比例与缩放幅度，属于参数比较；稀疏接入本身也常用"
+ },
+ "N944": {
+  "challenge": 3,
+  "premise": "无噪声下得到的环形与跳跃结构优劣可沿用到有噪场景",
+  "hollow": false,
+  "fact_error": false,
+  "note": "直接检验内部噪声下结构排序是否反转；跳跃提供噪声回传路径，原因具体"
+ },
+ "N635": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "延迟外围支路的新拓扑与常规剪枝比较"
+ },
+ "N670": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的分层边界交换与统一交换比较"
+ },
+ "N229": {
+  "challenge": 3,
+  "premise": "精简虚拟节点时可把节点当独立特征按单点强度挑选",
+  "hollow": false,
+  "fact_error": false,
+  "note": "直接比较单点准则与邻域准则；延迟反馈下相邻节点有时序耦合，原因具体"
+ },
+ "N400": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "备选读出接管的新方法与单一读出、平均比较"
+ },
+ "N159": {
+  "challenge": 2,
+  "premise": "可按单节点相关性筛选，弱节点视为噪声",
+  "hollow": false,
+  "fact_error": false,
+  "note": "等参数比较且有随机弱节点对照，能检验弱节点是否有用；但同步共存为何更稳健只说“或许”"
+ },
+ "N588": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "备选读出切换的新方法与单读出、集成平均比较"
+ },
+ "N829": {
+  "challenge": 3,
+  "premise": "节点噪声相互独立",
+  "hollow": false,
+  "fact_error": false,
+  "note": "独立与相关噪声的比较直接检验该假设；共享电源、温漂和串扰的原因具体"
+ },
+ "N782": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的输入路由方案与统一随机输入、剪枝比较"
+ },
+ "N644": {
+  "challenge": 1,
+  "premise": "运行期内部噪声越低越均匀越好",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较能检验该看法，但说得过于绝对，适量噪声有益早有研究；低噪声累积慢漂移也没有说通"
+ },
+ "N488": {
+  "challenge": 3,
+  "premise": "对多个随机储备池取平均可以稳定闭环预测",
+  "hollow": false,
+  "fact_error": false,
+  "note": "失效位置重合度与平均反馈的结果会直接说明取平均何时无效；理由依赖固定随机连接和闭环，不算空泛"
+ },
+ "N233": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "比较几种快慢节点连接方向，属于结构方案比较"
+ },
+ "N138": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "在线调谱半径的新方法与固定谱半径比较"
+ },
+ "N831": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "休眠备用输入配置的新方法与固定、重搜比较"
+ },
+ "N725": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "自适应泄漏率的新方法与固定泄漏率比较"
+ },
+ "N585": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "异质多子池方案与单基底方案比谁更抗扰"
+ },
+ "N631": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "分批重置读出权重的新方法；换成其他在线线性模型几乎原样成立"
+ },
+ "N105": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "延迟旁路的新裁剪方法与常规裁剪比较"
+ },
+ "N938": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的输入节流机制与即时注入、多泄漏率比较"
+ },
+ "N437": {
+  "challenge": 2,
+  "premise": "拓扑优化应针对当前任务全局调整连接",
+  "hollow": false,
+  "fact_error": false,
+  "note": "全局优化与纯随机、部分冻结的比较能说明全局优化是否损害后续任务；但只说过度特化，没有说清丢失哪种动态"
+ },
+ "N513": {
+  "challenge": 3,
+  "premise": "每步须读取全部虚拟节点",
+  "hollow": false,
+  "fact_error": false,
+  "note": "全量与轮询读出的比较直接检验全量读取是否必要；理由依赖渐消记忆"
+ },
+ "N941": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "主要是构造正交冗余子空间的新储备池并与常规池比较，没有直接检验未用分量是否冗余"
+ },
+ "N515": {
+  "challenge": 1,
+  "premise": "按当前任务全局剪枝总能提效",
+  "hollow": true,
+  "fact_error": false,
+  "note": "条件和原因具体，但“学界默认总能提效”说得过于绝对"
+ },
+ "N893": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的输入缩放分配与均匀随机输入比较"
+ },
+ "N512": {
+  "challenge": 1,
+  "premise": "应对漂移时读出更新越及时越好",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较能检验该看法，但“普遍默认越及时越好”过于绝对，适应快慢与稳定的权衡早为人知"
+ },
+ "N947": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "无监督双向筛选的新方法；换成任何随机特征模型几乎不变"
+ },
+ "N801": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的反馈限流方法与全量、固定缩减反馈比较"
+ },
+ "N688": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "死区耦合的新方法与全通耦合比较"
+ },
+ "N919": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "双系数正则化与单系数比谁更好"
+ },
+ "N221": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "动态调相掩码的新方法与静态掩码比较"
+ },
+ "N906": {
+  "challenge": 1,
+  "premise": "常时贡献弱的节点均属冗余，可直接删除",
+  "hollow": true,
+  "fact_error": false,
+  "note": "原池与剪枝池的比较能检验该看法，但“普遍假定均属冗余”过于绝对"
+ },
+ "N634": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": true,
+  "note": "部分重置的新方法；且满足回声状态的储备池会遗忘旧噪声，误差不会随运行时间持续累积，这动摇了问题的基础"
+ },
+ "N208": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "小网络初筛加全网络复核的算力分配方法，换成其他可伸缩模型几乎不变"
+ },
+ "N985": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "主次分区缩放的新方案与统一、随机多尺度缩放比较"
+ },
+ "N305": {
+  "challenge": 3,
+  "premise": "好拓扑应让核心任务或平均表现最优",
+  "hollow": false,
+  "fact_error": false,
+  "note": "直接检验平均最优拓扑在未见任务上的最坏误差；记忆与非线性相冲突，原因说得通"
+ },
+ "N811": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "分段反馈的新方案与全局固定反馈比较"
+ },
+ "N552": {
+  "challenge": 1,
+  "premise": "单节点信噪比决定物理储备池稳定性",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较能检验该看法，但说成学界普遍默认过头，相关噪声已有研究区分"
+ },
+ "N804": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的双向输入门控与固定缩放、截断比较"
+ },
+ "N901": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": true,
+  "fact_error": false,
+  "note": "分级读出的新方法；换成其他特征模型几乎不变"
+ },
+ "N535": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "分批重置的新策略与递归更新、全局重置比谁更好，与同类重置方案同样处理"
+ },
+ "N824": {
+  "challenge": 1,
+  "premise": "多尺度储备池默认资源充裕并优先响应剧烈快变化",
+  "hollow": true,
+  "fact_error": false,
+  "note": "比较能检验该策略，但并无多少研究主张优先响应快变化，前提不真实"
+ },
+ "N550": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "开头瞬态放大的新方法与恒定缩放比较"
+ },
+ "N868": {
+  "challenge": 0,
+  "premise": "",
+  "hollow": false,
+  "fact_error": false,
+  "note": "新的输入控速方法与固定速率、固定衰减比较"
+ }
+}

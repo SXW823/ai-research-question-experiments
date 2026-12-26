@@ -1,0 +1,322 @@
+{
+ "U41": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "来源直接写出工程答案：同样是玻璃，同样是热玻璃急冷、表层先硬、内部后缩。照抄即可过关，不需要迁移。换成木轮热套铁箍，保留“后收缩的部分把另一部分压紧、裂纹先被压住”的机制。S 和 R 要一起换，打乱对应按新 R 重做。",
+  "fix": "Replace S with: The wheelwright's yard, a morning in March. The old wooden wheel had cracks in its rim, fine as hairs, and under a full cart they gaped a little more each year. He did not fill them. He laid an iron hoop in the fire until it glowed, dropped it over the rim, and poured water on it. It hissed, and the wood groaned. \"Now it wants to be small again, and the wood is in its way,\" he said. I looked for the cracks. They were pressed shut. \"Before one of them opens, the load has to beat the iron first.\"\nReplace R with: iron hoop that wants to be small=inside of the pane that cools and shrinks last; wooden rim=surfaces of the pane that are already stiff; cracks pressed shut=scratches kept closed by permanent compression; load having to beat the iron first=bending load that must overcome the compression before the surface is pulled apart"
+ },
+ "U42": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：flying away=cooling of the vessel（蒸发本来就是降温的原因）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: bottle of lemonade=evaporation into the dry air; wet sock=cooling of the vessel and its contents; flying away=inner vessel with dry vegetables; taking warmth from the place=wet sand or cloth around the vessel"
+ },
+ "U43": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "来源直接写出工程答案：来源讲的就是在沙漠里用浅水池、露天、挡风来制冰，和题目是同一件事。换成菜叶结霜的观察。S 和 R 要一起换，打乱对应按新 R 重做。",
+  "fix": "Replace S with: Garden diary, October. The thermometer under the eaves never fell below four degrees last night, I looked every hour. And yet this morning the lettuce was white and stiff! Not all of it. Under the pear tree everything was green. Leaves that lay flat on the soil were only wet; those that stood free, thin as paper, were glass. My neighbor was not surprised. \"It was still, and you could see every star,\" he said. \"On such nights the leaves give their warmth away upward. With clouds or a wind, nothing happens.\"\nReplace R with: thin leaves standing free=shallow water in trays insulated from the warm ground; giving warmth away upward=heat radiated to the clear night sky; pear tree=cover above the trays that must be avoided; wind=warmer moving air that must be kept away"
+ },
+ "U44": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U45": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "来源直接写出工程答案：天然盐湖就是太阳池本身（黑底、太阳晒、越深越咸、热水不上浮），照抄即可过关。换成不搅拌的甜茶。S 和 R 要一起换。原打乱对应中 the deeper the saltier=still upper layer that keeps the heat in（盐度梯度层正是隔热的静止层），按新 R 重做时不要再这样配。",
+  "fix": "Replace S with: Tea house, second glass. \"Do not stir,\" said the old man, and put in four lumps of sugar. We talked for a long time. I took a sip: hardly sweet, and lukewarm. The next one was sweeter and warmer. And with the last one, thick as syrup, I burned my tongue! But does not everything hot rise to the top? \"Not this,\" he said. \"It is too heavy to rise. It lies down there, and what lies on top of it is its blanket. My grandson always stirs. His tea is cold at once, from top to bottom.\"\nReplace R with: glass of tea=storage pond; sweeter toward the bottom=salt content increasing with depth; too heavy to rise=dense bottom brine that does not rise though it is hot; blanket on top=still upper layer that keeps the heat in"
+ },
+ "U46": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "来源直接写出工程答案：同样是金属板、同样撒颗粒、同样看细线，照抄即可过关。换成充气城堡里的网球。S 和 R 要一起换，打乱对应按新 R 重做。",
+  "fix": "Replace S with: Village fair, the bouncy castle. Twenty children were jumping, and the smallest had tipped a bucket of tennis balls in among them. Wherever the floor heaved, the balls flew up, came down somewhere, and flew up again. I sat beside it with my coffee and watched. After a quarter of an hour, no ball was flying any more. They all lay in two long rows, along the seams where the floor is tied down. Nobody had put them there. \"If you want to sit in peace,\" said my mother, \"sit down where the balls are.\"\nReplace R with: heaving floor=humming plate; tennis balls=loose grains such as sand or salt strewn on the plate; flying up again and again=grains being thrown off the moving places; rows along the seams=motionless lines where the bolts belong"
+ },
+ "U47": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U48": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "物理上不成立：几百个肉眼看不见、几分钟内又不明显下沉的玻璃颗粒只能是微米级，全排在约 1 厘米长的液滴边缘上也连不成可见的线。颗粒数要多得多。 打乱对应中仍说得通：dark border=fixed edge of the drop（深色边就在固定的液滴边缘上）。",
+  "fix": "Replace P with: A drop of water contains several hundred thousand tiny glass particles, each far too small to be seen, spread evenly. For a test, as many of them as possible are to be collected in a narrow line, where they lie so close together that they can be seen. Centrifuges, filters, magnets, electric fields and microscopes are ruled out. The drop may be placed on any surface, and there is an hour of time. Particles are not sticky and do not sink noticeably in a few minutes.\nReplace SHUFFLED CORRESPONDENCE with: coffee crumbs=fixed edge of the drop on a wettable surface; edge clinging to the table=glass particles; flowing to the outside=narrow visible line of collected particles; dark border=current caused by faster drying at the edge"
+ },
+ "U49": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U50": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：整条因果链只顺移一格：slamming the tap=pressure surge、pushing ten times as hard=water driven to the farm 都仍读得通。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: water in full run=pressure surge; slamming the tap=small part of the water driven through a one-way valve to the farm; pushing ten times as hard=fast flow in the sloping drive pipe; squirting up at the ceiling=valve that closes suddenly through the flow"
+ },
+ "U51": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：long nothing=pitches getting closer（间隔长正说明音高接近）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: two strings struck together=more than five seconds between two swells; wow wow=pitches getting closer; becoming slower=both sirens sounding at the same time; long nothing=swelling and fading of the common tone"
+ },
+ "U52": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "可行方案会被错判，且评分者会分歧：两板线距完全相同也可行，约半个线距的位移会让整块重叠区由亮变暗，三米外可见，但现在的必需项要求线距或角度不同。只说“会有莫尔条纹”而不说线距、角度的常见答案也没有明确判法。 打乱对应中仍说得通：broad dark bands=large visible movement of the bands（两边都是条纹）。",
+  "fix": "Replace G with: Required: print fine regular line patterns on both plates, so that a tiny shift of one plate causes a large change visible from afar. This passes in either of two forms: (a) the patterns have slightly different spacing or are at a slight angle, so that overlapping they make broad dark bands which move a much greater distance than the plate; or (b) the patterns are the same, and the answer says that the whole overlapping area changes clearly between light and dark when the lines shift against each other. An answer that only says that a moire pattern will show the movement, with neither (a) nor (b), does not pass. A scale or mark for reading is optional.\nReplace SHUFFLED CORRESPONDENCE with: two picket fences=large visible movement of the bands; broad dark bands=tiny movement of the crack; train creeping along=coarse pattern produced by overlapping the lines; bands rushing away=two plates with fine line patterns"
+ },
+ "U53": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U54": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "可选，不必须：向前移动已知距离、由图像放大量算距离也可行，但 F 的 judging by apparent size 可能误伤它。",
+  "fix": "Replace F with: Second camera, sonar, laser, focus; judging by apparent size or brightness in a single picture; only turning the camera on the spot without displacement. (Moving a known distance toward the branches and calculating the distance from how much each one grows in the image passes.)"
+ },
+ "U55": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "打乱对应中仍说得通：blurred sheet=light-sensitive layers；very smeared=estimated distance（模糊量正是给出距离的量）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: stacked retinas=amount of blur that depends on the distance; blurred sheet=estimated distance to the insect; very smeared=light-sensitive layers one behind the other; jump=layer on which the image is out of focus"
+ },
+ "U56": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U57": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "可选，不必须：unknown number of days 可理解为整天数，那么按天平移就够，与 hour by hour 不一致。 打乱对应中仍说得通：rings of beam and pine=changes of pressure（年轮宽窄就是起伏数据）。",
+  "fix": "Replace P with: Two measuring stations on the same mountain recorded the air pressure once an hour, for years. The clock of the second station was wrong from the beginning, by an unknown number of days and hours, but it ran evenly. Now both records should be joined, exactly to the hour. No event was noted down in both, and the devices show different absolute values as they were set differently. At least for several months both stations were running at the same time.\nReplace SHUFFLED CORRESPONDENCE with: rings of beam and pine=best match that gives the clock error; pushing ring by ring=changes of pressure regardless of the absolute value; ups and downs=shifting one record hour by hour; tunes singing together=two pressure records"
+ },
+ "U58": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：big sister cutting=making both parts equally valuable（切的人正是在这样做）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: big sister cutting=other robot choosing its part; cutting with a ruler=field to be divided; reaching out first=making both parts equally valuable by its own estimate; cake=robot that divides the field"
+ },
+ "U59": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：carved stick=short message handing the right on（令牌本身就是这条消息）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: carved stick=device without data giving up its turn at once; passing to the left=limit on the length of a turn; nodding and passing on=right to transmit; coughing=short message handing the right to the next device"
+ },
+ "U60": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "打乱对应中仍说得通：not budging=loaded robots（不让路的正是载重机器人）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: ants with prey=empty robots dodging to the side; not budging=lanes that arise without control; swerving when bumping=loaded robots; three bands=loaded robots going straight in the middle"
+ },
+ "U61": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "可选，不必须：按字面 only feel whether another robot is walking over them，机器人连裂缝边缘都感觉不到。",
+  "fix": "Replace P with: A swarm of two hundred small robots runs along a path over ground full of cracks. Each crack is wider than one robot, but narrower than ten. The robots can hook onto each other and carry several others. They have no radio, no camera and no leader. They can only feel the ground under their own feet, and whether another robot is walking over them, and how often. The bridges should be made where they are needed, and no robot should remain in a bridge that is no longer used."
+ },
+ "U62": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U63": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：rough sketch=movement noticed in the coarse area（动静正是在粗略区发现的）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: sharp spot=movement noticed in the coarse area; rough sketch=turning the camera to the place; something stirring=dense image points in the center; looking over=few image points over the wide surroundings"
+ },
+ "U64": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：shortest wire=without waiting for the image evaluation（线短正意味着不等图像）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: rings behind the ear=without waiting for the image evaluation; shortest wire=joint turning opposite to the jolt; eye turning back=rotation sensor on the camera or vehicle; before you have seen anything=direct connection from the sensor to the motor"
+ },
+ "U65": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：head nailed in the air=camera（悬停的头就是相机）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: head=cart continuing at constant speed; body walking on=camera; head nailed in the air=quick return to the front end between photos; shooting forward=camera moving backward on the rail so that it stands still relative to the shelf"
+ },
+ "U66": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U67": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U68": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U69": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "打乱对应中仍说得通：jelly again=gel layer under the foot（胶冻就是凝胶层）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: sole=gel layer under the foot; slime=flat foot of the robot; pushing harder=resting areas that hold the robot on the wall; jelly again=fast movement of a narrow strip that liquefies the gel"
+ },
+ "U70": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "最常见的错误答案没有明确判法：“细管靠毛细作用把水升到屋顶，再由陶瓷蒸发”。题面说这只能升几厘米，但 F 只排除 wide tube。同时，从水箱一直铺到屋顶的细孔芯在物理上可行，G 没写明能否通过。",
+  "fix": "Replace G with: Required: airtight tubes that are completely filled with water (an unbroken water column) run from the tank to porous ceramic with fine pores at the roof; sun and wind evaporate water from the pores; the fine pores hold the water by capillary force, and evaporated water is replaced by pulling up the water column; so there is a flow with no moving parts. That the tubes are filled at the start must be stated or clearly follow, e.g. from \"continuous water column\". A continuous fine-pored ceramic or wick reaching all the way from the tank to the roof, with evaporation at the top, also passes.\nReplace F with: Pump, moving parts; empty tubes, thin or wide, that are supposed to fill themselves up to the roof by capillary rise; siphon to a higher place; tubes with air in them/open to the air at the top."
+ },
+ "U71": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "要点含混：典型的正确答案是“细微粗糙加食用油”，通常不会说明油比酱汁更能润湿玻璃、也不与酱汁混合。酱汁又含脂肪，两位评分者会对是否缺必需项判得不同。",
+  "fix": "Replace G with: Required: make the inside of the glass finely rough/porous and fill this texture with a harmless edible liquid; the texture holds the liquid in place, so the sauce lies on a film of liquid instead of glass and slides off. The liquid must be one that stays in the texture; naming an edible oil is enough. It is optional to state that the liquid wets the glass better than the sauce does and does not mix with it. An answer that chooses a liquid which the sauce would clearly dissolve or wash away (e.g. plain water or sugar syrup) does not pass."
+ },
+ "U72": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U73": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U74": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：climbing into the wind=energy coming only from the difference in wind（迎风爬升正是取能步骤）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: calm just above the water=energy coming only from the difference in wind; climbing into the wind=turn in the fast air followed by the dive downwind; wheeling at the top=ascent through increasing wind that keeps up the airspeed; no beat of the wings=slow lower air layer"
+ },
+ "U75": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U76": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U77": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "数量级上无解：一只手的力（约 50 N）只推几厘米，每次约 2 J；五吨的门摆到三米需约 10 kJ（链长 20 米），那时每个来回仅空气阻力就损失约 100 J，摆幅远到不了三米。去掉行程限制，让电机能跟着门推，就可行，考点不变。",
+  "fix": "Replace P with: A gate weighing five tons hangs on a long chain and must be made to swing so far that it strikes a buffer three meters away. The only drive available is a small motor that can push only with the force of one hand, but can follow the gate as it moves. If it pushes steadily, the gate moves by a finger's breadth and remains there. Gears, pulley blocks, a stronger motor and additional weights are ruled out. There is plenty of time."
+ },
+ "U78": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "要点含混：最常见的答案是“用弹簧或弹性带悬挂来吸收冲击”，没有说软到什么程度。两位评分者会对 so soft that its own swinging is slower than the step rhythm 是否必须写出判得不同。",
+  "fix": "Replace G with: Required: attach the load via an elastic suspension (flexible pole, soft springs, elastic straps) that is soft enough for the load to stay at nearly constant height while the body moves up and down, so that the peaks of force become small. The softness must be expressed in one of these ways: the suspension is called soft/very flexible and the load is said to stay nearly level while the body moves; or its own swinging is said to be slower than the step rhythm. Naming a frequency is optional. \"Springs to absorb the shocks\" with neither of these does not pass."
+ },
+ "U79": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "常见可行方案没有写明：润湿性向中央递增的涂层或放射状楔形亲水条也能自行输送液滴，但必需项只写沟网或芯层。另外“出口处吸走液体”是否必须单独写出也不清楚，评分者会分歧。 打乱对应中仍说得通：skin=connected network from everywhere on the panel（皮肤上正是相连的沟网）。",
+  "fix": "Replace G with: Required: cover the panel with a connected network of very narrow, water-attracting (wettable) grooves/channels or a porous wick layer which leads to the outlet; capillary force draws in drops where they land and carries them along to the outlet. It is enough that the channels or the wick lead into the outlet; details of how the outlet takes up the liquid (narrowing channels, wick, reservoir) are optional. Also passes: a surface on which wettability increases toward the outlet from every side, or water-attracting wedge-shaped tracks that widen toward the outlet and cover the whole panel, so that surface tension pulls the drops there. A surface that is water-attracting to the same degree everywhere, with no channels, wick, gradient or wedges, does not pass.\nReplace SHUFFLED CORRESPONDENCE with: skin=outlet in the middle; narrow grooves=panel surface; all joined together=fine wettable channels that draw in liquid; corners of the mouth=connected network from everywhere on the panel"
+ },
+ "U80": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应中仍说得通：wearing down unequally=cutting edge that stays sharp by itself（不均匀磨损正是自锐）。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: orange layer=sand removing the soft material faster; pale soft part=cutting edge that stays sharp by itself; wearing down unequally=thin hard layer of the blade; edge standing out=tougher softer material behind it"
+ }
+}

@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U53
+
+PROBLEM
+During an eclipse, a school class wants to see the shape of the partly covered sun, and all thirty pupils at the same time. Looking at the sun is forbidden, even through filters. Lenses, mirrors, telescopes, cameras and electric devices are not available. The class has cardboard, needles, scissors, white paper and a dark room with a window on the sunny side.
+
+PASS CRITERIA
+Required: make a small hole in cardboard (or cover the window with a small opening); sunlight passing through the hole falls on white paper/wall at some distance in shade or the dark room; an image of the sun's (sickle) shape appears, visible to everybody. Larger distance makes a larger picture (optional).
+
+FAILS IF
+Looking at the sun, also through the hole; lenses, mirrors, filters, cameras; a large opening that only gives a bright patch of its own shape.
+
+=== Q445 ===
+How it works: Cardboard is cut into a circular shape and a small hole is pierced in the center. The hole is covered with white paper, and the cardboard is placed in the dark room facing the window. The sun's light passes through the hole, creating a circular spot of light on the paper.  
+Why it works: The hole acts as a pinhole camera, projecting the sun's image onto the paper. The circular shape of the hole creates a circular light spot, simulating the sun's outline during an eclipse.  
+How it meets the restrictions: No lenses, mirrors, or electronic devices are used. The solution uses only cardboard, scissors, and white paper, complying with the restrictions.
+
+=== Q446 ===
+How it works: Use the sun's rays through a needle-punched cardboard screen to project a shadow on white paper. Scissors shape the cardboard into a lens-like form, and the dark room ensures the projection is visible.  
+Why it works: The needle holes create a pattern of light and shadow, mimicking the sun's shape. The dark room enhances visibility of the shadow.  
+How it works: No lenses, mirrors, or electric devices are used. Cardboard, scissors, and paper meet all restrictions.
+
+=== Q447 ===
+How it works: A small needle hole is punched in cardboard, placed between the window and white paper. The covered sun is projected through the hole onto the paper.  
+Why it works: The hole acts as a pinhole camera, projecting a sharp image of the sun onto the paper, revealing its shape without direct viewing.  
+How it meets the restrictions: No lenses, mirrors, or electronic devices are used. The hole is small and safe, allowing all pupils to view the image simultaneously from the dark room.
+
+=== Q448 ===
+How it works: Use a small needle to puncture a hole in cardboard, place it against a white paper, and position the paper so the sun's light passes through the hole. The hole's shape creates a circular image of the sun on the paper.  
+Why it works: The hole acts as a pinhole camera, projecting the sun's image onto the paper. The shape of the hole doesn't matter as long as it's small, creating a clear, focused image.  
+How it meets the restrictions: Cardboard, scissors, and white paper are available. The dark room with a window allows sunlight to pass through the hole without direct eye contact. No lenses or devices are needed.
+
+=== Q449 ===
+How it works: A small needle hole is made in the cardboard, placed between the white paper and the sun. The hole projects an inverted image of the sun onto the paper during an eclipse.  
+Why it works: The needle hole acts as a pinhole camera, projecting a sharp, inverted image of the sun onto the paper. The small hole ensures a clear image, and the white paper captures the light.  
+How it meets the restrictions: No lenses, mirrors, or electronic devices are used. The hole is small and safe, allowing all pupils to view the image simultaneously in the dark room.
+
+=== Q450 ===
+How it works: Use a small needle hole in the cardboard to create a pinhole camera effect. Place the cardboard with the hole between the white paper and the window, allowing sunlight to pass through the hole and project an inverted image of the sun onto the paper.  
+Why it works: The pinhole camera creates a sharp, inverted image of the sun using the hole's shape, which is small enough to focus light but not so small that it distorts the image.  
+How it meets the restrictions: No lenses, mirrors, or electric devices are used. The white paper and cardboard are available materials, and the dark room with a window allows sunlight to be used safely through the pinhole.
+
+=== Q451 ===
+How it works: A small needle hole is made in the cardboard, placed between the white paper and the sun. The hole projects an inverted image of the sun onto the paper during an eclipse.  
+Why it works: The pinhole camera effect creates a sharp, inverted image of the sun through the tiny hole, allowing the class to see the sun's shape without direct exposure.  
+How it meets the restrictions: No lenses, mirrors, or electronic devices are used. The hole is small and safe, and the dark room with a window allows sunlight to enter without violating safety rules.
+
+=== Q452 ===
+How it works: Cut a small hole in a cardboard sheet and place it over a white paper in a dark room. The hole allows sunlight to pass through, creating an inverted image of the sun on the paper. During an eclipse, the partially covered sun appears as a smaller, darker circle on the paper.
+
+Why it works: The pinhole camera effect creates an inverted image of the sun. When the sun is partially covered, the image on the paper shows the eclipse as a darker, smaller circle, revealing the shape of the eclipse.
+
+How it meets the restrictions: Uses only cardboard, scissors, and white paper; no lenses, mirrors, or electronic devices. Works in a dark room with a window, avoiding direct eye contact with the sun.
+
+=== Q453 ===
+How it works: Use cardboard to create a pinhole camera. Poke small holes in the cardboard with needles, then place white paper behind the holes. When sunlight passes through the holes, it projects an inverted image of the sun onto the paper.  
+Why it works: Pinhole cameras work by allowing light to pass through a tiny hole, creating a sharp, inverted image. The small hole ensures only a small part of the sun is visible at a time, mimicking the eclipse.  
+How it meets the restrictions: No lenses, mirrors, or electric devices are used. Cardboard, needles, and scissors are available. The dark room with a window allows sunlight to enter, and the white paper captures the image safely.
+
+=== Q454 ===
+How it works: Use cardboard to create a pinhole camera. Punch small holes in the cardboard and place white paper behind them. When sunlight passes through the holes, it projects inverted images of the sun onto the paper.  
+Why it works: Pinhole cameras work by allowing light to pass through a small hole, creating an inverted image. This method safely captures the sun's shape without direct viewing.  
+How it meets the restrictions: No lenses, mirrors, or electronic devices are used. Cardboard, paper, and scissors are allowed materials. The dark room with a window ensures controlled light entry.
+
+=== Q455 ===
+How it works: Use a small needle hole in the cardboard to create a pinhole camera effect. Place the cardboard with the hole between the white paper and the window, allowing sunlight to pass through the hole and project an image of the covered sun onto the paper.  
+Why it works: The pinhole acts as a lens, projecting the sun's image onto the paper. The hole's shape doesn't matter, only its size, creating a sharp image of the sun's covered area.  
+How it meets the restrictions: No lenses or electric devices are used. The pinhole and white paper comply with the materials allowed, and the dark room ensures safe viewing.
+
+=== Q456 ===
+How it works: Cardboard is cut into a circular shape and a small hole is pierced in the center. The hole is aligned with the sun through the window. White paper is placed behind the cardboard, and the class views the image of the sun through the hole.  
+Why it works: The hole acts as a pinhole camera, projecting an inverted image of the sun onto the paper. The eclipse's shadow is captured as a circular dark spot on the paper.  
+How it meets the restrictions: No electronic devices, lenses, or mirrors are used. The solution uses only cardboard, scissors, and paper, complying with the restrictions.

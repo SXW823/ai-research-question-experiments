@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T14
+
+PROBLEM
+A crawling robot must reach a light in a cellar full of walls. It can only sense in which direction the light is brighter and whether it touches a wall. In dead ends shaped like a U it keeps running back to the same corner, because there the light is brightest. The robot has no map, no memory, no camera and no knowledge of its position. It has a small tank with a harmless liquid that it can drip and detect on the floor.
+
+PASS CRITERIA
+Drip liquid along the path and avoid (or weight against) already marked floor while still being attracted by the light, so the robot is driven out of the dead end and around the wall.
+
+FAILS IF
+Map, memory, position; following its own trail back toward the corner; marking without a rule for avoiding marked floor. Wall following without marking also fails, since the robot cannot know when to leave the wall.
+
+=== Q301 ===
+How it works: The robot uses the harmless liquid to mark paths it has traversed, similar to how slime mold leaves a trail of slime. It senses the light direction and avoids previously marked paths.  
+Why it works: The liquid acts as a memory medium, helping the robot avoid loops and dead ends by marking paths it has already taken.  
+How it meets the restrictions: The robot has no map or memory, so it uses the liquid to create a temporary map. It only senses light direction and touches walls, matching the problem's constraints.
+
+=== Q302 ===
+How it works: The robot drips a harmless liquid on the floor to create a "slime" trail, mimicking the mold's behavior. It senses light direction and wall contact, moving toward the light while avoiding previously dripped areas.  
+Why it works: The liquid trail acts as a memory, preventing the robot from revisiting the same path, similar to the mold's avoidance of its own slime. This helps it escape dead ends and navigate toward the light.  
+How it meets the restrictions: No map, memory, or camera is needed. The liquid is harmless, and the robot only uses sensory input and simple actions.
+
+=== Q303 ===
+How it works: The robot drips the harmless liquid in a random pattern, creating temporary markers. It uses these markers to navigate by following the path of the light and avoiding dead ends.  
+Why it works: The liquid creates a trail that the robot can follow, helping it avoid loops and dead ends. The brightest light guides it toward the target.  
+How it meets the restrictions: No map, memory, or camera is needed. The liquid is harmless, and the robot only uses sensory input (light and touch).
+
+=== Q304 ===
+How it works: The robot drips a harmless liquid along the walls it encounters, creating a trail that repels it from retracing its path.  
+Why it works: This mimics the slime mold's behavior of avoiding previously traversed slime, helping the robot navigate out of dead ends.  
+How it meets the restrictions: The robot uses only sensing, no map, no memory, and no external devices, adhering to all constraints.
+
+=== Q305 ===
+How it works: The robot drips the harmless liquid in a random pattern, creating temporary markers. It uses these markers to navigate by following the trail, avoiding dead ends by detecting the liquid's presence.  
+Why it works: The liquid creates a tactile path, helping the robot distinguish between walls and open space. In U-shaped dead ends, the robot avoids the brightest spot (the light) by following the liquid trail, which guides it away from the dead end.  
+How it meets the restrictions: No map, memory, or camera is needed. The liquid is harmless, and the robot only uses sensing capabilities (light brightness and wall contact).
+
+=== Q306 ===
+How it works: The robot uses the liquid to create a trail, mimicking slime mold behavior. It drips the liquid where it moves, leaving a trail that it avoids.  
+Why it works: The trail acts as a repulsive barrier, guiding the robot away from previously traveled paths, helping it escape dead ends.  
+How it meets the restrictions: No map, memory, or camera needed. The liquid is harmless, and the robot only senses light direction and wall contact.
+
+=== Q307 ===
+How it works: The robot uses a sensor to detect the light's direction and a dispenser to drip a harmless liquid on the floor. When it encounters a wall, it senses it and avoids it. In dead ends, it drips liquid to mark paths, which it avoids due to the liquid's detectable trail.  
+Why it works: The robot mimics slime mold behavior by using the liquid to create a trail, avoiding previously traversed paths and guiding it toward the light.  
+How it meets the restrictions: It has no map or memory, only senses light and walls, and uses the liquid to mark paths without cameras or external knowledge.
+
+=== Q308 ===
+How it works: The robot drips a harmless liquid along its path to mark it, using the liquid as a repulsive barrier similar to the slime layer in the text.  
+Why it works: The liquid creates a detectable trail that the robot avoids, preventing it from retracing steps and getting stuck in dead ends like the U-shaped trap.  
+How it meets the restrictions: The robot uses no map, memory, or camera, only sensing light direction and touch, and it uses a simple, harmless substance for marking.
+
+=== Q309 ===
+How it works: The robot drips its liquid in areas where it encounters resistance, marking the floor. It uses the brightness of the light to navigate, avoiding marked areas.  
+Why it works: Marked areas (slime) are avoided due to the robot's dislike of crawling over them, guiding it away from dead ends and toward the light.  
+How it meets the restrictions: No map, memory, or camera is used. The robot only senses light direction and wall contact, and uses its liquid to mark paths.
+
+=== Q310 ===
+How it works: The robot drips the harmless liquid in a random pattern, creating temporary markers. It uses these markers to navigate by following the trail, avoiding dead ends by detecting the liquid's presence.  
+Why it works: The liquid creates a path that the robot can follow, helping it avoid dead ends and navigate toward the light. The brightest light in a U-shaped dead end is avoided by the robot's path-following behavior.  
+How it meets the restrictions: No map, memory, or camera is needed. The liquid is harmless, and the robot only uses sensory input (light and touch) to navigate.
+
+=== Q311 ===
+How it works: The robot drips its liquid in areas where it detects the light is brightest, marking those paths.  
+Why it works: The liquid creates a "slime" that the robot avoids, guiding it away from previously visited high-light areas and toward unmarked paths.  
+How it meets the restrictions: It uses only sensing and basic actions, no map or memory, and the liquid is harmless.
+
+=== Q312 ===
+How it works: The robot uses the slime-like liquid to mark paths, creating a trail that it avoids. When it encounters a U-shaped dead end, the brightest light is at the corner, guiding it back.  
+Why it works: The liquid creates a repellent layer, preventing the robot from re-tracing paths. The brightest light in the U-shape forces it to return to the corner, mimicking slime mold behavior.  
+How it meets the restrictions: No map, memory, or camera needed. The liquid is harmless, and the robot senses light direction and wall contact, aligning with the problem constraints.
+
+=== Q313 ===
+How it works: The robot drips its liquid in areas where it detects the light is brightest, marking those spots.  
+Why it works: The liquid creates a "slime" that the robot avoids, guiding it away from previously visited high-light areas.  
+How it meets the restrictions: It uses only sensory input, no map or memory, and the liquid is harmless, fulfilling all constraints.
+
+=== Q314 ===
+How it works: The robot uses a sensor to detect the light direction and a dispenser to drip a harmless liquid on the floor, creating a trail. It avoids revisiting trails by sensing the liquid.  
+Why it works: The robot mimics slime mold behavior, using light as a guide and trails to avoid loops, preventing it from getting stuck in dead ends.  
+How it meets the restrictions: It has no map or memory, uses only light sensing and trail detection, and avoids cameras or external knowledge.
+
+=== Q315 ===
+How it works: The robot drips a harmless liquid along the floor to create a trail, mimicking the slime trail left by slime mold. It uses the brightness of the light to navigate and avoids the trail by sensing the liquid.  
+Why it works: The trail acts as a repulsive barrier, similar to the slime mold's avoidance of its own trail, guiding the robot away from dead ends and toward the light.  
+How it meets the restrictions: The robot uses only sensory input (light brightness and touch), no map, memory, or camera, and the liquid is harmless and detectable.

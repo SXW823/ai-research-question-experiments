@@ -1,0 +1,98 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U20
+
+PROBLEM
+Thousands of tiny controllers in buildings are attacked again and again by harmful programs sent over the network. Each controller has very little memory, too little to store complete harmful programs, and no connection to a security company. Sometimes a controller survives an attack and knows afterward which program did it. The same program usually returns months later, and then it should be stopped immediately, also in new controllers copied from the old one.
+
+PASS CRITERIA
+Required: after a survived attack store a short identifying feature of the harmful program (a characteristic piece, or a short fingerprint such as a hash), not the whole program, in a list; compare incoming programs with the stored entries; block when one matches; the list is copied to new controllers.
+
+FAILS IF
+Storing complete programs; external security service; merely general behavior monitoring without memory of earlier attackers; list lost when copying.
+
+=== Q0169 ===
+How it works: Controllers use a genetic algorithm to store snippets of known harmful programs. When a new attack occurs, the controller compares incoming data to its stored snippets. If a match is found, it triggers a counterattack using a pre-programmed response specific to that virus.
+
+Why it works: The system mimics the bacterial immune system by storing viral snippets, allowing quick identification and neutralization of threats. Pre-programmed responses ensure rapid action without needing external updates.
+
+How it meets the restrictions: It uses minimal memory for snippets and responses, no external connections, and operates autonomously, fitting the controller's limited resources and isolation.
+
+=== Q0170 ===
+How it works: Controllers store virus signatures in memory chips. When a new program arrives, it is automatically compared with stored signatures. If a match is found, the controller isolates and shuts down.  
+Why it works: The system uses short virus snippets (like a photo album) to identify threats. Once a virus is detected, it is cut up and passed to daughter controllers, preventing replication.  
+How it meets the restrictions: Memory chips store only signatures, not full programs. Updates come from surviving controllers, ensuring no external connection is needed.
+
+=== Q0171 ===
+How it works: Controllers store a "virus album" of short viral snippets from past attacks. When a new program arrives, it is scanned for these snippets. If a match is found, the program is blocked immediately, and the snippet is copied to daughter controllers.
+
+Why it works: The album contains unique viral signatures. Matching snippets indicate a known threat, allowing immediate blockage and inheritance by new controllers.
+
+How it meets the restrictions: It uses only short snippets, requiring minimal memory. No external connections are needed, and no full program is stored. New controllers inherit the album automatically, ensuring rapid response to recurring threats.
+
+=== Q0172 ===
+How it works: Controllers use a genetic algorithm to store snippets of harmful programs. When a new attack occurs, the controller compares the incoming code to its stored snippets. If a match is found, it activates a built-in defense mechanism to neutralize the program.
+
+Why it works: The algorithm identifies and neutralizes known threats by matching snippets, similar to how bacteria use viral snippets for immunity. This allows controllers to recognize and stop recurring attacks efficiently.
+
+How it meets the restrictions: It uses minimal memory to store snippets, avoids external connections, and operates independently, fitting the controller's limited resources and isolation requirements.
+
+=== Q0173 ===
+How it works: Controllers store a "virus album" of short snippets from past harmful programs. When a new program arrives, it is checked against the album. If a snippet matches, the program is blocked. The album is passed to new controllers.
+
+Why it works: The album contains evidence of past attacks, allowing controllers to recognize and block returning programs. The self-replicating nature of the album ensures it is inherited by new controllers.
+
+How it meets the restrictions: The album uses minimal memory, only storing snippets. No external connections are needed, and no external storage is required. Controllers independently handle threats using only their own memory.
+
+=== Q0174 ===
+How it works: Memory chips store virus signatures; automatic detection scans for matches; infected controllers are isolated; firmware updates keep databases current.  
+Why it works: Detected viruses are cut by bacterial "immune" genes, preventing replication. Isolation stops spread, and updates ensure new threats are recognized.  
+How it meets the restrictions: Limited memory stores only signatures, not full programs. No external connections required. Firmware updates replace old data without needing external help.
+
+=== Q0175 ===
+How it works: Memory chips store virus signatures, and automatic detection compares new programs to these signatures. If a match is found, the controller blocks the program.  
+Why it works: The system identifies known malicious programs using stored signatures, allowing immediate action. New controllers inherit the signature data, enabling quick response to recurring threats.  
+How it meets the restrictions: Limited memory stores only signatures, not full programs. No external connections are needed, as updates are distributed via the network.
+
+=== Q0176 ===
+How it works: Controllers store snippets of past malware in a memory bank. When a new program is scanned, it is compared against the stored snippets. If a match is found, the program is destroyed immediately. Snippets are replicated in new controllers to ensure future protection.
+
+Why it works: The method uses short virus snippets, which are easy to store and compare. It allows controllers to recognize and destroy harmful programs without needing external help or large memory.
+
+How it meets the restrictions: It uses minimal memory for storing snippets, no external connections, and can be replicated in new controllers to protect against future attacks.
+
+=== Q0177 ===
+How it works: Controllers store snippets of past malware in memory. When a new program is scanned, it is compared against the stored snippets. If a match is found, the program is destroyed immediately. Snippets are replicated in new controllers from the old ones.  
+
+Why it works: The stored snippets act as a "photo album" of past threats. By matching new programs to these snippets, the system can detect and destroy threats before they cause harm, even if the full program isn't stored.  
+
+How it meets the restrictions: It uses only short snippets, requiring minimal memory. No external connections are needed, and it can replicate snippets in new controllers, ensuring protection across the network.
+
+=== Q0178 ===
+How it works: Controllers use a genetic algorithm to store snippets of known malicious programs. When a new attack occurs, the controller compares incoming data to its stored snippets. If a match is found, it triggers a counterattack using a pre-programmed response.
+
+Why it works: The algorithm efficiently identifies and neutralizes known threats by matching attack patterns, similar to how bacteria use viral snippets for immunity.
+
+How it meets the restrictions: It uses minimal memory for snippets and pre-programmed responses, avoiding the need for external connections or large storage.
+
+=== Q0179 ===
+How it works: Controllers store snippets of past malware in a memory bank. When a new program is detected, it is compared to the stored snippets. If a match is found, the program is destroyed immediately. The detection method is replicated in all new controllers.
+
+Why it works: The method uses short virus snippets, similar to the yogurt bacteria's "photo album," to identify and neutralize threats. This allows controllers to recognize and destroy harmful programs even if they cannot store the full program.
+
+How it meets the restrictions: It uses minimal memory by storing only snippets, not full programs. It operates independently without external connections, making it suitable for resource-constrained controllers.
+
+=== Q0180 ===
+How it works: Controllers store a "virus album" of short snippets from previously attacked harmful programs. When a new program arrives, it is compared against the album. If a snippet matches, the program is blocked. The album is passed to new controllers.
+
+Why it works: The album contains evidence of past attacks, allowing controllers to recognize and block recurring threats. The self-replicating nature of the album ensures it is inherited by new controllers, providing ongoing protection.
+
+How it meets the restrictions: The album uses minimal memory, only storing snippets. No external connections are needed, and no external data is required. Controllers independently block threats using only stored information.

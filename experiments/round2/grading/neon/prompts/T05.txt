@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T05
+
+PROBLEM
+A rail vehicle sends a pure tone forward and analyzes the echo from obstacles. Its receiver is extremely sensitive, but only in a very narrow band around 80 kilohertz, and it cannot be retuned or replaced. The faster the vehicle drives toward an obstacle, the higher the returning echo becomes, so at normal speed it falls outside the band and nothing is heard. The vehicle may not slow down. The pitch of the transmitter can be freely adjusted.
+
+PASS REQUIRES
+Lower the transmitted pitch depending on the speed (or by feedback from the echo pitch) so that the returning echo lies at 80 kilohertz.
+
+FAILS IF
+Retuning or replacing the receiver, slowing down, raising the transmitted pitch, or only processing the signal after reception.
+
+=== N166 ===
+How it works: Adjust the transmitter frequency to a lower value so that the Doppler-shifted echo falls within the 80 kHz band.  
+Why it works: Lowering the frequency compensates for the Doppler effect, ensuring the returned echo is within the receiver's sensitive range.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the solution does not require retuning or replacing components.
+
+=== N167 ===
+How it works: The transmitter emits a lower frequency tone as the vehicle speeds up, matching the Doppler shift caused by motion.  
+Why it works: Lowering the frequency compensates for the increased echo frequency due to the vehicle's speed, keeping the echo within the receiver's sensitive band.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains unaltered, adhering to the constraints.
+
+=== N168 ===
+How it works: The transmitter emits a lower frequency tone as the vehicle speeds up, matching the Doppler shift caused by motion.  
+Why it works: Lowering the transmitted frequency compensates for the increased echo frequency due to the vehicle's speed, keeping the echo within the narrow-band receiver's sensitivity.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains unretuned, adhering to the constraints.
+
+=== N169 ===
+How it works: The transmitter emits a tone lower than 80 kHz, so the echo from obstacles falls within the receiver's sensitive band. As the vehicle speeds up, the Doppler effect raises the echo frequency, keeping it within the band.  
+Why it works: Lowering the transmitted frequency ensures the echo remains within the receiver's range despite the vehicle's speed. The Doppler effect adjusts the echo frequency proportionally to the vehicle's speed.  
+How it meets the restrictions: The transmitter's frequency is adjusted manually, not retuned. The receiver remains in its narrow band, and the vehicle does not slow down.
+
+=== N170 ===
+How it works: Adjust the transmitter frequency to a lower pitch so the echo falls within the receiver's sensitive band.  
+Why it works: Lowering the transmitted frequency shifts the Doppler effect's resulting echo into the receiver's bandwidth, allowing detection.  
+How it meets the restrictions: The transmitter's pitch is adjusted freely, and the vehicle does not slow down.
+
+=== N171 ===
+How it works: Adjust the transmitter frequency to a lower value so that the Doppler-shifted echo falls within the 80 kHz band.  
+Why it works: Lowering the frequency compensates for the increased Doppler shift caused by higher speed, keeping the echo within the sensitive band.  
+How it meets the restrictions: The frequency is adjusted within the allowed range, and no components are retuned or replaced.
+
+=== N172 ===
+How it works: Adjust the transmitter's pitch to a lower frequency so the echo falls within the receiver's sensitive band.  
+Why it works: Lowering the transmitted frequency reduces the Doppler shift, keeping the echo within the 80 kHz range.  
+How it meets the restrictions: The transmitter's pitch is adjusted freely, and the vehicle does not slow down.
+
+=== N173 ===
+How it works: The transmitter emits a lower pitch as the vehicle speeds up, matching the Doppler effect to keep the echo within the 80 kHz band.  
+Why it works: Lowering the pitch compensates for the increased frequency of the echo due to the vehicle's speed, ensuring the echo remains within the receiver's sensitive range.  
+How it meets the restrictions: The pitch is adjusted freely, and the receiver remains unretuned, adhering to the constraints.
+
+=== N174 ===
+How it works: The transmitter emits a lower frequency tone as the vehicle speeds up, ensuring the echo returns at 80 kHz.  
+Why it works: Lowering the frequency compensates for the Doppler effect, keeping the echo within the receiver's sensitive band.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains unretuned, adhering to constraints.
+
+=== N175 ===
+How it works: The transmitter emits a lower frequency tone as the vehicle speeds up, matching the Doppler shift caused by motion.  
+Why it works: Lowering the transmitted frequency compensates for the increased echo frequency due to the vehicle's speed, keeping the echo within the narrow-band receiver's sensitivity.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains unchanged, adhering to the constraint of no retuning or replacement.
+
+=== N176 ===
+How it works: The transmitter emits a lower pitch as the vehicle speeds up, so the echo frequency matches the receiver's sensitive band.  
+Why it works: Lowering the pitch compensates for the Doppler effect, keeping the echo within the 80 kHz range.  
+How it meets the restrictions: The pitch is adjusted freely, and the receiver remains unretuned, satisfying all constraints.
+
+=== N177 ===
+How it works: The transmitter emits a lower frequency tone as the vehicle speeds up, matching the Doppler shift caused by motion.  
+Why it works: Lowering the frequency compensates for the increased echo frequency due to the vehicle's speed, keeping the echo within the receiver's sensitive band.  
+How it meets the restrictions: The transmitter can adjust frequency freely, and the receiver remains unretuned, adhering to the constraints.
+
+=== N178 ===
+How it works: Adjust the transmitter frequency to a lower value so the echo falls within the sensitive band.  
+Why it works: Lowering the frequency reduces the Doppler shift, keeping the echo within the 80 kHz range.  
+How it meets the restrictions: The frequency is adjusted freely, and the receiver remains within its sensitive band.
+
+=== N179 ===
+How it works: The transmitter emits a lower frequency tone as the vehicle speed increases, matching the Doppler shift caused by motion.  
+Why it works: Lowering the transmitted pitch compensates for the increased echo frequency due to the vehicle's speed, keeping the echo within the narrow-band receiver's sensitivity.  
+How it meets the restrictions: The transmitter can adjust pitch freely, and the receiver remains unretuned, adhering to the constraints.
+
+=== N180 ===
+How it works: Adjust the transmitter's pitch to a lower frequency so the echo falls within the receiver's sensitive band.  
+Why it works: Lowering the transmitted frequency reduces the Doppler shift, keeping the echo within the 80 kHz range.  
+How it meets the restrictions: The transmitter's pitch is adjusted freely, and the vehicle does not slow down.

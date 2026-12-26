@@ -1,0 +1,92 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U26
+
+PROBLEM
+A long flexible robot arm hangs from a balloon and is to fasten itself to a lamp post somewhere within its reach. There is no camera and no distance sensor, and the position of the post is unknown. The only sensors are contact pads along the arm. The arm can bend toward any side at every point. Hooks, magnets and glue are ruled out, and the arm must hold on to the smooth post even in wind.
+
+PASS CRITERIA
+Required: the arm sweeps through space in circles or other systematic search movement until a pad touches the post; contact triggers bending toward the touched side; further contacts continue the bending, so that the arm winds around the post and holds. Winding or wrapping around the post is enough; the number of turns need not be stated.
+
+FAILS IF
+Camera, distance sensor, hooks, magnets, glue; grasping with no search movement; only pressing against the post.
+
+=== Q0517 ===
+How it works: The arm moves in a spiral pattern to find the post. Sensors detect contact, then the arm adjusts to secure itself. Tension holds it against wind.  
+Why it works: Spiral movement ensures coverage, contact sensors identify the post, and tension provides a firm grip without external tools.  
+How it meets the restrictions: No cameras or sensors beyond contact pads, no hooks or glue, and tension ensures stability in wind.
+
+=== Q0518 ===
+How it works: The arm uses sensors along its length to detect contact with the post. Upon contact, it bends toward the post, adjusting curvature via sensor feedback. A gripping structure secures the post, and a stabilization system resists wind.
+
+Why it works: Sensor feedback allows the arm to navigate toward the post, while the gripping structure ensures a firm hold. The stabilization system counteracts wind, ensuring the arm remains secure.
+
+How it meets the restrictions: No cameras or distance sensors are needed. Contact pads alone detect the post. The gripping structure holds the smooth post, and the system avoids hooks, magnets, or glue.
+
+=== Q0519 ===
+How it works: The arm performs a sweeping search movement, curving around the post as it moves. Contact pads detect when the arm touches the post. Once contact is made, the arm bends to wrap around the post multiple times, securing it with friction.
+
+Why it works: The sweeping movement ensures the arm covers all possible positions of the post. Wrapping around the post creates a grip through friction, which holds even in wind.
+
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends freely, and wrapping provides a secure hold without hooks, magnets, or glue.
+
+=== Q0520 ===
+How it works: A flexible arm with tactile sensors bends toward the lamp post using contact feedback, adjusting direction to find the post. Once contact is made, it wraps around the post multiple times to secure a grip.
+
+Why it works: The tactile sensors detect contact, allowing the arm to navigate toward the post. Wrapping around the post creates a secure hold, and continuous movement ensures the arm reaches the post despite unknown position.
+
+How it meets the restrictions: No cameras or sensors beyond tactile pads. The arm bends freely, wraps securely, and maintains grip against wind. No hooks, magnets, or glue are used.
+
+=== Q0521 ===
+How it works: The arm performs a sweeping search movement, curving around the post as it moves. Contact pads detect when the arm touches the post, triggering a bending motion to wrap around it.  
+Why it works: The sweeping movement ensures the arm covers all possible positions, while bending allows it to adjust and secure around the post.  
+How it meets the restrictions: No cameras or sensors beyond contact pads, no external attachments, and the wrapping ensures a secure hold even in wind.
+
+=== Q0522 ===
+How it works: The robot arm uses tactile sensors to detect contact with the lamp post. As it moves, it adjusts its shape to find the post, using the sensors to guide it. Once contact is made, it wraps around the post multiple times to create a secure grip.
+
+Why it works: The sensors provide feedback on contact, allowing the arm to navigate and wrap around the post. Multiple wraps ensure a strong hold, even in wind.
+
+How it meets the restrictions: No cameras or sensors beyond tactile pads. The arm bends freely, and wrapping provides a secure, non-adhesive grip.
+
+=== Q0523 ===
+How it works: The robot arm uses tactile sensors to detect contact with the lamp post. As it moves, it adjusts its shape to find the post, using the sensors to guide it. Once contact is made, it wraps around the post multiple times to create a secure grip.
+
+Why it works: The sensors provide feedback on contact, allowing the arm to navigate and find the post. Wrapping around the post multiple times increases friction and stability, ensuring a secure hold even in wind.
+
+How it meets the restrictions: No cameras or sensors beyond tactile pads, no external attachments, and the arm's flexibility allows it to reach and grip the post securely.
+
+=== Q0524 ===
+How it works: The arm uses tactile sensors to detect the lamp post. It moves randomly, adjusting its shape to follow the post's surface until it makes contact. Once contact is made, it wraps around the post using its flexibility and adjusts to maintain grip.
+
+Why it works: The arm's ability to bend and wrap allows it to adapt to the post's shape. Tactile feedback helps it locate and secure itself, ensuring a firm hold even in wind.
+
+How it meets the restrictions: No cameras or sensors beyond tactile pads. It uses physical wrapping and bending, avoiding hooks, magnets, or glue. It can adapt to any position and holds securely in adverse conditions.
+
+=== Q0525 ===
+How it works: The arm performs a sweeping search movement, curving around the post as it moves. Contact pads detect when the arm touches the post, stopping the movement and allowing the arm to wrap around the post multiple times.  
+Why it works: The sweeping movement ensures the arm covers all possible positions of the post. Once contact is made, the arm wraps around the post, using the flexibility to secure it.  
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends naturally, and multiple wraps ensure stability in wind. No hooks, magnets, or glue are used.
+
+=== Q0526 ===
+How it works: The flexible arm uses touch-sensitive nodes to detect contact with the lamp post. It bends toward the post, looping motion to wrap around it multiple times. Contact feedback adjusts direction, ensuring secure grip through tension and repeated contact.  
+Why it works: The looping motion and touch-sensitive nodes allow the arm to navigate toward the post without sensors. Repeated contact and tension create a secure grip, adapting to the post's position.  
+How it meets the restrictions: No cameras or sensors beyond touch pads. The flexible arm bends freely, and the grip remains secure even in wind.
+
+=== Q0527 ===
+How it works: The arm uses contact sensors to detect touch. When it touches the lamp post, it bends toward the contact using a feedback loop. It wraps around the post repeatedly until it securely holds on.  
+Why it works: The feedback loop adjusts the arm's movement in real time, guiding it toward the post. Repeated wrapping ensures a firm grip despite wind.  
+How it meets the restrictions: No cameras or distance sensors are used. Contact sensors alone detect touch. The arm bends continuously, avoiding hooks or adhesives.
+
+=== Q0528 ===
+How it works: The arm bends and moves to find the post through trial and error, using sensors to detect contact. Once contact is made, it wraps around the post multiple times to secure itself.  
+Why it works: The wrapping mechanism provides a strong grip on the smooth post, and the trial-and-error movement ensures the arm finds the post despite unknown position.  
+How it meets the restrictions: No cameras or sensors beyond contact pads, no adhesives or hooks, and multiple wraps ensure stability against wind.

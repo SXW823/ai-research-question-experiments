@@ -1,0 +1,84 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U14
+
+PROBLEM
+A lander weighing only as much as a cat stands on a tiny asteroid with almost no gravity. It is to drive a sampling needle one meter deep into firm but crumbly ground. If it presses the needle down, the lander lifts off instead. A rotating drill would make it spin. Anchors, harpoons, and rocket thrust are not possible. The needle may consist of several long parts lying next to each other.
+
+PASS CRITERIA
+Required: divide the needle lengthwise into two or more parts with backward-pointing teeth or barbs that slide against each other; one part is pulled and grips the ground, which gives the reaction force to push the other one deeper; alternate. So hardly any net push on the lander is needed.
+
+FAILS IF
+Pressing the lander down, weight, anchors, thrusters, rotating single drill; hammering without explaining the recoil; halves moving without grip.
+
+=== Q949 ===
+How it works: The needle is divided into two halves that slide over each other, each with backward-pointing teeth. One half is pulled into the ground, gripping the surface, while the other is pushed deeper. The halves switch roles, allowing continuous penetration.
+
+Why it works: The teeth grip the ground as one half is pulled, preventing the lander from lifting. The alternating action mimics the wasp's egg tube, using friction and mechanical advantage to drive the needle deep without relying on weight or external anchors.
+
+How it meets the restrictions: The design uses only the needle's own mechanics, avoiding anchors, rockets, or harpoons. The two halves work together to stabilize the lander and drive the needle into the ground.
+
+=== Q950 ===
+How it works: The needle is divided into two halves with backward-pointing barbs, similar to a wasp's egg tube. When one half is pulled, the barbs grip the ground, creating a reaction force that pushes the other half deeper. The halves alternate to drive the needle into the ground.  
+
+Why it works: The barbs create friction, allowing the needle to anchor and advance without relying on weight or external forces. The reaction force from pulling one half pushes the other, mimicking the wasp's mechanism.  
+
+How it meets the restrictions: It uses no anchors, harpoons, or rockets. The needle's design relies on friction and reaction forces, suitable for low gravity and crumbly terrain.
+
+=== Q951 ===
+How it works: The lander uses a segmented needle with interlocking teeth, similar to the wasp's egg tube. Each segment grips the ground as it is pulled, then is pushed deeper by the same force.  
+Why it works: The interlocking design allows the needle to self-anchor without external forces, using the ground's resistance to drive it in.  
+How it meets the restrictions: It avoids anchors, rockets, and harpoons, using only the needle's mechanical interaction with the ground, suitable for low gravity.
+
+=== Q952 ===
+How it works: The lander uses a flexible, segmented needle that unfolds like a spring. Each segment is pressed into the ground, with internal teeth that grip the surface and lock into place. As segments lock, they push deeper together.  
+Why it works: The segmented design allows the needle to self-anchor without external forces. Teeth grip the ground as segments extend, creating a stable, self-driving mechanism.  
+How it meets the restrictions: No anchors or thrust needed. Segments lock in place, allowing deep penetration without lifting the lander.
+
+=== Q953 ===
+How it works: The needle is divided into two halves with backward-pointing barbs, similar to a wasp's egg tube. When one half is pulled, the barbs grip the ground, creating a reaction force that pushes the other half forward. The halves alternate to drive the needle deep.
+
+Why it works: The barbs provide friction, allowing the needle to advance without relying on weight. The reaction force from pulling one half replaces the need for gravity to hold the lander down.
+
+How it meets the restrictions: The design uses no anchors, harpoons, or rockets. The needle's parts lie side by side, and the barbs grip the ground when pulled, preventing lift and enabling deep penetration.
+
+=== Q954 ===
+How it works: The lander uses a segmented, interlocking needle with tiny teeth that grip the ground. When pressure is applied, the needle slides into the ground, with each segment locking into place.  
+Why it works: The interlocking design provides sufficient grip without excessive force, preventing lift-off. The segmented structure allows for deep penetration into crumbly ground.  
+How it meets the restrictions: The needle's design avoids the need for anchors or thrust. It operates in low gravity, using mechanical interlock instead of external forces.
+
+=== Q955 ===
+How it works: The needle is divided into two halves with barbed teeth that grip the ground when pulled. One half is pulled, causing the other to be pushed deeper, alternating the grip.  
+Why it works: The barbs create friction, allowing the needle to advance without lifting the lander. The reaction force from pulling one half replaces the need for weight.  
+How it meets the restrictions: The design uses no anchors, harpoons, or thrust. The needle’s parts lie side by side, matching the text’s description.
+
+=== Q956 ===
+How it works: The needle is divided into two halves with interlocking teeth. When one half is pushed into the ground, the other is pulled, using the teeth to grip the surface. The halves switch roles, allowing continuous penetration.  
+Why it works: The interlocking teeth create a reaction force that mimics the wasp's egg tube, enabling the needle to advance without relying on weight or external anchors.  
+How it meets the restrictions: The design avoids needing anchors, harpoons, or thrust, using only the needle's own mechanics to drive into the ground.
+
+=== Q957 ===
+How it works: A segmented, flexible needle with interlocking parts is pressed into the ground. Each segment grips the soil as it is pushed in, distributing force evenly.  
+Why it works: The segmented design prevents the lander from lifting by spreading pressure, while interlocking parts ensure a secure grip without excessive force.  
+How it meets the restrictions: The needle's light weight and flexibility allow it to penetrate crumbly ground without needing anchors or thrust, and its design prevents lift-off by controlling force application.
+
+=== Q958 ===
+How it works: The lander uses a multi-part needle with interlocking segments that slide and grip the ground like the wasp's egg tube.  
+Why it works: The segments grip the ground as they are pushed in, creating a stable anchor without needing external forces.  
+How it meets the restrictions: It avoids anchors, harpoons, and thrust, using mechanical interlocking to drive deep into the ground.
+
+=== Q959 ===
+How it works: The lander uses a segmented, flexible needle with interlocking parts that grip the ground. It applies pressure incrementally, similar to the wasp's egg tube, to drive the needle one meter deep.  
+Why it works: The segmented design allows controlled penetration without excessive force, preventing lift. The interlocking parts grip the crumbly ground, ensuring stability.  
+How it meets the restrictions: The needle is thin and flexible, avoiding the need for anchors or thrust. Incremental pressure minimizes lift, and the design works in low gravity.
+
+=== Q960 ===
+How it works: The needle is divided into two halves with interlocking teeth that grip the ground. One half is pushed into the ground while the other is pulled, creating a self-locking mechanism.  
+Why it works: The interlocking teeth prevent the needle from slipping, allowing it to drive deep without relying on weight or external anchors.  
+How it meets the restrictions: The design uses only the needle's own force, avoiding the need for anchors, rockets, or thrusters, and works in low gravity by leveraging mechanical grip.

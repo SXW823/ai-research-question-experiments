@@ -1,0 +1,94 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T21
+
+PROBLEM
+A cheap camera chip reports only those pixels whose brightness is changing at the moment. It was developed for moving objects, and there it works superbly. Now it is to find parked cars in a car park, in front of an equally motionless background. With the camera firmly mounted, the image stays empty. A different chip is not affordable, and neither the cars nor the lighting may be influenced. A few cheap mechanical parts may be added.
+
+PASS REQUIRES
+Move the camera (or a mirror, prism or lens in front of it) slightly and repeatedly, so edges of stationary objects shift over pixels and create brightness changes.
+
+FAILS IF
+Different chip, moving cars, flashing or altered lighting; only software amplification. (A shutter/chopper interrupting the light in front of the camera passes, since it does not change the lighting of the scene.)
+
+=== N301 ===
+How it works: Use a laser rangefinder to measure distance to cars. When a car parks, the distance changes slightly.  
+Why it works: Cars parked in the same spot cause a consistent distance reading, while moving objects or background changes do not.  
+How it meets the restrictions: No additional camera or lighting is needed. Mechanical parts are minimal and affordable.
+
+=== N302 ===
+How it works: Use a mechanical shutter that opens for a short duration, capturing a single frame.  
+Why it works: The shutter captures a single frame where the car's pixels change brightness slightly due to ambient light variations.  
+How it works: The shutter opens briefly, allowing the camera to capture a single frame where the car's pixels, though motionless, may have slight brightness changes due to ambient light.  
+How it meets the restrictions: No additional chips, no motion, no lighting changes, and only simple mechanical parts are added.
+
+=== N303 ===
+How it works: Use a mechanical shutter that periodically captures images at intervals.  
+Why it works: Movement of parked cars, though small, will cause slight changes in pixel brightness over time, revealing their presence.  
+How it meets the restrictions: Shutter is mechanical, affordable, and does not require changing the camera chip or altering the environment.
+
+=== N304 ===
+How it works: A mechanical shaker is attached to the camera to create slight vibrations. These vibrations cause the image to shift slightly, keeping the camera's sensor engaged with changing light patterns.  
+Why it works: The camera detects changes in brightness caused by the shifting image, allowing it to identify parked cars even when they are stationary.  
+How it meets the restrictions: The shaker is cheap, doesn't require additional power, and doesn't alter the cars or lighting, adhering to all constraints.
+
+=== N305 ===
+How it works: Use a mechanical shutter that briefly opens to capture a single frame every few minutes.  
+Why it works: Movement in parked cars is minimal, so the camera captures a stable image over time, revealing car shapes against a static background.  
+How it meets the restrictions: No additional electronics, no external lighting changes, and no moving parts beyond the shutter.
+
+=== N306 ===
+How it works: A mechanical shutter is added to the camera to periodically capture still images.  
+Why it works: The shutter captures images at intervals, allowing the camera to detect changes in pixel brightness over time, even if the scene appears static.  
+How it works: The shutter operates without affecting the camera's mounting or the environment, meeting all restrictions.
+
+=== N307 ===
+How it works: Use mechanical sensors to detect changes in air pressure caused by the presence of a car. Cars block airflow, creating a pressure difference that triggers the sensor.  
+Why it works: The pressure change is unique to parked cars, as they block airflow more than the static background.  
+How it meets the restrictions: No electronic chips or external influences are needed. Mechanical parts are affordable and do not alter lighting or motion.
+
+=== N308 ===
+How it works: Use infrared sensors to detect heat signatures of cars.  
+Why it works: Cars emit more heat than the surrounding environment, so the sensors can distinguish them.  
+How it meets the restrictions: No additional camera or lighting is needed, and no moving parts except the sensors.
+
+=== N309 ===
+How it works: Add a small motorized pan-tilt mechanism to the camera. The camera slowly moves in small, imperceptible motions.  
+Why it works: The motion causes the camera to "stir" the image, preventing the eye-like cells from getting tired of static. This keeps the moving pixels (cars) from fading, making them visible.  
+How it meets the restrictions: No additional chips, no changes to cars or lighting, and only cheap mechanical parts are added.
+
+=== N310 ===
+How it works: Use a mechanical shutter that briefly opens to capture a single frame every few seconds.  
+Why it works: Movement in parked cars is minimal, so the shutter captures changes in brightness over time, revealing cars against a static background.  
+How it meets the restrictions: No additional electronics or changes to the camera or environment, using only cheap mechanical parts.
+
+=== N311 ===
+How it works: Add a small, motorized platform that slightly oscillates the camera lens.  
+Why it works: The oscillation mimics the eye's natural tremble, keeping the image from becoming static. This prevents the camera chip from detecting nothing, as it continuously receives changes in brightness from the slight movement.  
+How it meets the restrictions: No additional chips are needed, no external power sources, and no changes to the cars or lighting. The solution uses only cheap mechanical parts.
+
+=== N312 ===
+How it works: Use a mechanical shutter that briefly opens to capture a single frame every few seconds.  
+Why it works: Movement in parked cars is minimal, so the shutter captures changes in brightness over time, highlighting cars against a static background.  
+How it meets the restrictions: No additional electronics or external influences are needed; the shutter is a cheap, mechanical addition.
+
+=== N313 ===
+How it works: Add a small vibration motor to the camera mount, causing slight, controlled movement.  
+Why it works: The vibration simulates the eye's natural tremble, keeping the image from becoming static. This prevents the camera chip from detecting nothing, as it continuously receives changing pixel data from the motion.  
+How it meets the restrictions: No additional chips or external influences are needed. The solution uses only mechanical parts and remains affordable.
+
+=== N314 ===
+How it works: Use a mechanical shutter that briefly opens to capture a single frame every few seconds.  
+Why it works: Movement in parked cars is minimal, so the shutter captures changes in brightness over time, highlighting cars against the static background.  
+How it meets the restrictions: No additional electronics or changes to the camera or environment, using only cheap mechanical parts.
+
+=== N315 ===
+How it works: Use infrared sensors to detect heat signatures of cars.  
+Why it works: Cars emit more heat than the surrounding environment, so the sensors can identify them even when not visible.  
+How it meets the restrictions: No additional camera or lighting is needed, and no moving parts beyond the sensors.

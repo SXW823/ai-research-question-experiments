@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U11
+
+PROBLEM
+A long space probe floats without any spin and must turn around its long axis by 180 degrees so that its antenna faces the Earth. The gas for its nozzles is used up, it has no flywheels, and there is nothing to push off from. It consists of a front half and a rear half, connected by a joint that can bend and twist, but by no more than 90 degrees to either side. At the end both halves must have turned by 180 degrees, and the joint must be straight and untwisted. Each half can also extend its solar panels or fold them against the body.
+
+PASS CRITERIA
+Required: twist the halves against each other while one half has its panels folded (easy to turn) and the other extended (hard to turn), so the folded one turns further; then exchange folded and extended and untwist, so the other half follows; net rotation remains although total spin stays zero. Repetition if necessary. (A correct alternative with bent halves both rolling about their own axes also passes.)
+
+FAILS IF
+Gas nozzles, flywheels, pushing off; twisting back and forth without changing the panels or shape, which gives no net turn; twisting the joint beyond its limit or leaving it twisted at the end.
+
+=== Q157 ===
+How it works: Use the joint to twist and bend the two halves relative to each other. Rotate the joint 180 degrees, causing each half to turn 180 degrees around its axis. The joint is then straightened to ensure the probe is aligned correctly.  
+Why it works: The joint's ability to bend and twist allows for relative rotation between the halves without external forces. The 180-degree rotation of the joint translates to 180-degree turns for each half.  
+How it meets the restrictions: The joint is limited to 90 degrees of bend and twist, but the 180-degree joint rotation is achieved by twisting both halves relative to each other, staying within the joint's limits.
+
+=== Q158 ===
+How it works: The front half folds its solar panels to allow easy rotation, while the rear half extends them to minimize rotation. The front half turns 180 degrees first, then the rear half follows with a small turn.  
+Why it works: The front half's folded panels enable smooth rotation, and the rear half's extended panels restrict rotation, ensuring the joint remains within 90 degrees.  
+How it meets the restrictions: No spin, no flywheels, no external push. The joint stays straight and untwisted, with each half rotating 180 degrees.
+
+=== Q159 ===
+How it works: The front half folds its solar panels to allow easy rotation, while the rear half extends them to resist rotation. The front half turns 180 degrees, causing the rear half to follow with a small turn. The joint bends to 90 degrees, then returns to straight.  
+Why it works: The front half's folded panels enable smooth rotation, and the rear's extended panels limit rotation, ensuring the joint remains within 90 degrees. The opposite rotation ensures both halves turn 180 degrees.  
+How it meets the restrictions: No spin, no flywheels, no external push. Joint remains straight and untwisted. Solar panels are folded or extended as needed.
+
+=== Q160 ===
+How it works: Solar panels of the two halves are folded so that this half turns easily. Once the first half turns 180 degrees, the second step in which the other half follows, with panels extended so that this half hardly turns.  
+Why it works: Folding panels reduces inertia, allowing easy rotation, while extending them provides stability for the second half. The joint remains within 90 degrees of bending or twisting.  
+How it meets the restrictions: No external propulsion, no flywheels, and the joint stays straight and untwisted after the 180-degree turn.
+
+=== Q161 ===
+How it works: The probe uses the front and rear halves to twist independently. The front half turns 180° clockwise, and the rear half turns 180° counterclockwise, with the joint bending 90° in each direction.  
+Why it works: The twist from each half cancels out, resulting in a net 180° rotation of the entire probe. The joint’s 90° limit is met by bending in each direction.  
+How it meets the restrictions: No external propulsion, no flywheels, and the joint remains within 90° of bending. Both halves rotate 180°, and the joint returns to straight.
+
+=== Q162 ===
+How it works: Use the joint to twist and bend the two halves relative to each other. Rotate the joint 180 degrees, causing each half to turn 180 degrees around its axis. Adjust the solar panels to ensure the antenna faces Earth.  
+Why it works: The joint's ability to twist and bend allows for rotational movement without external forces. The 180-degree rotation of the joint translates to 180-degree turns for each half.  
+How it meets the restrictions: No external forces are used, no flywheels, and the joint remains within 90 degrees of twist or bend. The final configuration is straight and untwisted.
+
+=== Q163 ===
+How it works: Solar panels of the two halves are folded so that this half turns easily. Once the first half turns 180 degrees, the second step in which the other half follows, with panels extended so that this half hardly turns.  
+Why it works: Folding panels allows easy rotation, while extending them ensures the second half rotates smoothly without twisting.  
+How it meets the restrictions: The joint remains within 90 degrees of bend or twist, and both halves end up straight and untwisted after turning 180 degrees.
+
+=== Q164 ===
+How it works: Use the joint to twist and bend the two halves relative to each other. Rotate the joint 180 degrees, causing each half to turn 180 degrees around its axis. The joint's ability to twist and bend allows the halves to rotate independently while maintaining the joint's orientation.
+
+Why it works: The joint's flexibility allows for relative rotation between the halves without external forces. By twisting the joint, each half rotates 180 degrees, achieving the required orientation while keeping the joint straight and untwisted.
+
+How it meets the restrictions: The joint can twist and bend up to 90 degrees, allowing for the 180-degree rotation of each half. The solution uses no external forces or flywheels, adhering to the probe's constraints.
+
+=== Q165 ===
+How it works: The front half folds its solar panels to allow easy rotation, while the rear half extends them to minimize rotation. The front half turns 180 degrees first, then the rear half follows with a small turn.  
+Why it works: The front half's folded panels enable smooth rotation, and the rear half's extended panels restrict rotation, ensuring the joint remains within 90 degrees.  
+How it meets the restrictions: No spin, no flywheels, no external push. The joint stays straight and untwisted, with each half rotating 180 degrees.
+
+=== Q166 ===
+How it works: The probe uses the front and rear halves to twist independently. The front half turns 180° clockwise, and the rear half turns 180° counterclockwise, with the joint bending 90° in each direction.  
+Why it works: The twisting motion creates a net 180° rotation without spinning the entire probe, using internal movement.  
+How it meets the restrictions: No external forces or spin, joint bends only 90°, and both halves turn 180°, ending with the joint straight.
+
+=== Q167 ===
+How it works: Solar panels of the two halves are folded so that this half turns easily. Once the first half turns 180 degrees, the second step in which the other half follows, with panels extended so that this half hardly turns.  
+Why it works: The folding allows the first half to rotate smoothly, while extending the panels in the second half minimizes resistance, ensuring the joint remains straight and untwisted.  
+How it meets the restrictions: No external forces are used, no flywheels, and the joint only bends by 90 degrees, satisfying all constraints.
+
+=== Q168 ===
+How it works: The probe uses the front and rear halves to twist independently. The front half turns 180° clockwise, and the rear half turns 180° counterclockwise, with the joint bending 90° in each direction.  
+Why it works: The twist from each half cancels out, resulting in a net 180° rotation of the entire probe. The joint's 90° limit is met by bending in each direction.  
+How it meets the restrictions: No external forces or spin are used. The joint remains straight and untwisted, and each half can adjust solar panels as needed.

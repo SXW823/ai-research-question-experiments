@@ -1,0 +1,362 @@
+{
+ "U01": [
+  "visible descent that serves as a signal",
+  "drones that react to the changed flight of their neighbors"
+ ],
+ "U02": [
+  "the maker's own personal mark",
+  "removing wheels that do not match the maker's own mark"
+ ],
+ "U03": [
+  "stiffened tool that holds the object",
+  "loose grains inside the tool",
+  "air pumped out of the bag",
+  "soft airtight bag"
+ ],
+ "U04": [
+  "nets with fine threads",
+  "droplets merging and flowing down",
+  "gutter and tank"
+ ],
+ "U05": [
+  "bend of the outlet pipe at the full level"
+ ],
+ "U06": [
+  "line with the strongest signal",
+  "separate vibration sensors at the center",
+  "taut radial lines of the net"
+ ],
+ "U07": [
+  "barrier between the containers",
+  "two separate containers with stable substances"
+ ],
+ "U08": [
+  "starting the slow expansion",
+  "tightly fitted material that can swell",
+  "pressure on the hole walls that splits the block"
+ ],
+ "U09": [
+  "protective substance added before drying"
+ ],
+ "U10": [
+  "spring in the leg",
+  "landing that loads the spring",
+  "return of the energy at takeoff"
+ ],
+ "U11": [
+  "panels folded so that this half turns easily",
+  "second step in which the other half follows",
+  "panels extended so that this half hardly turns"
+ ],
+ "U12": [
+  "lifting the pad from one edge",
+  "pulling the pad along the glass so that it holds"
+ ],
+ "U13": [
+  "rapid contraction of the housing",
+  "moving deeper while the resistance is low"
+ ],
+ "U14": [
+  "barbs that grip the ground when pulled",
+  "reaction force that replaces weight",
+  "alternate advance of the parts"
+ ],
+ "U15": [
+  "bare metal sheet outside the insulation",
+  "bypassing the sheet in the cold",
+  "thermostat valve letting liquid into the sheet"
+ ],
+ "U16": [
+  "deposit of the mud carried by the tide",
+  "weakening of the waves without blocking the water",
+  "permeable rows of stakes or brushwood"
+ ],
+ "U17": [
+  "arcs described by the specks in the image",
+  "pictures taken over a long time"
+ ],
+ "U18": [
+  "many printed copies of the best nozzles",
+  "small random changes of the thirty numbers"
+ ],
+ "U19": [
+  "quiet regular sound while the device works",
+  "workers noticing silence and becoming careful"
+ ],
+ "U20": [
+  "small characteristic piece of the program",
+  "list passed on to new controllers",
+  "blocking a program that contains a stored piece"
+ ],
+ "U21": [
+  "code that changes slowly for all members",
+  "common code of the group",
+  "exchange and mixing of numbers at meetings",
+  "refusing robots whose code differs too much"
+ ],
+ "U22": [
+  "fresh copy that is not stamped yet",
+  "stamp on already checked books",
+  "correcting the unstamped book from the stamped one"
+ ],
+ "U23": [
+  "test plate at each stage",
+  "letting go and being removed for good",
+  "acceptance only after all stages"
+ ],
+ "U24": [
+  "buffer longer than the total loss",
+  "blank tape attached on both sides"
+ ],
+ "U25": [
+  "balls moving to the lowest side",
+  "pad that is pressed showing the direction of the lean",
+  "loose balls in the housing"
+ ],
+ "U26": [
+  "arm curving around the post",
+  "sweeping search movement of the arm"
+ ],
+ "U27": [
+  "sudden inflow that carries the shrimp along",
+  "slow storing of underpressure by the weak pump",
+  "trigger at the door"
+ ],
+ "U28": [
+  "barbs that allow sliding only downward",
+  "parts that bend when humidity changes"
+ ],
+ "U29": [
+  "sequence in which segments become thick one after another",
+  "segment that lengthens while others hold"
+ ],
+ "U30": [
+  "air chamber around the fuel burner",
+  "large gas-permeable boundary to the water",
+  "dissolved oxygen passing into the air by itself"
+ ],
+ "U31": [
+  "thickness that varies regularly along the rod",
+  "eddies no longer pushing in a common beat"
+ ],
+ "U32": [
+  "gradual meeting of the air streams that makes less noise",
+  "fringed or serrated rear edge"
+ ],
+ "U33": [
+  "bumps on the front edge",
+  "flow that stays attached to the rear side longer"
+ ],
+ "U34": [
+  "structures finer than the wavelength of light",
+  "gradual change from air to glass"
+ ],
+ "U35": [
+  "control by a light sensor",
+  "luminous underside of the platform"
+ ],
+ "U36": [
+  "one agreed moment of sending"
+ ],
+ "U37": [
+  "further clean films in the stack",
+  "outermost transparent film"
+ ],
+ "U38": [
+  "filing off metal where strain stays low",
+  "high measured strain",
+  "applying metal"
+ ],
+ "U39": [
+  "energy used up step by step during a jerk",
+  "thin stitches that break before the main line",
+  "folds with extra length"
+ ],
+ "U40": [
+  "regular intervals along the tube",
+  "thin discs across the inside of the tube"
+ ],
+ "U41": [
+  "scratches kept closed by permanent compression",
+  "bending load that must overcome the compression before the surface is pulled apart"
+ ],
+ "U42": [
+  "inner vessel with dry vegetables",
+  "evaporation into the dry air",
+  "wet sand or cloth around the vessel"
+ ],
+ "U43": [
+  "shallow water in trays insulated from the warm ground",
+  "heat radiated to the clear night sky"
+ ],
+ "U44": [
+  "source of heat",
+  "letting heat out when it is too warm",
+  "covering better when it is too cold"
+ ],
+ "U45": [
+  "still upper layer that keeps the heat in",
+  "dense bottom brine that does not rise though it is hot",
+  "salt content increasing with depth"
+ ],
+ "U46": [
+  "grains being thrown off the moving places",
+  "loose grains such as sand or salt strewn on the plate"
+ ],
+ "U47": [
+  "lumps rising to the reachable upper layer",
+  "repeated shaking of the drum"
+ ],
+ "U48": [
+  "fixed edge of the drop on a wettable surface",
+  "current caused by faster drying at the edge"
+ ],
+ "U49": [
+  "high tide pressing the flap shut",
+  "hinged flap on the sea side"
+ ],
+ "U50": [
+  "small part of the water driven through a one-way valve to the farm",
+  "pressure surge",
+  "fast flow in the sloping drive pipe",
+  "valve that closes suddenly through the flow"
+ ],
+ "U51": [
+  "more than five seconds between two swells",
+  "swelling and fading of the common tone",
+  "both sirens sounding at the same time"
+ ],
+ "U52": [
+  "two plates with fine line patterns",
+  "coarse pattern produced by overlapping the lines"
+ ],
+ "U53": [
+  "white paper at some distance",
+  "small needle hole in the cardboard"
+ ],
+ "U54": [
+  "large shift in the image of a near branch",
+  "sideways movement of the camera by a known distance",
+  "small shift of a far branch"
+ ],
+ "U55": [
+  "amount of blur that depends on the distance",
+  "layer on which the image is out of focus"
+ ],
+ "U56": [
+  "vibration arriving through the steel",
+  "measuring the time between the two arrivals",
+  "sound arriving through the air"
+ ],
+ "U57": [
+  "changes of pressure regardless of the absolute value",
+  "best match that gives the clock error",
+  "shifting one record hour by hour"
+ ],
+ "U58": [
+  "other robot choosing its part",
+  "robot that divides the field",
+  "making both parts equally valuable by its own estimate"
+ ],
+ "U59": [
+  "short message handing the right to the next device",
+  "device without data giving up its turn at once",
+  "limit on the length of a turn",
+  "right to transmit"
+ ],
+ "U60": [
+  "empty robots dodging to the side",
+  "loaded robots going straight in the middle",
+  "lanes that arise without control"
+ ],
+ "U61": [
+  "frequent steps felt by a robot in the bridge",
+  "robots hooked together as a bridge",
+  "time without anyone walking over"
+ ],
+ "U62": [
+  "robot switching off when it gets too little"
+ ],
+ "U63": [
+  "dense image points in the center",
+  "few image points over the wide surroundings",
+  "turning the camera to the place",
+  "movement noticed in the coarse area"
+ ],
+ "U64": [
+  "without waiting for the image evaluation",
+  "direct connection from the sensor to the motor",
+  "rotation sensor on the camera or vehicle",
+  "joint turning opposite to the jolt"
+ ],
+ "U65": [
+  "quick return to the front end between photos",
+  "camera moving backward on the rail so that it stands still relative to the shelf"
+ ],
+ "U66": [
+  "slats along the channel with wide gaps",
+  "clean water leaving through the gaps",
+  "plastic grain that cannot follow the turn"
+ ],
+ "U67": [
+  "continuous supply of fresh sticky liquid",
+  "dust carried to a collecting point",
+  "small drives in the wall moving the layer"
+ ],
+ "U68": [
+  "loose hard balls among the grains"
+ ],
+ "U69": [
+  "gel layer under the foot",
+  "resting areas that hold the robot on the wall",
+  "fast movement of a narrow strip that liquefies the gel"
+ ],
+ "U70": [
+  "evaporation by sun and wind",
+  "unbroken water column in airtight tubes",
+  "porous ceramic at the roof"
+ ],
+ "U71": [
+  "finely rough inner side of the glass",
+  "edible liquid held by the texture",
+  "sauce sliding on the liquid film rather than on the glass"
+ ],
+ "U72": [
+  "dry compartments that keep the barge afloat",
+  "watertight wall"
+ ],
+ "U73": [
+  "small avalanches released often",
+  "chosen time with closed road and small charge"
+ ],
+ "U74": [
+  "turn in the fast air followed by the dive downwind",
+  "energy coming only from the difference in wind",
+  "ascent through increasing wind that keeps up the airspeed"
+ ],
+ "U75": [
+  "probe made light in the fast upper water",
+  "probe made heavy and resting at the bottom"
+ ],
+ "U76": [
+  "robots ordered by size",
+  "each robot moving into the case just left by the larger one"
+ ],
+ "U77": [
+  "small push in the direction of the movement at each swing",
+  "finding the natural rhythm of swinging"
+ ],
+ "U78": [
+  "load staying at nearly constant height",
+  "soft elastic suspension"
+ ],
+ "U79": [
+  "connected network from everywhere on the panel",
+  "fine wettable channels that draw in liquid"
+ ],
+ "U80": [
+  "tougher softer material behind it",
+  "thin hard layer of the blade",
+  "sand removing the soft material faster"
+ ]
+}

@@ -1,0 +1,1522 @@
+[
+ {
+  "id": "U01",
+  "mech": "vulture chain of attention",
+  "fam": "U",
+  "P": "Sixty gliding drones search a huge steppe for injured animals. Each drone can recognize an animal only within one kilometer, but it can see another drone, and whether that drone is circling down, from six kilometers away. Radio, maps and a control center are not available. Because the drones are spread widely, a found animal is at present visited only by its finder, although about ten drones with supplies are needed at each animal.",
+  "S": "From a safari diary. At noon the sky seemed empty except for one vulture, a dot. It tipped a wing and dropped in circles. Within minutes a second came from the south, then others from every side. \"None of them has seen the zebra,\" said our guide. \"Each keeps an eye on its nearest fellows. If one goes down, the next flies over there, and that is noticed by the one behind it.\" After half an hour forty birds sat around the carcass.",
+  "G": "Required: each drone watches the neighboring drones it can see; when a neighbor circles down, it flies toward that place; its own changed flight or descent is in turn seen by drones farther away, so the news spreads from drone to drone without radio. Optional: a rule that limits the number to about ten.",
+  "F": "Radio, central control or maps; only drones that see the animal themselves react; all drones permanently fly close together.",
+  "R": "vulture=drone; carcass=injured animal; dropping in circles=visible descent that serves as a signal; fellows farther behind=drones that react to the changed flight of their neighbors",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "vulture=visible descent that serves as a signal; carcass=drones that react to the changed flight of their neighbors; dropping in circles=drone; fellows farther behind=injured animal",
+  "RP": "vulture=drone; carcass=injured animal; dropping in circles=what a drone does over an animal it has found; fellows farther behind=drones too far away to see the animal",
+  "parts": "drone; injured animal; drones that react to the changed flight of their neighbors; visible descent that serves as a signal"
+ },
+ {
+  "id": "U02",
+  "mech": "individual egg signatures",
+  "fam": "U",
+  "P": "Two hundred small cheese makers sell their wheels through one market. A forger copies the common quality stamp perfectly and slips false wheels among the genuine ones. Each cheese maker checks his own shelf every evening by eye, without instruments, databases or codes that must be looked up. The forger can study many wheels at the market, but he produces only one or a few stamps and does not know in advance on whose shelf his wheel will land.",
+  "S": "Notes on a glass case with eggs. All these eggs were laid by the same species of small African bird. One clutch is sky blue with fine scribbles, the next is cream with rusty blotches, a third is olive and plain. Within a clutch the eggs match like buttons on a coat. A cuckoo finch lays its egg in a nest and flies off. Mostly it does not match, because every mother has her own pattern, and she throws out the stranger.",
+  "G": "Required: every cheese maker uses his own distinct mark or pattern, clearly different from the other makers' marks; all his own wheels carry it consistently; he compares wheels with his own pattern and removes those that differ. The forger therefore cannot match all makers with one or a few stamps.",
+  "F": "A better common stamp for all; electronic codes or databases; a pattern that differs from wheel to wheel of the same maker with no way of knowing it.",
+  "R": "mother bird=cheese maker; pattern of her clutch=the maker's own personal mark; cuckoo finch=forger; throwing out the stranger=removing wheels that do not match the maker's own mark",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "mother bird=removing wheels that do not match the maker's own mark; pattern of her clutch=cheese maker; cuckoo finch=the maker's own personal mark; throwing out the stranger=forger",
+  "RP": "mother bird=cheese maker; pattern of her clutch=look of the wheels, to be designed; cuckoo finch=forger; throwing out the stranger=getting rid of false wheels in the evening",
+  "parts": "forger; removing wheels that do not match the maker's own mark; the maker's own personal mark; cheese maker"
+ },
+ {
+  "id": "U03",
+  "mech": "vacuum packed coffee jamming",
+  "fam": "U",
+  "P": "A robot must pick up very different objects one after another: a screw, a cup, a light bulb, a key. It has no fingers, and fingers, magnets, glue and suction directly on the object are ruled out, since many objects are porous or rough. There is no camera that recognizes the shape. The robot can press a single soft tool onto the object, and one small air pump is available for this tool.",
+  "S": "Kitchen riddle. The packet of ground coffee in the shop is as hard as a brick. You could hammer a nail with it. At home you cut off a corner, there is a hiss, and all at once the brick slumps and can be kneaded like dough. Nothing was added except air. As long as the air was missing, the foil squeezed the grains against each other so that none could slip past its neighbor.",
+  "G": "Required: a soft airtight bag filled with loose grains is pressed on the object so that it molds around it; the pump removes air from the bag; the grains lock and the bag becomes stiff, holding the object. Optional: letting air back in releases it.",
+  "F": "Fingers, magnets, glue; suction applied to the object itself; a bag that is only inflated and does not become stiff around the object.",
+  "R": "foil=soft airtight bag; ground coffee=loose grains inside the tool; missing air=air pumped out of the bag; hard brick=stiffened tool that holds the object",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "foil=stiffened tool that holds the object; ground coffee=air pumped out of the bag; missing air=soft airtight bag; hard brick=loose grains inside the tool",
+  "RP": "foil=part to be designed; ground coffee=part to be designed; missing air=use of the air pump, to be worked out; hard brick=tool while it holds the object",
+  "parts": "loose grains inside the tool; air pumped out of the bag; stiffened tool that holds the object; soft airtight bag"
+ },
+ {
+  "id": "U04",
+  "mech": "fog drip trees",
+  "fam": "U",
+  "P": "A village on a dry coast has almost no rain, and the ground water is salty. On most mornings, however, thick fog drifts slowly over the hills behind the village with a light wind. The village needs several hundred liters of drinking water a day. Electricity, cooling machines and chemicals are not available, and there are no streams. Simple building material such as poles, cloth, netting and gutters can be bought.",
+  "S": "Letter from an island, 1764. They showed me a tree which they call holy. It stands alone on the ridge. Not a drop of rain had fallen for months, and yet the ground below it was wet, and in the pit at its foot stood clear water. In the mornings the clouds come creeping over the ridge and pass through its crown. I looked closely: tiny beads hang on every leaf edge, run together, grow heavy and fall.",
+  "G": "Required: put up many fine obstacles such as nets or mesh in the drifting fog, across the wind; tiny fog droplets are caught on the threads, merge and run down by gravity; gutters or a basin collect the water.",
+  "F": "Cooling machines, desalination, chemicals, rain collection only; a closed wall or closed sheet as the only collecting surface with no fine structure the fog passes through or around.",
+  "R": "crown with leaves=nets with fine threads; clouds creeping over the ridge=fog moved by the wind; beads running together=droplets merging and flowing down; pit at the foot=gutter and tank",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "crown with leaves=gutter and tank; clouds creeping over the ridge=droplets merging and flowing down; beads running together=fog moved by the wind; pit at the foot=nets with fine threads",
+  "RP": "crown with leaves=part to be designed; clouds creeping over the ridge=fog drifting over the hills; beads running together=water still to be collected; pit at the foot=drinking water for the village",
+  "parts": "gutter and tank; nets with fine threads; fog moved by the wind; droplets merging and flowing down"
+ },
+ {
+  "id": "U05",
+  "mech": "intermittent spring siphon",
+  "fam": "U",
+  "P": "A thin trickle of water, about one liter a minute, flows steadily into a tank beside an animal stable. The gutter in the stable gets clean only when 100 liters rush through it at once. This should happen again and again, by itself, day and night. Electricity, motors, valves, floats, tipping parts and people are ruled out. Only the shape of the tank and rigid pipes may be chosen.",
+  "S": "The spring that breathes. For some hours there is nothing but damp stones. Then it gurgles in the rock, and a brook shoots out, so strong that children jump back. After a while it stops as suddenly as it began. An old miner explained it with his arm. He raised his elbow higher than his hand and shoulder. \"In the mountain is a hollow, always fed by seepage. The water must first climb up to the elbow. But once it is over, it drags all the rest behind it, until the hollow swallows air.\"",
+  "G": "Required: a siphon, that is, an outlet pipe starting near the bottom of the tank, rising to a bend at the desired full level and then descending to below the tank's bottom or outlet; when the water passes the bend the siphon starts and empties the tank in a rush; when air enters it stops, and slow filling begins again.",
+  "F": "Valves, floats, tipping buckets, electricity; a simple overflow, which passes only a trickle; a hole in the bottom that drains continuously.",
+  "R": "hollow in the mountain=tank; seepage=steady trickle; raised elbow which the water must climb over=bend of the outlet pipe at the full level; brook shooting out=sudden flushing of the gutter",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "hollow in the mountain=bend of the outlet pipe at the full level; seepage=sudden flushing of the gutter; raised elbow which the water must climb over=tank; brook shooting out=steady trickle",
+  "RP": "hollow in the mountain=tank beside the stable; seepage=thin trickle of water; raised elbow which the water must climb over=part to be designed; brook shooting out=100 liters rushing through the gutter",
+  "parts": "steady trickle; tank; bend of the outlet pipe at the full level; sudden flushing of the gutter"
+ },
+ {
+  "id": "U06",
+  "mech": "orb web radial localization",
+  "fam": "U",
+  "P": "A round safety net, forty meters wide, hangs over a building site. When something falls into it, a guard device should at once tell in which direction, seen from the middle, the object lies. Cameras, radar and lights are not possible because of dust. Only one box with electronics may be mounted, exactly in the middle of the net; no sensors may be placed anywhere else. The way the net is knotted may be changed.",
+  "S": "Overheard at the garden fence. \"She is blind as a mole, you know, and yet she runs straight to the fly.\" \"How does she know where?\" \"Look how she sits, right in the center, with every foot on a different spoke. The spokes are taut and dry. The sticky spiral between them is slack. If something wriggles, one spoke trembles more than the others. She turns to that side and off she goes.\"",
+  "G": "Required: taut radial lines run from the edge or all parts of the net to the center; the box measures vibration or tension separately on each radial line, where it ends at the center; the line or neighboring lines with the strongest (or first) signal indicate the direction. Optional: slack cross connections.",
+  "F": "Sensors distributed in the net, cameras, radar; one single sensor for the whole net without separate signals from different lines.",
+  "R": "spokes=taut radial lines of the net; feet=separate vibration sensors at the center; spoke that trembles most=line with the strongest signal; turning to that side=reporting the direction of the object",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "spokes=reporting the direction of the object; feet=line with the strongest signal; spoke that trembles most=separate vibration sensors at the center; turning to that side=taut radial lines of the net",
+  "RP": "spokes=part of the net to be redesigned; feet=the box in the middle; spoke that trembles most=what happens when something falls into the net; turning to that side=telling the direction of the object",
+  "parts": "reporting the direction of the object; line with the strongest signal; taut radial lines of the net; separate vibration sensors at the center"
+ },
+ {
+  "id": "U07",
+  "mech": "bombardier beetle two chambers",
+  "fam": "U",
+  "P": "A rescue capsule must be able to heat itself strongly within two seconds, once, at any moment in the next ten years. Batteries lose their charge in that time, and flames are forbidden. A mixture of chemicals that gives off enough heat exists, but once it is mixed it reacts immediately and cannot be stored. An occupant can do nothing more than press a mechanical button.",
+  "S": "Page from a boy's insect book. If a toad snaps at this beetle, there is a bang, and a boiling hot spray hits its tongue. How can a beetle carry something like that in its body and not cook itself? It has a storage sac with a liquid that lies quiet for weeks, and next to it a small thick-walled chamber with another substance. Between them sits a muscle, always shut. Only in danger does it open, and the two meet.",
+  "G": "Required: store the reacting substances separately, each stable on its own, divided by a barrier or closed valve; pressing the button mechanically opens or breaks the barrier; they mix and react with heat at once.",
+  "F": "Storing the finished mixture; batteries, flames; slow reaction without separation of the components.",
+  "R": "storage sac and thick-walled chamber=two separate containers with stable substances; muscle always shut=barrier between the containers; danger=press on the button; the two meeting=mixing that releases heat at once",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "storage sac and thick-walled chamber=press on the button; muscle always shut=mixing that releases heat at once; danger=barrier between the containers; the two meeting=two separate containers with stable substances",
+  "RP": "storage sac and thick-walled chamber=storage of the chemicals for ten years; muscle always shut=part to be designed; danger=the occupant pressing the button; the two meeting=strong heat within two seconds",
+  "parts": "press on the button; two separate containers with stable substances; barrier between the containers; mixing that releases heat at once"
+ },
+ {
+  "id": "U08",
+  "mech": "soaked wooden wedges",
+  "fam": "U",
+  "P": "In a cave, a block of rock weighing twenty tons must be split along a straight line. Explosives, hydraulic presses, fire and heavy hammering are forbidden, since vibration could bring down the ceiling. A row of holes, each as wide as a thumb and as deep as an arm, may be drilled gently. Water, wood, and ordinary building materials are available, and the work may take several days.",
+  "S": "From the memoirs of an anatomist. The bones of a skull are locked together along fine seams, and whoever uses a chisel gets splinters. My teacher never struck a blow. He filled the empty skull to the brim with dried peas, packed so tightly that none could move, poured water on them and went home. During the night the peas grew fat, all of them at the same time. In the morning the bones lay side by side, parted cleanly along the seams.",
+  "G": "Required: fill the row of holes along the line tightly with a material that swells slowly (dry wood that is wetted, expanding mortar, or similar; freezing water if cold is available); its expansion presses on the walls of all holes together and cracks the rock along the row, without blows.",
+  "F": "Explosives, hydraulic presses, hammering, fire; only drilling or sawing through the whole block; filling that does not expand or is loose.",
+  "R": "seams of the skull=line of drilled holes along which the block is to part; tightly packed dried peas=tightly fitted material that can swell; pouring water=starting the slow expansion; peas growing fat together=pressure on the hole walls that splits the block",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "seams of the skull=pressure on the hole walls that splits the block; tightly packed dried peas=starting the slow expansion; pouring water=tightly fitted material that can swell; peas growing fat together=line of drilled holes along which the block is to part",
+  "RP": "seams of the skull=straight line along which the rock must split; tightly packed dried peas=part to be designed; pouring water=a gentle step that takes days; peas growing fat together=splitting without vibration",
+  "parts": "tightly fitted material that can swell; starting the slow expansion; line of drilled holes along which the block is to part; pressure on the hole walls that splits the block"
+ },
+ {
+  "id": "U09",
+  "mech": "drying in sugar glass",
+  "fam": "U",
+  "P": "A delicate enzyme for a medical test loses its shape within hours when it is warm and moves freely in water. The test must be kept in tropical villages for a year without refrigerators, ice or electricity. If the enzyme is simply dried, it collapses and clumps together and is useless after wetting. Harmless substances may be added to the solution before the test is packed, and it may be dissolved in clean water before use.",
+  "S": "Museum label, 1950s. This moss was pressed between sheets of paper for years. Moisten it, and look through the lens: little barrel-shaped animals with eight legs begin to stir. As their pond dries up, they fill themselves with a kind of sugar. The sugar does not form crystals. It thickens to syrup and finally to something like clear candy, and everything delicate inside is held fast exactly where it was. With the first drop of rain the candy melts away.",
+  "G": "Required: add a protective sugar or similar glass-forming substance (such as trehalose) to the enzyme and dry it gently, so that the substance forms a solid glass around the molecules, which holds their shape and prevents movement and clumping; before use, water dissolves the glass and the enzyme works again. Naming a suitable protective substance added before gentle drying is enough; the word glass is not needed. Freeze-drying or other drying with machines at the factory, before the test is packed, is allowed.",
+  "F": "Cooling or electricity during transport, storage or use in the villages; drying with no protective substance; keeping it in liquid solution only.",
+  "R": "delicate things inside the animals=enzyme molecules; sugar=protective substance added before drying; clear candy=dry glass that holds the molecules in place; first drop of rain=water that dissolves the glass before use",
+  "perm": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "RX": "delicate things inside the animals=protective substance added before drying; sugar=water that dissolves the glass before use; clear candy=enzyme molecules; first drop of rain=dry glass that holds the molecules in place",
+  "RP": "delicate things inside the animals=enzyme; sugar=harmless substance to be added; clear candy=state of the enzyme during the year in the village; first drop of rain=clean water before use",
+  "parts": "enzyme molecules; water that dissolves the glass before use; dry glass that holds the molecules in place; protective substance added before drying"
+ },
+ {
+  "id": "U10",
+  "mech": "kangaroo tendon rebound",
+  "fam": "U",
+  "P": "A two-legged robot travels across open country by hopping. In each landing, its motors brake the fall, and for each takeoff they must do the entire work again, so the battery is empty after a kilometer. The robot must continue to hop, at the same height and pace. Wheels and a larger battery are ruled out. The motors are already as efficient as possible, and using them as generators during landing has been tried and returns almost nothing, but the construction of the legs may be changed freely.",
+  "S": "Treadmill experiment, student's report. We expected the kangaroo to breathe harder the faster it went. It did not. Above a certain pace the consumption of oxygen hardly rose at all. The explanation hangs at the back of its leg: a tendon as thick as a finger. When the animal comes down, the tendon is stretched. It then snaps short again and throws the animal upward. The muscle merely holds the end of it and adds a little.",
+  "G": "Required: put an elastic element (spring, elastic tendon) in the legs, which is loaded by the landing and gives back the energy in the next takeoff; motors only replace the losses or hold/tune the spring.",
+  "F": "Larger battery, wheels, lower hops; only better motors; only recovering energy electrically through the motors; cushioning that absorbs the energy and turns it into heat.",
+  "R": "tendon=spring in the leg; coming down=landing that loads the spring; snapping short=return of the energy at takeoff; muscle adding a little=motor that replaces only the losses",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "tendon=landing that loads the spring; coming down=spring in the leg; snapping short=motor that replaces only the losses; muscle adding a little=return of the energy at takeoff",
+  "RP": "tendon=part of the leg to be designed; coming down=landing; snapping short=takeoff; muscle adding a little=motors",
+  "parts": "motor that replaces only the losses; return of the energy at takeoff; spring in the leg; landing that loads the spring"
+ },
+ {
+  "id": "U11",
+  "mech": "falling cat reorientation",
+  "fam": "U",
+  "P": "A long space probe floats without any spin and must turn around its long axis by 180 degrees so that its antenna faces the Earth. The gas for its nozzles is used up, it has no flywheels, and there is nothing to push off from. It consists of a front half and a rear half, connected by a joint that can bend and twist, but by no more than 90 degrees to either side. At the end both halves must have turned by 180 degrees, and the joint must be straight and untwisted. Each half can also extend its solar panels or fold them against the body.",
+  "S": "Slow motion film, commentary. Frame 1: the cat falls, back downward, not turning. Frame 5: it bends in the middle. The front paws are drawn in, the hind legs are stretched out wide. Now the front half turns quickly, and the rear half answers with only a small turn the other way. Frame 12: the reverse. Front legs out, hind legs in, and the rear follows. Frame 20: it lands on its feet, although it was never spinning as a whole.",
+  "G": "Required: twist the halves against each other while one half has its panels folded (easy to turn) and the other extended (hard to turn), so the folded one turns further; then exchange folded and extended and untwist, so the other half follows; net rotation remains although total spin stays zero. Repetition if necessary. (A correct alternative with bent halves both rolling about their own axes also passes.)",
+  "F": "Gas nozzles, flywheels, pushing off; twisting back and forth without changing the panels or shape, which gives no net turn; twisting the joint beyond its limit or leaving it twisted at the end.",
+  "R": "front and hind legs=solar panels of the two halves; paws drawn in=panels folded so that this half turns easily; legs stretched wide=panels extended so that this half hardly turns; reversing the roles=second step in which the other half follows",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "front and hind legs=second step in which the other half follows; paws drawn in=panels extended so that this half hardly turns; legs stretched wide=panels folded so that this half turns easily; reversing the roles=solar panels of the two halves",
+  "RP": "front and hind legs=solar panels of the front half and the rear half; paws drawn in=panels folded against the body; legs stretched wide=panels extended; reversing the roles=step to be worked out",
+  "parts": "panels folded so that this half turns easily; panels extended so that this half hardly turns; second step in which the other half follows; solar panels of the two halves"
+ },
+ {
+  "id": "U12",
+  "mech": "gecko shear adhesion",
+  "fam": "U",
+  "P": "A climbing robot is to walk up smooth glass facades. Each foot must hold firmly for as long as the robot hangs from it, and a moment later come off with almost no force, ten thousand times in a row, without residue. Suction cups, magnets, glue, and claws are ruled out. A dry material that is covered with millions of soft, slanted microscopic hairs and clings to glass on close contact is available. So far, the feet either slip off or cannot be pulled away.",
+  "S": "From a lecture in the terrarium house. Look at the toes through the pane. He sets the foot down and draws it a little toward himself, and it holds. He could hang from one toe. But now watch how he takes it off! He does not tug. He curls the tip of the toe upward, backward, like someone peeling a sticker from its edge. The hairs tip over, let go row by row, and the foot is free.",
+  "G": "Required: set the foot down and load it by pulling along the surface (downward/in the direction in which the hairs lie), which brings the hairs into contact and makes them hold; release it by peeling from one edge or changing the angle/direction so that hairs detach row by row with little force.",
+  "F": "Suction, glue, magnets, claws; pulling the whole foot straight off at once; no difference between holding and releasing motion.",
+  "R": "toe with hairs=foot pad with slanted hairs; drawing the foot toward himself=pulling the pad along the glass so that it holds; curling the tip=lifting the pad from one edge; row by row=detaching with very little force",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "toe with hairs=detaching with very little force; drawing the foot toward himself=lifting the pad from one edge; curling the tip=foot pad with slanted hairs; row by row=pulling the pad along the glass so that it holds",
+  "RP": "toe with hairs=foot with slanted hairs; drawing the foot toward himself=step in which the foot must hold; curling the tip=step in which the foot must come off; row by row=coming off with almost no force",
+  "parts": "lifting the pad from one edge; detaching with very little force; foot pad with slanted hairs; pulling the pad along the glass so that it holds"
+ },
+ {
+  "id": "U13",
+  "mech": "razor clam digging",
+  "fam": "U",
+  "P": "A thin anchor, as long as an arm, is to dig itself upright into firm, water-covered sand on the sea floor. Its motor is weak: pushing the anchor in with steady force gets it only a hand's breadth deep, since the sand packs tightly around it and grips it. Drilling heads, water jets, pumps and hammering from above are ruled out. The anchor's housing may consist of two halves that the motor can move slightly apart and together.",
+  "S": "Low tide, my grandmother's rule for clam diggers: \"Be quick, or it is gone.\" The razor clam has a soft foot and a shell like a knife case. By strength alone it could never get so deep. I once put one in a glass tank. First the shell was spread and sat firmly. Then it snapped narrow. At this moment the sand beside it became a cloudy soup, and the clam slipped down through it before the grains had settled.",
+  "G": "Required: contract the housing quickly, so that the surrounding sand no longer grips it (because the sand loosens to a fluid-like mixture with inflowing water, or because a short-lived gap or loose zone arises beside the housing); move downward during or directly after the contraction, before the sand packs tightly again; then expand and repeat the cycle. Mentioning water or fluid sand is not required.",
+  "F": "Steady stronger pushing; drill, jets, pump, hammer; opening and closing slowly so that the sand packs again before the anchor moves; only expanding for hold, with no reduction of the grip of the sand while moving down.",
+  "R": "shell=two-part housing; snapping narrow=rapid contraction of the housing; cloudy soup=sand loosened by inflowing water; slipping down before the grains settle=moving deeper while the resistance is low",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "shell=sand loosened by inflowing water; snapping narrow=moving deeper while the resistance is low; cloudy soup=two-part housing; slipping down before the grains settle=rapid contraction of the housing",
+  "RP": "shell=housing of the anchor; snapping narrow=movement of the two halves; cloudy soup=sand around the anchor; slipping down before the grains settle=anchor getting deeper",
+  "parts": "rapid contraction of the housing; moving deeper while the resistance is low; two-part housing; sand loosened by inflowing water"
+ },
+ {
+  "id": "U14",
+  "mech": "wood wasp reciprocating drill",
+  "fam": "U",
+  "P": "A lander weighing only as much as a cat stands on a tiny asteroid with almost no gravity. It is to drive a sampling needle one meter deep into firm but crumbly ground. If it presses the needle down, the lander lifts off instead. A rotating drill would make it spin. Anchors, harpoons, and rocket thrust are not possible. The needle may consist of several long parts lying next to each other.",
+  "S": "Forester's notebook. The wasp sat on the trunk, thin as she is, and sank a hair-fine egg tube into solid pine wood, as deep as my finger is long. She did not lean on it at all. Under the magnifier I saw why. The tube is made of two halves that slide along each other. Both have tiny teeth that point backward. One half grips the wood and is pulled, while the other is pushed deeper by the same amount. Then they change over.",
+  "G": "Required: divide the needle lengthwise into two or more parts with backward-pointing teeth or barbs that slide against each other; one part is pulled and grips the ground, which gives the reaction force to push the other one deeper; alternate. So hardly any net push on the lander is needed.",
+  "F": "Pressing the lander down, weight, anchors, thrusters, rotating single drill; hammering without explaining the recoil; halves moving without grip.",
+  "R": "two halves of the tube=needle parts lying side by side; backward-pointing teeth=barbs that grip the ground when pulled; pulling one half=reaction force that replaces weight; changing over=alternate advance of the parts",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "two halves of the tube=reaction force that replaces weight; backward-pointing teeth=alternate advance of the parts; pulling one half=needle parts lying side by side; changing over=barbs that grip the ground when pulled",
+  "RP": "two halves of the tube=long parts of the needle; backward-pointing teeth=part to be designed; pulling one half=movement to be worked out; changing over=order of the movements to be worked out",
+  "parts": "alternate advance of the parts; needle parts lying side by side; reaction force that replaces weight; barbs that grip the ground when pulled"
+ },
+ {
+  "id": "U15",
+  "mech": "toucan bill radiator",
+  "fam": "U",
+  "P": "An instrument box in the desert contains electronics that constantly give off heat. On hot afternoons it must get rid of a lot of heat, but on icy nights it must lose as little as possible. The box is well insulated, and a liquid circulates through the electronics by means of a small pump that must always run. Fans, heaters, refrigerating machines and movable covers are not allowed. Pipes, simple mechanical fittings and sheet metal of any size are available.",
+  "S": "Infrared pictures from the zoo, in sequence. Picture 1, evening, cool: the toucan's body glows faintly through the feathers, and its huge bill is dark, as cold as the air. Picture 2, after a flight in the heat: the bill blazes bright yellow from base to tip. \"There are no feathers on it,\" says the keeper, \"but plenty of blood vessels just under the surface. The bird opens them when it is too warm. And when it is cold, it lets hardly any blood in there.\"",
+  "G": "Required: mount the bare metal sheet outside the insulation as a radiator; a thermostat valve or any other automatic temperature-controlled valve or flow control sends the liquid through it when it is hot and bypasses it or throttles flow when it is cold, so that it loses little heat.",
+  "F": "Fans, heaters, refrigeration, covers; radiator with permanently constant flow; merely more or less insulation.",
+  "R": "bill=bare metal sheet outside the insulation; blood=circulating liquid; opening the vessels=thermostat valve letting liquid into the sheet; letting hardly any blood in=bypassing the sheet in the cold",
+  "perm": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "RX": "bill=thermostat valve letting liquid into the sheet; blood=bare metal sheet outside the insulation; opening the vessels=bypassing the sheet in the cold; letting hardly any blood in=circulating liquid",
+  "RP": "bill=sheet metal; blood=liquid in the circuit; opening the vessels=hot afternoon; letting hardly any blood in=icy night",
+  "parts": "thermostat valve letting liquid into the sheet; bare metal sheet outside the insulation; circulating liquid; bypassing the sheet in the cold"
+ },
+ {
+  "id": "U16",
+  "mech": "mangrove sediment trap",
+  "fam": "U",
+  "P": "A flat muddy coast loses several meters of land every year. The tide brings plenty of fine mud with the water twice a day, but the waves keep it in motion and carry it off again. A massive sea wall was tried: waves bounced off it and washed away the ground in front even faster. Dredging, pumps and further solid walls are ruled out. Cheap natural materials and many helpers are available.",
+  "S": "Grandfather and the dune. When he was young, he said, the wind swept over a bare plain here and took every grain along with it. Then the beach grass came. Between its thousand stalks the wind loses its strength; a gust goes in and comes out as a breath. And in still air, sand falls down. A hand's breadth each year. The stalks stop nothing, they only slow it down. \"Today I'm sitting on a hill, where I used to play ball,\" he said and knocked on the bench.",
+  "G": "Required: place permeable obstacles such as rows of stakes, brushwood fences or planted mangroves/reeds in the shallow water; water and mud pass through but waves and current are weakened; in the calm water behind or between, mud settles and stays, so that the ground gradually rises.",
+  "F": "Solid wall, dredging, pumping; obstacles that keep the muddy water out completely; only covering the ground with stones without letting mud settle.",
+  "R": "stalks=permeable rows of stakes or brushwood; gust coming out as a breath=weakening of the waves without blocking the water; sand falling in still air=deposit of the mud carried by the tide; hand's breadth each year=gradual growth of the land",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "stalks=deposit of the mud carried by the tide; gust coming out as a breath=gradual growth of the land; sand falling in still air=permeable rows of stakes or brushwood; hand's breadth each year=weakening of the waves without blocking the water",
+  "RP": "stalks=part to be designed; gust coming out as a breath=waves; sand falling in still air=fine mud in the water; hand's breadth each year=land that is to be won back",
+  "parts": "gradual growth of the land; permeable rows of stakes or brushwood; weakening of the waves without blocking the water; deposit of the mud carried by the tide"
+ },
+ {
+  "id": "U17",
+  "mech": "birds learn center of star rotation",
+  "fam": "U",
+  "P": "A camera is fixed to the ceiling of a windowless round hall that turns very slowly, about once a day, around a vertical axis. Through a round opening it looks straight down at a floor far below with thousands of light specks, which do not turn. Nobody knows which point in the image lies on the axis of rotation. The camera has no compass, no gyroscope and no map of the specks, and the specks all look alike. It can store images and has a whole night of time.",
+  "S": "The planetarium for finches. Emlen raised young buntings without a view of the sky. In autumn they were allowed under his artificial stars. He had played a trick on them: his sky circled around the wrong star. When the time of migration came, the birds took that wrong star for north. They had not learned any constellation by heart. Over many nights they had noticed which part of the sky stays put while everything else travels in circles around it.",
+  "G": "Required: take pictures over a longer time and compare them (or a long exposure); specks appear to move along circular arcs; the point that stays still, or the common center of all arcs, is the axis of rotation.",
+  "F": "Compass, gyroscope, known map; a single picture; taking the image center or the brightest speck.",
+  "R": "stars=light specks; many nights=pictures taken over a long time; traveling in circles=arcs described by the specks in the image; part of the sky that stays put=point on the axis of rotation",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "stars=arcs described by the specks in the image; many nights=point on the axis of rotation; traveling in circles=light specks; part of the sky that stays put=pictures taken over a long time",
+  "RP": "stars=light specks; many nights=the night of time; traveling in circles=what the camera's images show; part of the sky that stays put=point on the axis of rotation",
+  "parts": "arcs described by the specks in the image; light specks; point on the axis of rotation; pictures taken over a long time"
+ },
+ {
+  "id": "U18",
+  "mech": "clonal selection and mutation",
+  "fam": "U",
+  "P": "A factory needs a spray nozzle for a new thick liquid. The shape is described by thirty numbers, and nobody understands how they influence the spray. Calculation is impossible. However, a machine can print a hundred nozzles a day and automatically measure how well each one sprays. Trying all combinations would take longer than the age of the Earth. Among the first hundred random shapes, a few spray slightly better than the rest.",
+  "S": "What happens in a swollen gland, told for children. Millions of guards live there, and each carries a differently shaped hook. A stranger comes in. Almost no hook fits, but two or three catch on a little. These guards are allowed to have children, very many. The children's hooks are not quite like their parents': a tiny bit is changed at random. Again it is tested who holds best, and only these have children. After two weeks the hooks fit as if made for it.",
+  "G": "Required: test many shapes; choose the best few; make many new shapes from them with small changes (random or systematic); test again and choose; repeat for many rounds. Combining good shapes is optional. A statistical or learning model fitted to the measured results also passes if it is used to choose the next batch, the batch is printed and measured, and this is repeated for many rounds.",
+  "F": "Complete search; calculating the spray from theory without printing and measuring; choosing the best of the first hundred and stopping; new completely random shapes every day with no use of the good ones.",
+  "R": "hook=nozzle shape; holding best=best measured spray; children=many printed copies of the best nozzles; tiny bit changed at random=small random changes of the thirty numbers",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "hook=small random changes of the thirty numbers; holding best=nozzle shape; children=best measured spray; tiny bit changed at random=many printed copies of the best nozzles",
+  "RP": "hook=shape of a nozzle; holding best=how well a nozzle sprays; children=the next hundred nozzles; tiny bit changed at random=way of choosing new shapes, to be designed",
+  "parts": "small random changes of the thirty numbers; nozzle shape; best measured spray; many printed copies of the best nozzles"
+ },
+ {
+  "id": "U19",
+  "mech": "sentinel watchman's song",
+  "fam": "U",
+  "P": "Workers in a tunnel rely on a gas detector that sounds a siren when gas appears. Last month the detector was broken for a week, and nobody noticed, for a broken detector is just as silent as a working one in clean air. The workers can hear the device but not see it, and they have no time to check it. Radio and a second detector are not available. Loudspeaker and electronics of the device may be changed.",
+  "S": "Kalahari, observation post 4. Twelve meerkats are digging with their heads in the sand. One stands on a bush. It is not looking at us; it peeps, softly, every few seconds, on and on. The diggers do not even raise their heads. At 9:40 the lookout climbs down, and the peeping ends. At once two heads come up, eyes to the sky. A little later another animal is on the bush, the soft sound is there again, and the digging goes on.",
+  "G": "Required: the device gives a soft regular sound as long as it is working (tied to actual working order) and the air is clean; if the sound stops, the workers know that there is no protection and react/leave. Stating that the sound is made only while the detector works, or that it stops when the detector fails, is enough; how the circuit does this is optional. The siren for gas stays clearly different or the stop itself is the alarm.",
+  "F": "Only a louder siren; a second detector; checks by people; a sign that is only visible; a sound only when a fault is detected by the broken device itself.",
+  "R": "lookout=gas detector; soft peeping=quiet regular sound while the device works; peeping ends=failure of the detector; heads coming up=workers noticing silence and becoming careful",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "lookout=workers noticing silence and becoming careful; soft peeping=failure of the detector; peeping ends=gas detector; heads coming up=quiet regular sound while the device works",
+  "RP": "lookout=gas detector; soft peeping=change to the loudspeaker, to be designed; peeping ends=broken detector; heads coming up=workers in the tunnel",
+  "parts": "workers noticing silence and becoming careful; quiet regular sound while the device works; gas detector; failure of the detector"
+ },
+ {
+  "id": "U20",
+  "mech": "bacterial memory of invaders",
+  "fam": "U",
+  "P": "Thousands of tiny controllers in buildings are attacked again and again by harmful programs sent over the network. Each controller has very little memory, too little to store complete harmful programs, and no connection to a security company. Sometimes a controller survives an attack and knows afterward which program did it. The same program usually returns months later, and then it should be stopped immediately, also in new controllers copied from the old one.",
+  "S": "The yogurt mystery. In the dairy, viruses kill the bacteria in the vats, whole batches are lost. But a few bacteria always remain and multiply, and to these this virus can do nothing more. Researchers looked into their genes and found something like a photo album: short snippets, each cut from a virus which had attacked an ancestor. If something comes in that contains such a snippet, it is cut up at once. And every daughter gets a copy of the album.",
+  "G": "Required: after a survived attack store a short identifying feature of the harmful program (a characteristic piece, or a short fingerprint such as a hash), not the whole program, in a list; compare incoming programs with the stored entries; block when one matches; the list is copied to new controllers.",
+  "F": "Storing complete programs; external security service; merely general behavior monitoring without memory of earlier attackers; list lost when copying.",
+  "R": "virus=harmful program; short snippet=small characteristic piece of the program; cutting up at once=blocking a program that contains a stored piece; daughter's copy of the album=list passed on to new controllers",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "virus=list passed on to new controllers; short snippet=blocking a program that contains a stored piece; cutting up at once=small characteristic piece of the program; daughter's copy of the album=harmful program",
+  "RP": "virus=harmful program; short snippet=what is kept in the small memory; cutting up at once=stopping the program when it returns; daughter's copy of the album=controllers copied from the old one",
+  "parts": "harmful program; list passed on to new controllers; small characteristic piece of the program; blocking a program that contains a stored piece"
+ },
+ {
+  "id": "U21",
+  "mech": "colony gestalt odor",
+  "fam": "U",
+  "P": "Three hundred robots work in a harbor among robots of other firms and should let only members of their own group into the depot. A fixed password was stolen within days. There is no central computer, no internet, and no fixed secret can be kept for long. The robots of the group meet each other in pairs dozens of times a day and can then exchange a few numbers at close range. Strangers meet them only rarely.",
+  "S": "Stolen pupae and other tales. An ant smells its sister not because it knows her. It knows only the smell of the house. When two sisters meet, they lick each other and pass on wax from their coats, and so each carries a bit of all the others. The mixture drifts, in spring it is not what it was in winter, but it drifts for all of them together. An ant that I kept apart for three weeks was bitten at the door.",
+  "G": "Required: each robot carries a code/set of numbers; at meetings, members exchange and mix or average them, so that all have nearly the same code; the code changes gradually (drift/small random changes) and stays common through constant mixing; at the depot, it is compared, and only a sufficiently similar code is admitted. Handing on a regularly renewed code from robot to robot at meetings, only to robots that show the current or a recent code, also counts as exchange and mixing. Excluding robots with an outdated code is a consequence, optional.",
+  "F": "Fixed password; central server; individual lists of all members only; code that changes separately in each robot without mixing or handing on; a new code that has to come from a central place.",
+  "R": "smell of the house=common code of the group; licking each other=exchange and mixing of numbers at meetings; drifting together=code that changes slowly for all members; bitten at the door=refusing robots whose code differs too much",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "smell of the house=exchange and mixing of numbers at meetings; licking each other=common code of the group; drifting together=refusing robots whose code differs too much; bitten at the door=code that changes slowly for all members",
+  "RP": "smell of the house=what identifies the group; licking each other=meeting of two robots at close range; drifting together=rule to be worked out; bitten at the door=stranger at the depot",
+  "parts": "refusing robots whose code differs too much; exchange and mixing of numbers at meetings; common code of the group; code that changes slowly for all members"
+ },
+ {
+  "id": "U22",
+  "mech": "mismatch repair strand marking",
+  "fam": "U",
+  "P": "In an archive, robots copy old books letter by letter. A checking robot arrives a few minutes after copying. It lays the original and the copy side by side and finds places where they differ. But both look exactly alike, the same paper and ink, and are often swapped, so it does not know which of the two is wrong, and half of its corrections spoil the original. A third version does not exist. The working steps of both robots may be changed. In the end, all books in the archive, old and new, should contain the same correct text, and every copy may itself be copied later.",
+  "S": "Riddle from the cell. Two threads, each the mirror of the other. When they are copied, a new thread grows along each old one. If a wrong bead has slipped in, a repairer comes by and sees: here is a bump. But which bead should go? It looks for little caps. Old threads wear them everywhere. On fresh threads they are put on as well, but only after some minutes. So for a short while the newcomer is bareheaded, and the repairer trusts the one with caps.",
+  "G": "Required: at the time of checking, a visible sign shows reliably which book of the pair is the original and which is the fresh copy; the checking robot corrects the fresh copy to match the original. The sign must also work when a copy is copied later. Typical solution: finished books carry a stamp, a fresh copy has none at first, and it is stamped only after the check or with delay. Also passes: a temporary mark on the fresh copy that is removed after the check, or marks such as a date or generation number that show the order of every pair.",
+  "F": "Third version or majority vote; guessing by language or meaning; telling the books apart only by their place on the table; marking the copy so that both look the same during checking; a mark that no longer shows the order when a copy is copied.",
+  "R": "old thread=original book; caps=stamp on already checked books; bareheaded newcomer=fresh copy that is not stamped yet; repairer trusting the one with caps=correcting the unstamped book from the stamped one",
+  "perm": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "RX": "old thread=stamp on already checked books; caps=correcting the unstamped book from the stamped one; bareheaded newcomer=original book; repairer trusting the one with caps=fresh copy that is not stamped yet",
+  "RP": "old thread=original book; caps=change to be designed; bareheaded newcomer=fresh copy; repairer trusting the one with caps=correcting the book that is wrong",
+  "parts": "stamp on already checked books; original book; fresh copy that is not stamped yet; correcting the unstamped book from the stamped one"
+ },
+ {
+  "id": "U23",
+  "mech": "kinetic proofreading",
+  "fam": "U",
+  "P": "A machine picks out one type of magnetic clip from a mixture. The right clips cling to the test plate for about ten seconds on average, the wrong ones for about three seconds. A clip counts as right if it is still clinging when a gate is tested. For technical reasons a gate must be tested at most five seconds after a clip has been put on a plate, and with one single test too many wrong ones slip through. Any number of plates and gates can be built. Stronger differences between the clips cannot be produced, cameras are ruled out, and many clips are available, so the loss of right ones does not matter.",
+  "S": "How a guest house keeps out impostors, a fable. The host never asks who you are. He offers you a chair, and you may leave at any time; nobody comes back in by the side door. After a while he leads you to a second room, later to a third. True friends enjoy sitting. Impostors are restless, and in each room some of them get up. In the first room there were many of both. In the last room, where the soup is served, only friends were left.",
+  "G": "Required: several waiting/testing stages one after another; at each stage clips that have let go are removed and cannot return; only those that hold through all stages are accepted; the error is reduced at each stage (multiplies), while loss of right ones is accepted. Every stage must add new waiting time: the clips still clinging are put on a plate again, the same or the next one, and tested again. Several tests within the same five seconds on one plate count as a single test.",
+  "F": "One single test, even with a longer waiting time than five seconds; cameras; changing the clips; repeated tests where dropped clips get back in.",
+  "R": "guest=clip; chair in each room=test plate at each stage; getting up and leaving=letting go and being removed for good; soup in the last room=acceptance only after all stages",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "guest=acceptance only after all stages; chair in each room=clip; getting up and leaving=test plate at each stage; soup in the last room=letting go and being removed for good",
+  "RP": "guest=clip; chair in each room=test plate with a gate; getting up and leaving=clip letting go; soup in the last room=clips that are finally picked out",
+  "parts": "letting go and being removed for good; acceptance only after all stages; test plate at each stage; clip"
+ },
+ {
+  "id": "U24",
+  "mech": "telomere buffer ends",
+  "fam": "U",
+  "P": "An old copying machine duplicates magnetic tapes, but for technical reasons it always loses the last two centimeters at both ends of each tape. From every copy, the next one is made; the original no longer exists. After fifty rounds of copying, a meter will be missing on each side, and at present the recordings begin right at the edge. The machine cannot be repaired, and no other machine exists. Before the first round, anything may be done with the tape.",
+  "S": "Shoelaces, thought the professor when she looked at the threads. At each end sat a stretch that said nothing, the same six letters over and over, thousands of them. In young cells it was long. With every division it got shorter, for the copying never quite reached the end. What is the use of a text without meaning? It is there to be lost. The real text begins far behind it, and as long as something of the babble is left, no word is missing.",
+  "G": "Required: before the first round, attach blank or meaningless tape at both ends, at least one meter (more than total loss) each; the copying loss then eats only this buffer, and the recording stays whole. Also passes: attaching a new buffer longer than two centimeters at both ends before every round, starting before the first.",
+  "F": "Repair or other machine; backup from the original; doing nothing to the ends; buffer at only one end.",
+  "R": "text=recording; babble at the ends=blank tape attached on both sides; getting shorter with each division=two centimeters lost in each round of copying; as long as babble is left=buffer longer than the total loss",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "text=blank tape attached on both sides; babble at the ends=recording; getting shorter with each division=buffer longer than the total loss; as long as babble is left=two centimeters lost in each round of copying",
+  "RP": "text=recording; babble at the ends=change to the tape before the first round, to be designed; getting shorter with each division=two centimeters lost in each round; as long as babble is left=recording still whole after fifty rounds",
+  "parts": "buffer longer than the total loss; recording; blank tape attached on both sides; two centimeters lost in each round of copying"
+ },
+ {
+  "id": "U25",
+  "mech": "statolith tilt sensing",
+  "fam": "U",
+  "P": "A pole in deep mud must report to which of eight directions it is leaning and roughly how much. The sensor has to sit in a closed housing the size of a walnut and work for decades. Gyroscopes, liquids, magnets, cameras and pendulums on joints are ruled out. Available are simple contacts or pads that react to pressure and may be fixed to the inside of the housing, and any small solid objects.",
+  "S": "The bean that always knew. We laid the pot on its side, and by the evening the root had bent downward. Then the teacher showed us the tip under the microscope. In some cells there were grains, dark and heavy like marbles in a box. We turned the slide, and they rolled slowly to the other wall and lay there. \"The cell feels where they are lying,\" she said. \"That side is down.\" Without the tip, the root grew on straight and stupid.",
+  "G": "Required: a heavy solid object (loose ball, grains, or a block resting against the pads) is pulled by gravity toward the lowest side; pressure pads or contacts around the wall/floor in at least eight directions (or combination) register where it rests or presses most; this shows the direction. For amount: shape of floor (bowl, graded rings) or pressure distribution/strength, or number of contacts reached - some usable indication required.",
+  "F": "Gyroscope, liquid, magnet, camera, jointed pendulum; objects fastened to the housing so that their weight does not act on the pads; only one contact with no direction.",
+  "R": "heavy grains=loose balls in the housing; cell wall=inner wall with pressure pads; rolling to the other wall=balls moving to the lowest side; cell feeling where they lie=pad that is pressed showing the direction of the lean",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "heavy grains=pad that is pressed showing the direction of the lean; cell wall=balls moving to the lowest side; rolling to the other wall=inner wall with pressure pads; cell feeling where they lie=loose balls in the housing",
+  "RP": "heavy grains=small solid objects; cell wall=inside of the housing with its pads; rolling to the other wall=what happens inside the housing when the pole leans; cell feeling where they lie=reporting the direction",
+  "parts": "loose balls in the housing; balls moving to the lowest side; inner wall with pressure pads; pad that is pressed showing the direction of the lean"
+ },
+ {
+  "id": "U26",
+  "mech": "tendril searching and coiling",
+  "fam": "U",
+  "P": "A long flexible robot arm hangs from a balloon and is to fasten itself to a lamp post somewhere within its reach. There is no camera and no distance sensor, and the position of the post is unknown. The only sensors are contact pads along the arm. The arm can bend toward any side at every point. Hooks, magnets and glue are ruled out, and the arm must hold on to the smooth post even in wind.",
+  "S": "Time lapse in the vineyard, one hour per second. The young tendril is not at rest. Its tip draws circles in the air, wider and wider, like someone looking for the light switch in the dark. For a long time, nothing. Then it brushes against the wire. From this moment the circling is over: the side that was touched stops growing, the other side goes on, and the tendril wraps itself around the wire, once, twice, five times. Now it holds in any storm.",
+  "G": "Required: the arm sweeps through space in circles or other systematic search movement until a pad touches the post; contact triggers bending toward the touched side; further contacts continue the bending, so that the arm winds around the post and holds. Winding or wrapping around the post is enough; the number of turns need not be stated.",
+  "F": "Camera, distance sensor, hooks, magnets, glue; grasping with no search movement; only pressing against the post.",
+  "R": "circling tip=sweeping search movement of the arm; brushing against the wire=signal from a contact pad; bending toward the touched side=arm curving around the post; several turns=firm hold in the wind",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "circling tip=firm hold in the wind; brushing against the wire=arm curving around the post; bending toward the touched side=sweeping search movement of the arm; several turns=signal from a contact pad",
+  "RP": "circling tip=arm while the position of the post is unknown; brushing against the wire=signal from a contact pad; bending toward the touched side=bending of the arm; several turns=arm holding on in the wind",
+  "parts": "arm curving around the post; firm hold in the wind; signal from a contact pad; sweeping search movement of the arm"
+ },
+ {
+  "id": "U27",
+  "mech": "bladderwort suction trap",
+  "fam": "U",
+  "P": "A small underwater device is to catch single tiny shrimps that dart away within a hundredth of a second when anything approaches. The pump of the device is very weak and needs half an hour to move a spoonful of water. Nets, poison, light and fast motors are ruled out. A chamber with springy walls and a small door can be built, and the device may wait as long as it likes.",
+  "S": "Pond plant, description for the school garden. On the thin threads under water hang little bubbles, flat as if someone had sucked them empty. That is just what has happened: for half an hour the plant pumps water out through the walls, which are pulled inward. A tight door keeps the water outside. If a water flea touches one of the bristles, the door gives way. In a flash the walls spring back, water rushes in, and with it the flea. Then the door is shut.",
+  "G": "Required: the weak pump slowly removes water from the closed chamber, so that its springy walls are pulled in/underpressure is stored; when a shrimp touches or triggers a sensor at the door, the door opens suddenly; water rushes in and pulls the shrimp along; the door closes, and the cycle starts again (closing required, reset optional).",
+  "F": "Pump that sucks directly at the moment of capture; nets, light, poison; chasing the shrimp; door that opens without stored underpressure.",
+  "R": "bubble=chamber with springy walls; pumping for half an hour=slow storing of underpressure by the weak pump; bristle=trigger at the door; water rushing in=sudden inflow that carries the shrimp along",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "bubble=sudden inflow that carries the shrimp along; pumping for half an hour=trigger at the door; bristle=chamber with springy walls; water rushing in=slow storing of underpressure by the weak pump",
+  "RP": "bubble=chamber with springy walls; pumping for half an hour=weak pump working for half an hour; bristle=part to be designed; water rushing in=shrimp being caught",
+  "parts": "sudden inflow that carries the shrimp along; chamber with springy walls; trigger at the door; slow storing of underpressure by the weak pump"
+ },
+ {
+  "id": "U28",
+  "mech": "wheat awn self burial",
+  "fam": "U",
+  "P": "Thin measuring sticks are dropped on dry, loose soil and lie on it or stand in small cracks. In the course of weeks, each should work its way a few centimeters down into the ground. It may contain no motor, battery, or electronics, and nobody can press it in. The only thing that changes at the site is the air: the nights are damp, the days are dry. The sticks can be made of any material with any surface.",
+  "S": "Harvest superstition. Never put an ear of wild wheat in your sleeve, my aunt warned us, for it will crawl. She was right. Each grain carries two long bristles. In the damp night they stand close together, in the dry day they spread apart, and at night again together, like legs that swim. And if you stroke them, they are smooth in one direction and rough as a cat's tongue in the other. So a grain on the field can only go one way: into the ground.",
+  "G": "Required: parts that change shape (bend, spread, lengthen) as humidity changes, driven by day and night; barbs or slanted hairs which let the stick slide downward but not back; so each daily cycle pushes it a little deeper.",
+  "F": "Motor, battery, pressing from outside, weight alone; movement to and fro with no one-way grip; barbs with no source of movement.",
+  "R": "bristles that spread and close=parts that bend when humidity changes; damp nights and dry days=daily source of energy; rough in one direction=barbs that allow sliding only downward; grain going into the ground=measuring stick working itself deeper",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "bristles that spread and close=measuring stick working itself deeper; damp nights and dry days=barbs that allow sliding only downward; rough in one direction=daily source of energy; grain going into the ground=parts that bend when humidity changes",
+  "RP": "bristles that spread and close=part to be designed; damp nights and dry days=damp nights and dry days; rough in one direction=surface to be designed; grain going into the ground=stick getting deeper into the soil",
+  "parts": "barbs that allow sliding only downward; daily source of energy; measuring stick working itself deeper; parts that bend when humidity changes"
+ },
+ {
+  "id": "U29",
+  "mech": "earthworm peristalsis",
+  "fam": "U",
+  "P": "An inspection device is to move through a slippery, winding pipe the width of an arm. Wheels, tracks and propellers slip or get stuck, there is no current of water, and a cable cannot pull it. The device consists of a chain of five soft segments. Each segment can do only one thing: become short and thick or long and thin. When thick, it presses firmly against the wall of the pipe.",
+  "S": "After the rain, on a sheet of paper. If you hold your ear close, you can hear it scratch. The worm makes itself thin in front and pushes forward. Then the front gets fat and sits tight; tiny bristles hold on to the paper. The fat place wanders backward along the body like a wave, and what is behind it is drawn up. It has no legs, and still it moves on, and in its narrow burrow even better than on my paper.",
+  "G": "Required: thick segments anchor against the wall while other segments become long and thin and push forward (or short and are pulled up); the thick zone travels along the chain (opposite to the direction of travel, or an equivalent valid sequence), so that at any time at least one segment is anchored; repetition moves the device forward.",
+  "F": "Wheels, tracks, propellers, cable; all segments changing at the same time; changing thickness without anchoring order.",
+  "R": "fat place=segment that presses against the wall of the pipe; thin front pushing forward=segment that lengthens while others hold; wave wandering backward=sequence in which segments become thick one after another; narrow burrow=pipe",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "fat place=segment that lengthens while others hold; thin front pushing forward=segment that presses against the wall of the pipe; wave wandering backward=pipe; narrow burrow=sequence in which segments become thick one after another",
+  "RP": "fat place=segment that is short and thick; thin front pushing forward=segment that is long and thin; wave wandering backward=order of the movements to be worked out; narrow burrow=slippery pipe",
+  "parts": "segment that presses against the wall of the pipe; segment that lengthens while others hold; pipe; sequence in which segments become thick one after another"
+ },
+ {
+  "id": "U30",
+  "mech": "diving bell spider gill",
+  "fam": "U",
+  "P": "A small measuring device on the bottom of a clear lake burns a little fuel and needs oxygen for this for months. A tank with compressed oxygen would be used up in one day, and a hose to the surface, chemicals that release oxygen, and electric splitting of water are ruled out. The lake water contains plenty of dissolved oxygen, but the device cannot use it as long as it is dissolved. The consumption is small and steady.",
+  "S": "Naturalist's letter to his brother. You ask how a spider that breathes air can live under water for days. She spins a small bell among the weeds and fills it with air which she carries down on her hairy belly. I reckoned that this must last for a few hours. But she stayed below the whole day! While she breathes, new oxygen comes in from the water through the skin of the bubble, without her doing anything. Only because the bubble slowly shrinks must she add a little.",
+  "G": "Required: an air space (bubble or chamber) in contact with the water, directly or through a gas-permeable membrane; when the device uses up oxygen in the air space, dissolved oxygen passes from the water into it by itself (diffusion). Optional: stating that the surface must be large enough for the consumption, replacing lost nitrogen, preventing shrinking.",
+  "F": "Compressed tank, hose, chemicals, electrolysis; closed air space with impermeable walls; feeding water directly into the burner.",
+  "R": "bell with air=air chamber around the fuel burner; breathing=oxygen consumption of the device; skin of the bubble=large gas-permeable boundary to the water; new oxygen coming in=dissolved oxygen passing into the air by itself",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "bell with air=dissolved oxygen passing into the air by itself; breathing=large gas-permeable boundary to the water; skin of the bubble=oxygen consumption of the device; new oxygen coming in=air chamber around the fuel burner",
+  "RP": "bell with air=part to be designed; breathing=oxygen used by the burning fuel; skin of the bubble=another part to be designed; new oxygen coming in=oxygen dissolved in the lake",
+  "parts": "dissolved oxygen passing into the air by itself; air chamber around the fuel burner; oxygen consumption of the device; large gas-permeable boundary to the water"
+ },
+ {
+  "id": "U31",
+  "mech": "seal whisker shape",
+  "fam": "U",
+  "P": "A round measuring rod, as thick as a pencil, hangs from a boat into flowing water. It is to feel tiny water movements made by fish. But when the boat moves, the rod itself begins to tremble strongly, since eddies break away from it alternately left and right in a steady beat. The direction of flow changes all the time, so quickly that a streamlined fin or cover does not work, whether it is fixed or can swivel. The rod may not be made thicker, slower travel is impossible, and the trembling should be prevented at its source, not filtered out later.",
+  "S": "Blindfolded seal, day 11. Henry wears a mask over his eyes and still follows the track of the toy boat half a minute later. The secret is in his whiskers. We expected them to flutter in the current like any wire. They remain calm. When I roll one between my fingers, I feel that it is not round and even: it is flat, and it swells and narrows again and again along its length, a row of gentle waves. The whiskers of the sea lion are smooth, and they hum.",
+  "G": "Required: give the rod a shape that changes regularly along its length (wavy thickness, bulges, twisted ridge or spiral strake), so that the eddies break away at different times/places along the rod and do not act together; so the regular side force and trembling is greatly reduced. Thin added ridges, wires or bulges do not count as making the rod thicker.",
+  "F": "Filter or calculation afterward; thicker or stiffer rod only; slower boat; fixed or swiveling fin or streamlined cover; smooth uniform shape.",
+  "R": "whisker=measuring rod; swelling and narrowing=thickness that varies regularly along the rod; remaining calm=eddies no longer pushing in a common beat; humming smooth whisker=trembling uniform rod",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "whisker=eddies no longer pushing in a common beat; swelling and narrowing=trembling uniform rod; remaining calm=measuring rod; humming smooth whisker=thickness that varies regularly along the rod",
+  "RP": "whisker=measuring rod; swelling and narrowing=change to the rod, to be designed; remaining calm=rod without trembling; humming smooth whisker=rod as it is now",
+  "parts": "trembling uniform rod; measuring rod; thickness that varies regularly along the rod; eddies no longer pushing in a common beat"
+ },
+ {
+  "id": "U32",
+  "mech": "owl feather fringe",
+  "fam": "U",
+  "P": "A large, slowly turning fan ventilates a sleeping hall. It moves the right amount of air, but it hisses, and measurements show that the noise arises at the straight, sharp rear edges of the blades, where the streams of air from the upper and lower side meet suddenly. The number of revolutions, the size and number of blades may not be changed. Silencers, casing and electronic counter-sound are ruled out.",
+  "S": "Two feathers on the table. The first is from a pigeon. Swish it through the air: you hear it. The second is from a tawny owl. Swish it: nothing. Look at the rear edge. In the pigeon it is cut clean as if with scissors. In the owl it runs out into soft threads of different lengths, like the edge of an old shawl. \"The mouse hears nothing until it is too late,\" the falconer says, \"because the air can part from the wing little by little.\"",
+  "G": "Required: change the rear (trailing) edge of the blades, making it fringed, serrated, brush-like or porous and flexible; so the air streams mix gradually rather than abruptly at one straight line, which lowers the noise.",
+  "F": "Slower speed, other size/number of blades, silencer, casing, counter-sound; change only to the front edge; sharper straight edge.",
+  "R": "pigeon feather=present blade with a clean cut rear edge; soft threads of different length=fringed or serrated rear edge; wing=fan blade; parting little by little=gradual meeting of the air streams that makes less noise",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "pigeon feather=gradual meeting of the air streams that makes less noise; soft threads of different length=fan blade; wing=fringed or serrated rear edge; parting little by little=present blade with a clean cut rear edge",
+  "RP": "pigeon feather=blade as it is now; soft threads of different length=rear edge to be designed; wing=blade of the fan; parting little by little=streams of air from the upper and lower side meeting",
+  "parts": "fringed or serrated rear edge; fan blade; present blade with a clean cut rear edge; gradual meeting of the air streams that makes less noise"
+ },
+ {
+  "id": "U33",
+  "mech": "humpback tubercles",
+  "fam": "U",
+  "P": "The rudder of a ferry works well at small angles. In tight curves, however, it must be turned so steeply that the water suddenly no longer follows its rear side: the flow breaks away along its entire length at once, and the steering force collapses. The rudder may not become larger, there is no room for a second one, and pumps, moving flaps and higher speed are ruled out. Making the front edge evenly rounder, thicker or sharper has been tried and did not help. Other changes to the front edge are allowed.",
+  "S": "The whale that broke the rules. Scientists like smooth front edges. A humpback, thirty tons, turns in circles so tight that it catches its own bubbles, and the front edges of its flippers are lumpy, with knobs as big as fists in a row. A mistake of nature? In the test basin the lumpy model was tilted more and more. Between the knobs the water was squeezed into fast little streams that clung to the back for longer. The smooth one had long given up.",
+  "G": "Required: put a row of rounded bumps, waves, teeth or notches on the front edge; between them, faster streams/vortices are formed that keep the flow attached to the rear side at steeper angles; so the breakaway occurs later and not everywhere at once.",
+  "F": "Larger or second rudder, pumps, flaps, higher speed; bumps on the rear edge only; roughening without effect on flow; a front edge that is only smoother, rounder, thicker or sharper but still straight.",
+  "R": "flipper=rudder; row of knobs=bumps on the front edge; fast little streams=flow that stays attached to the rear side longer; smooth one giving up=sudden loss of steering force at steep angles",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "flipper=bumps on the front edge; row of knobs=rudder; fast little streams=sudden loss of steering force at steep angles; smooth one giving up=flow that stays attached to the rear side longer",
+  "RP": "flipper=rudder; row of knobs=front edge to be designed; fast little streams=water that should follow the rear side; smooth one giving up=flow breaking away in a tight curve",
+  "parts": "rudder; bumps on the front edge; sudden loss of steering force at steep angles; flow that stays attached to the rear side longer"
+ },
+ {
+  "id": "U34",
+  "mech": "moth eye graded surface",
+  "fam": "U",
+  "P": "The glass cover of an instrument reflects four percent of the light at each surface, and this glare disturbs the reading. The cause is the abrupt step from air to glass. Reflection should almost disappear for all colors and many directions of view at once. An additional thin coating of a single thickness helps only with one color, and coatings of any kind, also in several layers, peel off at the place of use and are ruled out. Tinted glass, polarizing filters and tilting are ruled out. The surface of the glass itself may be worked as finely as desired.",
+  "S": "Moth lamp, two in the morning. Every insect that comes to my sheet has shining eyes, the flies like rubies. But the eyes of the hawk moth are black holes. No glint could give it away to a bat. In the picture from the electron microscope, I understood it. The surface is covered with tiny cones, much finer than the waves of light. At the tips there is almost only air, at the base almost only eye, and between them no border where the light could notice something.",
+  "G": "Required: cover the surface with closely spaced tiny cones/bumps smaller than the wavelength of light, narrowing outward; thus the material changes gradually from air to glass; without an abrupt step there is hardly any reflection for all colors and angles. (A porous zone with gradually changing density made in the glass itself also passes.)",
+  "F": "Any added coating, with one or several layers; tint, polarizer, tilting; coarse roughening (matt glass) that only scatters the light.",
+  "R": "eye of the moth=glass surface; tiny cones=structures finer than the wavelength of light; more eye than air toward the base=gradual change from air to glass; no border=no reflection for any color",
+  "perm": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "RX": "eye of the moth=gradual change from air to glass; tiny cones=glass surface; more eye than air toward the base=no reflection for any color; no border=structures finer than the wavelength of light",
+  "RP": "eye of the moth=surface of the glass; tiny cones=way of working the surface, to be designed; more eye than air toward the base=region where air and glass meet; no border=no glare for any color",
+  "parts": "glass surface; gradual change from air to glass; no reflection for any color; structures finer than the wavelength of light"
+ },
+ {
+  "id": "U35",
+  "mech": "counterillumination",
+  "fam": "U",
+  "P": "A flat camera platform hangs thirty meters above a colony of shy seabirds. The birds look up, see its dark outline against the bright sky, and flee. The platform cannot hang higher or anywhere else. Painting its underside white was not enough, as the underside gets no light and still looks dark. The brightness of the sky changes with clouds and time of day. Electric power and light sensors are available on the platform.",
+  "S": "Night trawl, 400 meters. In the bucket lay a little squid, its belly covered with rows of small lamps. Why would an animal that wants to hide make light? The biologist held her hand over her head. \"Look up. My hand is black against the lamp. A hungry fish is waiting below and looking for just such spots.\" The squid's belly glows as brightly as the glimmer from above. If a cloud passes over the moon, it turns its lamps down.",
+  "G": "Required: the underside carries lamps or a luminous surface; its brightness (and preferably color) is matched to the sky behind it; a light sensor measures the sky above and constantly adjusts it, so that the outline disappears.",
+  "F": "Only paint or mirrors; permanently constant light without matching; higher or other position; covering that itself is dark.",
+  "R": "belly with lamps=luminous underside of the platform; glimmer from above=brightness of the sky; turning the lamps down=control by a light sensor; hungry fish waiting below=birds looking up",
+  "perm": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "RX": "belly with lamps=brightness of the sky; glimmer from above=birds looking up; turning the lamps down=luminous underside of the platform; hungry fish waiting below=control by a light sensor",
+  "RP": "belly with lamps=underside of the platform; glimmer from above=bright sky; turning the lamps down=what to do when the brightness of the sky changes, to be worked out; hungry fish waiting below=birds looking up",
+  "parts": "birds looking up; control by a light sensor; brightness of the sky; luminous underside of the platform"
+ },
+ {
+  "id": "U36",
+  "mech": "predator satiation by synchrony",
+  "fam": "U",
+  "P": "A thousand sensors on a mountain have one single message each to send to the valley during the next month. A faulty device near the receiver destroys messages: whenever it hears one, it blots it out, but it then needs three seconds until it can destroy the next. At present, the sensors transmit at random times, one by one, and nearly every message is lost. The receiver can receive many messages on different channels at the same time. The device cannot be removed, outshouted or fooled by dummies. All sensors have exact clocks.",
+  "S": "Summer of the seventeenth year. Nothing for sixteen years, and then, within a few evenings, they come out of the ground by the million. Birds, squirrels, dogs, everything eats cicadas. After two days the birds sit on the branches and do not even turn their heads. A cicada that comes too early or late is caught for certain. But in the great mass, each hardly has anything to fear, for a stomach can only take so much.",
+  "G": "Required: all sensors send at the same agreed moment (or in a very short time window), on different channels; the device can destroy only one or a few in this time; so nearly all messages get through. Sending in a few large groups, each at one agreed moment, also passes.",
+  "F": "Random or evenly spread times; removing, jamming or deceiving the device; stronger signal; repeating the messages one by one (each sensor has only one).",
+  "R": "cicada=message; stomach that can only take so much=device that needs three seconds per message; same few evenings=one agreed moment of sending; cicada that comes too late=single message sent alone",
+  "perm": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "RX": "cicada=device that needs three seconds per message; stomach that can only take so much=single message sent alone; same few evenings=message; cicada that comes too late=one agreed moment of sending",
+  "RP": "cicada=message; stomach that can only take so much=faulty device near the receiver; same few evenings=way of sending, to be designed; cicada that comes too late=sensor sending at a random time",
+  "parts": "device that needs three seconds per message; single message sent alone; message; one agreed moment of sending"
+ },
+ {
+  "id": "U37",
+  "mech": "sloughing seaweed skin",
+  "fam": "U",
+  "P": "The window of an underwater camera in a warm harbor becomes overgrown with slime, algae and barnacles within three weeks. Wipers wear out, poison and electric current are forbidden, and nobody can dive down for cleaning. The camera must see clearly for a year. The growth always begins with a thin slime on the outermost surface and holds only to that. There is room for up to a few millimeters of material in front of the window, and a small spring drive is available.",
+  "S": "Question of a visitor at the tide pool: \"Everything here is covered with something, even the crabs. Why is this red weed so clean?\" Warden: \"Come in a week and look at the water around it. You will see thin skins floating there, like after a sunburn. It throws off its outermost layer, and all that has settled on it goes too. Underneath, the next one is ready. The guests always have to start from the beginning.\"",
+  "G": "Required: several thin transparent layers/films (or a supply of film, or slowly dissolving/eroding layer) lie over the window; from time to time the outermost is removed together with all growth, and a clean one appears beneath; number/interval suited to a year (a rough idea is enough).",
+  "F": "Wipers, poison, electric current, divers; a single permanent layer; only non-stick coating.",
+  "R": "red weed=camera window; outermost skin=outermost transparent film; guests=algae and barnacles on the film; next one ready underneath=further clean films in the stack",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "red weed=further clean films in the stack; outermost skin=camera window; guests=outermost transparent film; next one ready underneath=algae and barnacles on the film",
+  "RP": "red weed=window of the camera; outermost skin=material in front of the window; guests=slime, algae and barnacles; next one ready underneath=part to be designed",
+  "parts": "camera window; further clean films in the stack; algae and barnacles on the film; outermost transparent film"
+ },
+ {
+  "id": "U38",
+  "mech": "bone remodeling",
+  "fam": "U",
+  "P": "A light bridge of metal bars stands in a remote valley. How it will be used is unknown, and traffic changes over the years. It should have as little material as possible, yet be strong where it is needed. A small robot lives permanently on the bridge. It can rework the bars in any way, but only a few grams of metal a day, and it may carry simple measuring instruments for the bar on which it stands. It has no plan of the bridge, no computer model and no contact with engineers.",
+  "S": "X-rays from the sports doctor. Left arm, right arm, same person, a tennis player for twenty years: the bone of the playing arm is a third thicker. Next picture, an astronaut after six months: the heel bone has become thin like lace. Nobody gives orders. In the bone there are little builders and little eaters, always at work. Where it is bent often, the builders win. Where nothing happens, the eaters clear away. So the bone looks as its life was.",
+  "G": "Required: the robot goes around and measures strain at each bar under real use; where strain is high, it adds material; where strain stays low, it removes material; it keeps doing this permanently, so the structure adapts to changing traffic, by local rule only. Optional: minimum thickness.",
+  "F": "Central plan, model or engineer; one-time reinforcement; the same thickness everywhere; only adding without removing.",
+  "R": "bone=bars of the bridge; being bent often=high measured strain; builders=applying metal; eaters=filing off metal where strain stays low",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "bone=applying metal; being bent often=filing off metal where strain stays low; builders=bars of the bridge; eaters=high measured strain",
+  "RP": "bone=bars of the bridge; being bent often=what the traffic does to a bar; builders=work of the robot; eaters=other work of the robot",
+  "parts": "high measured strain; applying metal; bars of the bridge; filing off metal where strain stays low"
+ },
+ {
+  "id": "U39",
+  "mech": "sacrificial bonds hidden length",
+  "fam": "U",
+  "P": "A mooring line holds a small raft. The line must be short and stiff in daily use, so that the raft stays in place. A few times a year a violent jerk occurs which tears any stiff line, because it cannot give way. An elastic line would absorb the jerk but lets the raft drift every day, and it throws the raft back like a slingshot. A thicker line does not fit through the eye. Ropes and cords of any sort may be used and worked in any way.",
+  "S": "Under the atomic force microscope a team from Santa Barbara pulled at the glue of the abalone shell. They expected a smooth curve. It came out like a saw: the force rises, falls, rises, falls. The long molecule is laid in loops, and each loop is tied off with a weak little knot. Before the thread itself tears, a knot opens, and a piece of hidden length comes free. Then the next one. Each time work is used up, and the thread is still whole.",
+  "G": "Required: lay part of the strong line in folds or loops, fastened together with weaker threads/stitches; these are strong enough for daily loads, so the line is short and stiff; in a jerk the weak ones break one after another before the main line, releasing length and using up energy; the main line stays whole.",
+  "F": "Thicker or simply elastic line; a single weak link that breaks and frees the raft; all extra length released with no resistance.",
+  "R": "long molecule=strong main line; loops=folds with extra length; weak little knots=thin stitches that break before the main line; saw-like force=energy used up step by step during a jerk",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "long molecule=energy used up step by step during a jerk; loops=thin stitches that break before the main line; weak little knots=strong main line; saw-like force=folds with extra length",
+  "RP": "long molecule=rope of the mooring line; loops=way of arranging the rope, to be designed; weak little knots=part to be designed; saw-like force=violent jerk",
+  "parts": "energy used up step by step during a jerk; folds with extra length; thin stitches that break before the main line; strong main line"
+ },
+ {
+  "id": "U40",
+  "mech": "bamboo nodes",
+  "fam": "U",
+  "P": "A thin-walled light tube, ten meters long, serves as the arm of a crane. When it is bent, it always fails in the same way: long before the material tears, the round cross-section is squashed flat at one place, and there it kinks. The arm may become at most five percent heavier. A thicker wall over the entire length would be too heavy, a filling of foam too, and the outside diameter must stay the same. The inside of the tube is accessible during construction.",
+  "S": "At the scaffold builder's in Hong Kong. He gives me a drinking straw and a bamboo cane. The straw folds with a snap as soon as I bend it: first it becomes flat, then it is over. The cane bends and bends. He splits it lengthwise with a knife and shows me the inside. It is hollow, but every hand's breadth there is a little floor grown right across, thin as cardboard. \"It cannot get flat,\" he says. \"Something is always in the way.\"",
+  "G": "Required: put thin cross-walls, discs or stiffening rings inside the tube at regular intervals; they keep the cross-section round and thereby prevent flattening and kinking, with little additional weight.",
+  "F": "Thicker wall everywhere, complete filling, larger diameter; only lengthwise ribs with no support of the round shape; stronger material only.",
+  "R": "straw=present tube that kinks; little floors=thin discs across the inside of the tube; every hand's breadth=regular intervals along the tube; not getting flat=cross-section staying round when bent",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "straw=thin discs across the inside of the tube; little floors=present tube that kinks; every hand's breadth=cross-section staying round when bent; not getting flat=regular intervals along the tube",
+  "RP": "straw=tube that kinks; little floors=part to be designed; every hand's breadth=arrangement to be worked out; not getting flat=round cross-section",
+  "parts": "regular intervals along the tube; thin discs across the inside of the tube; cross-section staying round when bent; present tube that kinks"
+ },
+ {
+  "id": "U41",
+  "mech": "Prince Rupert drop surface compression",
+  "fam": "U",
+  "P": "A glass pane for an observation window keeps breaking. Investigations show that glass can bear being pressed very well, but as soon as its surface is pulled apart, tiny scratches grow into cracks. When a load bends the pane, one surface is always being pulled. The pane may not become thicker, no film or plastic may be applied, and the chemical composition of the glass on the whole stays the same. The factory has furnaces and can treat the finished pane in any way.",
+  "S": "The wheelwright's yard, a morning in March. The old wooden wheel had cracks in its rim, fine as hairs, and under a full cart they gaped a little more each year. He did not fill them. He laid an iron hoop in the fire until it glowed, dropped it over the rim, and poured water on it. It hissed, and the wood groaned. \"Now it wants to be small again, and the wood is in its way,\" he said. I looked for the cracks. They were pressed shut. \"Before one of them opens, the load has to beat the iron first.\"",
+  "G": "Required: treat the pane so that its outer layers are permanently under compression (inside under tension): heat it and cool both surfaces quickly with air or liquid (tempering), or an equivalent such as ion exchange at the surface; a bending load must first overcome this compression before the surface is pulled apart, so scratches do not grow.",
+  "F": "Thicker pane, film, plastic; only slow cooling to remove stresses; only polishing out scratches.",
+  "R": "iron hoop that wants to be small=inside of the pane that cools and shrinks last; wooden rim=surfaces of the pane that are already stiff; cracks pressed shut=scratches kept closed by permanent compression; load having to beat the iron first=bending load that must overcome the compression before the surface is pulled apart",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "iron hoop that wants to be small=bending load that must overcome the compression before the surface is pulled apart; wooden rim=scratches kept closed by permanent compression; cracks pressed shut=inside of the pane that cools and shrinks last; load having to beat the iron first=surfaces of the pane that are already stiff",
+  "RP": "iron hoop that wants to be small=treatment of the pane, to be designed; wooden rim=glass pane; cracks pressed shut=tiny scratches in the surface; load having to beat the iron first=load that bends the pane",
+  "parts": "inside of the pane that cools and shrinks last; bending load that must overcome the compression before the surface is pulled apart; surfaces of the pane that are already stiff; scratches kept closed by permanent compression"
+ },
+ {
+  "id": "U42",
+  "mech": "evaporative clay pot",
+  "fam": "U",
+  "P": "A trader in a hot, dry region wants to keep vegetables fresh for a week. At midday it is 40 degrees, and his hut has shade and a light wind. Electricity, ice, and digging a cellar are ruled out. He has clay vessels of different sizes, sand, cloth, and a bucket of water every day, whose temperature is the same as that of the air. Simply sprinkling the vegetables with water makes them rot.",
+  "S": "Why does the dog pant, and why did my shirt feel like ice after the swim, though the wind was hot? My teacher put a drop of alcohol on my hand. It vanished, and the spot was cold. \"To fly away, it needs warmth,\" she said, \"and it takes it from the place where it was sitting.\" At home I put a wet sock around my bottle of lemonade and hung it in the wind. In the evening, only the sock was dry.",
+  "G": "Required: keep the vegetables dry in an inner container; around it is a porous wet layer (wet sand between two clay pots, wet cloth, porous outer clay); water evaporates to the outside in dry air/wind, which removes heat from the inside; the layer is kept moist with the daily water.",
+  "F": "Ice, electricity, cellar; putting the vegetables in water or wetting them; sealed wet layer from which nothing can evaporate; insulation only.",
+  "R": "bottle of lemonade=inner vessel with dry vegetables; wet sock=wet sand or cloth around the vessel; flying away=evaporation into the dry air; taking warmth from the place=cooling of the vessel and its contents",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "bottle of lemonade=evaporation into the dry air; wet sock=cooling of the vessel and its contents; flying away=inner vessel with dry vegetables; taking warmth from the place=wet sand or cloth around the vessel",
+  "RP": "bottle of lemonade=vegetables; wet sock=cloth, sand and water; flying away=use of the dry air and light wind; taking warmth from the place=vegetables staying fresh",
+  "parts": "cooling of the vessel and its contents; evaporation into the dry air; inner vessel with dry vegetables; wet sand or cloth around the vessel"
+ },
+ {
+  "id": "U43",
+  "mech": "desert ice night radiation",
+  "fam": "U",
+  "P": "At a research station in a dry desert, water is to be frozen in winter. The air never gets colder than 4 degrees, even at night. The nights are clear and windless, the ground is warmer than the air. There is no electricity, no cooling machine, no chemicals and no ice from elsewhere. Trays, straw, boards and unlimited space outdoors are available. Water that stood in a deep tub in a shed merely became as cold as the air.",
+  "S": "Garden diary, October. The thermometer under the eaves never fell below four degrees last night, I looked every hour. And yet this morning the lettuce was white and stiff! Not all of it. Under the pear tree everything was green. Leaves that lay flat on the soil were only wet; those that stood free, thin as paper, were glass. My neighbor was not surprised. \"It was still, and you could see every star,\" he said. \"On such nights the leaves give their warmth away upward. With clouds or a wind, nothing happens.\"",
+  "G": "Required: shallow water in open trays with a free view of the clear night sky, so that it loses heat by radiation to the sky and becomes colder than the air; insulated from the warm ground (straw, boards) and protected from wind/warm air. At least the open sky exposure, shallow layer and insulation from the ground must be present.",
+  "F": "Waiting for cold air; covering the trays from above; deep tub; machine or salts; evaporation alone claimed with no open sky (evaporation in addition is fine).",
+  "R": "thin leaves standing free=shallow water in trays insulated from the warm ground; giving warmth away upward=heat radiated to the clear night sky; pear tree=cover above the trays that must be avoided; wind=warmer moving air that must be kept away",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "thin leaves standing free=warmer moving air that must be kept away; giving warmth away upward=shallow water in trays insulated from the warm ground; pear tree=heat radiated to the clear night sky; wind=cover above the trays that must be avoided",
+  "RP": "thin leaves standing free=water in trays; giving warmth away upward=clear, windless night; pear tree=place of the trays, to be chosen; wind=air that never gets colder than 4 degrees",
+  "parts": "cover above the trays that must be avoided; shallow water in trays insulated from the warm ground; heat radiated to the clear night sky; warmer moving air that must be kept away"
+ },
+ {
+  "id": "U44",
+  "mech": "megapode compost mound",
+  "fam": "U",
+  "P": "Seed trays in a remote mountain hut must be kept at 33 degrees for seven weeks, with a deviation of at most one or two degrees, although the weather changes. There is no electricity, no fuel, no fire, and no hot spring. Huge amounts of damp leaves and grass lie around the hut, as well as sand. A gardener is there all day, has a thermometer and a shovel, and nothing else to do.",
+  "S": "The bird that never broods. The male mallee fowl has built a heap as large as a car. In its center, under the sand, leaves rot, and there the eggs lie. Every morning he comes and sticks his open beak into the heap, as if he were tasting it. Then he goes to work. On some days he scrapes the sand off so that steam rises. On others he piles on a thick layer. For months he does nothing else, and the eggs stay as warm as under a hen.",
+  "G": "Required: make a large heap of damp rotting leaves/grass, whose decay gives off heat, with the trays in or on it; check the temperature regularly; when too warm, open/remove cover or let air/heat out; when too cold, add cover (sand) or fresh material.",
+  "F": "Fire, electricity, fuel; heap without control of temperature; insulation only without source of heat.",
+  "R": "rotting leaves=source of heat; beak in the heap=thermometer; scraping off sand=letting heat out when it is too warm; piling on a layer=covering better when it is too cold",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "rotting leaves=thermometer; beak in the heap=source of heat; scraping off sand=covering better when it is too cold; piling on a layer=letting heat out when it is too warm",
+  "RP": "rotting leaves=damp leaves and grass; beak in the heap=thermometer; scraping off sand=what the gardener does when it gets too warm, to be worked out; piling on a layer=what the gardener does when it gets too cold, to be worked out",
+  "parts": "covering better when it is too cold; source of heat; letting heat out when it is too warm; thermometer"
+ },
+ {
+  "id": "U45",
+  "mech": "salt gradient lake",
+  "fam": "U",
+  "P": "An open pond, three meters deep, is to store heat from the sun and supply hot water of 70 degrees from its bottom, day and night. In a normal pond this fails: water warmed at the bottom becomes lighter, rises, and gives off its heat to the air at the surface. Covers, floating sheets, glass and walls inside the pond are ruled out. The sun must shine in freely. The water does not have to be drinkable, and cheap substances may be added.",
+  "S": "Tea house, second glass. \"Do not stir,\" said the old man, and put in four lumps of sugar. We talked for a long time. I took a sip: hardly sweet, and lukewarm. The next one was sweeter and warmer. And with the last one, thick as syrup, I burned my tongue! But does not everything hot rise to the top? \"Not this,\" he said. \"It is too heavy to rise. It lies down there, and what lies on top of it is its blanket. My grandson always stirs. His tea is cold at once, from top to bottom.\"",
+  "G": "Required: dissolve salt so that concentration increases with depth (strong brine at the bottom, fresh water on top, gradient between); the heavy brine stays at the bottom even when hot, so no rising; the still layers above insulate; sun heats the (dark) bottom; heat is taken from the bottom layer.",
+  "F": "Covers, glass, walls; the same salt content everywhere; pumps that mix the water; insulation of the floor alone.",
+  "R": "glass of tea=storage pond; sweeter toward the bottom=salt content increasing with depth; too heavy to rise=dense bottom brine that does not rise though it is hot; blanket on top=still upper layer that keeps the heat in",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "glass of tea=salt content increasing with depth; sweeter toward the bottom=storage pond; too heavy to rise=still upper layer that keeps the heat in; blanket on top=dense bottom brine that does not rise though it is hot",
+  "RP": "glass of tea=pond; sweeter toward the bottom=substance to be added; too heavy to rise=hot water at the bottom; blanket on top=water near the surface",
+  "parts": "salt content increasing with depth; dense bottom brine that does not rise though it is hot; storage pond; still upper layer that keeps the heat in"
+ },
+ {
+  "id": "U46",
+  "mech": "Chladni figures",
+  "fam": "U",
+  "P": "A thin metal plate in a machine hums loudly at one fixed frequency. Heavy bolts for holding it are to be put only at places which do not move during the humming, so that they neither rattle loose nor change the vibration. Where these places are cannot be calculated, since the plate has an irregular shape. Measuring instruments, cameras, lasers and touching with the hand are not available. The plate can be laid level and made to hum at will. Ordinary household materials are at hand.",
+  "S": "Village fair, the bouncy castle. Twenty children were jumping, and the smallest had tipped a bucket of tennis balls in among them. Wherever the floor heaved, the balls flew up, came down somewhere, and flew up again. I sat beside it with my coffee and watched. After a quarter of an hour, no ball was flying any more. They all lay in two long rows, along the seams where the floor is tied down. Nobody had put them there. \"If you want to sit in peace,\" said my mother, \"sit down where the balls are.\"",
+  "G": "Required: strew fine loose grains (sand, salt, sugar) on the level plate; let it hum at its frequency; grains bounce away from moving places and collect at places that do not move (nodal lines); put the bolts there.",
+  "F": "Calculation, measuring instruments, touching; placing the bolts where the grains have disappeared; bolts at the center or edge by guess.",
+  "R": "heaving floor=humming plate; tennis balls=loose grains such as sand or salt strewn on the plate; flying up again and again=grains being thrown off the moving places; rows along the seams=motionless lines where the bolts belong",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "heaving floor=loose grains such as sand or salt strewn on the plate; tennis balls=humming plate; flying up again and again=motionless lines where the bolts belong; rows along the seams=grains being thrown off the moving places",
+  "RP": "heaving floor=plate while it hums; tennis balls=household material to be chosen; flying up again and again=places that move; rows along the seams=places that do not move",
+  "parts": "grains being thrown off the moving places; humming plate; loose grains such as sand or salt strewn on the plate; motionless lines where the bolts belong"
+ },
+ {
+  "id": "U47",
+  "mech": "Brazil nut effect",
+  "fam": "U",
+  "P": "A closed drum is filled with fine dry powder, and somewhere deep in it are ten hard lumps the size of walnuts. The lumps are about as dense as the powder. They have to be removed, but the powder may not be poured out, sieved, stirred, or made wet, since it is sensitive. The lid at the top can be opened, though only the uppermost layer can be reached. The drum may be moved from outside in any manner.",
+  "S": "Letter to the breakfast cereal company. Dear Sirs, I have the suspicion that you put the nuts only on top. In my first bowls there are many of them, and at the end of the bag only crumbs are left. Reply: Dear Madam, we mix thoroughly. But on the truck every bag is jolted for five hundred kilometers. At each bump, small crumbs trickle into the gap under a nut before it can fall back. So it climbs, bump by bump. We cannot prevent it.",
+  "G": "Required: shake/vibrate the drum up and down (repeated jolts); fine powder trickles into gaps beneath the large lumps, so they rise step by step to the top; there they are picked out through the lid.",
+  "F": "Pouring out, sieving, stirring, wetting; claiming the lumps sink; turning it upside down only once with no shaking.",
+  "R": "nuts=large lumps; crumbs=fine powder; bumps on the road=repeated shaking of the drum; climbing=lumps rising to the reachable upper layer",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "nuts=repeated shaking of the drum; crumbs=lumps rising to the reachable upper layer; bumps on the road=fine powder; climbing=large lumps",
+  "RP": "nuts=hard lumps; crumbs=fine powder; bumps on the road=moving the drum from outside; climbing=lumps within reach of the lid",
+  "parts": "lumps rising to the reachable upper layer; repeated shaking of the drum; fine powder; large lumps"
+ },
+ {
+  "id": "U48",
+  "mech": "coffee ring effect",
+  "fam": "U",
+  "P": "A drop of water contains several hundred thousand tiny glass particles, each far too small to be seen, spread evenly. For a test, as many of them as possible are to be collected in a narrow line, where they lie so close together that they can be seen. Centrifuges, filters, magnets, electric fields and microscopes are ruled out. The drop may be placed on any surface, and there is an hour of time. Particles are not sticky and do not sink noticeably in a few minutes.",
+  "S": "Complaint of a waiter. Why is a coffee stain never evenly brown? In the middle it is pale, and around it runs a dark border as if drawn with a pen. A physicist who was a regular guest thought about it for a year. The edge of the drop clings to the table and cannot draw back. The thin edge dries fastest. So coffee must keep flowing from the middle to the outside, and it takes every last crumb along with it.",
+  "G": "Required: put the drop on a clean flat surface on which its edge sticks/stays fixed (wettable, not water-repellent) and let it dry; evaporation at the edge draws liquid outward, carrying particles to the edge, where they collect in a narrow ring/line.",
+  "F": "Centrifuge, filter, magnets, field; water-repellent surface on which the edge draws back given as the way to form a ring; just letting the particles sink. (A surface where the drop shrinks to one point passes only if it plausibly yields a narrow, dense visible deposit; a line is preferred but not demanded.)",
+  "R": "coffee crumbs=glass particles; edge clinging to the table=fixed edge of the drop on a wettable surface; flowing to the outside=current caused by faster drying at the edge; dark border=narrow visible line of collected particles",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "coffee crumbs=fixed edge of the drop on a wettable surface; edge clinging to the table=glass particles; flowing to the outside=narrow visible line of collected particles; dark border=current caused by faster drying at the edge",
+  "RP": "coffee crumbs=glass particles; edge clinging to the table=place of the drop on a surface to be chosen; flowing to the outside=way of moving the particles, to be worked out; dark border=narrow line that can be seen",
+  "parts": "current caused by faster drying at the edge; glass particles; narrow visible line of collected particles; fixed edge of the drop on a wettable surface"
+ },
+ {
+  "id": "U49",
+  "mech": "tidal flap gate",
+  "fam": "U",
+  "P": "Meadows behind a dike collect rain water every winter. They lie higher than the sea at low tide, but lower than the sea at high tide. A simple open pipe through the dike lets sea water in twice a day. Pumps, electricity, windmills, and people who open and close something are ruled out. The solution should also work at night and during storms, for decades, with as little as possible that can wear out.",
+  "S": "The surgeon's explanation with two fingers. Imagine a doorway with a curtain made of thin skin, hung so that it can swing only toward the street. If the crowd pushes from inside, it opens, and everyone gets out. If the crowd on the street pushes back, it is pressed against the frame and is shut, all the more firmly the harder they push. No doorman, no nerve, no muscle. That happens in the veins of your leg with every step, a hundred thousand times a day.",
+  "G": "Required: put a flap/one-way valve on the pipe through the dike (sea side) that opens by the pressure of water from inside at low tide and is pushed shut by the higher sea water at high tide; no drive needed.",
+  "F": "Pumps, electricity, people; open pipe; gate opened by a motor or time switch; flap that opens in the wrong direction.",
+  "R": "doorway=pipe through the dike; curtain of skin=hinged flap on the sea side; crowd pushing from inside=rain water flowing out at low tide; crowd pushing back=high tide pressing the flap shut",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "doorway=high tide pressing the flap shut; curtain of skin=pipe through the dike; crowd pushing from inside=hinged flap on the sea side; crowd pushing back=rain water flowing out at low tide",
+  "RP": "doorway=pipe through the dike; curtain of skin=part to be designed; crowd pushing from inside=low tide; crowd pushing back=high tide",
+  "parts": "pipe through the dike; rain water flowing out at low tide; hinged flap on the sea side; high tide pressing the flap shut"
+ },
+ {
+  "id": "U50",
+  "mech": "water hammer ram",
+  "fam": "U",
+  "P": "A stream with plenty of water falls two meters on its way past a farm. The farm lies twenty meters above the stream and needs a small part of that water. Electricity, fuel, animals, water wheels and people at work are ruled out. Pipes, simple valves which open or close by the flow of water, and a sturdy closed vessel are available. A pipe laid directly from the stream to the farm naturally stays empty.",
+  "S": "The ghost in the pipes. Each time Father shut the tap in the washhouse with a jerk, it banged in the wall so that the plaster fell. The plumber laughed. \"The water in the long pipe is in full run, like a heavy train. You slam the door in front of its nose, and where should it go? For a blink of an eye it pushes ten times as hard as before.\" Once it even squirted out of a crack up at the ceiling, although the tank stood no higher than the table.",
+  "G": "Required: let water run fast down a sloping pipe; a valve closes suddenly (by the flow itself), the moving water produces a short pressure surge; the surge pushes a small part through a one-way valve into the vessel/riser pipe up to the farm; then the first valve opens again and the cycle repeats; the greater part of the water flows away.",
+  "F": "Pump with motor, water wheel, people; siphon or pipe claimed to lift water above the source without a surge; one-time surge with no one-way valve or repetition.",
+  "R": "water in full run=fast flow in the sloping drive pipe; slamming the tap=valve that closes suddenly through the flow; pushing ten times as hard=pressure surge; squirting up at the ceiling=small part of the water driven through a one-way valve to the farm",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "water in full run=pressure surge; slamming the tap=small part of the water driven through a one-way valve to the farm; pushing ten times as hard=fast flow in the sloping drive pipe; squirting up at the ceiling=valve that closes suddenly through the flow",
+  "RP": "water in full run=water of the stream in a pipe; slamming the tap=simple valve; pushing ten times as hard=force to be made use of; squirting up at the ceiling=water arriving at the farm",
+  "parts": "fast flow in the sloping drive pipe; pressure surge; valve that closes suddenly through the flow; small part of the water driven through a one-way valve to the farm"
+ },
+ {
+  "id": "U51",
+  "mech": "piano tuner beats",
+  "fam": "U",
+  "P": "Two sirens on two ships should have exactly the same pitch. They sound at about 440 vibrations per second, and the difference must be less than one vibration in five seconds. An assistant with ordinary hearing stands between them and can turn a screw on one of the sirens, which changes its pitch slightly. There are no measuring instruments, no computer, no tuning device, only a wristwatch. If the sirens sound one after the other, nobody can hear such a small difference.",
+  "S": "My first lesson with the blind piano tuner. \"Forget whether it is high or low,\" he said. \"Strike both strings together. What do you hear?\" I heard a tone that went wow, wow, wow, as if someone were opening and closing a door. \"Now I tighten it.\" The wow became slower, like a tired swing, one, then a long nothing, then another. \"And now?\" The tone stood in the room, calm and straight. \"Finished,\" he said. \"You do not listen to the strings. You listen to the quarrel between them.\"",
+  "G": "Required: sound both sirens at the same time; the listener hears the loudness swelling and fading (beats), whose rate is equal to the difference in frequency; turn the screw until the swelling becomes slower and there are more than five seconds between beats, or it disappears.",
+  "F": "Comparison one after the other; measuring instruments; judging the pitch by feeling; beats interpreted wrongly (faster means closer).",
+  "R": "two strings struck together=both sirens sounding at the same time; wow wow=swelling and fading of the common tone; becoming slower=pitches getting closer; long nothing=more than five seconds between two swells",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "two strings struck together=more than five seconds between two swells; wow wow=pitches getting closer; becoming slower=both sirens sounding at the same time; long nothing=swelling and fading of the common tone",
+  "RP": "two strings struck together=two sirens; wow wow=what the assistant hears; becoming slower=turning the screw; long nothing=difference that is small enough",
+  "parts": "pitches getting closer; both sirens sounding at the same time; swelling and fading of the common tone; more than five seconds between two swells"
+ },
+ {
+  "id": "U52",
+  "mech": "moire magnification",
+  "fam": "U",
+  "P": "A crack in the wall of an old church widens by perhaps a tenth of a millimeter in a year. The sacristan should be able to see this with the naked eye from three meters away. Electronics, lenses, levers, gears, liquids, and brittle glass strips are ruled out, as nothing may wear out or need maintenance. Two transparent plates may be fixed, one to the left side and one to the right side of the crack, so that they overlap. Anything can be printed on them, as fine as you like.",
+  "S": "Train window. Between me and the river there were two picket fences, one a little behind the other. Through both, I saw broad dark bands, much wider than any of the slats, which I could not even count. As the train crept along, a hand's breadth or so, the bands rushed away over the whole length of the fence. As soon as we stopped, they stood still. Nothing over there had moved, and nothing that big existed. It was made only of gaps and slats.",
+  "G": "Required: print fine regular line patterns on both plates, so that a tiny shift of one plate causes a large change visible from afar. This passes in either of two forms: (a) the patterns have slightly different spacing or are at a slight angle, so that overlapping they make broad dark bands which move a much greater distance than the plate; or (b) the patterns are the same, and the answer says that the whole overlapping area changes clearly between light and dark when the lines shift against each other. An answer that only says that a moire pattern will show the movement, with neither (a) nor (b), does not pass. A scale or mark for reading is optional.",
+  "F": "Electronics, lens, lever; a normal ruler or two single marks only; a vernier that must be read at close range.",
+  "R": "two picket fences=two plates with fine line patterns; broad dark bands=coarse pattern produced by overlapping the lines; train creeping along=tiny movement of the crack; bands rushing away=large visible movement of the bands",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "two picket fences=large visible movement of the bands; broad dark bands=tiny movement of the crack; train creeping along=coarse pattern produced by overlapping the lines; bands rushing away=two plates with fine line patterns",
+  "RP": "two picket fences=two transparent plates; broad dark bands=pattern to be designed; train creeping along=crack widening; bands rushing away=change that can be seen from three meters",
+  "parts": "tiny movement of the crack; large visible movement of the bands; coarse pattern produced by overlapping the lines; two plates with fine line patterns"
+ },
+ {
+  "id": "U53",
+  "mech": "pinhole images under leaves",
+  "fam": "U",
+  "P": "During an eclipse, a school class wants to see the shape of the partly covered sun, and all thirty pupils at the same time. Looking at the sun is forbidden, even through filters. Lenses, mirrors, telescopes, cameras and electric devices are not available. The class has cardboard, needles, scissors, white paper and a dark room with a window on the sunny side.",
+  "S": "From grandmother's letters, 17 April 1912. We had been told to stay inside, but I had to fetch the milk. The path under the old beech was as usual covered with round spots of light. Then I stopped. They were not round any more! Hundreds of little sickles lay on the gravel, all of them curved toward the same side. Up in the leaves, the gaps were as irregular as ever. I held out my apron, and there were sickles on it too.",
+  "G": "Required: make a small hole in cardboard (or cover the window with a small opening); sunlight passing through the hole falls on white paper/wall at some distance in shade or the dark room; an image of the sun's (sickle) shape appears, visible to everybody. Larger distance makes a larger picture (optional).",
+  "F": "Looking at the sun, also through the hole; lenses, mirrors, filters, cameras; a large opening that only gives a bright patch of its own shape.",
+  "R": "gap in the leaves=small needle hole in the cardboard; gravel=white paper at some distance; little sickles=images of the covered sun; irregular shape of the gaps=shape of the hole not mattering as long as it is small",
+  "perm": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "RX": "gap in the leaves=images of the covered sun; gravel=small needle hole in the cardboard; little sickles=shape of the hole not mattering as long as it is small; irregular shape of the gaps=white paper at some distance",
+  "RP": "gap in the leaves=part to be designed; gravel=white paper; little sickles=shape of the partly covered sun; irregular shape of the gaps=detail that does not matter",
+  "parts": "images of the covered sun; small needle hole in the cardboard; white paper at some distance; shape of the hole not mattering as long as it is small"
+ },
+ {
+  "id": "U54",
+  "mech": "mantis peering parallax",
+  "fam": "U",
+  "P": "A robot sits on a rock and has a single simple camera. It must decide which of several branches in front of it is nearest and whether it can be reached with its arm of known length. All branches look equally thick in the image, and their true size is unknown. A second camera, sonar, laser, and focusing are not available. The robot can move its body a few centimeters, very accurately, and nothing in the scene is moving.",
+  "S": "Behind the glass, the mantis is dancing, the children think. It holds its head upright and rocks its body from left to right, left to right. Then a pause, and then a jump that lands exactly on the stick. Try it yourselves: close one eye and rock like that. The finger in front of your nose rushes to and fro, the tree behind it barely stirs. When a researcher secretly moved the stick in time with the rocking, the animal jumped short.",
+  "G": "Required: move the camera sideways a known distance; compare the images; near branches shift more in the image than far ones; from shift and own movement calculate distance and compare it with the arm's length.",
+  "F": "Second camera, sonar, laser, focus; judging by apparent size or brightness in a single picture; only turning the camera on the spot without displacement. (Moving a known distance toward the branches and calculating the distance from how much each one grows in the image passes.)",
+  "R": "rocking=sideways movement of the camera by a known distance; finger rushing to and fro=large shift in the image of a near branch; tree barely stirring=small shift of a far branch; jump=reaching with the arm when the calculated distance is short enough",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "rocking=reaching with the arm when the calculated distance is short enough; finger rushing to and fro=small shift of a far branch; tree barely stirring=sideways movement of the camera by a known distance; jump=large shift in the image of a near branch",
+  "RP": "rocking=small accurate movement of the robot; finger rushing to and fro=near branch in the image; tree barely stirring=far branch in the image; jump=deciding whether the arm can reach",
+  "parts": "reaching with the arm when the calculated distance is short enough; small shift of a far branch; large shift in the image of a near branch; sideways movement of the camera by a known distance"
+ },
+ {
+  "id": "U55",
+  "mech": "jumping spider depth from defocus",
+  "fam": "U",
+  "P": "A camera is firmly mounted in a wall and must estimate the distance to a small insect in front of it. Neither the camera nor its lens may move, and the insect may sit completely still. The size of the insect is unknown. A second viewpoint, sonar, laser, and special lighting patterns are ruled out. However, the camera may contain several transparent light-sensitive layers one behind the other instead of a single one. The lens gives a sharp image of an object at a given distance only at one depth.",
+  "S": "Dissection protocol, principal eye of a jumping spider. Behind the lens, not one retina, as expected, but four, stacked like sheets in a pad. The second sheet from the bottom gets a blurred picture of green objects, always. We thought of a mistake in our measurements. Then came the experiment in red light: the spiders jumped, and all of them fell short. So the animal uses the blur. A fly that is close is very smeared there, a fly far off only slightly.",
+  "G": "Required: use two or more layers at different depths behind the lens; compare how sharp/blurred the same insect is in the layers (or in one known layer relative to the sharp one); the amount of blur or the layer with the sharpest picture shows the distance (after calibration).",
+  "F": "Moving camera or lens, second viewpoint, sonar, laser; estimate by size; several layers used only for color or brightness.",
+  "R": "stacked retinas=light-sensitive layers one behind the other; blurred sheet=layer on which the image is out of focus; very smeared=amount of blur that depends on the distance; jump=estimated distance to the insect",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "stacked retinas=amount of blur that depends on the distance; blurred sheet=estimated distance to the insect; very smeared=light-sensitive layers one behind the other; jump=layer on which the image is out of focus",
+  "RP": "stacked retinas=transparent light-sensitive layers; blurred sheet=image on one of the layers; very smeared=insect close to the camera; jump=estimated distance",
+  "parts": "estimated distance to the insect; layer on which the image is out of focus; light-sensitive layers one behind the other; amount of blur that depends on the distance"
+ },
+ {
+  "id": "U56",
+  "mech": "thunder and lightning on a rail",
+  "fam": "U",
+  "P": "Falling rocks strike a long straight steel rail somewhere. A guard device sits at one end of the rail and must tell how far away the impact was. Devices at other places, cameras, and radio signals are not possible, and nobody knows when a rock will fall. How loud an impact is says nothing, since rocks have different weights. The device may contain a contact sensor on the rail and a microphone in the air. Sound travels fifteen times as fast in steel as in air.",
+  "S": "Bedtime, storm. \"Is it coming to us?\" - \"Count,\" said my brother. Flash. \"One, two, three, four, five, six.\" Boom. \"Two kilometers.\" The next one: we only got to three. We crept under the blanket. He explained it to me in the dark: both start out at the same moment, but one of them is a hare and the other a tortoise. The longer the way, the longer you have to wait for the tortoise.",
+  "G": "Required: record the arrival of the impact through steel (first) and through the air (later); measure the time difference; it grows in proportion to distance; compute the distance from it with the known speeds.",
+  "F": "Second station; loudness; needing to know the moment of impact; only one of the two sound paths.",
+  "R": "flash=vibration arriving through the steel; boom=sound arriving through the air; counting=measuring the time between the two arrivals; long way=large distance of the impact",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "flash=large distance of the impact; boom=vibration arriving through the steel; counting=sound arriving through the air; long way=measuring the time between the two arrivals",
+  "RP": "flash=sound in the steel; boom=sound in the air; counting=measurement to be designed; long way=distance of the impact",
+  "parts": "large distance of the impact; measuring the time between the two arrivals; sound arriving through the air; vibration arriving through the steel"
+ },
+ {
+  "id": "U57",
+  "mech": "tree ring cross dating",
+  "fam": "U",
+  "P": "Two measuring stations on the same mountain recorded the air pressure once an hour, for years. The clock of the second station was wrong from the beginning, by an unknown number of days and hours, but it ran evenly. Now both records should be joined, exactly to the hour. No event was noted down in both, and the devices show different absolute values as they were set differently. At least for several months both stations were running at the same time.",
+  "S": "How old is the beam? Douglass laid the slice beside that of a living pine. A single narrow ring says nothing, there were many dry years. But narrow, narrow, wide, narrow, wide, wide, wide, narrow: such a tune does not come twice. He pushed the beam along the pine, ring by ring, until the tunes sang together. Thick beam or thin, it did not matter, only the ups and downs. Then he could read from the living tree in which winter the old one had been cut.",
+  "G": "Required: shift one record against the other step by step (hour by hour) and compare the pattern of ups and downs (changes, not absolute values) in the overlapping period; the shift with the best match is the clock error; then join them.",
+  "F": "Comparing absolute values only; comparing a single peak; relying on noted events or the clock; stretching the time.",
+  "R": "rings of beam and pine=two pressure records; pushing ring by ring=shifting one record hour by hour; ups and downs=changes of pressure regardless of the absolute value; tunes singing together=best match that gives the clock error",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "rings of beam and pine=best match that gives the clock error; pushing ring by ring=changes of pressure regardless of the absolute value; ups and downs=shifting one record hour by hour; tunes singing together=two pressure records",
+  "RP": "rings of beam and pine=the two records; pushing ring by ring=way of comparing, to be designed; ups and downs=readings of air pressure; tunes singing together=clock error found",
+  "parts": "two pressure records; best match that gives the clock error; shifting one record hour by hour; changes of pressure regardless of the absolute value"
+ },
+ {
+  "id": "U58",
+  "mech": "I cut you choose",
+  "fam": "U",
+  "P": "Two robots of rival firms have to divide a field for harvesting between them. The parts of the field differ in value, and each robot has its own estimates, which it does not want to reveal and about which it may lie. There is no referee, no common measure and no money for compensation. Afterwards, neither of them should be able to say that by its own estimate it received less than half. There is to be only one short exchange.",
+  "S": "The last piece of cake, a family story. We were two sisters, and there were tears every Sunday. The big one cut, and the bigger half always happened to land on her plate. Then Aunt Resi came to visit. She did not weigh anything, nor did she scold. She said one sentence, and from then on my sister cut with her tongue between her teeth and with a ruler, if there was one. For after the cut, it was I who was allowed to reach out first.",
+  "G": "Required: one robot divides the field into two parts that are of equal value by its own estimate; the other one chooses the part that it prefers; the first gets the rest. So each gets at least half by its own estimate without revealing values.",
+  "F": "Referee, common measure, revealing estimates; the same robot divides and chooses; random allotment or equal area only.",
+  "R": "big sister cutting=robot that divides the field; cutting with a ruler=making both parts equally valuable by its own estimate; reaching out first=other robot choosing its part; cake=field to be divided",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "big sister cutting=other robot choosing its part; cutting with a ruler=field to be divided; reaching out first=making both parts equally valuable by its own estimate; cake=robot that divides the field",
+  "RP": "big sister cutting=one robot; cutting with a ruler=dividing the field; reaching out first=the other robot; cake=field",
+  "parts": "field to be divided; robot that divides the field; making both parts equally valuable by its own estimate; other robot choosing its part"
+ },
+ {
+  "id": "U59",
+  "mech": "talking stick token",
+  "fam": "U",
+  "P": "Twelve devices in a factory share one single radio channel. If two transmit at once, both messages are lost. There is no central station, no common clock and no second channel, and the devices cannot hear reliably whether another is about to start. Some have much to say, others almost nothing. Nevertheless there must be no collisions at all, and each device must get its turn after a limited time. All devices know their order and all of them can hear each message.",
+  "S": "Council by the fire, from my notes. An elder holds a carved stick with a feather. He speaks slowly, and nobody interrupts him, not even the hotheads. When he has finished, he passes it to the woman on his left. She says nothing, only nods, and passes it on. The next one speaks for a long time, until people begin to cough; there is a custom about that too. Once the stick has gone around the fire, everyone has been heard.",
+  "G": "Required: a single right to transmit (token) is passed in a fixed order from device to device by a message; only its holder may transmit; one that has nothing to say passes it on at once; a limit on the time/amount per turn ensures that everyone's turn comes. Optional: replacing a lost token.",
+  "F": "Central station, common clock with time slots, second channel; random waiting or listen-before-send with possible collisions; no limit or no rule for passing on.",
+  "R": "carved stick=right to transmit; passing to the left=short message handing the right to the next device; nodding and passing on=device without data giving up its turn at once; coughing=limit on the length of a turn",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "carved stick=device without data giving up its turn at once; passing to the left=limit on the length of a turn; nodding and passing on=right to transmit; coughing=short message handing the right to the next device",
+  "RP": "carved stick=rule for transmitting, to be designed; passing to the left=known order of the devices; nodding and passing on=device with almost nothing to say; coughing=device with much to say",
+  "parts": "limit on the length of a turn; device without data giving up its turn at once; short message handing the right to the next device; right to transmit"
+ },
+ {
+  "id": "U60",
+  "mech": "army ant three lanes",
+  "fam": "U",
+  "P": "Two hundred robots carry stones from a quarry to a building site through a passage that is wide enough for about five robots. Loaded and empty robots meet head-on, dodge, and block each other. Loaded ones are heavy and hardly able to turn; empty ones are nimble. There is no control center, no signals, no marking on the ground, and the robots can only perceive others directly in front of them and whether these are loaded. Traffic in both directions must flow at the same time.",
+  "S": "Panama, on my stomach beside the column. Army ants run nearly blind, and yet there is no jam. I drew the tracks on a sheet: those who come home with prey keep right down the middle and do not budge an inch. Those running out empty swerve when they bump into somebody, some to the left, some to the right, and swing back afterward. So after a short time there are three bands: out, home, out. Nobody has ordered it.",
+  "G": "Required: a simple local rule: loaded robots go straight on in the middle and do not (or hardly) dodge; empty ones turn aside when they meet a loaded one and move along the sides; so lanes form by themselves (loaded in the middle, empty on both sides), both directions flow at once. (Another workable purely local lane rule, e.g. everyone keeps to the right with loaded ones having priority, passes.)",
+  "F": "Central control, signals, ground markings; alternating one-way traffic; both kinds dodge in the same random way.",
+  "R": "ants with prey=loaded robots; not budging=loaded robots going straight in the middle; swerving when bumping=empty robots dodging to the side; three bands=lanes that arise without control",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "ants with prey=empty robots dodging to the side; not budging=lanes that arise without control; swerving when bumping=loaded robots; three bands=loaded robots going straight in the middle",
+  "RP": "ants with prey=loaded robots; not budging=rule for loaded robots, to be designed; swerving when bumping=rule for empty robots, to be designed; three bands=traffic in both directions at the same time",
+  "parts": "loaded robots; loaded robots going straight in the middle; lanes that arise without control; empty robots dodging to the side"
+ },
+ {
+  "id": "U61",
+  "mech": "army ant living bridges",
+  "fam": "U",
+  "P": "A swarm of two hundred small robots runs along a path over ground full of cracks. Each crack is wider than one robot, but narrower than ten. The robots can hook onto each other and carry several others. They have no radio, no camera and no leader. They can only feel the ground under their own feet, and whether another robot is walking over them, and how often. The bridges should be made where they are needed, and no robot should remain in a bridge that is no longer used.",
+  "S": "Film log, scene 7, rainforest floor. The first ant stops at the gap, stretches, and hangs on to the edge. The next climbs over it and hooks itself on farther out. Soon a chain of bodies spans the gap, and the traffic streams across. Those underneath do not move. Scene 9: we divert the stream. Only now and then does someone still run across. One of the hanging ants stirs, lets go, and runs after the others. A minute later the bridge is gone.",
+  "G": "Required: a robot stopping at a gap holds on at the edge, and others climb over and hook on until the gap is spanned; a robot stays in place as long as others frequently walk over it; when nobody walks over it for a certain time, it lets go and moves on.",
+  "F": "Leader, radio, central plan; bridge parts brought along; no rule for dissolving or dissolving while traffic is still high.",
+  "R": "hanging ants=robots hooked together as a bridge; stream across=frequent steps felt by a robot in the bridge; diverted stream=time without anyone walking over; letting go=robot leaving the unused bridge",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "hanging ants=robot leaving the unused bridge; stream across=time without anyone walking over; diverted stream=frequent steps felt by a robot in the bridge; letting go=robots hooked together as a bridge",
+  "RP": "hanging ants=robots hooked onto each other; stream across=robots walking over; diverted stream=bridge that is no longer used; letting go=rule to be designed",
+  "parts": "robots hooked together as a bridge; time without anyone walking over; frequent steps felt by a robot in the bridge; robot leaving the unused bridge"
+ },
+ {
+  "id": "U62",
+  "mech": "neurotrophic matching",
+  "fam": "U",
+  "P": "Charging stations of unknown and different size are distributed over a large area. A swarm of simple robots should be distributed among them so that each station has about as many robots as it can supply. Stations and robots cannot count, calculate or send messages, and there is no plan. There are many more robots than needed, and surplus robots may switch themselves off for good. Each station gives off a certain amount of energy per hour, a large one more, a small one less.",
+  "S": "The wasteful builder. While a chick is growing in the egg, twice as many nerve cells sprout in its back as it will ever need. All of them send threads out to the muscles. The muscle hands out a kind of food, just a little, a small muscle less, a large one more. Those that get enough stay. Those that get too little die off quietly in the second week. If you graft on an extra leg, more survive. So in the end it always fits, and nobody has counted.",
+  "G": "Required: send out a surplus of robots, which connect to stations (at random or nearest); all robots at one station share/compete for its limited energy; a robot that gets less than it needs over a time switches off (or leaves); those that get enough stay; so the number adjusts to the size of the station.",
+  "F": "Counting, central allocation, messages; the same number for each station; robots that stay regardless of supply.",
+  "R": "nerve cells=surplus of robots; muscle=charging station; food handed out=limited energy per hour; dying off quietly=robot switching off when it gets too little",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "nerve cells=limited energy per hour; muscle=robot switching off when it gets too little; food handed out=surplus of robots; dying off quietly=charging station",
+  "RP": "nerve cells=the many robots; muscle=charging station; food handed out=energy given off per hour; dying off quietly=surplus robots",
+  "parts": "surplus of robots; robot switching off when it gets too little; charging station; limited energy per hour"
+ },
+ {
+  "id": "U63",
+  "mech": "fovea and saccades",
+  "fam": "U",
+  "P": "A guard robot must keep an eye on a wide square and be able to read name tags on it. Its computer can process only ten thousand image points at a time. If these are spread evenly over the entire square, no tag is legible. If they are concentrated on a small section, the robot misses everything else. More computing power and a second camera are ruled out. The camera can be turned quickly, and the distribution of the image points on the chip may be chosen freely.",
+  "S": "Try this. Look at the dot at the end of this line and do not move your eyes. You notice that somebody is standing beside the door, but not who it is. Whether he waves, yes. His face, no. Now you may look over. Only a spot as large as your thumbnail at arm's length do we see really sharply, all the rest is a rough sketch. You had never noticed that, had you? For as soon as something stirs in the sketch, the spot is already there.",
+  "G": "Required: image points dense in a small central area and sparse/coarse over the wide rest; the coarse part detects movement or interesting things; then the camera turns quickly so that the dense center points there and reads the tag.",
+  "F": "More computing power, second camera; even distribution; sharp center with no wide coarse surroundings, or without turning toward the interesting place.",
+  "R": "sharp spot=dense image points in the center; rough sketch=few image points over the wide surroundings; something stirring=movement noticed in the coarse area; looking over=turning the camera to the place",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "sharp spot=movement noticed in the coarse area; rough sketch=turning the camera to the place; something stirring=dense image points in the center; looking over=few image points over the wide surroundings",
+  "RP": "sharp spot=image points in one section; rough sketch=image points over the entire square; something stirring=something happening in the square; looking over=turning the camera",
+  "parts": "movement noticed in the coarse area; dense image points in the center; few image points over the wide surroundings; turning the camera to the place"
+ },
+ {
+  "id": "U64",
+  "mech": "vestibulo ocular reflex",
+  "fam": "U",
+  "P": "A camera on a jolting off-road vehicle is mounted on a fast motorized joint and should keep pointing steadily at a distant target. At present, a program detects in the picture that the target has slipped and then turns the camera back. This takes a tenth of a second, but the jolts last only a twentieth. So the correction always comes too late. A faster computer and mechanical damping are ruled out. Small, cheap additional sensors may be mounted on the vehicle or camera.",
+  "S": "Hold a page in front of you and shake it quickly from side to side: it blurs. Now hold the page still and shake your head just as quickly. You can read! How can that be? Your eyes are the same. But behind the ear there are three tiny rings filled with liquid, which notice every turn of the head. Their wire to the eye muscles is the shortest one in the body, just three cells long. The eye turns back before you have seen anything.",
+  "G": "Required: a sensor for rotation/movement (gyroscope or similar) measures the jolt directly; its signal goes straight to the joint, which turns the camera in the opposite direction by the same amount, without waiting for the image; the picture may be used for slow fine correction (optional).",
+  "F": "Faster image processing, damping; correction from the image alone; digital image stabilization afterward only.",
+  "R": "rings behind the ear=rotation sensor on the camera or vehicle; shortest wire=direct connection from the sensor to the motor; eye turning back=joint turning opposite to the jolt; before you have seen anything=without waiting for the image evaluation",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "rings behind the ear=without waiting for the image evaluation; shortest wire=joint turning opposite to the jolt; eye turning back=rotation sensor on the camera or vehicle; before you have seen anything=direct connection from the sensor to the motor",
+  "RP": "rings behind the ear=additional sensor; shortest wire=way of using the sensor, to be designed; eye turning back=movement of the camera; before you have seen anything=correction that no longer comes too late",
+  "parts": "rotation sensor on the camera or vehicle; joint turning opposite to the jolt; direct connection from the sensor to the motor; without waiting for the image evaluation"
+ },
+ {
+  "id": "U65",
+  "mech": "pigeon head bobbing",
+  "fam": "U",
+  "P": "A cart drives at constant speed along shelves and is to photograph the labels. The light is weak, so the camera must expose for half a second, and in this time the picture blurs because of the travel. The cart may neither stop nor go slower. Additional light, a more sensitive camera and subsequent calculation are ruled out. The camera sits on a rail on the cart, twenty centimeters long, on which a motor can push it quickly forward and backward.",
+  "S": "\"Why do pigeons nod?\" my daughter asked in the square. I said, to the music. At home we looked at the video, picture by picture. The pigeon does not nod at all! The head stands in the air as if nailed there, while the body walks on under it. Only when the neck can go back no farther does the head shoot forward, very briefly, and then it is nailed again. Someone let a pigeon walk on a treadmill, and the nodding ceased.",
+  "G": "Required: during the exposure the camera moves backward on the rail at the speed of the cart, so it stands still relative to the shelf; then it is quickly moved forward to the front end; repeat with next photo.",
+  "F": "Stopping or slowing, light, sensitive camera, calculation; camera fixed on the cart; moving the camera forward during exposure.",
+  "R": "head=camera; body walking on=cart continuing at constant speed; head nailed in the air=camera moving backward on the rail so that it stands still relative to the shelf; shooting forward=quick return to the front end between photos",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "head=cart continuing at constant speed; body walking on=camera; head nailed in the air=quick return to the front end between photos; shooting forward=camera moving backward on the rail so that it stands still relative to the shelf",
+  "RP": "head=camera; body walking on=cart; head nailed in the air=camera during the half second of exposure; shooting forward=motor pushing the camera on the rail",
+  "parts": "quick return to the front end between photos; camera; camera moving backward on the rail so that it stands still relative to the shelf; cart continuing at constant speed"
+ },
+ {
+  "id": "U66",
+  "mech": "manta ray non-clogging filter",
+  "fam": "U",
+  "P": "Small plastic grains are to be removed from river water that contains much plant matter. Each sieve whose holes are smaller than the grains is clogged within minutes. Rinsing, brushes, changing the filter, centrifuges and chemicals are ruled out. The water flows quickly through a wide channel, and it is enough if most of it comes out clean, while a small remainder with all the grains flows on into a collecting basin. Built-in parts of any shape may be placed in the channel.",
+  "S": "With the manta rays, night dive. They swim with open mouths through the soup, loops, for hours. How do they not choke? In the museum I was allowed to see the filter. The gaps are much bigger than what gets caught! Rows of little slanting plates, like a blind. The water turns sharply and slips through between them. The tiny crab cannot take the turn; it hits the edge of a plate, bounces off, hops on to the next, and so on, back into the throat.",
+  "G": "Required: water flows along (not head-on into) a row of slanted plates/slats with gaps larger than the grains; water turns sharply through the gaps to the clean side; grains, due to inertia, cannot follow, bounce off plates and are carried along to the end into the collecting basin; so nothing sits in the gaps and it does not clog.",
+  "F": "Sieve with holes smaller than the grains and head-on flow; rinsing, brushing, changing; centrifuge; chemicals; merely settling.",
+  "R": "slanting plates=slats along the channel with wide gaps; water turning sharply=clean water leaving through the gaps; tiny crab bouncing off=plastic grain that cannot follow the turn; throat=collecting basin at the end of the channel",
+  "perm": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "RX": "slanting plates=collecting basin at the end of the channel; water turning sharply=plastic grain that cannot follow the turn; tiny crab bouncing off=slats along the channel with wide gaps; throat=clean water leaving through the gaps",
+  "RP": "slanting plates=parts built into the channel; water turning sharply=most of the water; tiny crab bouncing off=plastic grains; throat=collecting basin",
+  "parts": "slats along the channel with wide gaps; plastic grain that cannot follow the turn; collecting basin at the end of the channel; clean water leaving through the gaps"
+ },
+ {
+  "id": "U67",
+  "mech": "mucus escalator",
+  "fam": "U",
+  "P": "An air duct leads to a clean room. Dust of all sizes should stick to its walls and not come loose again. A sticky coating works well, but after two weeks it is covered with dust, and nothing more sticks. The duct may not be opened, and filter mats, which would hinder the air, water sprays and electric fields are ruled out. A thick, sticky, harmless liquid and small quiet drives inside the wall are available.",
+  "S": "Guided tour through the throat, please keep your hands inside the car. On your left you see the carpet. It is wet and sticky, and whatever flies in with the air gets stuck on it: soot, pollen, a small fly. Now feel how the car moves by itself. Under the carpet, millions of tiny brushes beat in time and push it upward, about a centimeter a minute. New carpet is made below without a pause. At the top we all get swallowed. Exit through the stomach.",
+  "G": "Required: the sticky layer on the walls is kept moving slowly (by belt, small brushes, gravity/drives) and carries the caught dust away to a collecting point outside the airflow; fresh sticky liquid is constantly supplied at the other end, so the surface always stays sticky.",
+  "F": "Fixed coating, replaced by hand; filter mat; water spray; electric field; moving without removal of the dust or without fresh sticky surface.",
+  "R": "carpet=sticky layer on the duct wall; tiny brushes=small drives in the wall moving the layer; new carpet made below=continuous supply of fresh sticky liquid; being swallowed=dust carried to a collecting point",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "carpet=continuous supply of fresh sticky liquid; tiny brushes=dust carried to a collecting point; new carpet made below=small drives in the wall moving the layer; being swallowed=sticky layer on the duct wall",
+  "RP": "carpet=sticky coating on the wall; tiny brushes=small quiet drives; new carpet made below=thick, sticky liquid that is available; being swallowed=dust on the wall",
+  "parts": "small drives in the wall moving the layer; sticky layer on the duct wall; dust carried to a collecting point; continuous supply of fresh sticky liquid"
+ },
+ {
+  "id": "U68",
+  "mech": "gizzard stones",
+  "fam": "U",
+  "P": "Hard dried grains must be ground to fine flour in a closed, soft rubber container, which can only be squeezed and kneaded from outside by two weak motors. Blades, rollers, millstones and any firmly installed hard parts would damage the rubber or need bearings and are not permitted. The kneading alone only pushes the grains around. Loose things may be put in, provided they can be separated from the flour easily afterward.",
+  "S": "What the cook found. While drawing the goose she cut open a muscle as big as a fist, and something grated on the knife. Pebbles, a whole handful, polished like the ones from a brook. \"Poor thing, it ate stones.\" \"Not poor at all,\" said the farmer. \"It has no teeth. It looks for them on the path. If I keep geese on boards with nothing but corn, they get thin, and the corn comes out whole.\"",
+  "G": "Required: put loose hard bodies (pebbles, steel or ceramic balls) together with the grains in the container; the kneading makes them rub and press against each other, crushing the grains between them; then separate them from the flour by sieving (separation may be mentioned briefly).",
+  "F": "Blades, rollers, millstones, fixed hard parts; stronger kneading only; soaking the grains so there is no flour.",
+  "R": "muscle=rubber container kneaded from outside; pebbles=loose hard balls among the grains; no teeth=lack of blades and millstones; corn coming out whole=result of kneading without hard bodies",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "muscle=lack of blades and millstones; pebbles=result of kneading without hard bodies; no teeth=loose hard balls among the grains; corn coming out whole=rubber container kneaded from outside",
+  "RP": "muscle=rubber container; pebbles=loose things to be put in; no teeth=no blades or millstones; corn coming out whole=grains only being pushed around",
+  "parts": "lack of blades and millstones; loose hard balls among the grains; rubber container kneaded from outside; result of kneading without hard bodies"
+ },
+ {
+  "id": "U69",
+  "mech": "slug yield stress mucus",
+  "fam": "U",
+  "P": "A robot with one single flat, soft foot is to crawl up a smooth vertical wall. It can move strips of the foot slightly forward one after another, but may never lift any part of it. Suction cups, magnets, claws, and several legs are ruled out. If the foot is glued on, it does not move; if it is oiled, the robot slides down. It is allowed to spread a thin layer of any harmless substance under the foot.",
+  "S": "On the window pane at night. From inside you can see the slug's sole. Dark bands travel over it from the tail to the head like the shadow of clouds. I took some of its slime between two glass plates. If I push gently, nothing moves, it holds like jelly. If I push harder, all of a sudden it gives way and flows like oil. I stop, and a moment later it is jelly again. So one and the same stuff is road and railing.",
+  "G": "Required: a substance (gel) that is firm under small load but flows when sheared strongly, and becomes firm again quickly at rest; only a narrow strip (wave) of the foot at a time moves quickly, liquefying the gel there; the remaining larger area rests on firm gel and holds the robot; strips move in turn.",
+  "F": "Suction, magnets, claws, lifting; permanent glue or permanent lubricant; moving the whole foot at once.",
+  "R": "sole=flat foot of the robot; slime=gel layer under the foot; pushing harder=fast movement of a narrow strip that liquefies the gel; jelly again=resting areas that hold the robot on the wall",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "sole=gel layer under the foot; slime=flat foot of the robot; pushing harder=resting areas that hold the robot on the wall; jelly again=fast movement of a narrow strip that liquefies the gel",
+  "RP": "sole=soft foot; slime=substance to be chosen; pushing harder=strips of the foot that are moving; jelly again=strips of the foot that are not moving",
+  "parts": "flat foot of the robot; gel layer under the foot; resting areas that hold the robot on the wall; fast movement of a narrow strip that liquefies the gel"
+ },
+ {
+  "id": "U70",
+  "mech": "transpiration pull",
+  "fam": "U",
+  "P": "In a dry valley, water is to be raised by a few meters from a closed underground tank to the roof of a greenhouse, where it is to be released as vapor to moisten the air. Pumps, electricity, moving parts and people are ruled out. Sun and dry wind are plentiful at the roof. Thin tubes, tight joints, and porous ceramic with extremely fine pores are available. A tube simply placed in the tank fills itself only by a few centimeters.",
+  "S": "Experiment of a priest in 1727, retold. Hales sawed off a branch, sealed it tightly to a glass pipe full of water, and set the pipe in a bowl of quicksilver. The branch stood in the sun. As the leaves gave off their moisture, the quicksilver climbed up in the pipe after the water. At night it stopped. No heart was beating in the branch. \"The water hangs together like a rope,\" he might have said, \"and at the top the sun is pulling on it.\"",
+  "G": "Required: airtight tubes that are completely filled with water (an unbroken water column) run from the tank to porous ceramic with fine pores at the roof; sun and wind evaporate water from the pores; the fine pores hold the water by capillary force, and evaporated water is replaced by pulling up the water column; so there is a flow with no moving parts. That the tubes are filled at the start must be stated or clearly follow, e.g. from \"continuous water column\". A continuous fine-pored ceramic or wick reaching all the way from the tank to the roof, with evaporation at the top, also passes.",
+  "F": "Pump, moving parts; empty tubes, thin or wide, that are supposed to fill themselves up to the roof by capillary rise; siphon to a higher place; tubes with air in them/open to the air at the top.",
+  "R": "leaves=porous ceramic at the roof; giving off moisture=evaporation by sun and wind; rope of water=unbroken water column in airtight tubes; climbing quicksilver=water drawn up from the tank",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "leaves=unbroken water column in airtight tubes; giving off moisture=water drawn up from the tank; rope of water=porous ceramic at the roof; climbing quicksilver=evaporation by sun and wind",
+  "RP": "leaves=roof of the greenhouse; giving off moisture=sun and dry wind; rope of water=thin tubes; climbing quicksilver=water from the underground tank",
+  "parts": "evaporation by sun and wind; unbroken water column in airtight tubes; water drawn up from the tank; porous ceramic at the roof"
+ },
+ {
+  "id": "U71",
+  "mech": "pitcher plant slippery rim",
+  "fam": "U",
+  "P": "Thick sauce sticks to the inside of glass jars, and a tenth of it is thrown away. The glass can be structured with any fine roughness, and harmless edible liquids may be used. A smooth, water-repellent coating does not help, since the sauce contains fat as well as water and sticks to it. Scraping, shaking, heating, and squeezing are ruled out. If the glass is wetted with a little oil, it runs down to the bottom in a short time, and the sauce sticks again.",
+  "S": "Ant's last walk. On a dry morning the rim of the pitcher is a good road, and many a sister has returned from it with honey. Today there is dew. The rim is rough, full of tiny grooves, and in them the water spreads and stays, it does not even run off. The ant puts down a foot, and under it there is no rim, only water. All six feet are looking for something to hold on to. None of them ever touches the plant.",
+  "G": "Required: make the inside of the glass finely rough/porous and fill this texture with a harmless edible liquid; the texture holds the liquid in place, so the sauce lies on a film of liquid instead of glass and slides off. The liquid must be one that stays in the texture; naming an edible oil is enough. It is optional to state that the liquid wets the glass better than the sauce does and does not mix with it. An answer that chooses a liquid which the sauce would clearly dissolve or wash away (e.g. plain water or sugar syrup) does not pass.",
+  "F": "Only smooth coating, only oil on smooth glass; heating, shaking, scraping; roughness alone with air pockets given as the solution against fatty sauce without liquid.",
+  "R": "rim with grooves=finely rough inner side of the glass; dew held in the grooves=edible liquid held by the texture; ant's foot=sauce; never touching the plant=sauce sliding on the liquid film rather than on the glass",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "rim with grooves=sauce; dew held in the grooves=sauce sliding on the liquid film rather than on the glass; ant's foot=edible liquid held by the texture; never touching the plant=finely rough inner side of the glass",
+  "RP": "rim with grooves=inside of the glass; dew held in the grooves=harmless edible liquid; ant's foot=sauce; never touching the plant=jar that empties completely",
+  "parts": "edible liquid held by the texture; finely rough inner side of the glass; sauce; sauce sliding on the liquid film rather than on the glass"
+ },
+ {
+  "id": "U72",
+  "mech": "tree compartmentalization of decay",
+  "fam": "U",
+  "P": "A long unmanned barge travels in waters with sharp rocks and has already sunk twice because of a single hole. The hole can appear at any spot. Pumps, repair robots, self-sealing materials and a thicker hull are ruled out. The barge carries only as much load as would fill half of its interior. It should bring its load to port even with a hole of any size, and the inside may be divided and arranged as one likes.",
+  "S": "An arborist speaks at the felled lime tree. You think a tree heals its wounds. It does not. Look at this slice: here a branch was torn off forty years ago, and rot came in. But look how far it got! Up to this dark line, not a finger farther. In front of the line, crumbs, behind it, sound white wood. The tree has given up a chamber. It has walls everywhere, across, lengthwise, and all round, from the beginning.",
+  "G": "Required: divide the hull by watertight walls into many separate compartments; a hole floods only the one(s) hit; remaining dry compartments have enough buoyancy to keep barge and load afloat. (Filling the free half of the space with closed-cell foam or sealed tanks/buoyancy bodies in many separate units also passes.)",
+  "F": "Pumps, repair, self-sealing, thicker hull; walls that are not watertight or do not reach high enough; one single undivided space.",
+  "R": "rot=water coming in; dark line=watertight wall; chamber given up=flooded compartment; sound wood behind it=dry compartments that keep the barge afloat",
+  "perm": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "RX": "rot=watertight wall; dark line=dry compartments that keep the barge afloat; chamber given up=water coming in; sound wood behind it=flooded compartment",
+  "RP": "rot=water coming in through a hole; dark line=arrangement of the inside, to be designed; chamber given up=part of the barge that was hit; sound wood behind it=barge that brings its load to port",
+  "parts": "dry compartments that keep the barge afloat; water coming in; flooded compartment; watertight wall"
+ },
+ {
+  "id": "U73",
+  "mech": "prescribed burning for avalanches",
+  "fam": "U",
+  "P": "Every winter snow collects on a steep slope above a road. After weeks without an event, a huge avalanche comes down at an unpredictable moment and buries everything. Barriers, tunnels and moving the road are too expensive, and snow cannot be carried away. The road can be closed for an hour at any time. The slope is within sight of a safe place from which small explosive charges can be used.",
+  "S": "Two foresters, two forests. In the first, each fire was put out within an hour for eighty years. They were proud of it. Needles and dead branches lay knee-deep. Then came a dry summer and a lightning stroke, and nothing was left, not even the ground. In the second the old forester goes through every few years on a damp, windless morning with a torch, when everyone knows about it. It crackles, it smokes, by noon it is over. \"I pay in small coins,\" he says.",
+  "G": "Required: regularly/early trigger small avalanches on purpose, after each notable snowfall and before much snow has collected, with charges from the safe place; the road is closed beforehand and then opened again; thus a large amount never builds up.",
+  "F": "Barriers, tunnel, moving the road; only warning or waiting; a single blast after a huge amount has already collected as the regular procedure.",
+  "R": "dead branches=collected snow; damp morning with the torch=chosen time with closed road and small charge; small coins=small avalanches released often; dry summer and lightning=unpredictable huge avalanche",
+  "perm": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "RX": "dead branches=chosen time with closed road and small charge; damp morning with the torch=collected snow; small coins=unpredictable huge avalanche; dry summer and lightning=small avalanches released often",
+  "RP": "dead branches=snow on the slope; damp morning with the torch=closed road and small charges; small coins=way of using the charges, to be designed; dry summer and lightning=huge avalanche",
+  "parts": "small avalanches released often; unpredictable huge avalanche; chosen time with closed road and small charge; collected snow"
+ },
+ {
+  "id": "U74",
+  "mech": "albatross dynamic soaring",
+  "fam": "U",
+  "P": "An unpowered glider is to remain in the air over the open sea for days. There are no rising air currents, the waves are flat, and motors, propellers, solar cells and balloons are ruled out. The wind blows steadily, but close to the water it is slow because of friction, and twenty meters higher it is fast. The glider can steer and bank precisely. If it only flies straight, it loses height and lands after two minutes.",
+  "S": "Ship's log, 48 degrees south. The albatross has been with us for the ninth day, and I have not seen one beat of its wings. I have been watching for a pattern. It drops down to leeward until its wing tip almost scratches the water. Down there, where it is almost calm, it wheels around. Then it climbs, always straight into the wind, and the higher it gets, the harder the wind blows against it. At the top it wheels around once more.",
+  "G": "Required: repeated loop: climb facing the wind through the boundary from slow to fast air, so airspeed rises/is maintained despite climbing; turn at the top; dive downwind back into slow air, again gaining airspeed relative to the air; turn close to the water and repeat; energy comes from the difference in wind speed between heights.",
+  "F": "Motor, rising air, balloon; straight flight; constantly remaining in the upper wind or gliding with the wind (no energy gain); climbing with the wind and diving against it.",
+  "R": "calm just above the water=slow lower air layer; climbing into the wind=ascent through increasing wind that keeps up the airspeed; wheeling at the top=turn in the fast air followed by the dive downwind; no beat of the wings=energy coming only from the difference in wind",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "calm just above the water=energy coming only from the difference in wind; climbing into the wind=turn in the fast air followed by the dive downwind; wheeling at the top=ascent through increasing wind that keeps up the airspeed; no beat of the wings=slow lower air layer",
+  "RP": "calm just above the water=slow air close to the water; climbing into the wind=part of the flight path to be worked out; wheeling at the top=fast air twenty meters higher; no beat of the wings=glider without a motor",
+  "parts": "energy coming only from the difference in wind; turn in the fast air followed by the dive downwind; slow lower air layer; ascent through increasing wind that keeps up the airspeed"
+ },
+ {
+  "id": "U75",
+  "mech": "selective tidal stream transport",
+  "fam": "U",
+  "P": "A drifting measuring probe is to travel forty kilometers up a river mouth, against the average current. It has no propeller, sails or anchor, and cannot be towed. The tide makes the water flow upstream for six hours and downstream for six hours, the latter somewhat more strongly. The current is fast near the surface and almost zero at the bottom. The probe can only make itself a little heavier or lighter, and it can feel by the salt content and pressure whether the tide is rising or falling.",
+  "S": "Riddle of the glass eels. As thin as a matchstick, no strength in the tail, and yet they arrive in their thousands far upriver. We fished at all hours. While the flood was coming in, our net at the surface was full of them. When the water ran out, it was empty. Had they gone back? Then my colleague lowered the net to the bottom. There they lay in the mud, side by side, and waited.",
+  "G": "Required: when the tide flows upstream (rising), the probe becomes lighter and rises to the fast upper water, being carried upstream; when the tide flows out, it becomes heavier and sinks to the bottom (or near it), where there is hardly any current; repeat at each tide, net movement upstream.",
+  "F": "Propeller, sail, anchor, towing; staying at one depth; rising during the outgoing tide.",
+  "R": "flood coming in=hours with current upstream; net at the surface=probe made light in the fast upper water; lying in the mud=probe made heavy and resting at the bottom; arriving upriver=net travel upstream after many tides",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "flood coming in=net travel upstream after many tides; net at the surface=probe made heavy and resting at the bottom; lying in the mud=probe made light in the fast upper water; arriving upriver=hours with current upstream",
+  "RP": "flood coming in=six hours of current upstream; net at the surface=probe near the surface; lying in the mud=probe at the bottom; arriving upriver=forty kilometers up the river mouth",
+  "parts": "probe made heavy and resting at the bottom; net travel upstream after many tides; probe made light in the fast upper water; hours with current upstream"
+ },
+ {
+  "id": "U76",
+  "mech": "hermit crab vacancy chain",
+  "fam": "U",
+  "P": "Fifty robots have each a battery case of a certain size, and every robot has grown, so that almost all of them need a case one size larger than their own. A single new case, the largest size, has been delivered. At present, the robots fight for it, one gets it, and the others leave empty-handed. The robots cannot build or alter cases. They can see each other's sizes and wait, and no one can do without a case for more than a few seconds.",
+  "S": "Beach, low tide, Caribbean. A large empty shell has been washed ashore. A hermit crab comes, feels it, too big, and stays sitting there. A second one, a third, a little larger. Then something comes about that I would not have believed: they line up, holding on to each other, the biggest in front, the smallest at the back. At last a really big one arrives and slips into the empty shell. And now it goes click, click, click down the line, and a moment later only one tiny shell is left lying there.",
+  "G": "Required: the robots line up by size; the largest (fitting) takes the new case and leaves its old one; the next smaller takes that immediately, and so on down the line; so one new case gives a larger case to many, and the smallest old case remains over.",
+  "F": "Fighting or lottery for the one case; building or altering; everyone removing the case at once and waiting long; smallest first.",
+  "R": "empty shell=newly delivered largest case; line from biggest to smallest=robots ordered by size; click down the line=each robot moving into the case just left by the larger one; tiny shell left lying=smallest old case left over at the end",
+  "perm": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "RX": "empty shell=robots ordered by size; line from biggest to smallest=each robot moving into the case just left by the larger one; click down the line=smallest old case left over at the end; tiny shell left lying=newly delivered largest case",
+  "RP": "empty shell=the single new case; line from biggest to smallest=robots that see each other's sizes and wait; click down the line=way of handing out cases, to be worked out; tiny shell left lying=situation at the end",
+  "parts": "robots ordered by size; each robot moving into the case just left by the larger one; newly delivered largest case; smallest old case left over at the end"
+ },
+ {
+  "id": "U77",
+  "mech": "swing resonance pumping",
+  "fam": "U",
+  "P": "A gate weighing five tons hangs on a long chain and must be made to swing so far that it strikes a buffer three meters away. The only drive available is a small motor that can push only with the force of one hand, but can follow the gate as it moves. If it pushes steadily, the gate moves by a finger's breadth and remains there. Gears, pulley blocks, a stronger motor and additional weights are ruled out. There is plenty of time.",
+  "S": "The sexton's boy. The bell was heavier than a cow, and I was nine. I hung on the rope with all my weight, and nothing happened. \"You're not stronger than the bell,\" said the sexton. \"Listen to what it wants.\" It had moved, by a hair. I had to let go when it came and pull when it went, only a little, each time only a little. After the twentieth time it began to hum. After the fortieth it lifted me off the floor.",
+  "G": "Required: push gently again and again in the rhythm of the gate's own swinging (its natural frequency), each time in the direction in which it is just moving; the small pushes add up until the swing is large enough.",
+  "F": "Steady pushing; stronger motor, gears, weights; pushing at any rate or as fast as possible with no relation to the swing; pushing against the movement.",
+  "R": "bell=hanging gate; boy=weak motor; listening to what it wants=finding the natural rhythm of swinging; pulling when it goes=small push in the direction of the movement at each swing",
+  "perm": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "RX": "bell=small push in the direction of the movement at each swing; boy=finding the natural rhythm of swinging; listening to what it wants=weak motor; pulling when it goes=hanging gate",
+  "RP": "bell=gate; boy=small motor; listening to what it wants=way of pushing, to be worked out; pulling when it goes=motor pushing with the force of one hand",
+  "parts": "hanging gate; finding the natural rhythm of swinging; weak motor; small push in the direction of the movement at each swing"
+ },
+ {
+  "id": "U78",
+  "mech": "bamboo carrying pole",
+  "fam": "U",
+  "P": "A walking robot carries a load of twenty kilograms, rigidly fastened to its back. With each step the body goes up and down five centimeters, two steps per second, and the load must be lifted and caught again each time. The peaks of force damage the leg joints. The robot must keep its gait and load. Motors to move the load and energy-absorbing dampers alone are ruled out. The way the load is attached to the body may be redesigned.",
+  "S": "Market women in Yunnan. Each of them has a flat bamboo pole across her shoulder, and at each end a basket of cabbage hangs. They do not walk, they trot, in small quick steps. The pole bends and swings like a bow. I followed one with my camera. In the pictures the shoulder goes up and down as with everybody. But the baskets! They seem to float along at one height as if on a rail. With my stiff broomstick I gave up after a hundred meters.",
+  "G": "Required: attach the load via an elastic suspension (flexible pole, soft springs, elastic straps) that is soft enough for the load to stay at nearly constant height while the body moves up and down, so that the peaks of force become small. The softness must be expressed in one of these ways: the suspension is called soft/very flexible and the load is said to stay nearly level while the body moves; or its own swinging is said to be slower than the step rhythm. Naming a frequency is optional. \"Springs to absorb the shocks\" with neither of these does not pass.",
+  "F": "Rigid attachment, only padding or hard springs; motors; reducing load or changing the gait; damper alone; springs tuned exactly to the step rhythm (resonance).",
+  "R": "bamboo pole=soft elastic suspension; shoulder going up and down=body moving with each step; baskets floating=load staying at nearly constant height; stiff broomstick=rigid attachment with high peaks of force",
+  "perm": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "RX": "bamboo pole=load staying at nearly constant height; shoulder going up and down=rigid attachment with high peaks of force; baskets floating=body moving with each step; stiff broomstick=soft elastic suspension",
+  "RP": "bamboo pole=way of attaching the load, to be designed; shoulder going up and down=body going up and down; baskets floating=load; stiff broomstick=load fastened rigidly as it is now",
+  "parts": "body moving with each step; soft elastic suspension; load staying at nearly constant height; rigid attachment with high peaks of force"
+ },
+ {
+  "id": "U79",
+  "mech": "thorny devil skin channels",
+  "fam": "U",
+  "P": "In a zero-gravity laboratory, thin watery fluid lies as scattered drops on a flat panel. It should move by itself to a small outlet in the middle of the panel, no matter where a drop lands. Pumps, suction, electricity, moving parts and wiping are ruled out. The surface of the panel may be worked or coated as you wish. On the present smooth, water-repellent panel the drops simply stay where they are.",
+  "S": "The lizard that drinks with its feet. It stands in a puddle, does not lower its head, and after a while it begins to chew. We dripped blue dye beside its toes. A fine blue net crept up the legs, over the back, against gravity, to the corners of the mouth. Between the scales there are narrow grooves, open only by a slit, all joined together. No muscle takes part in it. Even the shed skin, dead and dry, does the same thing.",
+  "G": "Required: cover the panel with a connected network of very narrow, water-attracting (wettable) grooves/channels or a porous wick layer which leads to the outlet; capillary force draws in drops where they land and carries them along to the outlet. It is enough that the channels or the wick lead into the outlet; details of how the outlet takes up the liquid (narrowing channels, wick, reservoir) are optional. Also passes: a surface on which wettability increases toward the outlet from every side, or water-attracting wedge-shaped tracks that widen toward the outlet and cover the whole panel, so that surface tension pulls the drops there. A surface that is water-attracting to the same degree everywhere, with no channels, wick, gradient or wedges, does not pass.",
+  "F": "Pump, suction, wiping, gravity/tilt; water-repellent surface only; grooves which are not connected to the outlet.",
+  "R": "skin=panel surface; narrow grooves=fine wettable channels that draw in liquid; all joined together=connected network from everywhere on the panel; corners of the mouth=outlet in the middle",
+  "perm": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "RX": "skin=outlet in the middle; narrow grooves=panel surface; all joined together=fine wettable channels that draw in liquid; corners of the mouth=connected network from everywhere on the panel",
+  "RP": "skin=surface of the panel; narrow grooves=way of working the surface, to be designed; all joined together=drops landing anywhere; corners of the mouth=outlet in the middle",
+  "parts": "connected network from everywhere on the panel; outlet in the middle; panel surface; fine wettable channels that draw in liquid"
+ },
+ {
+  "id": "U80",
+  "mech": "self-sharpening teeth",
+  "fam": "U",
+  "P": "A knife in a harvesting machine cuts stalks that contain sand. After one day its edge is round, and the machine must be stopped for grinding. The knife may not be made completely of the hardest material, since this breaks as soon as a stone hits it. Automatic grinding devices, coolants, replaceable blades and lower speed are ruled out. It does not matter if the knife loses some material over the months. The blade may be made up of several materials.",
+  "S": "Skull of a beaver, drawer 14. Please touch: the front teeth are as sharp as chisels, though this animal has been gnawing trees for eleven years. Nobody has ever sharpened them. Look at them from the side. In front there is a thin orange layer, as hard as steel. Behind it, the tooth is pale and rather soft. With each bite both are worn down, but not equally fast. The soft part always draws back a little, and in front of it the hard edge stands out.",
+  "G": "Required: build the blade in layers: a thin very hard layer (on one side or in the middle) and a tougher, softer material beside it; in use the softer material wears away faster, so the thin hard layer constantly protrudes as a sharp edge; the tough part protects from breaking.",
+  "F": "Blade completely of hard material; grinding device, exchange, coolant, slower; coating both sides equally hard with no difference in wear at the edge; soft blade only.",
+  "R": "orange layer=thin hard layer of the blade; pale soft part=tougher softer material behind it; wearing down unequally=sand removing the soft material faster; edge standing out=cutting edge that stays sharp by itself",
+  "perm": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "RX": "orange layer=sand removing the soft material faster; pale soft part=cutting edge that stays sharp by itself; wearing down unequally=thin hard layer of the blade; edge standing out=tougher softer material behind it",
+  "RP": "orange layer=hardest material; pale soft part=another material; wearing down unequally=sand in the stalks; edge standing out=edge of the knife after months",
+  "parts": "cutting edge that stays sharp by itself; sand removing the soft material faster; tougher softer material behind it; thin hard layer of the blade"
+ }
+]

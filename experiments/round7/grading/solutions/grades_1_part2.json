@@ -1,0 +1,1202 @@
+{
+"Q0241": {
+"pass": false,
+"other": false,
+"note": "只说加长磁带，没有说明两端各加足以抵消五十轮总损失的空白带；拿不准"
+},
+"Q0242": {
+"pass": false,
+"other": false,
+"note": "只说加长磁带，没有说明两端各加足以抵消五十轮总损失的空白带；拿不准"
+},
+"Q0243": {
+"pass": false,
+"other": false,
+"note": "两端所加长度远小于每端一米的总损失"
+},
+"Q0244": {
+"pass": false,
+"other": false,
+"note": "没有在两端加空白带，损失照样发生"
+},
+"Q0245": {
+"pass": false,
+"other": false,
+"note": "两端所加长度远小于每端一米的总损失"
+},
+"Q0246": {
+"pass": false,
+"other": false,
+"note": "靠预拉伸磁带，没有加两端缓冲"
+},
+"Q0247": {
+"pass": false,
+"other": false,
+"note": "两端所加长度远小于每端一米的总损失"
+},
+"Q0248": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0249": {
+"pass": false,
+"other": false,
+"note": "两端所加长度远小于每端一米的总损失"
+},
+"Q0250": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0251": {
+"pass": false,
+"other": false,
+"note": "只说加长磁带，没有说明两端各加足以抵消五十轮总损失的空白带；拿不准"
+},
+"Q0252": {
+"pass": false,
+"other": false,
+"note": "算错总损失，只要求超过五十厘米，不够每端一米；拿不准"
+},
+"Q0253": {
+"pass": false,
+"other": false,
+"note": "反而拆除内部支撑"
+},
+"Q0254": {
+"pass": false,
+"other": false,
+"note": "只是内壁贴一层加强材料，没有按间隔支撑圆形截面的隔板或环"
+},
+"Q0255": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0256": {
+"pass": false,
+"other": false,
+"note": "装柔性关节会削弱吊臂，不支撑截面"
+},
+"Q0257": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0258": {
+"pass": false,
+"other": false,
+"note": "只是内壁贴一层加强材料，没有按间隔支撑圆形截面的隔板或环"
+},
+"Q0259": {
+"pass": false,
+"other": false,
+"note": "整根填充泡沫，属禁止做法"
+},
+"Q0260": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0261": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0262": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0263": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0264": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0265": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0266": {
+"pass": false,
+"other": false,
+"note": "没有说明每次只移动一窄条、其余部分留在变硬的凝胶上"
+},
+"Q0267": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0268": {
+"pass": false,
+"other": false,
+"note": "没有说明每次只移动一窄条、其余部分留在变硬的凝胶上"
+},
+"Q0269": {
+"pass": false,
+"other": false,
+"note": "整只脚一起移动时凝胶全部液化"
+},
+"Q0270": {
+"pass": false,
+"other": false,
+"note": "按压使其粘、松开使其变硬，液化关系错误，且是整脚前压；拿不准"
+},
+"Q0271": {
+"pass": false,
+"other": false,
+"note": "只是粘性水凝胶，没有受剪切变稀再变硬"
+},
+"Q0272": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0273": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0274": {
+"pass": false,
+"other": false,
+"note": "没有说明每次只移动一窄条、其余部分留在变硬的凝胶上"
+},
+"Q0275": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0276": {
+"pass": false,
+"other": false,
+"note": "受压变硬、松开流动，关系相反，且没有分条移动"
+},
+"Q0277": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0278": {
+"pass": false,
+"other": false,
+"note": "用最模糊的一层来定距离，关键判断错误；拿不准"
+},
+"Q0279": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0280": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0281": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0282": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0283": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0284": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0285": {
+"pass": false,
+"other": false,
+"note": "认为最模糊的一层对应昆虫的距离，判断错误；拿不准"
+},
+"Q0286": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0287": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0288": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0289": {
+"pass": false,
+"other": false,
+"note": "只说弹簧推走材料层，没有可逐次更换的透明层"
+},
+"Q0290": {
+"pass": false,
+"other": false,
+"note": "用过滤器，附着在窗上的生长没有去除"
+},
+"Q0291": {
+"pass": false,
+"other": false,
+"note": "用刮刀，等同于刮擦清洁"
+},
+"Q0292": {
+"pass": false,
+"other": false,
+"note": "只有一层长期使用的膜，没有换出干净的新层"
+},
+"Q0293": {
+"pass": false,
+"other": false,
+"note": "只说自动清洗，没有给出机理"
+},
+"Q0294": {
+"pass": false,
+"other": false,
+"note": "只有一张膜被推出去，没有说明下面还有干净的新层；拿不准"
+},
+"Q0295": {
+"pass": false,
+"other": false,
+"note": "用刮刀，等同于刮擦清洁"
+},
+"Q0296": {
+"pass": false,
+"other": false,
+"note": "只有一层长期使用的膜，没有换出干净的新层"
+},
+"Q0297": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0298": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0299": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0300": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0301": {
+"pass": false,
+"other": false,
+"note": "多余的机器人何时关机没有按能量不足来决定"
+},
+"Q0302": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0303": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0304": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0305": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0306": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0307": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0308": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0309": {
+"pass": false,
+"other": false,
+"note": "多余的机器人何时关机没有按能量不足来决定"
+},
+"Q0310": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0311": {
+"pass": false,
+"other": false,
+"note": "多余的机器人何时关机没有按能量不足来决定；拿不准"
+},
+"Q0312": {
+"pass": false,
+"other": false,
+"note": "说小站的机器人离开、大站的留下，小站得不到相应数量；拿不准"
+},
+"Q0313": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0314": {
+"pass": false,
+"other": false,
+"note": "加一层均匀的透明材料，属涂层"
+},
+"Q0315": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0316": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0317": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0318": {
+"pass": false,
+"other": false,
+"note": "用散射光的涂层"
+},
+"Q0319": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0320": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0321": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0322": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0323": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0324": {
+"pass": false,
+"other": false,
+"note": "只说细颗粒纹理使界面平滑，没有小于波长或由空气到玻璃的渐变；拿不准"
+},
+"Q0325": {
+"pass": false,
+"other": false,
+"note": "物体在液体里移动，依赖禁用的液体"
+},
+"Q0326": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0327": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0328": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0329": {
+"pass": false,
+"other": false,
+"note": "压力垫测的是泥的压力，不是颗粒停在哪一侧"
+},
+"Q0330": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0331": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0332": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0333": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0334": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0335": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0336": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0337": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0338": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0339": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0340": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0341": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0342": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0343": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0344": {
+"pass": false,
+"other": false,
+"note": "只复述内耳和眼肌，没有说传感器信号接到摄像机关节；拿不准"
+},
+"Q0345": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0346": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0347": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0348": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0349": {
+"pass": false,
+"other": false,
+"note": "只比较时间戳，不比较气压变化的形状"
+},
+"Q0350": {
+"pass": false,
+"other": false,
+"note": "用季节性重复事件对齐，不能精确到小时"
+},
+"Q0351": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0352": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0353": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0354": {
+"pass": false,
+"other": false,
+"note": "只说找共同时段，并依赖已知的时间差；拿不准"
+},
+"Q0355": {
+"pass": false,
+"other": false,
+"note": "依赖已知的时钟偏差"
+},
+"Q0356": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0357": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0358": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0359": {
+"pass": false,
+"other": false,
+"note": "用重复周期对齐，不能唯一确定偏移；拿不准"
+},
+"Q0360": {
+"pass": false,
+"other": false,
+"note": "依赖重复周期和已知时间基准"
+},
+"Q0361": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0362": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0363": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0364": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0365": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0366": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0367": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0368": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0369": {
+"pass": false,
+"other": false,
+"note": "只把前缘改圆或改缓，仍是平直前缘，没有凸起"
+},
+"Q0370": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0371": {
+"pass": false,
+"other": false,
+"note": "只把前缘改圆或改缓，仍是平直前缘，没有凸起"
+},
+"Q0372": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0373": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0374": {
+"pass": false,
+"other": false,
+"note": "说颗粒被板或缝隙截住，不是弹开并随水带走，会堵塞"
+},
+"Q0375": {
+"pass": false,
+"other": false,
+"note": "说颗粒被板或缝隙截住，不是弹开并随水带走，会堵塞"
+},
+"Q0376": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0377": {
+"pass": false,
+"other": false,
+"note": "用窄缝截住颗粒"
+},
+"Q0378": {
+"pass": false,
+"other": false,
+"note": "说颗粒被板或缝隙截住，不是弹开并随水带走，会堵塞"
+},
+"Q0379": {
+"pass": false,
+"other": false,
+"note": "没有说缝隙大于颗粒，也没有急转弯和惯性分离，还要防止弹跳；拿不准"
+},
+"Q0380": {
+"pass": false,
+"other": false,
+"note": "说颗粒被板或缝隙截住，不是弹开并随水带走，会堵塞"
+},
+"Q0381": {
+"pass": false,
+"other": false,
+"note": "说颗粒被板或缝隙截住，不是弹开并随水带走，会堵塞"
+},
+"Q0382": {
+"pass": false,
+"other": false,
+"note": "说颗粒被板或缝隙截住，不是弹开并随水带走，会堵塞"
+},
+"Q0383": {
+"pass": false,
+"other": false,
+"note": "用格栅截留加沉降"
+},
+"Q0384": {
+"pass": false,
+"other": false,
+"note": "用窄缝截住颗粒"
+},
+"Q0385": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0386": {
+"pass": false,
+"other": false,
+"note": "只在杆的末端加一条带子，没有沿杆长改变形状"
+},
+"Q0387": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0388": {
+"pass": false,
+"other": false,
+"note": "用可调阻尼器吸收振动，没有改变杆的形状"
+},
+"Q0389": {
+"pass": false,
+"other": false,
+"note": "靠柔性材料和反馈调节杆的位置，没有使涡沿杆长错开脱落"
+},
+"Q0390": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0391": {
+"pass": false,
+"other": false,
+"note": "靠柔性材料和反馈调节杆的位置，没有使涡沿杆长错开脱落"
+},
+"Q0392": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0393": {
+"pass": false,
+"other": false,
+"note": "只是加传感器去感知涡，没有阻止涡同步脱落"
+},
+"Q0394": {
+"pass": false,
+"other": false,
+"note": "靠柔性材料和反馈调节杆的位置，没有使涡沿杆长错开脱落"
+},
+"Q0395": {
+"pass": false,
+"other": false,
+"note": "只在杆的末端加一条带子，没有沿杆长改变形状"
+},
+"Q0396": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0397": {
+"pass": false,
+"other": false,
+"note": "用参照棍和身体摇摆，没有按各树枝的图像位移计算距离"
+},
+"Q0398": {
+"pass": false,
+"other": false,
+"note": "用参照棍和身体摇摆，没有按各树枝的图像位移计算距离"
+},
+"Q0399": {
+"pass": false,
+"other": false,
+"note": "没有说明用移动前后的图像位移求距离，只说三角计算或试够"
+},
+"Q0400": {
+"pass": false,
+"other": false,
+"note": "有视差原理，但没有与手臂长度比较判断能否够到；拿不准"
+},
+"Q0401": {
+"pass": false,
+"other": false,
+"note": "靠图像中的表观大小判断距离"
+},
+"Q0402": {
+"pass": false,
+"other": false,
+"note": "有视差原理，但没有与手臂长度比较判断能否够到；拿不准"
+},
+"Q0403": {
+"pass": false,
+"other": false,
+"note": "说近的移动小、远的移动大，关系相反"
+},
+"Q0404": {
+"pass": false,
+"other": false,
+"note": "靠图像中的表观大小判断距离"
+},
+"Q0405": {
+"pass": false,
+"other": false,
+"note": "观察螳螂的运动，不是机器人自己移动已知距离"
+},
+"Q0406": {
+"pass": false,
+"other": false,
+"note": "没有说明用移动前后的图像位移求距离，只说三角计算或试够"
+},
+"Q0407": {
+"pass": false,
+"other": false,
+"note": "靠图像中的表观大小判断距离"
+},
+"Q0408": {
+"pass": false,
+"other": false,
+"note": "靠图像中的表观大小判断距离"
+},
+"Q0409": {
+"pass": false,
+"other": false,
+"note": "面板或沟槽是疏水的，没有亲水的沟槽；拿不准"
+},
+"Q0410": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0411": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0412": {
+"pass": false,
+"other": false,
+"note": "面板或沟槽是疏水的，没有亲水的沟槽；拿不准"
+},
+"Q0413": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0414": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0415": {
+"pass": false,
+"other": false,
+"note": "没有说通道连通并通到出口"
+},
+"Q0416": {
+"pass": false,
+"other": false,
+"note": "没有说通道连通并通到出口"
+},
+"Q0417": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0418": {
+"pass": false,
+"other": false,
+"note": "面板或沟槽是疏水的，没有亲水的沟槽；拿不准"
+},
+"Q0419": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0420": {
+"pass": false,
+"other": false,
+"note": "没有说通道通到出口，且面板仍疏水"
+},
+"Q0421": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0422": {
+"pass": false,
+"other": false,
+"note": "蔬菜放在容器下面，没有湿层包围内层容器，布还减少蒸发"
+},
+"Q0423": {
+"pass": false,
+"other": false,
+"note": "包布的蔬菜直接埋在湿沙里，没有干燥的内层容器"
+},
+"Q0424": {
+"pass": false,
+"other": false,
+"note": "用布阻止蒸发，靠蓄热"
+},
+"Q0425": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0426": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0427": {
+"pass": false,
+"other": false,
+"note": "包布的蔬菜直接埋在湿沙里，没有干燥的内层容器"
+},
+"Q0428": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0429": {
+"pass": false,
+"other": false,
+"note": "用布阻止蒸发，靠蓄热"
+},
+"Q0430": {
+"pass": false,
+"other": false,
+"note": "没有说蔬菜放在干燥的内层容器，布减少蒸发"
+},
+"Q0431": {
+"pass": false,
+"other": false,
+"note": "包布的蔬菜直接埋在湿沙里，没有干燥的内层容器"
+},
+"Q0432": {
+"pass": false,
+"other": false,
+"note": "把蔬菜所在的容器灌满水"
+},
+"Q0433": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0434": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0435": {
+"pass": false,
+"other": false,
+"note": "各自划界再平分重叠区，不保证各得一半"
+},
+"Q0436": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0437": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0438": {
+"pass": false,
+"other": false,
+"note": "没有说切分者按自己的估价分成等值两份；拿不准"
+},
+"Q0439": {
+"pass": false,
+"other": false,
+"note": "各自划界再平分重叠区，不保证各得一半"
+},
+"Q0440": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0441": {
+"pass": false,
+"other": false,
+"note": "依赖第三方裁判"
+},
+"Q0442": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0443": {
+"pass": false,
+"other": false,
+"note": "没有说切分者按自己的估价分成等值两份；拿不准"
+},
+"Q0444": {
+"pass": false,
+"other": false,
+"note": "各自划界再平分重叠区，不保证各得一半"
+},
+"Q0445": {
+"pass": false,
+"other": false,
+"note": "没有宽阔的粗略周边来发现目标，只是扫描和聚焦"
+},
+"Q0446": {
+"pass": false,
+"other": false,
+"note": "没有宽阔的粗略周边来发现目标，只是扫描和聚焦"
+},
+"Q0447": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0448": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0449": {
+"pass": false,
+"other": false,
+"note": "逐块扫描小区域，没有粗略周边"
+},
+"Q0450": {
+"pass": false,
+"other": false,
+"note": "有中心密、周边粗，但没有说朝发现动静的地方转过去；拿不准"
+},
+"Q0451": {
+"pass": false,
+"other": false,
+"note": "逐块扫描小区域，没有粗略周边"
+},
+"Q0452": {
+"pass": false,
+"other": false,
+"note": "有中心密、周边粗，但没有说朝发现动静的地方转过去；拿不准"
+},
+"Q0453": {
+"pass": false,
+"other": false,
+"note": "像点均匀分布"
+},
+"Q0454": {
+"pass": false,
+"other": false,
+"note": "像点均匀分布"
+},
+"Q0455": {
+"pass": false,
+"other": false,
+"note": "逐块扫描小区域，没有粗略周边"
+},
+"Q0456": {
+"pass": false,
+"other": false,
+"note": "逐块扫描小区域，没有粗略周边"
+},
+"Q0457": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0458": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0459": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0460": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0461": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0462": {
+"pass": false,
+"other": false,
+"note": "储存已混合好的化学品"
+},
+"Q0463": {
+"pass": false,
+"other": false,
+"note": "按钮启动的是延迟混合的定时器，步骤自相矛盾；拿不准"
+},
+"Q0464": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0465": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0466": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+},
+"Q0467": {
+"pass": false,
+"other": false,
+"note": "储存已混合好的化学品"
+},
+"Q0468": {
+"pass": false,
+"other": false,
+"note": "按钮启动的是延迟混合的定时器，步骤自相矛盾；拿不准"
+},
+"Q0469": {
+"pass": false,
+"other": false,
+"note": "使用无线电"
+},
+"Q0470": {
+"pass": false,
+"other": false,
+"note": "使用无线电"
+},
+"Q0471": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0472": {
+"pass": false,
+"other": false,
+"note": "没有说后来者的动作再被更远的无人机看到而逐个传开；拿不准"
+},
+"Q0473": {
+"pass": false,
+"other": false,
+"note": "靠未说明的通信协议传位置，不是看邻机下降"
+},
+"Q0474": {
+"pass": false,
+"other": false,
+"note": "使用无线电"
+},
+"Q0475": {
+"pass": false,
+"other": false,
+"note": "使用无线电"
+},
+"Q0476": {
+"pass": false,
+"other": false,
+"note": "靠未说明的通信协议传位置，不是看邻机下降"
+},
+"Q0477": {
+"pass": false,
+"other": false,
+"note": "靠发信号，且只有最近的一架前去"
+},
+"Q0478": {
+"pass": false,
+"other": false,
+"note": "靠未说明的通信协议传位置，不是看邻机下降"
+},
+"Q0479": {
+"pass": true,
+"other": false,
+"note": ""
+},
+"Q0480": {
+"pass": true,
+"other": false,
+"note": "拿不准"
+}
+}

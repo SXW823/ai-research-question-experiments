@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U02
+
+PROBLEM
+Two hundred small cheese makers sell their wheels through one market. A forger copies the common quality stamp perfectly and slips false wheels among the genuine ones. Each cheese maker checks his own shelf every evening by eye, without instruments, databases or codes that must be looked up. The forger can study many wheels at the market, but he produces only one or a few stamps and does not know in advance on whose shelf his wheel will land.
+
+PASS CRITERIA
+Required: every cheese maker uses his own distinct mark or pattern, clearly different from the other makers' marks; all his own wheels carry it consistently; he compares wheels with his own pattern and removes those that differ. The forger therefore cannot match all makers with one or a few stamps.
+
+FAILS IF
+A better common stamp for all; electronic codes or databases; a pattern that differs from wheel to wheel of the same maker with no way of knowing it.
+
+=== Q025 ===
+How it works: Each cheese maker uses a unique, invisible ink pattern on their wheels that only they can see. The forger cannot replicate these patterns.  
+Why it works: The unique ink allows each cheese maker to instantly identify their own wheels, as the forger cannot replicate the individual patterns.  
+How it meets the restrictions: No instruments, databases, or codes are needed. The forger cannot study the patterns in advance, and each maker checks their own shelf by eye.
+
+=== Q026 ===
+How it works: Each cheese maker uses a unique, invisible ink pattern on their wheels that only they can see. The forger cannot replicate these patterns.  
+Why it works: The unique ink allows each cheese maker to instantly identify their own wheels, as the forger cannot replicate the specific, individualized markings.  
+How it meets the restrictions: No instruments, databases, or codes are needed. The forger cannot study the patterns, and only the original makers can recognize their wheels.
+
+=== Q027 ===
+How it works: Each cheese maker uses a unique, invisible ink mark on their wheels that only they can see. The forger cannot replicate this mark.  
+Why it works: The invisible ink ensures only the genuine wheels match the maker's personal mark, allowing them to identify and remove forgeries.  
+How it meets the restrictions: No instruments or databases are needed; the solution relies on visual inspection and unique personal marks, matching the problem's constraints.
+
+=== Q028 ===
+How it works: Each cheese maker uses a unique, identifiable mark on their wheels, such as a specific color or pattern. The forger copies the common stamp but cannot replicate the unique marks.  
+Why it works: The unique marks allow cheese makers to identify their own wheels, as the forger cannot replicate individual variations.  
+How it meets the restrictions: No instruments or databases are needed; checks are done by eye, and the forger only produces one or a few stamps, making it impossible to match all unique marks.
+
+=== Q029 ===
+How it works: Each cheese maker embeds a unique microchip in their wheels, visible only under UV light.  
+Why it works: The microchip ensures only the maker's wheels match their UV signature, exposing forgeries.  
+How it meets the restrictions: No instruments or databases are needed; forgers cannot replicate UV codes, and checks are done by eye.
+
+=== Q030 ===
+How it works: Use a unique, tamper-evident label on each wheel that changes under UV light.  
+Why it works: The label is difficult to replicate and reveals the authenticity when checked with a UV light.  
+How it meets the restrictions: Cheese makers can use a UV light to verify labels, ensuring only genuine wheels are accepted without needing instruments or databases.
+
+=== Q031 ===
+How it works: Use a unique, tamper-evident seal on each cheese wheel that changes color when exposed to heat or moisture.  
+Why it works: The seal would be difficult for a forger to replicate accurately, making it easier for cheese makers to identify genuine wheels.  
+How it meets the restrictions: The seal is simple to apply, does not require instruments, and can be checked visually, matching the cheese makers' method of inspection.
+
+=== Q032 ===
+How it works: Each cheese maker embeds a unique, uncopyable microchip in their wheels during production.  
+Why it works: The microchip acts as a permanent, tamper-proof identifier, allowing for accurate verification of authenticity.  
+How it meets the restrictions: It uses no instruments, databases, or codes, and the forger cannot replicate the microchip due to its unique encoding.
+
+=== Q033 ===
+How it works: Each cheese maker uses a unique, uncopyable mark on their wheels, such as a specific engraving or color pattern. The forger cannot replicate these unique marks.  
+Why it works: Unique marks allow each cheese maker to easily identify their own wheels, as the forger cannot replicate the individuality of each maker's signature.  
+How it meets the restrictions: The solution uses only visual inspection, no instruments or databases, and relies on the forger's inability to replicate unique personal marks.
+
+=== Q034 ===
+How it works: Each cheese maker uses a unique color-coded label on their wheels, matching their own stamp.  
+Why it works: The unique labels allow mothers to identify their own wheels, similar to how birds recognize their clutch.  
+How it meets the restrictions: Labels are visible by eye, no instruments or databases needed, and the forger cannot replicate the color codes.
+
+=== Q035 ===
+How it works: Use unique, tamper-evident labels on each cheese wheel that cannot be replicated by forgers. Each label is linked to a specific cheese maker via a secure, invisible ink that only reveals under UV light.  
+Why it works: The unique labels ensure that only the genuine cheese makers can verify the authenticity of their wheels, as forgers cannot replicate the invisible ink or the specific link to a cheese maker.  
+How it meets the restrictions: The solution does not require instruments or databases, relies on simple visual checks under UV light, and limits the forger’s ability to produce convincing duplicates.
+
+=== Q036 ===
+How it works: Each cheese maker uses a unique, invisible ink pattern on their wheels that only they can see. The forger cannot replicate these patterns.  
+Why it works: The unique ink allows cheese makers to instantly identify their own wheels, as the forger cannot replicate the specific, invisible markings.  
+How it meets the restrictions: No instruments or databases are needed; the solution is visible only to the cheese maker, matching the requirement of checking by eye alone.

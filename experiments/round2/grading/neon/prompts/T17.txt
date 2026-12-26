@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T17
+
+PROBLEM
+A mountain hut has one small ventilation hole, and the fan in it can blow in or out. The hut has a soft roof that rises when air is blown in and sinks when air is blown out, so a good part of the air can be exchanged through this one hole. The hut is otherwise airtight. Fresh air is needed, but it is minus 15 degrees outside, and all the warmth leaves with the used air. A second hole or a second duct is not allowed, no heating energy may be used for the incoming air, and closing the hole for long makes the air bad. Things may be placed inside the hole, which is as long as an arm.
+
+PASS REQUIRES
+Put a heat-storing body (ceramic honeycomb, stones, metal mesh) in the hole and reverse the fan periodically: outgoing air warms it, incoming air takes the heat back.
+
+FAILS IF
+Second duct or hole, heating, only reduced ventilation, exchange between two simultaneous streams through separate ducts. (A single hole divided into two channels is a second duct: fail.)
+
+=== N151 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the same passage as both inlet and outlet. Cold air enters, warms as it passes through the heat exchanger, and exits, transferring heat to the air leaving the hut.  
+Why it works: The heat exchanger stores heat from the outgoing air, which is then transferred to the incoming cold air, minimizing warmth loss.  
+How it meets the restrictions: It uses only the existing hole, no additional ducts, and no external heating, keeping the system airtight and energy-efficient.
+
+=== N152 ===
+How it works: A heat exchanger is installed inside the ventilation hole. When air is blown in, it passes through the heat exchanger, which warms the incoming air using the heat from the outgoing air.  
+Why it works: The heat exchanger transfers thermal energy from the outgoing cold air to the incoming cold air, pre-warming it before it enters the hut.  
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and doesn’t require a second duct or energy for heating.
+
+=== N153 ===
+How it works: A heat exchanger is placed inside the ventilation hole to preheat the incoming air using the exhaust air.  
+Why it works: The heat exchanger transfers warmth from the outgoing cold air to the incoming air, reducing the energy needed to warm the air.  
+How it meets the restrictions: It uses no additional heating, maintains a single ventilation hole, and allows air exchange without violating the airtight condition.
+
+=== N154 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the temperature difference between incoming and outgoing air to preheat the incoming air before it enters the hut.  
+Why it works: The heat exchanger transfers heat from the outgoing cold air to the incoming cold air, raising its temperature slightly without using external heating.  
+How it meets the restrictions: It uses no additional energy, maintains a single ventilation hole, and ensures air exchange without compromising the airtight seal.
+
+=== N155 ===
+How it works: A heat exchanger is placed inside the ventilation hole, using the temperature difference between incoming and outgoing air to preheat the incoming air before it enters the hut.  
+Why it works: The heat exchanger transfers heat from the outgoing cold air to the incoming cold air, reducing the amount of external warmth needed to maintain the hut's temperature.  
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and doesn't require extra ducts or energy.
+
+=== N156 ===
+How it works: A heat exchanger is installed in the ventilation hole, using the temperature difference between incoming and outgoing air to preheat the incoming air before it enters the hut.  
+Why it works: The heat exchanger transfers warmth from the outgoing cold air to the incoming cold air, reducing the amount of heating needed.  
+How it meets the restrictions: It uses no additional energy, operates through the single hole, and maintains air quality by continuously exchanging air.
+
+=== N157 ===
+How it works: A heat exchanger is placed inside the ventilation hole. When air is blown in, it passes through the heat exchanger, which warms it using the outgoing air's heat. When air is blown out, the outgoing air passes through the exchanger, cooling it before exiting.
+
+Why it works: The heat exchanger transfers heat between incoming and outgoing air, retaining warmth in the hut while minimizing heat loss.
+
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and allows efficient air exchange without extra ducts or energy.
+
+=== N158 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the same passage as both an inlet and outlet. Cold incoming air passes through the heat exchanger, warming the walls, and outgoing warm air transfers heat to the walls before exiting.  
+Why it works: The heat exchanger stores heat from the outgoing air, which is then used to warm the incoming air, minimizing heat loss.  
+How it meets the restrictions: It uses only the existing hole, no additional ducts, and no external heating, ensuring energy efficiency and compliance with all constraints.
+
+=== N159 ===
+How it works: Use a heat exchanger inside the ventilation hole to preheat the incoming air before it enters the hut.  
+Why it works: The heat exchanger transfers warmth from the outgoing air to the incoming air, reducing the temperature drop and minimizing heat loss.  
+How it meets the restrictions: It uses no additional heating, maintains a single ventilation hole, and allows for air exchange without violating the airtight requirement.
+
+=== N160 ===
+How it works: A heat exchanger is installed in the ventilation hole, using the camel-like nasal mechanism. Warm exhaust air passes through the exchanger, cooling and releasing moisture, which is then used to preheat the incoming cold air.  
+Why it works: The heat exchanger transfers heat from the outgoing air to the incoming air, minimizing warmth loss and maintaining indoor temperature.  
+How it meets the restrictions: It uses no additional energy, operates through a single hole, and avoids heating incoming air, meeting all constraints.
+
+=== N161 ===
+How it works: A heat exchanger is placed inside the ventilation hole to preheat the incoming air using the exhaust air.  
+Why it works: The heat exchanger transfers heat from the outgoing cold air to the incoming air, reducing the temperature difference and minimizing warmth loss.  
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and prevents air from becoming bad by continuously exchanging air.
+
+=== N162 ===
+How it works: A heat exchanger is installed in the ventilation hole, using the camel-like nasal mechanism. Warm exhaust air passes through the exchanger, cooling and releasing moisture, which is then reused by incoming cold air.  
+Why it works: The heat exchanger transfers heat from outgoing air to incoming air, minimizing warmth loss. Moisture is recovered, maintaining efficiency.  
+How it meets the restrictions: No second hole or duct is needed. No heating energy is used for incoming air. The system operates with the single hole, keeping the air fresh without violating constraints.
+
+=== N163 ===
+How it works: A heat exchanger is installed inside the ventilation hole, using the camel-like nasal passage mechanism. Cold incoming air passes through the heat exchanger, warming the walls, and outgoing warm air releases heat to the walls before exiting.  
+Why it works: The heat exchanger stores heat from the outgoing air, which is then transferred to the incoming air, minimizing warmth loss.  
+How it meets the restrictions: It uses no additional heating, operates through a single hole, and allows efficient air exchange without extra energy or infrastructure.
+
+=== N164 ===
+How it works: Use a heat exchanger inside the hole to preheat incoming air before it enters the hut.  
+Why it works: The heat exchanger transfers warmth from the outgoing air to the incoming air, reducing the energy lost through the hole.  
+How it meets the restrictions: It uses no additional heating, maintains a single hole, and allows air exchange without violating the airtight requirement.
+
+=== N165 ===
+How it works: Use a heat exchanger inside the hole to preheat incoming air before it enters the hut.  
+Why it works: The heat exchanger transfers warmth from the outgoing air to the incoming air, reducing the temperature drop.  
+How it meets the restrictions: It uses no additional holes or heating, maintains air exchange through the single hole, and keeps the air quality by not closing the hole for long.

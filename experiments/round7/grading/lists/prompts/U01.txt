@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U01
+
+SOURCE TEXT
+From a safari diary. At noon the sky seemed empty except for one vulture, a dot. It tipped a wing and dropped in circles. Within minutes a second came from the south, then others from every side. "None of them has seen the zebra," said our guide. "Each keeps an eye on its nearest fellows. If one goes down, the next flies over there, and that is noticed by the one behind it." After half an hour forty birds sat around the carcass.
+
+PROBLEM
+Sixty gliding drones search a huge steppe for injured animals. Each drone can recognize an animal only within one kilometer, but it can see another drone, and whether that drone is circling down, from six kilometers away. Radio, maps and a control center are not available. Because the drones are spread widely, a found animal is at present visited only by its finder, although about ten drones with supplies are needed at each animal.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: each drone watches the neighboring drones it can see; when a neighbor circles down, it flies toward that place; its own changed flight or descent is in turn seen by drones farther away, so the news spreads from drone to drone without radio. Optional: a rule that limits the number to about ten.
+
+FAILS IF
+Radio, central control or maps; only drones that see the animal themselves react; all drones permanently fly close together.
+
+KEY ELEMENTS
+1. visible descent that serves as a signal
+2. drones that react to the changed flight of their neighbors
+
+--- LISTS ---
+
+=== Q0541 ===
+1. Drones equipped with motion sensors to detect animal movement.  
+2. Radio frequency tags for identifying and tracking drones.  
+3. Predefined patrol routes to cover the steppe systematically.  
+4. Rule for drones to relay location data to a central relay point.
+
+=== Q0542 ===
+1. Drones equipped with cameras and sensors to detect animals and other drones.  
+2. Communication system allowing drones to share location and target information.  
+3. Algorithm guiding drones to follow the nearest drone toward a detected target.  
+4. Rule requiring drones to circle a target until others arrive to ensure coverage.
+
+=== Q0543 ===
+1. Drones equipped with cameras and sensors to detect animals and other drones.  
+2. Radio communication system to relay location data between drones.  
+3. Predefined search patterns to ensure complete coverage of the steppe.  
+4. Emergency deployment protocol to send support drones to injured animals.
+
+=== Q0544 ===
+1. Drones equipped with high-resolution cameras for animal recognition.  
+2. Drones programmed to follow a predefined search pattern across the steppe.  
+3. Drones carrying medical supplies and communication devices for rescue teams.  
+4. A system to mark found animals to prevent multiple drones from approaching them.
+
+=== Q0545 ===
+1. Drones equipped with sensors to detect animals and other drones.  
+2. Communication system to relay location data between drones.  
+3. Protocol for drones to follow when an animal is detected.  
+4. Base station to coordinate drone movements and monitor activity.
+
+=== Q0546 ===
+1. Drones equipped with high-resolution cameras for animal recognition.  
+2. Drones programmed to follow a grid search pattern across the steppe.  
+3. Drones carrying medical supplies and communication relays.  
+4. A system to mark found animals to prevent multiple drones from approaching.
+
+=== Q0547 ===
+1. Drones equipped with motion sensors to detect animal movement.  
+2. Radio frequency tags to identify and track individual drones.  
+3. Predefined patrol routes to ensure coverage of the steppe.  
+4. Protocol for drone coordination to avoid collisions and shared monitoring.
+
+=== Q0548 ===
+1. Drones equipped with high-resolution cameras for animal recognition.  
+2. Communication relay drones to coordinate search efforts.  
+3. Emergency supply drones carrying medical kits and food.  
+4. Predefined search patterns to ensure coverage of the steppe.
+
+=== Q0549 ===
+1. Drones equipped with long-range cameras to detect animals from six kilometers away.  
+2. Communication system for drones to share locations and coordinate movements.  
+3. Protocol for drones to follow a search pattern and relay findings to nearby drones.  
+4. Deployment of supply drones to assist in rescuing and caring for found animals.
+
+=== Q0550 ===
+1. Drones equipped with motion sensors to detect animal movement.  
+2. Communication system for drones to share locations in real time.  
+3. Protocol for drones to circle an animal until it is confirmed injured.  
+4. Supply drop mechanism to deliver aid to confirmed injured animals.
+
+=== Q0551 ===
+1. Drones equipped with motion sensors to detect animal movement within 1 km.  
+2. Visual signaling system for drones to communicate positions up to 6 km away.  
+3. Predefined search patterns to ensure coverage of the vast steppe area.  
+4. Rule for drones to relay animal locations to nearest support drone within range.
+
+=== Q0552 ===
+1. Drones equipped with motion sensors to detect animal movement.  
+2. Communication protocol for drones to relay sightings to each other.  
+3. Pre-programmed search patterns to cover the steppe efficiently.  
+4. Emergency deployment of supply drones to assist at found animals.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0553 ===
+Drones detect each other and animals within range. When an animal is found, drones circle to locate it, ensuring coverage. This allows efficient search and rescue by maintaining communication and coordination without external aids. The system works by using drone visibility to guide others to the animal, ensuring no area is left unmonitored.
+
+=== Q0554 ===
+Drones detect each other and follow the nearest to a target, ensuring coverage. This mechanism ensures that if one drone spots an animal, others quickly move to it, preventing missed discoveries and efficient search.
+
+=== Q0555 ===
+Drones detect each other and animals within range, forming a network where each drone monitors nearby drones. If an animal is found, drones relay information to gather around it, ensuring efficient search and rescue by maintaining contact and coordinating response.

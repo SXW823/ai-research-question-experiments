@@ -1,0 +1,116 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U03
+
+SOURCE TEXT
+Kitchen riddle. The packet of ground coffee in the shop is as hard as a brick. You could hammer a nail with it. At home you cut off a corner, there is a hiss, and all at once the brick slumps and can be kneaded like dough. Nothing was added except air. As long as the air was missing, the foil squeezed the grains against each other so that none could slip past its neighbor.
+
+PROBLEM
+A robot must pick up very different objects one after another: a screw, a cup, a light bulb, a key. It has no fingers, and fingers, magnets, glue and suction directly on the object are ruled out, since many objects are porous or rough. There is no camera that recognizes the shape. The robot can press a single soft tool onto the object, and one small air pump is available for this tool.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: a soft airtight bag filled with loose grains is pressed on the object so that it molds around it; the pump removes air from the bag; the grains lock and the bag becomes stiff, holding the object. Optional: letting air back in releases it.
+
+FAILS IF
+Fingers, magnets, glue; suction applied to the object itself; a bag that is only inflated and does not become stiff around the object.
+
+KEY ELEMENTS
+1. stiffened tool that holds the object
+2. loose grains inside the tool
+3. air pumped out of the bag
+4. soft airtight bag
+
+--- LISTS ---
+
+=== Q0616 ===
+1. Soft robotic gripper made of silicone to handle porous objects.  
+2. Air pump connected to the gripper to apply controlled pressure.  
+3. Sequence of pressure applications tailored to each object's texture.  
+4. Rule to adjust grip duration based on object weight and surface type.
+
+=== Q0617 ===
+1. Soft, flexible tool with a vacuum-sealed surface  
+2. Air pump to inflate the tool and create suction  
+3. Mechanism to press the tool against each object sequentially  
+4. Rule to adjust tool pressure based on object texture and shape
+
+=== Q0618 ===
+1. Air-pressurized gripper with flexible membrane.  
+2. Pump to inflate the gripper when needed.  
+3. Sensor to detect object texture and pressure.  
+4. Rule to apply air only when object becomes soft.
+
+=== Q0619 ===
+1. Soft tool with flexible material to apply pressure.  
+2. Air pump to inflate the tool and soften objects.  
+3. Mechanism to release air and allow object to deform.  
+4. System to guide the tool to each object sequentially.
+
+=== Q0620 ===
+1. Soft sponge attachment for gripping irregular objects.  
+2. Air pump to inflate the sponge for firm pressure.  
+3. Sequential pressure application to each object type.  
+4. Release mechanism to deflate and reposition the tool.
+
+=== Q0621 ===
+1. Soft, flexible tool to press against objects.  
+2. Air pump to inflate the tool and create pressure.  
+3. System to release air and deflate the tool gradually.  
+4. Mechanism to cycle through objects and adjust pressure accordingly.
+
+=== Q0622 ===
+1. Soft, flexible tool to press against the object.  
+2. Air pump to remove air from the tool and object.  
+3. Sealed contact between tool and object to create a vacuum.  
+4. Pressure applied to hold the object firmly in place.
+
+=== Q0623 ===
+1. Soft robotic grippers made of silicone to handle porous objects.  
+2. Air pump connected to grippers to apply controlled pressure.  
+3. Sequence of pressure applications tailored to each object's texture.  
+4. Rule to release pressure after successful object pickup.
+
+=== Q0624 ===
+1. Soft, flexible tool with inflatable bladder for object shaping.  
+2. Air pump to inflate the tool and apply pressure to the object.  
+3. Pressure sensor to monitor and adjust air pressure in real time.  
+4. Mechanism to release pressure and allow object to return to original form.
+
+=== Q0625 ===
+1. Vacuum-sealed soft pad applied to object surface.  
+2. Air pump removes air from the sealed pad.  
+3. Pressure difference holds object firmly in place.  
+4. Robot presses pad against object and pumps air.
+
+=== Q0626 ===
+1. Air pump delivers pressurized air to a soft tool.  
+2. Tool applies pressure to change object's physical state.  
+3. Object becomes malleable when air is introduced.  
+4. Robot adjusts pressure to shape and grasp the object.
+
+=== Q0627 ===
+1. Soft, flexible gripper made of silicone to handle porous objects.  
+2. Air pump to inflate the gripper and apply pressure to objects.  
+3. Sequence of pressure applications tailored to each object's texture.  
+4. Rule to release the object after sufficient pressure is applied.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0628 ===
+The key mechanism involves applying pressure to create a vacuum, which holds objects in place. By removing air, the object is secured through atmospheric pressure, allowing it to be handled without direct contact or additional tools. This works because the vacuum prevents movement by holding the object firmly against a surface.
+
+=== Q0629 ===
+The key mechanism involves applying pressure to create a vacuum, which holds objects in place. By removing air, the object is secured through atmospheric pressure, allowing it to be manipulated without direct contact. This works because the vacuum prevents movement, enabling handling of porous or rough objects.
+
+=== Q0630 ===
+The key mechanism involves applying air pressure to a soft tool, which makes the object softer and easier to handle. Air fills gaps, reducing friction and allowing the tool to grip and lift the object effectively.

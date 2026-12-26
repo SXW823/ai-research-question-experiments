@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U74
+
+PROBLEM
+An unpowered glider is to remain in the air over the open sea for days. There are no rising air currents, the waves are flat, and motors, propellers, solar cells and balloons are ruled out. The wind blows steadily, but close to the water it is slow because of friction, and twenty meters higher it is fast. The glider can steer and bank precisely. If it only flies straight, it loses height and lands after two minutes.
+
+PASS CRITERIA
+Required: repeated loop: climb facing the wind through the boundary from slow to fast air, so airspeed rises/is maintained despite climbing; turn at the top; dive downwind back into slow air, again gaining airspeed relative to the air; turn close to the water and repeat; energy comes from the difference in wind speed between heights.
+
+FAILS IF
+Motor, rising air, balloon; straight flight; constantly remaining in the upper wind or gliding with the wind (no energy gain); climbing with the wind and diving against it.
+
+=== Q409 ===
+How it works: Use the slow lower air layer, ascend through increasing wind that keeps up the airspeed, turn in the fast air followed by the dive downwind.  
+Why it works: The glider exploits the wind speed difference between lower and higher altitudes to maintain altitude by cycling through layers, using the faster wind at higher altitudes to sustain speed.  
+How it meets the restrictions: No motors, propellers, or balloons; relies on natural wind layers, stays in the air by cycling through wind layers, and avoids rising air currents.
+
+=== Q410 ===
+How it works: The glider uses the slow lower air layer and climbs into the faster upper air. It turns into the fast air, dives downwind, then climbs back into the stronger wind.  
+Why it works: This cycle allows the glider to maintain altitude by exploiting wind speed differences, using the faster upper wind to gain speed and the slower lower wind to conserve energy.  
+How it meets the restrictions: It uses no motors, balloons, or solar cells, and relies on natural wind layers, staying within the given constraints.
+
+=== Q411 ===
+How it works: The glider uses the wind shear between 20 meters and the surface to gain altitude. It descends close to the water, then climbs into the stronger wind at 20 meters, using the difference in wind speed to gain height.  
+Why it works: The glider exploits the vertical wind shear, allowing it to maintain altitude by cycling between slower surface winds and faster upper winds.  
+How it meets the restrictions: It uses no motors, balloons, or solar cells, relies on natural wind patterns, and avoids rising air currents, staying within the given constraints.
+
+=== Q412 ===
+How it works: The glider uses the slow lower air layer and ascends through increasing wind. It turns into the fast air, dives downwind, and climbs back into the stronger wind.  
+Why it works: The glider exploits the wind gradient, using the faster upper wind to gain altitude and the slower lower wind to conserve energy, creating a cycle that sustains flight.  
+How it meets the restrictions: It uses no motors, balloons, or solar cells, relying only on wind differences and precise steering. It avoids rising air currents and operates in flat conditions.
+
+=== Q413 ===
+How it works: Use the slow lower air layer, ascend through increasing wind that keeps up the airspeed, turn in the fast air followed by the dive downwind.  
+Why it works: The glider exploits the wind speed difference between lower and higher altitudes to maintain altitude by cycling through layers, using the faster wind at higher altitudes to sustain speed.  
+How it meets the restrictions: No motors, props, or balloons; uses natural wind layers, stays over open sea, and avoids rising air currents.
+
+=== Q414 ===
+How it works: The glider uses a wingspan that generates lift based on the difference in wind speed between the surface and 20 meters up. It flies at an angle where the lift from the upper wind balances the weight, allowing it to stay aloft.  
+Why it works: The glider exploits the wind shear between the surface and higher altitudes. By flying at the right angle, it gains enough lift to counteract gravity, maintaining altitude without needing power.  
+How it meets the restrictions: It uses no motors, propellers, solar cells, or balloons. It flies straight, avoiding the need for complex steering, and operates in flat conditions with steady wind.
+
+=== Q415 ===
+How it works: The glider uses a wing design with a high aspect ratio and adjustable camber to optimize lift-to-drag ratio. It adjusts its angle of attack to maintain a balance between lift and drag, allowing it to hover efficiently.  
+Why it works: The optimized wing design minimizes energy loss and allows the glider to stay aloft by maintaining a steady, efficient flight path with minimal altitude loss.  
+How it meets the restrictions: The solution uses no motors, propellers, or external power sources, adhering to the constraints of being unpowered, relying on natural airflow, and operating over open sea.
+
+=== Q416 ===
+How it works: The glider uses a variable incidence wing to adjust its angle of attack, allowing it to generate lift with minimal drag.  
+Why it works: By optimizing the wing's angle, the glider can maintain a balance between lift and drag, enabling it to stay aloft for extended periods.  
+How it meets the restrictions: The solution uses no motors, solar cells, or balloons, and operates in still air with no rising currents, adhering to all given constraints.
+
+=== Q417 ===
+How it works: The glider uses the slow lower air layer and ascends through increasing wind. It turns into the fast air, dives downwind, and climbs back into the stronger wind.  
+Why it works: The glider exploits the wind gradient, using the faster upper wind to gain altitude and the slower lower wind to conserve energy, creating a loop that sustains flight.  
+How it meets the restrictions: It uses no motors, propellers, solar cells, or balloons. It flies straight when needed to avoid losing height, and uses precise steering to navigate the wind layers.
+
+=== Q418 ===
+How it works: The glider alternates between flying close to the water where the wind is slow and flying high where the wind is fast, using its ability to steer and bank precisely.  
+Why it works: By exploiting the difference in wind speed at different altitudes, the glider can gain energy by moving to higher altitudes where the wind is stronger, compensating for the loss at lower altitudes.  
+How it meets the restrictions: It uses no motors, propellers, solar cells, or balloons, and operates in a wind environment with no rising air currents.
+
+=== Q419 ===
+How it works: The glider uses a steady, controlled spiral flight pattern, ascending and descending in a tight spiral to utilize the wind speed difference between close to the water and twenty meters higher.  
+Why it works: The spiral allows the glider to harness the faster wind at higher altitudes while maintaining a balance with the slower wind near the surface, enabling sustained flight without losing altitude.  
+How it meets the restrictions: It avoids motors, balloons, and solar cells, uses no rising air currents, and follows the given wind conditions to stay aloft for days.
+
+=== Q420 ===
+How it works: Use the slow lower air layer, ascend through increasing wind that keeps up the airspeed, turn in the fast air followed by the dive downwind.  
+Why it works: The glider exploits the wind gradient, using the faster upper wind to maintain speed while climbing, then turns into the fast wind to gain altitude, then dives downwind to conserve energy.  
+How it meets the restrictions: No motors, propellers, solar cells, or balloons; uses natural wind layers, stays in the air by cycling through wind layers, and avoids rising air currents.

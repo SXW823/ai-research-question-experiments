@@ -1,0 +1,962 @@
+{
+"Q241": {
+"pass": true,
+"note": ""
+},
+"Q242": {
+"pass": false,
+"note": "只说传感器提供反馈，没说信号直接让关节反向转动；拿不准"
+},
+"Q243": {
+"pass": false,
+"note": "只说传感器提供反馈，没说信号直接让关节反向转动；拿不准"
+},
+"Q244": {
+"pass": false,
+"note": "依赖被禁止的机械减振"
+},
+"Q245": {
+"pass": true,
+"note": ""
+},
+"Q246": {
+"pass": false,
+"note": "说在颠簸发生前预测调整，没说直接反向补偿；拿不准"
+},
+"Q247": {
+"pass": false,
+"note": "说在颠簸发生前预测调整，没说直接反向补偿"
+},
+"Q248": {
+"pass": false,
+"note": "说在颠簸发生前预测调整，没说直接反向补偿"
+},
+"Q249": {
+"pass": true,
+"note": ""
+},
+"Q250": {
+"pass": true,
+"note": ""
+},
+"Q251": {
+"pass": true,
+"note": ""
+},
+"Q252": {
+"pass": false,
+"note": "只说检测运动，没说如何驱动关节"
+},
+"Q253": {
+"pass": false,
+"note": "量子密钥分发，没有共同混合的代码"
+},
+"Q254": {
+"pass": false,
+"note": "没说在仓库比对、只放行足够相近的代码；拿不准"
+},
+"Q255": {
+"pass": false,
+"note": "没说在仓库比对、只放行足够相近的代码；拿不准"
+},
+"Q256": {
+"pass": false,
+"note": "一次性令牌，没有共同漂移的代码"
+},
+"Q257": {
+"pass": true,
+"note": ""
+},
+"Q258": {
+"pass": true,
+"note": ""
+},
+"Q259": {
+"pass": false,
+"note": "各自每天产生新代码，没有混合成共同代码"
+},
+"Q260": {
+"pass": false,
+"note": "没说在仓库比对、只放行足够相近的代码；拿不准"
+},
+"Q261": {
+"pass": false,
+"note": "一次性令牌，没有共同漂移的代码"
+},
+"Q262": {
+"pass": false,
+"note": "没说交换混合成共同代码，也没说如何比对放行；拿不准"
+},
+"Q263": {
+"pass": false,
+"note": "基于时间地点的哈希，没有混合，也没说比对"
+},
+"Q264": {
+"pass": true,
+"note": ""
+},
+"Q265": {
+"pass": false,
+"note": "没说一批内同时发送，只说至少有些能留下；拿不准"
+},
+"Q266": {
+"pass": true,
+"note": "拿不准"
+},
+"Q267": {
+"pass": false,
+"note": "没说一批内同时发送，只说至少有些能留下；拿不准"
+},
+"Q268": {
+"pass": true,
+"note": "拿不准"
+},
+"Q269": {
+"pass": true,
+"note": "拿不准"
+},
+"Q270": {
+"pass": false,
+"note": "没说一批内同时发送，只说至少有些能留下；拿不准"
+},
+"Q271": {
+"pass": true,
+"note": ""
+},
+"Q272": {
+"pass": true,
+"note": "拿不准"
+},
+"Q273": {
+"pass": true,
+"note": "拿不准"
+},
+"Q274": {
+"pass": false,
+"note": "目的是让消息彼此间隔三秒，与要求相反"
+},
+"Q275": {
+"pass": false,
+"note": "目的是让消息彼此间隔三秒，与要求相反"
+},
+"Q276": {
+"pass": true,
+"note": "拿不准"
+},
+"Q277": {
+"pass": false,
+"note": "只说放硬质插件加强关键处，没说横隔板或环按间隔布置；拿不准"
+},
+"Q278": {
+"pass": true,
+"note": ""
+},
+"Q279": {
+"pass": true,
+"note": ""
+},
+"Q280": {
+"pass": false,
+"note": "填充泡沫，被排除"
+},
+"Q281": {
+"pass": true,
+"note": ""
+},
+"Q282": {
+"pass": true,
+"note": ""
+},
+"Q283": {
+"pass": true,
+"note": ""
+},
+"Q284": {
+"pass": false,
+"note": "只在一处加内衬套，不是定距横隔"
+},
+"Q285": {
+"pass": false,
+"note": "填充泡沫，被排除"
+},
+"Q286": {
+"pass": true,
+"note": ""
+},
+"Q287": {
+"pass": false,
+"note": "沿长度铺纤维网，没有支撑圆形截面的横隔"
+},
+"Q288": {
+"pass": false,
+"note": "填充泡沫，被排除"
+},
+"Q289": {
+"pass": false,
+"note": "用绳子的松紧判断，不可行"
+},
+"Q290": {
+"pass": true,
+"note": ""
+},
+"Q291": {
+"pass": false,
+"note": "用摆判断，不可行"
+},
+"Q292": {
+"pass": false,
+"note": "用绳子的松紧判断，不可行"
+},
+"Q293": {
+"pass": false,
+"note": "用摆判断，不可行"
+},
+"Q294": {
+"pass": true,
+"note": "拿不准"
+},
+"Q295": {
+"pass": true,
+"note": ""
+},
+"Q296": {
+"pass": false,
+"note": "用绳子的松紧判断，不可行"
+},
+"Q297": {
+"pass": true,
+"note": ""
+},
+"Q298": {
+"pass": false,
+"note": "用绳子的松紧判断，不可行"
+},
+"Q299": {
+"pass": true,
+"note": ""
+},
+"Q300": {
+"pass": true,
+"note": "拿不准"
+},
+"Q301": {
+"pass": false,
+"note": "虹吸不能把水提到高于水源处"
+},
+"Q302": {
+"pass": false,
+"note": "把容器运到农场，需要人力"
+},
+"Q303": {
+"pass": false,
+"note": "阀门在水停时才关，没有重新打开和循环"
+},
+"Q304": {
+"pass": false,
+"note": "把容器运到农场，需要人力"
+},
+"Q305": {
+"pass": false,
+"note": "把容器运到农场，需要人力"
+},
+"Q306": {
+"pass": false,
+"note": "管道从溪流直接下坡到农场，不可能"
+},
+"Q307": {
+"pass": false,
+"note": "没有阀门突然关闭产生的压力冲击"
+},
+"Q308": {
+"pass": false,
+"note": "没说阀门重新打开并循环，也没说大部分水流走；拿不准"
+},
+"Q309": {
+"pass": false,
+"note": "溪水不能自行流入高处的容器"
+},
+"Q310": {
+"pass": false,
+"note": "管道从溪流直接下坡到农场，不可能"
+},
+"Q311": {
+"pass": false,
+"note": "没说阀门重新打开并循环，也没说大部分水流走；拿不准"
+},
+"Q312": {
+"pass": false,
+"note": "溪水不能自行流入高处的容器"
+},
+"Q313": {
+"pass": true,
+"note": "拿不准"
+},
+"Q314": {
+"pass": false,
+"note": "没说切分者按自己的估计分成等值两份"
+},
+"Q315": {
+"pass": false,
+"note": "没说切分者按自己的估计分成等值两份"
+},
+"Q316": {
+"pass": true,
+"note": "拿不准"
+},
+"Q317": {
+"pass": false,
+"note": "随机划分，不能保证各得一半"
+},
+"Q318": {
+"pass": true,
+"note": "拿不准"
+},
+"Q319": {
+"pass": false,
+"note": "随机划分，不能保证各得一半"
+},
+"Q320": {
+"pass": true,
+"note": "拿不准"
+},
+"Q321": {
+"pass": true,
+"note": "拿不准"
+},
+"Q322": {
+"pass": false,
+"note": "取标记平均，不能保证各得一半"
+},
+"Q323": {
+"pass": false,
+"note": "随机划分，不能保证各得一半"
+},
+"Q324": {
+"pass": false,
+"note": "没说切分者按自己的估计分成等值两份"
+},
+"Q325": {
+"pass": true,
+"note": ""
+},
+"Q326": {
+"pass": false,
+"note": "存放预先混合的化合物"
+},
+"Q327": {
+"pass": true,
+"note": ""
+},
+"Q328": {
+"pass": true,
+"note": ""
+},
+"Q329": {
+"pass": true,
+"note": ""
+},
+"Q330": {
+"pass": false,
+"note": "说成预先混合，又说之后才混合，自相矛盾"
+},
+"Q331": {
+"pass": true,
+"note": ""
+},
+"Q332": {
+"pass": false,
+"note": "存放已配好的混合物，没有分隔"
+},
+"Q333": {
+"pass": true,
+"note": ""
+},
+"Q334": {
+"pass": false,
+"note": "说成预先混合，又说之后才混合，自相矛盾"
+},
+"Q335": {
+"pass": false,
+"note": "存放预先混合的化合物"
+},
+"Q336": {
+"pass": false,
+"note": "存放预混物，靠催化剂引发，未说各组分分开；拿不准"
+},
+"Q337": {
+"pass": true,
+"note": "拿不准"
+},
+"Q338": {
+"pass": false,
+"note": "没说定期或及早进行，只说选定时间；拿不准"
+},
+"Q339": {
+"pass": true,
+"note": ""
+},
+"Q340": {
+"pass": true,
+"note": ""
+},
+"Q341": {
+"pass": false,
+"note": "检测到雪崩后才引爆"
+},
+"Q342": {
+"pass": false,
+"note": "说不需封路，也没说有意引发小雪崩"
+},
+"Q343": {
+"pass": false,
+"note": "检测到雪崩后才引爆"
+},
+"Q344": {
+"pass": false,
+"note": "发现雪崩迹象后才引爆，靠传感器网"
+},
+"Q345": {
+"pass": true,
+"note": "拿不准"
+},
+"Q346": {
+"pass": false,
+"note": "没说及早定期引发小雪崩；拿不准"
+},
+"Q347": {
+"pass": false,
+"note": "检测到雪崩后才引爆"
+},
+"Q348": {
+"pass": true,
+"note": ""
+},
+"Q349": {
+"pass": true,
+"note": ""
+},
+"Q350": {
+"pass": true,
+"note": ""
+},
+"Q351": {
+"pass": true,
+"note": ""
+},
+"Q352": {
+"pass": true,
+"note": "拿不准"
+},
+"Q353": {
+"pass": false,
+"note": "把轴说成与所有弧等距的线，不是共同圆心；拿不准"
+},
+"Q354": {
+"pass": true,
+"note": "拿不准"
+},
+"Q355": {
+"pass": true,
+"note": ""
+},
+"Q356": {
+"pass": true,
+"note": ""
+},
+"Q357": {
+"pass": true,
+"note": ""
+},
+"Q358": {
+"pass": true,
+"note": ""
+},
+"Q359": {
+"pass": true,
+"note": ""
+},
+"Q360": {
+"pass": true,
+"note": ""
+},
+"Q361": {
+"pass": false,
+"note": "依赖已知的同步日期"
+},
+"Q362": {
+"pass": false,
+"note": "依赖外部参考事件"
+},
+"Q363": {
+"pass": true,
+"note": ""
+},
+"Q364": {
+"pass": false,
+"note": "只说按变化图案对齐，没说逐小时移动并取最佳匹配；拿不准"
+},
+"Q365": {
+"pass": false,
+"note": "只说按变化图案对齐，没说逐小时移动并取最佳匹配；拿不准"
+},
+"Q366": {
+"pass": true,
+"note": ""
+},
+"Q367": {
+"pass": false,
+"note": "只说按变化图案对齐，没说逐小时移动并取最佳匹配；拿不准"
+},
+"Q368": {
+"pass": true,
+"note": ""
+},
+"Q369": {
+"pass": false,
+"note": "用GPS校钟，不能修正旧记录"
+},
+"Q370": {
+"pass": true,
+"note": ""
+},
+"Q371": {
+"pass": true,
+"note": ""
+},
+"Q372": {
+"pass": true,
+"note": ""
+},
+"Q373": {
+"pass": true,
+"note": "拿不准"
+},
+"Q374": {
+"pass": true,
+"note": ""
+},
+"Q375": {
+"pass": false,
+"note": "弹簧锁定，没有搜索和缠绕"
+},
+"Q376": {
+"pass": false,
+"note": "没有搜索动作"
+},
+"Q377": {
+"pass": true,
+"note": "拿不准"
+},
+"Q378": {
+"pass": true,
+"note": ""
+},
+"Q379": {
+"pass": false,
+"note": "弹簧夹，没有搜索和缠绕"
+},
+"Q380": {
+"pass": true,
+"note": "拿不准"
+},
+"Q381": {
+"pass": false,
+"note": "弹性段贴住柱子，没有搜索和缠绕"
+},
+"Q382": {
+"pass": true,
+"note": "拿不准"
+},
+"Q383": {
+"pass": false,
+"note": "没有搜索动作"
+},
+"Q384": {
+"pass": true,
+"note": ""
+},
+"Q385": {
+"pass": true,
+"note": ""
+},
+"Q386": {
+"pass": true,
+"note": ""
+},
+"Q387": {
+"pass": true,
+"note": ""
+},
+"Q388": {
+"pass": true,
+"note": ""
+},
+"Q389": {
+"pass": true,
+"note": ""
+},
+"Q390": {
+"pass": true,
+"note": ""
+},
+"Q391": {
+"pass": true,
+"note": ""
+},
+"Q392": {
+"pass": true,
+"note": ""
+},
+"Q393": {
+"pass": true,
+"note": ""
+},
+"Q394": {
+"pass": true,
+"note": ""
+},
+"Q395": {
+"pass": true,
+"note": ""
+},
+"Q396": {
+"pass": true,
+"note": ""
+},
+"Q397": {
+"pass": true,
+"note": "拿不准"
+},
+"Q398": {
+"pass": false,
+"note": "倒U管靠进水积压，不是虹吸"
+},
+"Q399": {
+"pass": false,
+"note": "锥形水箱，不能产生突然冲水"
+},
+"Q400": {
+"pass": false,
+"note": "只说弯管处突然冲出，没有虹吸作用"
+},
+"Q401": {
+"pass": false,
+"note": "只说弯管处突然冲出，没有虹吸作用"
+},
+"Q402": {
+"pass": false,
+"note": "锥形水箱，不能产生突然冲水"
+},
+"Q403": {
+"pass": true,
+"note": "拿不准"
+},
+"Q404": {
+"pass": false,
+"note": "锥形水箱，不能产生突然冲水"
+},
+"Q405": {
+"pass": false,
+"note": "锥形水箱，不能产生突然冲水"
+},
+"Q406": {
+"pass": false,
+"note": "只说到弯处突然冲出，没有说明虹吸把箱抽空；拿不准"
+},
+"Q407": {
+"pass": false,
+"note": "只说到弯处突然冲出，没有说明虹吸把箱抽空；拿不准"
+},
+"Q408": {
+"pass": false,
+"note": "锥形水箱从宽顶溢出，不是虹吸"
+},
+"Q409": {
+"pass": true,
+"note": ""
+},
+"Q410": {
+"pass": false,
+"note": "没说迎风爬升和空速得以保持；拿不准"
+},
+"Q411": {
+"pass": false,
+"note": "没说迎风爬升、顺风俯冲和转向"
+},
+"Q412": {
+"pass": false,
+"note": "没说迎风爬升和空速得以保持；拿不准"
+},
+"Q413": {
+"pass": true,
+"note": ""
+},
+"Q414": {
+"pass": false,
+"note": "靠固定角度直飞，不可行"
+},
+"Q415": {
+"pass": false,
+"note": "只优化机翼，没有能量来源"
+},
+"Q416": {
+"pass": false,
+"note": "只优化机翼，没有能量来源"
+},
+"Q417": {
+"pass": false,
+"note": "没说迎风爬升和空速得以保持；拿不准"
+},
+"Q418": {
+"pass": false,
+"note": "没说迎风爬升、顺风俯冲"
+},
+"Q419": {
+"pass": false,
+"note": "只说盘旋，没说迎风爬升、顺风俯冲"
+},
+"Q420": {
+"pass": true,
+"note": "拿不准"
+},
+"Q421": {
+"pass": true,
+"note": ""
+},
+"Q422": {
+"pass": true,
+"note": ""
+},
+"Q423": {
+"pass": false,
+"note": "只是圆边，不是锯齿、流苏或多孔柔性边"
+},
+"Q424": {
+"pass": false,
+"note": "只是圆边，不是锯齿、流苏或多孔柔性边"
+},
+"Q425": {
+"pass": true,
+"note": ""
+},
+"Q426": {
+"pass": false,
+"note": "加小导流片，不是锯齿、流苏或多孔柔性边；拿不准"
+},
+"Q427": {
+"pass": false,
+"note": "加挡板，不是锯齿、流苏或多孔柔性边"
+},
+"Q428": {
+"pass": true,
+"note": ""
+},
+"Q429": {
+"pass": true,
+"note": ""
+},
+"Q430": {
+"pass": false,
+"note": "圆边，没说是后缘，也不是锯齿、流苏边；拿不准"
+},
+"Q431": {
+"pass": false,
+"note": "只是圆边，不是锯齿、流苏或多孔柔性边"
+},
+"Q432": {
+"pass": true,
+"note": ""
+},
+"Q433": {
+"pass": true,
+"note": ""
+},
+"Q434": {
+"pass": false,
+"note": "布或网任选，布可能只是封闭面，没说细线拦截；拿不准"
+},
+"Q435": {
+"pass": true,
+"note": ""
+},
+"Q436": {
+"pass": false,
+"note": "主要收集雨水"
+},
+"Q437": {
+"pass": true,
+"note": ""
+},
+"Q438": {
+"pass": false,
+"note": "用布收集，没有雾可穿过的细网结构"
+},
+"Q439": {
+"pass": false,
+"note": "主要收集雨水"
+},
+"Q440": {
+"pass": true,
+"note": ""
+},
+"Q441": {
+"pass": true,
+"note": ""
+},
+"Q442": {
+"pass": true,
+"note": ""
+},
+"Q443": {
+"pass": false,
+"note": "布或网任选，布可能只是封闭面，没说细线拦截；拿不准"
+},
+"Q444": {
+"pass": false,
+"note": "主要收集雨水，雾只是次要来源"
+},
+"Q445": {
+"pass": false,
+"note": "纸盖住孔，光斑为孔的形状，没有成像"
+},
+"Q446": {
+"pass": false,
+"note": "投射影子和孔的图案，不是太阳像"
+},
+"Q447": {
+"pass": true,
+"note": ""
+},
+"Q448": {
+"pass": false,
+"note": "纸板贴着纸，没有距离，且说像由孔形决定；拿不准"
+},
+"Q449": {
+"pass": true,
+"note": ""
+},
+"Q450": {
+"pass": true,
+"note": ""
+},
+"Q451": {
+"pass": true,
+"note": ""
+},
+"Q452": {
+"pass": false,
+"note": "说像是更小更暗的圆，不能显示月牙形"
+},
+"Q453": {
+"pass": true,
+"note": "拿不准"
+},
+"Q454": {
+"pass": true,
+"note": ""
+},
+"Q455": {
+"pass": true,
+"note": ""
+},
+"Q456": {
+"pass": false,
+"note": "说学生透过孔看太阳像，且说成圆形暗斑"
+},
+"Q457": {
+"pass": false,
+"note": "依赖专人听声，没说声音停止即撤离；拿不准"
+},
+"Q458": {
+"pass": true,
+"note": ""
+},
+"Q459": {
+"pass": false,
+"note": "振动传感器，没有表示正常工作的持续声音"
+},
+"Q460": {
+"pass": true,
+"note": ""
+},
+"Q461": {
+"pass": false,
+"note": "另加传感器只在故障时报警，没有持续正常声"
+},
+"Q462": {
+"pass": false,
+"note": "振动传感器，没有表示正常工作的持续声音"
+},
+"Q463": {
+"pass": false,
+"note": "振动传感器，没有表示正常工作的持续声音"
+},
+"Q464": {
+"pass": false,
+"note": "故障时靠另一个无声信号，不可行"
+},
+"Q465": {
+"pass": true,
+"note": ""
+},
+"Q466": {
+"pass": false,
+"note": "另加传感器只在故障时报警，没有持续正常声"
+},
+"Q467": {
+"pass": false,
+"note": "另加传感器只在故障时报警，没有持续正常声"
+},
+"Q468": {
+"pass": false,
+"note": "说这声音用来提示有气体，含义混乱；拿不准"
+},
+"Q469": {
+"pass": false,
+"note": "只加2厘米，远少于总损失"
+},
+"Q470": {
+"pass": false,
+"note": "误算每侧只损失10厘米，没说缓冲至少一米"
+},
+"Q471": {
+"pass": true,
+"note": ""
+},
+"Q472": {
+"pass": true,
+"note": "拿不准"
+},
+"Q473": {
+"pass": false,
+"note": "先剪掉两端，反而损失录音"
+},
+"Q474": {
+"pass": false,
+"note": "只加长两厘米，不够"
+},
+"Q475": {
+"pass": false,
+"note": "只加2厘米，远少于总损失"
+},
+"Q476": {
+"pass": false,
+"note": "先剪掉两端，反而损失录音"
+},
+"Q477": {
+"pass": false,
+"note": "先剪掉两端，反而损失录音"
+},
+"Q478": {
+"pass": true,
+"note": ""
+},
+"Q479": {
+"pass": true,
+"note": "拿不准"
+},
+"Q480": {
+"pass": false,
+"note": "只加2厘米，远少于总损失"
+}
+}

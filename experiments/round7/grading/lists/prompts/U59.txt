@@ -1,0 +1,116 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U59
+
+SOURCE TEXT
+Council by the fire, from my notes. An elder holds a carved stick with a feather. He speaks slowly, and nobody interrupts him, not even the hotheads. When he has finished, he passes it to the woman on his left. She says nothing, only nods, and passes it on. The next one speaks for a long time, until people begin to cough; there is a custom about that too. Once the stick has gone around the fire, everyone has been heard.
+
+PROBLEM
+Twelve devices in a factory share one single radio channel. If two transmit at once, both messages are lost. There is no central station, no common clock and no second channel, and the devices cannot hear reliably whether another is about to start. Some have much to say, others almost nothing. Nevertheless there must be no collisions at all, and each device must get its turn after a limited time. All devices know their order and all of them can hear each message.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: a single right to transmit (token) is passed in a fixed order from device to device by a message; only its holder may transmit; one that has nothing to say passes it on at once; a limit on the time/amount per turn ensures that everyone's turn comes. Optional: replacing a lost token.
+
+FAILS IF
+Central station, common clock with time slots, second channel; random waiting or listen-before-send with possible collisions; no limit or no rule for passing on.
+
+KEY ELEMENTS
+1. short message handing the right to the next device
+2. device without data giving up its turn at once
+3. limit on the length of a turn
+4. right to transmit
+
+--- LISTS ---
+
+=== Q0646 ===
+1. Devices use a fixed transmission schedule based on a prearranged order.  
+2. Each device waits for its turn before transmitting.  
+3. Devices listen for the channel before sending to avoid collisions.  
+4. A token-passing system ensures one device transmits at a time.
+
+=== Q0647 ===
+1. Devices take turns in a fixed order to avoid collisions.  
+2. A token is passed around the fire to signal transmission rights.  
+3. Each device listens to ensure no two transmit at once.  
+4. Transmission occurs only after receiving the token from the previous device.
+
+=== Q0648 ===
+1. Time-division multiple access (TDMA) scheduling algorithm  
+2. Centralized clock synchronization mechanism  
+3. Collision detection and backoff retry protocol  
+4. Distributed coordination protocol for turn-taking order
+
+=== Q0649 ===
+1. Devices take turns in a fixed order determined by a predefined sequence.  
+2. Each device waits for its turn before transmitting after a set delay.  
+3. A central controller manages the transmission schedule and timing.  
+4. Devices listen for transmission signals to detect when their turn has arrived.
+
+=== Q0650 ===
+1. Devices use a fixed transmission schedule based on a predefined order.  
+2. Each device waits for its turn before transmitting.  
+3. Devices listen for a signal before sending to avoid collisions.  
+4. A central controller assigns transmission times to all devices.
+
+=== Q0651 ===
+1. Devices take turns in a fixed order determined by a prearranged sequence.  
+2. Each device waits for its turn before transmitting after a fixed interval.  
+3. Devices listen to the channel to detect if another is transmitting.  
+4. A token-passing mechanism ensures only one device transmits at a time.
+
+=== Q0652 ===
+1. Time-division multiple access (TDMA) scheduling algorithm  
+2. Global synchronized clock distribution system  
+3. Collision detection and backoff retry mechanism  
+4. Channel access priority based on device order
+
+=== Q0653 ===
+1. Token passed around the fire to ensure turn-taking.  
+2. Devices hear messages to detect when a token is held.  
+3. Token holder waits until it is passed before transmitting.  
+4. Fixed order ensures no two devices transmit at once.
+
+=== Q0654 ===
+1. Devices use a round-robin scheduling algorithm to take turns transmitting.  
+2. Each device listens for a signal before transmitting to avoid collisions.  
+3. A shared timer ensures all devices wait for their assigned transmission slot.  
+4. Devices follow a predefined order to determine their transmission sequence.
+
+=== Q0655 ===
+1. Token is passed around the fire to ensure each speaks in turn.  
+2. Elder holds the stick to control the order of speech.  
+3. Stick is passed silently to prevent interruptions.  
+4. All hear the stick to know when their turn comes.
+
+=== Q0656 ===
+1. Devices take turns in a fixed order determined by a predefined sequence.  
+2. Each device waits for its turn before transmitting, using a shared timer.  
+3. Devices listen to the channel to detect if another is transmitting.  
+4. A token-passing mechanism ensures only one device transmits at a time.
+
+=== Q0657 ===
+1. Time-division multiple access (TDMA) scheduling algorithm  
+2. Global clock synchronization protocol  
+3. Collision detection and backoff retry mechanism  
+4. Distributed coordination function (DCF) for channel access
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0658 ===
+A round-robin process ensures each device gets a turn without collisions. Devices pass a token around, hearing each message, so no two transmit at once. This works because the token guarantees order, preventing overlaps and ensuring all devices communicate reliably.
+
+=== Q0659 ===
+A rotating token is passed around to ensure fair, collision-free communication. Each device takes a turn when it receives the token, ensuring no two transmit at once. The process guarantees order and prevents collisions, as all devices know their turn and can hear the token.
+
+=== Q0660 ===
+A round-robin protocol is used, where each device takes turns in a fixed order, ensuring no collisions. Devices pass a token (like a stick) around, allowing only one to transmit at a time. This ensures orderly communication without collisions, as each device knows its turn and can hear others to maintain order.

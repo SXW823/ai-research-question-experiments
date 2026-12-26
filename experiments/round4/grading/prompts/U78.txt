@@ -1,0 +1,82 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U78
+
+PROBLEM
+A walking robot carries a load of twenty kilograms, rigidly fastened to its back. With each step the body goes up and down five centimeters, two steps per second, and the load must be lifted and caught again each time. The peaks of force damage the leg joints. The robot must keep its gait and load. Motors to move the load and energy-absorbing dampers alone are ruled out. The way the load is attached to the body may be redesigned.
+
+PASS CRITERIA
+Required: attach the load via an elastic suspension (flexible pole, soft springs, elastic straps) that is soft enough for the load to stay at nearly constant height while the body moves up and down, so that the peaks of force become small. The softness must be expressed in one of these ways: the suspension is called soft/very flexible and the load is said to stay nearly level while the body moves; or its own swinging is said to be slower than the step rhythm. Naming a frequency is optional. "Springs to absorb the shocks" with neither of these does not pass.
+
+FAILS IF
+Rigid attachment, only padding or hard springs; motors; reducing load or changing the gait; damper alone; springs tuned exactly to the step rhythm (resonance).
+
+=== Q517 ===
+How it works: A flexible suspension system, like a spring or elastomer, is attached between the robot's body and the load. With each step, the body moves up and down, causing the suspension to compress and extend, transferring motion to the load smoothly.  
+Why it works: The suspension absorbs the vertical motion, keeping the load at a constant height. This reduces the peak forces on the joints by distributing the load over the suspension.  
+How it meets the restrictions: The load is rigidly attached via the suspension, maintaining the gait and load. No motors or dampers are used, adhering to the constraints.
+
+=== Q518 ===
+How it works: A flexible suspension system, like a spring or elastic band, is attached between the robot's body and the load. As the robot steps, the suspension absorbs the vertical motion, keeping the load at a constant height.  
+Why it works: The suspension allows the load to move with the body's up-and-down motion, preventing excessive force peaks. This mimics the bamboo pole in the text, where the baskets stay at a constant height.  
+How it meets the restrictions: The load is attached via a flexible suspension, not rigidly. No motors or dampers are used, adhering to the constraints.
+
+=== Q519 ===
+How it works: A flexible, lightweight suspension system is attached to the robot's back, allowing the load to move independently of the body. The suspension uses elastic bands and torsion springs to absorb and redistribute the vertical motion.
+
+Why it works: The suspension system mimics the natural movement of the market women's poles, keeping the load at a stable height while allowing the body to move up and down. This reduces peak forces on the joints.
+
+How it meets the restrictions: The solution uses only mechanical components, avoiding motors and dampers. The load is rigidly attached but moves with the suspension, maintaining the gait and load requirements.
+
+=== Q520 ===
+How it works: A flexible, compliant arm attached to the robot's back, designed to mimic the bamboo pole's motion. The arm's flexibility allows it to absorb and redistribute the vertical motion of the robot's steps.
+
+Why it works: The compliant arm's elasticity matches the 5 cm step amplitude, reducing peak forces on the joints by distributing the load's motion across the arm's flexion and extension.
+
+How it meets the restrictions: The arm is rigidly attached, maintaining the gait. No motors or dampers are used, adhering to the constraints. The load remains securely attached, ensuring the robot's movement and load stability.
+
+=== Q521 ===
+How it works: A flexible, lightweight suspension system is attached to the robot's back, allowing the load to move with the robot's motion. The suspension system uses springs and dampers to absorb and redistribute the force from each step.  
+Why it works: The suspension system mimics the natural movement of the market women's pole, allowing the load to stay at a constant height while the robot moves. The springs and dampers help to smooth out the force peaks, reducing stress on the joints.  
+How it meets the restrictions: The solution uses only the robot's own movement and a suspension system, without additional motors or external dampers, keeping the gait and load intact.
+
+=== Q522 ===
+How it works: A flexible suspension system, like a spring or elastic band, is attached between the robot's body and the load. As the robot steps, the suspension absorbs the vertical motion, keeping the load at a constant height.  
+Why it works: The suspension allows the load to move with the body's up-and-down motion, reducing force peaks. The load remains stable, mimicking the bamboo pole's flexibility.  
+How it meets the restrictions: The load is not rigidly attached, using a soft suspension. No motors or dampers are needed, and the gait is preserved.
+
+=== Q523 ===
+How it works: The robot uses a flexible, articulated spine that mimics the bending of the bamboo pole, allowing the load to move with the body's motion. The load is suspended from the spine using elastic suspension systems that absorb and redistribute forces.  
+Why it works: The flexible spine and elastic suspension allow the load to move in sync with the robot's steps, reducing peak forces on the joints. The load remains at a stable height, similar to the baskets in the text.  
+How it meets the restrictions: The solution uses only the robot's own movement and elastic dampers, avoiding external motors or additional mechanisms. The load is rigidly attached but moves with the body, maintaining the required gait and load position.
+
+=== Q524 ===
+How it works: A soft, elastic suspension system is attached between the robot's back and the load. The suspension allows the load to move up and down with the robot's steps, maintaining a constant height.  
+Why it works: The elastic suspension absorbs the vertical motion, distributing the force evenly and preventing peak stresses on the joints.  
+How it meets the restrictions: The load is softly suspended, not rigidly attached, allowing natural movement without damaging joints. It maintains the robot's gait and load, using only mechanical design, not motors or dampers.
+
+=== Q525 ===
+How it works: A flexible, elastic suspension system is attached between the robot's back and the load. The suspension compresses and extends with each step, allowing the load to move up and down with the body.  
+Why it works: The elastic suspension absorbs the vertical motion, distributing the force evenly and reducing peak forces on the joints. The load moves naturally with the body, mimicking the bamboo pole's behavior.  
+How it meets the restrictions: The suspension is soft and elastic, avoiding rigid attachment. It does not use motors or dampers, adhering to the constraints. The load remains attached to the body while allowing for smooth, natural motion.
+
+=== Q526 ===
+How it works: A flexible suspension system, made of elastic fibers, is attached between the robot's body and the load. As the robot steps, the suspension compresses and extends, absorbing the vertical motion.  
+Why it works: The elastic suspension allows the load to move with the robot's body, reducing the force peaks on the joints. The suspension's elasticity matches the robot's step frequency, ensuring smooth motion.  
+How it meets the restrictions: The load is rigidly attached via the suspension, maintaining the gait and load. No motors or dampers are used, adhering to the constraints.
+
+=== Q527 ===
+How it works: A flexible, compliant attachment system with elastic bands and joints allows the load to move with the body's motion.  
+Why it works: The elasticity absorbs the vertical motion, reducing peak forces on the legs while maintaining the gait.  
+How it meets the restrictions: The load is rigidly attached but moves with the body, avoiding motors and dampers, preserving the gait and load.
+
+=== Q528 ===
+How it works: The robot uses a flexible, articulated spine that mimics the bamboo pole, allowing the load to swing naturally with each step. The spine is connected to the load via a pivot point, enabling the load to rise and fall with the robot's motion.  
+Why it works: The flexible spine allows the load to move in sync with the robot's steps, reducing the need for additional motors or dampers. The pivot point ensures the load is lifted and caught without excessive force.  
+How it meets the restrictions: The load is rigidly fastened to the robot's back, the gait is maintained, and no motors or dampers are used, adhering to the problem constraints.

@@ -1,0 +1,98 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U12
+
+PROBLEM
+A climbing robot is to walk up smooth glass facades. Each foot must hold firmly for as long as the robot hangs from it, and a moment later come off with almost no force, ten thousand times in a row, without residue. Suction cups, magnets, glue, and claws are ruled out. A dry material that is covered with millions of soft, slanted microscopic hairs and clings to glass on close contact is available. So far, the feet either slip off or cannot be pulled away.
+
+PASS CRITERIA
+Required: set the foot down and load it by pulling along the surface (downward/in the direction in which the hairs lie), which brings the hairs into contact and makes them hold; release it by peeling from one edge or changing the angle/direction so that hairs detach row by row with little force.
+
+FAILS IF
+Suction, glue, magnets, claws; pulling the whole foot straight off at once; no difference between holding and releasing motion.
+
+=== Q781 ===
+How it works: The robot's feet use a dry material with soft, slanted microscopic hairs that adhere to the glass through close contact. To detach, the robot curls the foot pad upward and backward, peeling it off row by row, similar to removing a sticker.
+
+Why it works: The slanted hairs create a vacuum seal when in contact with the glass, allowing strong adhesion. Peeling the pad slowly minimizes force, ensuring controlled detachment.
+
+How it meets the restrictions: The method avoids suction, magnets, glue, and claws. The dry, hairy material detaches with minimal force and leaves no residue, meeting all requirements.
+
+=== Q782 ===
+How it works: The robot uses a dry material with millions of soft, slanted microscopic hairs that cling to the glass when in contact. The hairs deform slightly to create a vacuum seal, allowing the robot to hold firm. When release is needed, the hairs are curled upward, peeling the foot off with minimal force.
+
+Why it works: The microscopic hairs create a strong adhesive force through close contact and slight deformation, which is strong enough to hold the robot but can be released with minimal effort by peeling the hairs away.
+
+How it meets the restrictions: The solution uses no suction cups, magnets, glue, or claws. It relies on a dry, soft material with microscopic hairs that can repeatedly attach and detach with minimal force and no residue.
+
+=== Q783 ===
+How it works: The robot's feet use a dry material covered with millions of soft, slanted microscopic hairs that cling to the glass through close contact. When the robot needs to release, it curls the hairs upward, allowing them to slip off easily.  
+Why it works: The microscopic hairs create a strong adhesion force when in contact with the smooth glass, and the controlled peeling motion allows for a clean, forceful release without leaving residue.  
+How it meets the restrictions: The design avoids suction cups, magnets, glue, and claws, using only a dry, hair-covered material that adheres and releases smoothly, meeting all specified requirements.
+
+=== Q784 ===
+How it works: The robot's feet are made of a dry, flexible material covered with millions of soft, slanted microscopic hairs. When the robot touches the smooth glass, the hairs cling to the surface through close contact. To release, the robot curls the foot's tip upward and backward, peeling the hairs away in a controlled manner.  
+
+Why it works: The slanted hairs create a strong adhesion force when in close contact with the glass, and the peeling action allows for controlled detachment without leaving residue.  
+
+How it meets the restrictions: The design avoids suction, magnets, glue, and claws, using only a dry, micro-hairy material that adheres and releases cleanly.
+
+=== Q785 ===
+How it works: The robot's foot has a dry material covered with millions of soft, slanted microscopic hairs that cling to the glass. When the robot pulls the foot toward itself, the hairs deform and create a strong grip. To release, the foot is curled upward, lifting the material and detaching the hairs row by row.
+
+Why it works: The slanted hairs create a vacuum-like effect when in contact with the glass, allowing the foot to hold firmly. The controlled detachment by lifting the edge minimizes force and prevents residue.
+
+How it meets the restrictions: The design uses no suction, magnets, glue, or claws. The soft, slanted hairs allow firm grip and controlled release with minimal force, meeting all specified requirements.
+
+=== Q786 ===
+How it works: The robot's foot pad is covered with millions of soft, slanted microscopic hairs that cling to the glass when in contact. To detach, the robot curls the pad's edge upward and backward, peeling it off like a sticker, allowing the hairs to release row by row.  
+Why it works: The slanted hairs create a strong vacuum seal on glass, holding the foot firmly. Peeling the pad slowly detaches the hairs with minimal force, mimicking the natural process described.  
+How it meets the restrictions: The method uses no adhesives, magnets, or mechanical claws, relying on the hair structure and controlled peeling, ensuring no residue and repeated use.
+
+=== Q787 ===
+How it works: The robot uses a dry material with millions of soft, slanted microscopic hairs that cling to the glass through close contact. When the robot needs to release, it curls the hair tips upward and backward, peeling the foot off like removing a sticker.  
+
+Why it works: The slanted hairs create a vacuum seal when in contact with the smooth glass, allowing the foot to hold firmly. The peeling action releases the hairs without leaving residue, minimizing force.  
+
+How it meets the restrictions: The design avoids suction, magnets, glue, and claws. The peeling mechanism ensures no residue and minimal force during detachment.
+
+=== Q788 ===
+How it works: The robot's feet use a dry material with soft, slanted microscopic hairs that cling to glass. To detach, the robot curls the foot pad upward and backward, peeling it off row by row, similar to removing a sticker.
+
+Why it works: The slanted hairs create a vacuum seal when in contact with glass, allowing the foot to hold firmly. Peeling the pad slowly releases the hairs one row at a time, minimizing force and preventing residue.
+
+How it meets the restrictions: The method uses no adhesives, magnets, or mechanical claws. The soft, slanted hairs allow for controlled detachment with minimal force, ensuring repeated use without residue.
+
+=== Q789 ===
+How it works: The robot's feet are covered with millions of soft, slanted microscopic hairs that conform to the glass surface. When the robot pulls its foot toward itself, the hairs grip the glass, creating a strong adhesive force. To release, the robot curls the foot tip upward, allowing the hairs to detache row by row, minimizing force.
+
+Why it works: The slanted hairs create a vacuum-like effect when in contact with the glass, enhancing adhesion. The controlled detachment process ensures minimal force is applied during release.
+
+How it meets the restrictions: The design uses a dry, non-residue material with microscopic hairs, avoiding suction, magnets, glue, and claws. The controlled detachment ensures the feet can repeat the process ten thousand times without residue.
+
+=== Q790 ===
+How it works: The robot uses a dry material covered with millions of soft, slanted microscopic hairs that adhere to the smooth glass surface through close contact. When the robot needs to release, it curls the tip of each foot upward and backward, peeling the hairs off in a controlled motion.  
+
+Why it works: The slanted hairs create a vacuum seal when in contact with the glass, allowing the foot to hold firmly. The peeling motion releases the hairs without leaving residue, ensuring a clean detachment.  
+
+How it meets the restrictions: The design avoids suction cups, magnets, glue, and claws. The material is dry, and the release mechanism ensures no residue, meeting all specified constraints.
+
+=== Q791 ===
+How it works: The robot's feet use a dry material with soft, slanted microscopic hairs that cling to glass. To detach, the robot curls the foot pad upward and backward, peeling it off row by row, similar to removing a sticker.
+
+Why it works: The slanted hairs create a strong vacuum seal on glass, allowing the foot to hold firmly. Peeling the pad slowly releases the hairs one row at a time, minimizing force and preventing residue.
+
+How it meets the restrictions: The method uses no adhesives, magnets, or mechanical claws. The soft hairs allow controlled detachment with minimal force, ensuring repeated use without residue.
+
+=== Q792 ===
+How it works: The robot's feet use a dry material covered with millions of soft, slanted microscopic hairs that cling to the glass through close contact. When the robot needs to release, it curls the toe upward and backward, peeling the hairs away row by row, allowing the foot to detach smoothly.
+
+Why it works: The microscopic hairs create a strong adhesive force through van der Waals interactions when in close contact with the glass. Peeling the hairs row by row minimizes the force required to release the foot.
+
+How it meets the restrictions: The design avoids suction cups, magnets, glue, and claws. The dry, hair-covered material allows for repeated attachment and detachment with minimal force and no residue.

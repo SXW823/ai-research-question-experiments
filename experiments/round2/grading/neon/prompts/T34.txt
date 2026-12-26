@@ -1,0 +1,103 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T34
+
+PROBLEM
+Two thousand battery-powered sensors have been scattered at random over a field. To save energy, only a few should be awake, spread out so that every sleeping sensor has an awake one next to it, but no two awake ones are neighbors. All sensors are identical and do not know their position or number. There is no central station. Each can send a weak signal that reaches only its direct neighbors, and can measure how strongly it receives such signals.
+
+PASS REQUIRES
+Each sensor sends an inhibiting signal to its neighbors; small random differences (random value/random waiting time) are amplified or decide: the one that wins stays awake and keeps signaling, neighbors that receive the signal go to sleep; sensors that hear no awake neighbor become awake.
+
+FAILS IF
+Central station, positions, fixed duty schedule or random sleeping without neighbor inhibition; two adjacent awake sensors not prevented.
+
+=== N361 ===
+How it works: Sensors use a distributed algorithm to broadcast signals. Each sensor listens for signals and becomes awake if it receives a strong signal from a neighbor. It then broadcasts its own signal. If no signal is received, it becomes awake and broadcasts.
+
+Why it works: The algorithm ensures that awake sensors are spaced out, as they only activate when they detect a neighbor's signal, preventing two awake sensors from being neighbors.
+
+How it meets the restrictions: No central control is needed, sensors only communicate with direct neighbors, and the algorithm adapts to random placement and unknown numbers.
+
+=== N362 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks signals from neighbors. If a sensor receives weak signals, it becomes awake. If it receives strong signals, it remains asleep.  
+Why it works: This ensures awake sensors are spaced out, as strong signals from neighbors suppress activation. Only a few become awake, meeting the requirement.  
+How it meets the restrictions: No central control, no position knowledge, uses only direct neighbor communication, and conserves energy by minimizing awake sensors.
+
+=== N363 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks its neighbors' signals. If a sensor detects a stronger signal, it becomes asleep. If no strong signal is detected, it becomes awake.  
+Why it works: The algorithm ensures awake sensors are spaced out, as they only activate when no stronger signal is nearby, preventing clustering.  
+How it meets the restrictions: No central control, no position knowledge, and only direct neighbor communication are used.
+
+=== N364 ===
+How it works: Sensors randomly send weak signals to neighbors. Stronger signals indicate more active neighbors. Sensors compare signals; if a sensor receives a stronger signal, it becomes sleep. If it receives weaker signals, it becomes awake.  
+Why it works: The process mimics the fly's bristle formation, where a slight signal difference leads to a stable configuration. Stronger signals help sensors avoid clustering, ensuring awake sensors are spread out.  
+How it meets the restrictions: No central control, no position knowledge, only direct communication, and energy efficiency through minimal awake sensors.
+
+=== N365 ===
+How it works: Sensors use a decentralized algorithm to periodically check neighbors' signals. Each sensor becomes awake if it detects a weak signal from a neighbor, then sleeps. If no neighbor is awake, it becomes awake to cover the gap.
+
+Why it works: The algorithm ensures awake sensors are spaced to cover sleeping ones without overlapping. Weak signals allow detection without interference.
+
+How it meets the restrictions: No central control, sensors only communicate with neighbors, and signals are weak enough to avoid overloading.
+
+=== N366 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks signals from neighbors. If a sensor receives weak signals, it becomes awake. If it receives strong signals, it stays asleep.  
+Why it works: This ensures awake sensors are spread out, as strong signals from neighbors prevent clustering. Weak signals indicate sparse coverage, allowing sensors to wake up without over-concentration.  
+How it meets the restrictions: No central control, no position knowledge, only direct neighbor communication, and energy efficiency through selective awakening.
+
+=== N367 ===
+How it works: Sensors use a decentralized, iterative process to select awake nodes. Each sensor broadcasts a signal, and others measure it. Sensors with the weakest signals become awake, ensuring coverage.  
+Why it works: This mimics the bee dance and bristle formation, where signals guide selection. Weaker signals indicate isolation, so they become awake to cover gaps.  
+How it meets the restrictions: No central control, only direct neighbor communication, and no knowledge of total number. Awake sensors are spaced to avoid adjacency, ensuring coverage and energy efficiency.
+
+=== N368 ===
+How it works: Sensors randomly send weak signals to neighbors. Stronger signals indicate more active neighbors. Sensors compare signals to decide if they should wake up, ensuring no two awake sensors are adjacent.  
+Why it works: The signal comparison mimics the fly's bristle formation, where a slight advantage leads to awakening while maintaining spacing.  
+How it meets the restrictions: No central control, no position knowledge, only direct communication, and energy efficiency through sparse awakening.
+
+=== N369 ===
+How it works: Sensors use a distributed algorithm to periodically check neighbors' signals. Each sensor becomes awake if it detects no awake neighbors within a threshold. When awake, it broadcasts a signal to neighbors, marking them as "checked." If a sensor remains asleep, it waits until a neighbor becomes awake and then becomes asleep again.
+
+Why it works: The algorithm ensures awake sensors are spaced out, preventing neighbor conflicts. Signals are weak and only reach direct neighbors, maintaining privacy and energy efficiency.
+
+How it meets the restrictions: No central control, no position knowledge, signals only reach neighbors, and sensors conserve energy by alternating awake/sleep states.
+
+=== N370 ===
+How it works: Sensors use a decentralized algorithm to iteratively check neighbors. Each sensor randomly selects a neighbor to "wake" if it is sleeping. If a sensor is awake, it sends a signal to its neighbors, which use the signal strength to determine if they need to wake up. This process continues until all sleeping sensors have an awake neighbor.
+
+Why it works: The algorithm ensures coverage by leveraging signal strength and random selection, preventing over-concentration of awake sensors.
+
+How it meets the restrictions: No central control, no position knowledge, uses only direct neighbor communication, and avoids neighbor conflicts through signal strength and random selection.
+
+=== N371 ===
+How it works: Sensors use a distributed algorithm to elect a leader, which then spreads an awake pattern across the field, ensuring no two awake sensors are neighbors.  
+Why it works: The algorithm ensures coverage and spacing by iteratively placing awake sensors based on neighbor feedback, optimizing for energy and coverage.  
+How it meets the restrictions: No central control, uses only local communication, and adapts to random placement without global knowledge.
+
+=== N372 ===
+How it works: Sensors use a distributed algorithm where each sensor randomly selects neighbors to check signal strength. If a sensor detects weak signals from multiple neighbors, it becomes awake. Otherwise, it sleeps.  
+Why it works: This ensures awake sensors are spread out, as they only activate when surrounded by weak signals, preventing clustering.  
+How it meets the restrictions: No central control, no position knowledge, and only direct neighbor communication.
+
+=== N373 ===
+How it works: Sensors use a distributed algorithm to elect a leader, which then spreads an awake pattern across the field, ensuring no two awake sensors are adjacent.  
+Why it works: The algorithm ensures coverage with minimal awake sensors, using local communication to maintain spacing.  
+How it meets the restrictions: No central control, no position knowledge, and only direct neighbor communication are used.
+
+=== N374 ===
+How it works: Sensors use a distributed algorithm to randomly select a subset to be awake, ensuring no two are neighbors. Awake sensors broadcast their status, and sleeping sensors check neighbors to confirm coverage.  
+Why it works: The algorithm ensures coverage with minimal awake sensors by leveraging random selection and local communication, avoiding centralized control.  
+How it meets the restrictions: No central station is needed, sensors only communicate with neighbors, and the solution scales to 2000 sensors without prior knowledge.
+
+=== N375 ===
+How it works: Sensors randomly send weak signals to neighbors. Stronger signals indicate higher likelihood of becoming awake. Sensors compare signals and become awake if they receive a stronger signal than their neighbors, ensuring no two awake sensors are adjacent.
+
+Why it works: The process mimics the text's "whispering" mechanism, where a slight advantage in signal strength leads to awakening, preventing clustering. It self-organizes without central control.
+
+How it meets the restrictions: No central station, no position knowledge, only direct neighbor communication, and energy efficiency through minimal awake sensors.

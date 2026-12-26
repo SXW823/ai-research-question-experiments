@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U46
+
+PROBLEM
+A thin metal plate in a machine hums loudly at one fixed frequency. Heavy bolts for holding it are to be put only at places which do not move during the humming, so that they neither rattle loose nor change the vibration. Where these places are cannot be calculated, since the plate has an irregular shape. Measuring instruments, cameras, lasers and touching with the hand are not available. The plate can be laid level and made to hum at will. Ordinary household materials are at hand.
+
+PASS CRITERIA
+Required: strew fine loose grains (sand, salt, sugar) on the level plate; let it hum at its frequency; grains bounce away from moving places and collect at places that do not move (nodal lines); put the bolts there.
+
+FAILS IF
+Calculation, measuring instruments, touching; placing the bolts where the grains have disappeared; bolts at the center or edge by guess.
+
+=== Q289 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: When the plate vibrates, the strings at nodes (points of no movement) will stay taut, while those at antinodes (points of maximum movement) will loosen.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows identifying stable points for bolt placement.
+
+=== Q290 ===
+How it works: Place the plate on a flat surface and hum it. Spread loose grains like sand or salt on the plate. The grains will settle in motionless lines where the bolts should go.  
+Why it works: The humming causes the plate to vibrate. Grains settle in areas of minimal movement, indicating stable points.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and identifies stable points without touching or cameras.
+
+=== Q291 ===
+How it works: Use a string and a small weight to create a pendulum. Attach the string to the plate and let the pendulum swing. The points where the pendulum swings smoothly and consistently are the stable areas.  
+Why it works: The pendulum's motion is affected by the plate's shape and rigidity. Stable points do not disrupt the pendulum's swing, indicating they are fixed and do not move.  
+How it meets the restrictions: No instruments or cameras are needed. Only household materials are used, and the plate can be laid level and made to hum.
+
+=== Q292 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: The plate's vibration will cause strings over nodes (points of no movement) to stay taut, while those over antinodes (points of maximum movement) will loosen.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows determining stable points for bolts.
+
+=== Q293 ===
+How it works: Use a piece of string and a small weight to create a pendulum. Attach the string to the plate and let the pendulum swing. The points where the pendulum swings smoothly and consistently are the stable, non-moving areas.  
+Why it works: The pendulum's motion is influenced by the plate's rigidity. Stable areas allow the pendulum to swing without disturbance, indicating non-moving regions.  
+How it meets the restrictions: No electronic tools or measurements are needed. It uses simple materials and relies on physical interaction with the plate.
+
+=== Q294 ===
+How it works: Place the plate on a flat surface and hum it. Use sand or salt to mark the plate where it vibrates most. The static lines where the bolts should go will appear.  
+Why it works: The vibration causes the loose grains to settle in motionless areas, revealing the stable points.  
+How it meets the restrictions: No instruments or touch are needed. Sand/salt are household materials. The plate is laid level and hummed as required.
+
+=== Q295 ===
+How it works: Place the plate on a flat surface and hum it. Use sand or salt to mark where the grains settle. The settled grains indicate motionless areas. Use the humming plate and settled grains to identify bolt positions.  
+Why it works: Grains settle in areas with minimal vibration, indicating stable regions. The humming frequency remains constant, so settled grains show non-moving spots.  
+How it meets the restrictions: No instruments or touch are needed. Grains are used, and the plate is laid level and hummed as required.
+
+=== Q296 ===
+How it works: Attach strings to the plate at various points and stretch them to form a grid. Hum the plate and observe where the strings remain taut. These points are stable and do not vibrate.
+
+Why it works: Stable points on the plate do not vibrate, so the strings stay taut there. Vibrating areas cause the strings to loosen or break.
+
+How it meets the restrictions: Uses household materials, no instruments, and allows identification of non-vibrating areas for bolt placement.
+
+=== Q297 ===
+How it works: Place the plate on a flat surface and hum it. Spread loose grains like sand on the plate. The grains will settle in motionless areas where the plate doesn’t vibrate.  
+Why it works: Grains settle in regions of minimal vibration, indicating stable points. These areas correspond to the fixed, non-moving parts of the plate.  
+How it meets the restrictions: Uses only household materials, no measuring tools, and identifies stable points without disturbing the plate.
+
+=== Q298 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: When the plate vibrates, the strings will go slack at nodes (points of no movement). Taut strings indicate antinodes (points of maximum movement).  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows identifying stationary points for bolt placement.
+
+=== Q299 ===
+How it works: Place the plate on a flat surface and hum it. Spread loose grains like sand on the plate. The grains will settle in motionless areas where the plate doesn’t vibrate.  
+Why it works: Grains settle in regions of minimal vibration, indicating stable points. These areas correspond to the fixed, non-moving places where bolts should be placed.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows the plate to be hummed and observed.
+
+=== Q300 ===
+How it works: Place the plate on a flat surface and hum it. Use sand or salt to mark the plate where it vibrates most. The stationary points will form motionless lines where the bolts should be placed.  
+Why it works: Vibrations cause loose grains to move, while motionless areas keep the grains in place. These stationary lines indicate stable points unaffected by vibration.  
+How it meets the restrictions: Uses only household materials, no instruments, and allows manual placement of bolts after identifying stable areas.

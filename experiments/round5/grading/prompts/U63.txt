@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U63
+
+PROBLEM
+A guard robot must keep an eye on a wide square and be able to read name tags on it. Its computer can process only ten thousand image points at a time. If these are spread evenly over the entire square, no tag is legible. If they are concentrated on a small section, the robot misses everything else. More computing power and a second camera are ruled out. The camera can be turned quickly, and the distribution of the image points on the chip may be chosen freely.
+
+PASS CRITERIA
+Required: image points dense in a small central area and sparse/coarse over the wide rest; the coarse part detects movement or interesting things; then the camera turns quickly so that the dense center points there and reads the tag.
+
+FAILS IF
+More computing power, second camera; even distribution; sharp center with no wide coarse surroundings, or without turning toward the interesting place.
+
+=== Q913 ===
+How it works: The robot uses a single camera that rapidly scans the square, focusing sharply on a small central area (dense image points) while keeping the rest in a rough sketch (few image points).  
+Why it works: The sharp spot allows clear reading of name tags, while the rough sketch ensures the robot detects movement in the periphery.  
+How it meets the restrictions: It uses only one camera, no extra computing power, and adheres to the ten thousand image point limit by concentrating them where needed.
+
+=== Q914 ===
+How it works: The robot uses a single camera with a movable lens to scan the square in a grid pattern, focusing on small sections sequentially.  
+Why it works: By focusing on small, sharp areas, the robot can read name tags when they are in the focused region, while the rest remains in a rough sketch.  
+How it meets the restrictions: It uses one camera, no extra computing power, and focuses within the 10,000 image points limit by scanning efficiently.
+
+=== Q915 ===
+How it works: The robot focuses its camera on a small area where name tags are likely, using dense image points there. It quickly turns the camera to scan the wide square, using few image points in the surrounding areas.  
+Why it works: Dense image points in the center ensure name tags are legible, while few image points in the surroundings allow the robot to detect movement in the coarse area.  
+How it meets the restrictions: It uses only ten thousand image points, concentrates them where needed, and turns the camera quickly to cover the square.
+
+=== Q916 ===
+How it works: The robot uses a single camera with a movable lens to scan the square in a grid pattern, capturing images in rapid succession. Each image focuses on a small section, and the computer processes the most relevant points in each section.  
+Why it works: By scanning in a grid, the robot ensures all areas are covered, and the computer processes only the most relevant points, avoiding the need for excessive computation.  
+How it meets the restrictions: The camera can be turned quickly, and the image points are concentrated in small sections, meeting the processing limit and ensuring legibility.
+
+=== Q917 ===
+How it works: The robot focuses its camera on a small section where name tags are likely, using dense image points there. It quickly turns to scan the rest of the square with few image points.  
+Why it works: Dense points ensure name tags are legible, while sparse points cover the wide area, allowing the robot to detect movement without exceeding its processing limit.  
+How it meets the restrictions: It uses only ten thousand image points, concentrates them where needed, and turns the camera quickly to scan the square.
+
+=== Q918 ===
+How it works: The robot uses a single camera that rapidly scans the square, shifting focus to different sections. It concentrates image processing on a small area at a time, using a dynamic focus algorithm to highlight potential name tag locations.  
+Why it works: By rapidly scanning and focusing, the robot can detect movement and concentrate processing on likely areas where name tags might be, ensuring legibility without overloading the system.  
+How it meets the restrictions: It uses one camera, no extra computing power, and adheres to the ten thousand image point limit by focusing processing on small sections at a time.
+
+=== Q919 ===
+How it works: The robot uses a single camera that rapidly scans the square, focusing sharply on a small central area (dense image points) while keeping the rest in a rough sketch (few image points).  
+Why it works: The sharp spot allows clear reading of name tags, while the rough sketch enables detection of movement in the periphery.  
+How it meets the restrictions: It uses only one camera, no extra computing power, and meets the image point limit by concentrating them where needed.
+
+=== Q920 ===
+How it works: The robot uses a single camera that rapidly scans the square, shifting focus to different sections. At each scan, it concentrates image processing on a small area, allowing name tags to be read clearly.  
+Why it works: By focusing on small sections where name tags are likely, the robot can process the ten thousand image points needed for clarity, while the rest of the square remains in a rough sketch.  
+How it meets the restrictions: The camera can turn quickly, and image points are concentrated where needed, avoiding the need for more computing power or a second camera.
+
+=== Q921 ===
+How it works: The robot uses a single camera with a movable lens to scan the square in a grid pattern, capturing images in rapid succession. Each image focuses on a small area, and the computer processes the most relevant points for each section.  
+Why it works: By scanning in a grid, the robot ensures all areas are covered, and the computer can focus on the most relevant image points for each section, allowing legible name tags to be detected.  
+How it meets the restrictions: It uses one camera, no extra computing power, and focuses image points on small sections, adhering to the processing limit and the need for a single camera.
+
+=== Q922 ===
+How it works: The robot uses a single camera that rapidly scans the square, shifting focus to different sections. At each scan, it concentrates image processing on a small area, allowing name tags to be read clearly.  
+Why it works: By focusing on small sections where name tags are likely, the robot can process the ten thousand image points needed for clarity, while the rest of the square remains in a rough sketch.  
+How it meets the restrictions: The camera can turn quickly, and image points are concentrated where needed, avoiding the need for more computing power or a second camera.
+
+=== Q923 ===
+How it works: The robot uses a single camera that rapidly scans the square, focusing sharp image points on potential areas where name tags might be. When it detects movement or changes in the rough sketch of the scene, it shifts focus to that area, concentrating image points there.  
+Why it works: By concentrating image points where movement is detected, the robot can read name tags without needing more computing power or cameras.  
+How it meets the restrictions: The camera can turn quickly, and image point distribution is controlled, allowing efficient use of the ten thousand image points.
+
+=== Q924 ===
+How it works: The robot focuses its camera on a small area where name tags are likely, using dense image points. It quickly turns to scan the wide square, using few image points in the surrounding areas.  
+Why it works: Dense image points in the center ensure name tags are legible, while sparse points in the periphery allow the robot to detect movement without overloading the computer.  
+How it meets the restrictions: It uses only ten thousand image points, concentrates them where needed, and turns the camera quickly to cover the square efficiently.

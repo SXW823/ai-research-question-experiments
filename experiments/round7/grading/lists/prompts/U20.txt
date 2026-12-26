@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U20
+
+SOURCE TEXT
+The yogurt mystery. In the dairy, viruses kill the bacteria in the vats, whole batches are lost. But a few bacteria always remain and multiply, and to these this virus can do nothing more. Researchers looked into their genes and found something like a photo album: short snippets, each cut from a virus which had attacked an ancestor. If something comes in that contains such a snippet, it is cut up at once. And every daughter gets a copy of the album.
+
+PROBLEM
+Thousands of tiny controllers in buildings are attacked again and again by harmful programs sent over the network. Each controller has very little memory, too little to store complete harmful programs, and no connection to a security company. Sometimes a controller survives an attack and knows afterward which program did it. The same program usually returns months later, and then it should be stopped immediately, also in new controllers copied from the old one.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: after a survived attack store a short identifying feature of the harmful program (a characteristic piece, or a short fingerprint such as a hash), not the whole program, in a list; compare incoming programs with the stored entries; block when one matches; the list is copied to new controllers.
+
+FAILS IF
+Storing complete programs; external security service; merely general behavior monitoring without memory of earlier attackers; list lost when copying.
+
+KEY ELEMENTS
+1. small characteristic piece of the program
+2. list passed on to new controllers
+3. blocking a program that contains a stored piece
+
+--- LISTS ---
+
+=== Q0961 ===
+1. Use memory-efficient hashes to identify harmful programs.  
+2. Store hashes in a shared, secure database across controllers.  
+3. Automatically block and alert on recognized harmful program hashes.  
+4. Regularly update the shared database with new hash entries.
+
+=== Q0962 ===
+1. Store virus snippets in controller memory to recognize attacks.  
+2. Use memory to copy and retain snippets after each infection.  
+3. Activate defense mechanism when a known virus snippet is detected.  
+4. Update controllers with new snippets from surviving instances.
+
+=== Q0963 ===
+1. Store snippets of past malware in a memory bank.  
+2. Compare new programs to the stored snippets automatically.  
+3. Destroy matching programs immediately upon detection.  
+4. Replicate the detection method in all new controllers.
+
+=== Q0964 ===
+1. Install memory-efficient intrusion detection systems in each controller.  
+2. Use hash-based signature matching to identify known malicious programs.  
+3. Implement automatic updates with the latest threat hashes from a secure source.  
+4. Enforce strict isolation and sandboxing of incoming network traffic.
+
+=== Q0965 ===
+1. Memory chips storing virus signatures from past attacks  
+2. Automatic detection system scanning for matching virus patterns  
+3. Isolation protocol to suspend new controllers infected by known viruses  
+4. Regular firmware updates with updated virus recognition databases
+
+=== Q0966 ===
+1. Memory chips storing virus signatures from past attacks  
+2. Automatic comparison of incoming programs with stored signatures  
+3. Isolation and shutdown of controllers infected by matched programs  
+4. Regular updates of virus signature database from surviving controllers
+
+=== Q0967 ===
+1. Install memory-efficient signature databases for rapid threat detection.  
+2. Implement automatic updates to known malicious program patterns.  
+3. Use hash-based identification to recognize recurring malicious programs.  
+4. Enforce strict isolation of controllers from untrusted network sources.
+
+=== Q0968 ===
+1. Store snippets of past malware in controller memory.  
+2. Scan new programs against the stored snippets.  
+3. Destroy matching programs immediately upon detection.  
+4. Replicate the snippet in new controllers from the old one.
+
+=== Q0969 ===
+1. Store snippets of past malware in a memory bank.  
+2. Scan new programs against the stored snippets.  
+3. Destroy matching programs immediately upon detection.  
+4. Replicate the snippet in new controllers to ensure future protection.
+
+=== Q0970 ===
+1. Store virus snippets in controller memory.  
+2. Compare new programs to stored snippets.  
+3. Quarantine and block matching malicious code.  
+4. Share snippet data between controllers securely.
+
+=== Q0971 ===
+1. Store virus snippets in controller memory for quick recognition.  
+2. Use encrypted communication to share virus data between controllers.  
+3. Automatically update controllers with new virus snippets when detected.  
+4. Implement a self-replicating defense mechanism in each controller.
+
+=== Q0972 ===
+1. Memory chips storing virus signatures from past attacks  
+2. Automatic detection system comparing new programs to stored signatures  
+3. Network firewall blocking transmission of known malicious programs  
+4. Update protocol distributing updated virus definitions to all controllers
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0973 ===
+Organisms retain fragments of past threats in their genes, allowing them to recognize and neutralize future attacks. This mechanism works because the retained snippets enable rapid identification and destruction of harmful invaders, ensuring survival and preventing re-infection.
+
+=== Q0974 ===
+Organisms retain fragments of past threats in their genes, allowing them to recognize and neutralize future attacks. This mechanism works because the fragments enable rapid detection and elimination of similar threats, ensuring survival and adaptation.
+
+=== Q0975 ===
+Organisms retain fragments of past threats in their genes, allowing them to recognize and neutralize future attacks. This mechanism works because the fragments enable rapid identification and destruction of harmful invaders, ensuring survival and preventing reinfection.

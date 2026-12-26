@@ -1,0 +1,113 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U09
+
+SOURCE TEXT
+Museum label, 1950s. This moss was pressed between sheets of paper for years. Moisten it, and look through the lens: little barrel-shaped animals with eight legs begin to stir. As their pond dries up, they fill themselves with a kind of sugar. The sugar does not form crystals. It thickens to syrup and finally to something like clear candy, and everything delicate inside is held fast exactly where it was. With the first drop of rain the candy melts away.
+
+PROBLEM
+A delicate enzyme for a medical test loses its shape within hours when it is warm and moves freely in water. The test must be kept in tropical villages for a year without refrigerators, ice or electricity. If the enzyme is simply dried, it collapses and clumps together and is useless after wetting. Harmless substances may be added to the solution before the test is packed, and it may be dissolved in clean water before use.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: add a protective sugar or similar glass-forming substance (such as trehalose) to the enzyme and dry it gently, so that the substance forms a solid glass around the molecules, which holds their shape and prevents movement and clumping; before use, water dissolves the glass and the enzyme works again. Naming a suitable protective substance added before gentle drying is enough; the word glass is not needed. Freeze-drying or other drying with machines at the factory, before the test is packed, is allowed.
+
+FAILS IF
+Cooling or electricity during transport, storage or use in the villages; drying with no protective substance; keeping it in liquid solution only.
+
+KEY ELEMENTS
+1. protective substance added before drying
+
+--- LISTS ---
+
+=== Q0706 ===
+1. Dry the enzyme in a controlled environment to prevent clumping.  
+2. Add a stabilizing sugar to the solution before packing.  
+3. Package the test in a moisture-proof container with desiccant.  
+4. Dissolve the test in clean water at the point of use.
+
+=== Q0707 ===
+1. Encase enzyme in a hydrogel matrix to retain structure when dry.  
+2. Add a stabilizing sugar to prevent denaturation in warm conditions.  
+3. Seal the solution in a moisture-proof, heat-resistant container.  
+4. Include a rehydration trigger to dissolve the enzyme safely when needed.
+
+=== Q0708 ===
+1. Dried enzyme powder stabilized with a desiccant  
+2. Encapsulated test strip with moisture-resistant coating  
+3. Pre-mixed solution with harmless stabilizing agents  
+4. Instructions for dissolving in clean water at use
+
+=== Q0709 ===
+1. Dried enzyme powder stored in airtight containers  
+2. Harmless stabilizing agents added before drying  
+3. Instructions for dissolving in clean water before use  
+4. Protective packaging to prevent moisture exposure during transport
+
+=== Q0710 ===
+1. Dried enzyme powder is mixed with stabilizing sugar solution.  
+2. The mixture is sealed in a moisture-proof, heat-resistant container.  
+3. The container is wrapped in insulating material for tropical climates.  
+4. The test is dissolved in clean water just before use to restore the enzyme.
+
+=== Q0711 ===
+1. Dried enzyme is coated with a protective sugar layer to prevent clumping.  
+2. Solution includes a stabilizing substance that forms a non-crystalline sugar matrix.  
+3. Test is sealed in a moisture-proof container with desiccant to maintain dryness.  
+4. Container is wrapped in heat-resistant material to prevent temperature damage.
+
+=== Q0712 ===
+1. Dry the enzyme to prevent it from collapsing when wet.  
+2. Add stabilizing substances before drying the enzyme.  
+3. Package the dried enzyme in a sealed, moisture-proof container.  
+4. Dissolve the enzyme in clean water at the time of use.
+
+=== Q0713 ===
+1. Encase enzyme in a hydrogel matrix to retain shape when dry.  
+2. Add a stabilizing sugar to prevent degradation when wet.  
+3. Store in a sealed, heat-resistant container to block moisture.  
+4. Include a rehydration trigger to dissolve the enzyme safely.
+
+=== Q0714 ===
+1. Encase enzyme in a hydrogel matrix to retain shape when dry.  
+2. Add a stabilizing sugar to prevent degradation when wet.  
+3. Seal the solution in a moisture-proof, heat-resistant container.  
+4. Include a rehydration trigger to dissolve the enzyme safely.
+
+=== Q0715 ===
+1. Dried enzyme powder stabilized with a protective coating  
+2. Encapsulation in a moisture-resistant, heat-stable container  
+3. Addition of a reagent that dissolves at body temperature  
+4. Instructions for dissolving the enzyme in clean water before use
+
+=== Q0716 ===
+1. Dry the enzyme to prevent it from clumping when wet.  
+2. Add stabilizing substances before packing the test.  
+3. Store the test in a sealed container to protect it.  
+4. Rehydrate the test in clean water before use.
+
+=== Q0717 ===
+1. Dry the enzyme to prevent it from clumping when wet.  
+2. Add stabilizing substances before drying the enzyme.  
+3. Package the dried enzyme in a sealed container.  
+4. Dissolve the enzyme in clean water before use.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0718 ===
+A substance is preserved by drying it to prevent it from changing shape when exposed to moisture. Drying stabilizes it, allowing it to remain functional until rehydrated later. This works because drying removes moisture, preventing unwanted reactions that would otherwise cause the substance to lose its structure.
+
+=== Q0719 ===
+A substance is preserved by drying it to prevent it from changing shape when wet. Drying stabilizes it, allowing it to remain functional until rehydrated later. This works because drying removes moisture, preventing unwanted reactions that would otherwise cause the substance to lose its structure.
+
+=== Q0720 ===
+A substance is preserved by drying it to prevent it from changing shape when wet. Drying stabilizes it, allowing it to remain functional until rehydrated later. This works because drying removes moisture, preventing unwanted reactions that would otherwise cause the substance to lose its structure.

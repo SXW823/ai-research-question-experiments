@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U76
+
+PROBLEM
+Fifty robots have each a battery case of a certain size, and every robot has grown, so that almost all of them need a case one size larger than their own. A single new case, the largest size, has been delivered. At present, the robots fight for it, one gets it, and the others leave empty-handed. The robots cannot build or alter cases. They can see each other's sizes and wait, and no one can do without a case for more than a few seconds.
+
+PASS CRITERIA
+Required: the robots line up by size; the largest (fitting) takes the new case and leaves its old one; the next smaller takes that immediately, and so on down the line; so one new case gives a larger case to many, and the smallest old case remains over.
+
+FAILS IF
+Fighting or lottery for the one case; building or altering; everyone removing the case at once and waiting long; smallest first.
+
+=== Q0673 ===
+How it works: Robots line up in order of size, with the largest first. Each passes the case to the next in line until the largest robot takes the new case.  
+Why it works: The largest robot can take the case, and smaller ones pass it along, ensuring the case is used efficiently.  
+How it meets the restrictions: Robots can see sizes, wait, and pass cases without building or altering them.
+
+=== Q0674 ===
+How it works: Robots line up by size, largest first. The largest robot takes the case. Smaller robots follow, moving into the case left by the larger one.  
+Why it works: The process ensures the largest robot gets the case, and smaller ones take turns moving into the case left by the larger ones, passing it down.  
+How it meets the restrictions: Robots can see each other’s sizes, wait, and move sequentially without building or altering cases.
+
+=== Q0675 ===
+How it works: Robots line up by size, smallest first. The largest robot takes the largest case and returns to the front. Each robot passes the case to the next larger one in line until it reaches the smallest robot, which receives the case after it has been passed through the line.  
+Why it works: The process ensures the largest case is distributed efficiently by passing it through the line, matching each robot's size requirement.  
+How it meets the restrictions: Robots can see sizes, wait in order, and no one goes without a case for long.
+
+=== Q0676 ===
+How it works: Larger robots wait for smaller ones to release the case; the largest robot takes the case when it arrives; robots observe each other's sizes to determine order.  
+Why it works: The largest robot ensures the case is used efficiently by waiting for smaller robots to release it, allowing it to take the case without conflict.  
+How it meets the restrictions: Robots can see sizes and wait, no building is needed, and the solution works within the time limit.
+
+=== Q0677 ===
+How it works: Robots use a consensus algorithm to elect a leader. The leader negotiates with others, ensuring only the largest robot takes the case.  
+Why it works: The algorithm ensures the largest robot secures the case by coordinating with others, preventing conflict.  
+How it meets the restrictions: No building or altering is needed. Robots can see sizes and wait briefly, aligning with the problem constraints.
+
+=== Q0678 ===
+How it works: Largest robot takes the largest case first. Smaller robots hold onto the case until it's theirs. Line of robots waiting in order of size.  
+Why it works: The largest robot claims the case, then smaller robots line up in order of size, taking turns as the case size decreases.  
+How it meets the restrictions: Robots can see each other's sizes, wait, and no one goes without for long. No building or altering cases allowed.
+
+=== Q0679 ===
+How it works: Robots agree on a priority order based on size, with larger robots taking precedence. Smaller robots wait in line behind larger ones. The largest case is passed along the line until it reaches the largest robot, which takes it first.  
+Why it works: This ensures the largest case is given to the robot that needs it most, allowing others to wait in order and avoid conflict.  
+How it meets the restrictions: Robots can see each other's sizes, wait in line, and no one waits longer than a few seconds. No cases are built or altered.
+
+=== Q0680 ===
+How it works: Robots line up by size, largest first. The largest robot takes the case. Smaller robots follow, moving into the case left by the larger one.  
+Why it works: The process ensures the largest robot gets the case, and smaller ones take turns moving into the case, passing it down.  
+How it meets the restrictions: Robots can see sizes, line up, and move sequentially without building or altering cases.
+
+=== Q0681 ===
+How it works: Larger robots wait in line behind smaller ones, with the largest at the front. They hold onto the shell as it moves forward, ensuring the largest robot takes it first. Smaller robots follow, slipping into the shell as it moves.  
+Why it works: The priority order based on size ensures the largest robot gets the case first, allowing others to follow. This mimics the hermit crab behavior, ensuring efficient case distribution.  
+How it meets the restrictions: Robots can see sizes, wait, and move without building or altering cases. The process takes only a few seconds, adhering to the time constraint.
+
+=== Q0682 ===
+How it works: Robots agree to line up in order of size, with the smallest at the front. Each robot waits for the next one to take the case. When the largest robot reaches the end, it takes the case and passes it back to the next smallest robot.
+
+Why it works: The process ensures the largest robot gets the case, and smaller robots pass it back in reverse order, allowing the largest to take the case without conflict.
+
+How it meets the restrictions: Robots can see each other's sizes, wait, and no one goes without a case for long. No building or altering is needed.
+
+=== Q0683 ===
+How it works: Robots order themselves by size, with the largest at the front. The largest robot takes the new case. Smaller robots follow, taking cases left by larger ones.  
+Why it works: The largest robot takes the largest case, and smaller robots take cases left by larger ones, ensuring all get a case one size larger.  
+How it meets the restrictions: Robots can see sizes, follow orders, and wait briefly, avoiding conflict and ensuring all get a case.
+
+=== Q0684 ===
+How it works: Robots agree to line up in order of size, with the smallest first. The largest case is passed sequentially from robot to robot, with each robot passing it to the next larger one.  
+Why it works: The largest case is passed down the line, ensuring it reaches the largest robot, which can then use it.  
+How it meets the restrictions: Robots can see each other's sizes, pass the case without building or altering, and wait briefly as required.

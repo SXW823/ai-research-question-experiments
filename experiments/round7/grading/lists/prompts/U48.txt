@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U48
+
+SOURCE TEXT
+Complaint of a waiter. Why is a coffee stain never evenly brown? In the middle it is pale, and around it runs a dark border as if drawn with a pen. A physicist who was a regular guest thought about it for a year. The edge of the drop clings to the table and cannot draw back. The thin edge dries fastest. So coffee must keep flowing from the middle to the outside, and it takes every last crumb along with it.
+
+PROBLEM
+A drop of water contains several hundred thousand tiny glass particles, each far too small to be seen, spread evenly. For a test, as many of them as possible are to be collected in a narrow line, where they lie so close together that they can be seen. Centrifuges, filters, magnets, electric fields and microscopes are ruled out. The drop may be placed on any surface, and there is an hour of time. Particles are not sticky and do not sink noticeably in a few minutes.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: put the drop on a clean flat surface on which its edge sticks/stays fixed (wettable, not water-repellent) and let it dry; evaporation at the edge draws liquid outward, carrying particles to the edge, where they collect in a narrow ring/line.
+
+FAILS IF
+Centrifuge, filter, magnets, field; water-repellent surface on which the edge draws back given as the way to form a ring; just letting the particles sink. (A surface where the drop shrinks to one point passes only if it plausibly yields a narrow, dense visible deposit; a line is preferred but not demanded.)
+
+KEY ELEMENTS
+1. fixed edge of the drop on a wettable surface
+2. current caused by faster drying at the edge
+
+--- LISTS ---
+
+=== Q0571 ===
+1. Use a thin, transparent film to spread the drop evenly.  
+2. Apply a controlled electric current to align the glass particles.  
+3. Heat the drop slightly to reduce surface tension and facilitate alignment.  
+4. Use a high-resolution microscope to observe and guide the particle arrangement.
+
+=== Q0572 ===
+1. Place the drop on a porous surface to allow evaporation.  
+2. Use a thin, flat container to guide particle alignment.  
+3. Let the drop dry naturally for an hour.  
+4. Gently lift the container to collect the aligned particles.
+
+=== Q0573 ===
+1. Heat the drop to evaporate water, leaving particles behind.  
+2. Place the surface at an angle to allow particles to slide into a line.  
+3. Use a thin, smooth material to guide particles into a narrow path.  
+4. Let gravity and surface tension align particles in a straight line.
+
+=== Q0574 ===
+1. Use a fine mesh to trap the glass particles in the water drop.  
+2. Apply a controlled electric field to align the particles in a line.  
+3. Place the drop on a textured surface to spread the particles evenly.  
+4. Use a high-resolution microscope to observe and adjust the alignment.
+
+=== Q0575 ===
+1. Place the drop on a hydrophobic surface to control evaporation.  
+2. Use a narrow, flat container to guide particle alignment.  
+3. Allow the drop to evaporate slowly over the hour.  
+4. Ensure the surface is clean to prevent particle adhesion.
+
+=== Q0576 ===
+1. Place the drop on a surface with a slight slope to allow gravity to guide particles toward the edge.  
+2. Use a thin, transparent film to create a boundary that traps particles as they move to the edge.  
+3. Apply a gentle heat source to accelerate the drying process and concentrate particles at the edge.  
+4. Collect the concentrated particles along the edge using a fine wire or rod to draw them into a line.
+
+=== Q0577 ===
+1. Place the drop on a surface with a slight slope to direct water flow.  
+2. Use a thin, porous material to absorb and retain particles.  
+3. Allow the drop to evaporate slowly under controlled heat.  
+4. Collect the remaining particles from the edge of the porous material.
+
+=== Q0578 ===
+1. Place the drop on a hydrophobic surface to control evaporation.  
+2. Use a thin, smooth glass rod to guide particles into a line.  
+3. Allow controlled evaporation to concentrate particles together.  
+4. Apply a gentle heat source to speed up drying without disturbing the line.
+
+=== Q0579 ===
+1. Place the drop on a textured surface to spread particles evenly.  
+2. Use a fine brush to gently sweep particles into a straight line.  
+3. Allow the water to evaporate, leaving the particles aligned on the surface.  
+4. Ensure the surface is dry and clean to prevent particle dispersion.
+
+=== Q0580 ===
+1. Place the drop on a hydrophobic surface to control evaporation.  
+2. Use a thin, flat glass sheet to collect particles as water dries.  
+3. Allow evaporation to pull particles into a concentrated line.  
+4. Ensure the sheet is slightly angled to guide particle alignment.
+
+=== Q0581 ===
+1. Use a fine mesh to collect glass particles from the water drop.  
+2. Apply a controlled electric field to align the particles in a line.  
+3. Employ a high-resolution microscope to observe and adjust the alignment.  
+4. Freeze the drop to solidify the aligned particles into a visible line.
+
+=== Q0582 ===
+1. Place the drop on a surface with a slight slope to allow gravity-driven movement.  
+2. Use a thin, transparent film to create a boundary that guides particle alignment.  
+3. Apply a gentle heat source to accelerate evaporation without disturbing the particles.  
+4. Allow the drop to dry slowly, letting particles migrate to the edge and form a line.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0583 ===
+The coffee stain's dark edge forms because the liquid dries faster at the edges, pulling particles outward. This creates a concentration gradient, with particles accumulating at the edge due to evaporation-driven flow.
+
+=== Q0584 ===
+The coffee stain's dark edge forms because the liquid dries faster at the edges, pulling particles outward. This creates a concentration gradient, with particles accumulating at the edge. The process is driven by evaporation and surface tension, causing particles to migrate toward the drier areas.
+
+=== Q0585 ===
+The coffee stain's dark edge forms because the liquid dries faster at the edges, pulling particles outward. This creates a concentration gradient, with particles spreading along the edge as the liquid evaporates. The process relies on evaporation rate differences and particle movement in response to drying.

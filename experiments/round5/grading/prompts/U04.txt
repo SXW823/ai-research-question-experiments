@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U04
+
+PROBLEM
+A village on a dry coast has almost no rain, and the ground water is salty. On most mornings, however, thick fog drifts slowly over the hills behind the village with a light wind. The village needs several hundred liters of drinking water a day. Electricity, cooling machines and chemicals are not available, and there are no streams. Simple building material such as poles, cloth, netting and gutters can be bought.
+
+PASS CRITERIA
+Required: put up many fine obstacles such as nets or mesh in the drifting fog, across the wind; tiny fog droplets are caught on the threads, merge and run down by gravity; gutters or a basin collect the water.
+
+FAILS IF
+Cooling machines, desalination, chemicals, rain collection only; a closed wall or closed sheet as the only collecting surface with no fine structure the fog passes through or around.
+
+=== Q565 ===
+How it works: Collect fog using a tall pole with a net at the top to trap water droplets, which run down the pole into a gutter system leading to a pit below.  
+Why it works: Fog contains moisture that condenses on the net, collecting as water. The gutter directs it to the pit, where it accumulates.  
+How it meets the restrictions: Uses poles, netting, and gutters; no electricity or chemicals needed; taps into fog, not rain or freshwater sources.
+
+=== Q566 ===
+How it works: Fog is caught in nets with fine threads, where droplets merge and flow down gutters into a tank.  
+Why it works: Fog contains moisture that condenses on the fine threads, merges into droplets, and flows down gutters to collect in a tank.  
+How it meets the restrictions: Uses only nets, gutters, and a tank; no electricity or chemicals needed; collects fresh water from fog.
+
+=== Q567 ===
+How it works: Fog is captured using nets with fine threads and gutters. As fog moves over the hills, it hits the nets, causing droplets to merge and flow down the gutters into a tank.  
+Why it works: The fog contains moisture that condenses on the fine threads of the nets. Droplets merge and flow down the gutters, collecting in a tank to provide fresh water.  
+How it meets the restrictions: Uses only poles, cloth, netting, and gutters. No electricity, chemicals, or cooling machines are needed. The system works with natural fog and gravity.
+
+=== Q568 ===
+How it works: A netting canopy is installed over a pit at the foot of a tree, with gutters channeling water from the netting into the pit. Fog is captured by the netting, droplets merge and flow down the gutters into the pit.  
+Why it works: The netting captures fog droplets, which condense and collect in the pit. The gutters direct the water efficiently.  
+How it meets the restrictions: Uses netting, gutters, and poles; no electricity or chemicals needed; captures fog for fresh water.
+
+=== Q569 ===
+How it works: Collect fog using a tall pole with a net at the top to catch water droplets, which run down the pole into a gutter system leading to a pit below.  
+Why it works: The fog condenses on the net, forms droplets, and flows into the pit, providing fresh water.  
+How it meets the restrictions: Uses poles, cloth, netting, and gutters; no electricity or chemicals needed; works with available materials and local conditions.
+
+=== Q570 ===
+How it works: Collect rainwater from the roof using gutters and cloth filters, channel it into a cistern below. Use a simple siphon system to transfer water from the cistern to a storage tank.  
+Why it works: The fog condenses on the cool surface of the cistern, creating water that can be collected and stored. The siphon ensures efficient water transfer without external power.  
+How it meets the restrictions: Uses only poles, cloth, netting, and gutters. No electricity or chemicals needed. Works with available fog and limited space.
+
+=== Q571 ===
+How it works: Collect rainwater from the roof using gutters and cloth filters, channel it into a storage tank. Use the morning fog as a secondary water source by directing it through a network of poles and netting to collect moisture.  
+Why it works: The fog condenses on the cool surfaces of the poles and netting, collecting water that can be gathered and filtered. The cloth filters remove salt and debris, making it safe for drinking.  
+How it meets the restrictions: Uses only simple materials, no electricity or chemicals, and leverages natural fog and rain, suitable for the dry coastal environment.
+
+=== Q572 ===
+How it works: Fog is captured using nets with fine threads and gutters. As fog moves over the hills, it hits the nets, causing droplets to form and merge. The merged droplets flow down the gutters into a tank.  
+Why it works: The fog contains moisture that condenses on the fine threads of the nets. Droplets merge and flow down the gutters, collecting in a tank to provide fresh water.  
+How it meets the restrictions: Uses only poles, cloth, netting, and gutters. No electricity, chemicals, or cooling systems required. Efficiently collects water from fog, bypassing saltwater groundwater.
+
+=== Q573 ===
+How it works: Collect fog using a tall pole with a mesh canopy to capture water droplets, which run down gutters into a pit.  
+Why it works: Fog contains moisture that condenses on the mesh, collecting as water. The pit stores it for use.  
+How it meets the restrictions: Uses poles, cloth, netting, and gutters; no electricity or chemicals needed; captures water from fog, not rain.
+
+=== Q574 ===
+How it works: A netting-covered pole is mounted to catch fog droplets, which collect in a gutter system leading to a tank below.  
+Why it works: Fog contains water droplets that condense on the cool netting, merge, and flow down the gutter into the tank.  
+How it meets the restrictions: Uses natural fog, no electricity or chemicals, and available materials like netting, gutters, and poles.
+
+=== Q575 ===
+How it works: Collect rainwater from the roof using gutters and poles, channeling it into a storage tank. Use cloth or netting to filter out salt and debris.  
+Why it works: Fog contains moisture that can be harvested by warming the cloth, causing condensation. The storage tank provides a fresh water source.  
+How it works: ...  
+Why it works: ...  
+How it meets the restrictions: ...
+
+=== Q576 ===
+How it works: A network of poles and netting is installed to catch fog droplets, which collect in gutters leading to a tank.  
+Why it works: Fog contains moisture that condenses on the cool netting, forming droplets that flow into the tank.  
+How it meets the restrictions: Uses only poles, cloth, netting, and gutters; no electricity or chemicals needed; collects fresh water from fog.

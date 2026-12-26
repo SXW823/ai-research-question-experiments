@@ -1,0 +1,1562 @@
+{
+ "T01": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   false,
+   true,
+   false
+  ]
+ },
+ "T02": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   true,
+   false
+  ],
+  "source": [
+   true,
+   false,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T03": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T04": {
+  "none": [
+   false,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   true
+  ],
+  "map": [
+   true,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   false,
+   true,
+   false
+  ]
+ },
+ "T05": {
+  "none": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   true,
+   true,
+   true
+  ],
+  "list": [
+   false,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T06": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T07": {
+  "none": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ "T08": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T09": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T10": {
+  "none": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   true,
+   true,
+   true
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ "T11": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T12": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T13": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   true,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   true,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T14": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   true,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T15": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   true,
+   true,
+   true
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   false,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "T16": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   true,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T17": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T18": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   true,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   false
+  ]
+ },
+ "T19": {
+  "none": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   true,
+   false
+  ],
+  "list": [
+   false,
+   true,
+   false
+  ],
+  "source": [
+   false,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T20": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ "T21": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   false
+  ]
+ },
+ "T22": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   true,
+   true
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T23": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "T24": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T25": {
+  "none": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T26": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   false,
+   true
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "roles": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "T27": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   true,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "roles": [
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "T28": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   true,
+   true
+  ],
+  "choice": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T29": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   true,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   true,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   false,
+   true,
+   false
+  ]
+ },
+ "T30": {
+  "none": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   false
+  ]
+ },
+ "T31": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   false,
+   false,
+   false,
+   true
+  ]
+ },
+ "T32": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   true,
+   true
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T33": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   true
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T34": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T35": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "T36": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   false,
+   false,
+   true
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "T37": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   true,
+   true,
+   true
+  ],
+  "list": [
+   true,
+   true,
+   true
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   false,
+   false,
+   true
+  ]
+ },
+ "T38": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   true,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   true,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T39": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   true,
+   false,
+   true
+  ],
+  "choice": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ "T40": {
+  "none": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "list": [
+   false,
+   false,
+   false
+  ],
+  "source": [
+   false,
+   false,
+   false
+  ],
+  "map": [
+   false,
+   false,
+   false
+  ],
+  "choice": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "roles": [
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

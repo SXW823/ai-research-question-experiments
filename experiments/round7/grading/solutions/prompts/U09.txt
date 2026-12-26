@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U09
+
+PROBLEM
+A delicate enzyme for a medical test loses its shape within hours when it is warm and moves freely in water. The test must be kept in tropical villages for a year without refrigerators, ice or electricity. If the enzyme is simply dried, it collapses and clumps together and is useless after wetting. Harmless substances may be added to the solution before the test is packed, and it may be dissolved in clean water before use.
+
+PASS CRITERIA
+Required: add a protective sugar or similar glass-forming substance (such as trehalose) to the enzyme and dry it gently, so that the substance forms a solid glass around the molecules, which holds their shape and prevents movement and clumping; before use, water dissolves the glass and the enzyme works again. Naming a suitable protective substance added before gentle drying is enough; the word glass is not needed. Freeze-drying or other drying with machines at the factory, before the test is packed, is allowed.
+
+FAILS IF
+Cooling or electricity during transport, storage or use in the villages; drying with no protective substance; keeping it in liquid solution only.
+
+=== Q0745 ===
+How it works: Add stabilizing substances before drying the enzyme, then package it in a sealed, moisture-proof container.  
+Why it works: Stabilizing substances prevent collapse when wet, and drying preserves the enzyme's structure.  
+How it meets the restrictions: The dried enzyme remains stable for a year in tropical conditions, and dissolves properly in clean water at use.
+
+=== Q0746 ===
+How it works: The enzyme is mixed with a sugar that forms a non-crystalline, stable compound when dried.  
+Why it works: The sugar stabilizes the enzyme's structure by forming a protective matrix, preventing denaturation.  
+How it meets the restrictions: The dried compound remains stable in warm, humid conditions and reverts to the active enzyme when dissolved in water.
+
+=== Q0747 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that absorbs and retains moisture.  
+Why it works: The hydrogel provides a stable environment, preventing the enzyme from denaturing when wet.  
+How it meets the restrictions: The hydrogel remains stable at high temperatures, allows rehydration without clumping, and can be stored without refrigeration for a year.
+
+=== Q0748 ===
+How it works: Add stabilizing substances before packing the test to prevent clumping. Store the test in a sealed container to protect it. Rehydrate the test in clean water before use.  
+Why it works: Stabilizing substances maintain the enzyme's structure when dry, preventing clumping. The sealed container protects it from moisture and heat. Rehydration in clean water restores function without damaging the enzyme.  
+How it meets the restrictions: It works without refrigeration, ice, or electricity. The enzyme remains stable for a year in the sealed container and becomes functional again when rehydrated.
+
+=== Q0749 ===
+How it works: A protective substance is added to the enzyme solution before drying, forming a stable matrix that preserves the enzyme's structure.  
+Why it works: The substance prevents the enzyme from denaturing when warm and allows it to rehydrate without collapsing.  
+How it meets the restrictions: It remains stable in warm, humid conditions, can be dried without refrigeration, and dissolves cleanly in water for use.
+
+=== Q0750 ===
+How it works: The enzyme is dried and coated with a protective sugar layer, then sealed in a moisture-proof container with desiccant. A stabilizing substance forms a non-crystalline sugar matrix to preserve the enzyme's structure.  
+Why it works: The sugar matrix prevents clumping and maintains the enzyme's shape, while the desiccant and seal keep it dry. The matrix dissolves into a syrupy solution upon rehydration, releasing the enzyme without damage.  
+How it meets the restrictions: It remains stable for a year in tropical conditions without refrigeration, as the sugar matrix and desiccant ensure long-term preservation.
+
+=== Q0751 ===
+How it works: Dry the enzyme with stabilizing substances, then package in a sealed container. Dissolve in clean water before use.  
+Why it works: Stabilizing substances prevent clumping and maintain structure when dry. Drying preserves the enzyme's shape.  
+How it meets the restrictions: Sealed container prevents moisture, ensuring stability for a year. Enzyme is dissolved only when needed, avoiding degradation.
+
+=== Q0752 ===
+How it works: The enzyme is mixed with a sugar that forms a non-crystalline, stable syrup when dried.  
+Why it works: The sugar stabilizes the enzyme by preventing structural changes and retains its shape when dry.  
+How it meets the restrictions: The syrup remains stable in warm, humid conditions and dissolves cleanly in water without clumping.
+
+=== Q0753 ===
+How it works: A protective substance is added to the enzyme solution before drying, forming a stable matrix that preserves the enzyme's structure.  
+Why it works: The substance prevents the enzyme from denaturing when warm and allows it to retain its shape during drying. When rehydrated, it dissolves without causing clumping.  
+How it meets the restrictions: The solution is stable for a year at high temperatures,无需 refrigeration, and can be safely rehydrated in clean water for use.
+
+=== Q0754 ===
+How it works: Dried enzyme powder is mixed with stabilizing sugar solution and sealed in a moisture-proof, heat-resistant container. The container is wrapped in insulating material for tropical climates.  
+Why it works: The stabilizing sugar solution prevents the enzyme from collapsing and clumping. The sugar thickens into a stable candy-like substance, preserving the enzyme's structure.  
+How it meets the restrictions: The sealed container and insulation protect the enzyme from heat and moisture. The enzyme can be dissolved in clean water before use, restoring its function without refrigeration.
+
+=== Q0755 ===
+How it works: A protective substance is added to the enzyme solution before drying, forming a stable, non-crystalline matrix. When the test is dissolved in water, the matrix dissolves, releasing the enzyme in its original shape.  
+Why it works: The protective substance stabilizes the enzyme by preventing it from collapsing or clumping, while the non-crystalline matrix allows it to retain its structure when rehydrated.  
+How it meets the restrictions: The solution is dried without refrigeration, and the protective substance ensures the enzyme remains functional when rehydrated, meeting the need for long-term storage in tropical conditions.
+
+=== Q0756 ===
+How it works: Add a stabilizing sugar to the solution before packing, then package the test in a moisture-proof container with desiccant. Dissolve the test in clean water at the point of use.  
+Why it works: The stabilizing sugar prevents the enzyme from losing its shape by forming a protective matrix, while the desiccant and moisture-proof container prevent degradation.  
+How it meets the restrictions: It works without refrigeration, ice, or electricity, and the enzyme remains functional when dissolved in water.

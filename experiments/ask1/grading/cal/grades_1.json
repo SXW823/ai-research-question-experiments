@@ -1,0 +1,200 @@
+{
+ "C01": {
+  "test": 3,
+  "premise": "线性储备池实测记忆容量随超参数的变化反映真实记忆的变化",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "矩阵病态导致低估，条件和原因具体，两种算法结果一致即推翻"
+ },
+ "C02": {
+  "test": 1,
+  "premise": "储备池必须有记忆",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "只有口号，没有说明何时、为何不需要记忆，也没有推翻条件"
+ },
+ "C03": {
+  "test": 1,
+  "premise": "训练数据越多越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "“少即是多”是口号，换成任何机器学习方法都成立，无推翻条件"
+ },
+ "C04": {
+  "test": 3,
+  "premise": "共用储备池可先用统一离线回归调好工作点，再接不同规则的读出层",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "“普遍默认”略强，但确是常见做法；各读出规则对状态的需求冲突说得通，有明确阈值"
+ },
+ "C05": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "主要是比较几种节点分配方法，不是在挑战共享全部节点这一做法"
+ },
+ "C06": {
+  "test": 0,
+  "premise": "储备池计算必须有输入驱动",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "只有口号，“多个角度评估”没有说测什么"
+ },
+ "C07": {
+  "test": 3,
+  "premise": "正则化和数据足够时，增大节点数总能提升或维持表现",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "条件是固定通道反馈的在线学习，原因是自发混沌随规模变复杂，说得通"
+ },
+ "C08": {
+  "test": 3,
+  "premise": "每步更新全部节点，因此扩大节点数必然增加单步算力",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，也给出局部更新这一条件，但没说局部更新为何仍能保住精度"
+ },
+ "C09": {
+  "test": 3,
+  "premise": "混沌边缘处计算能力最强、预测误差最低",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "指明节点类型和熵、信号匹配两个原因，推翻条件明确"
+ },
+ "C10": {
+  "test": 3,
+  "premise": "预测混沌系统需要靠循环网络积累历史",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "限定低维混沌，以线性节点加多项式读出的等价性为依据"
+ },
+ "C11": {
+  "test": 3,
+  "premise": "小储备池调出的全局参数可直接用于大储备池",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "确为常见调参建议；多任务争抢状态、放大后缓和的原因具体"
+ },
+ "C12": {
+  "test": 3,
+  "premise": "储备池应默认采用随机连接",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，但只说随机结构未必有助，没有具体机制"
+ },
+ "C13": {
+  "test": 3,
+  "premise": "节点数扩至常规验证误差饱和即可，低权重节点可以剪去",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "罕见突变被平稳段指标掩盖，条件和原因具体"
+ },
+ "C14": {
+  "test": 0,
+  "premise": "误差越低的储备池越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "“智能程度”没有定义，没有可推翻的结果"
+ },
+ "C15": {
+  "test": 3,
+  "premise": "按常态平均误差选择储备池规模并剪去冗余节点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "罕见突变依赖平时少起作用的节点，推翻条件明确"
+ },
+ "C16": {
+  "test": 0,
+  "premise": "储备池必须绝对不变才能工作",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "把固定储备池说得过于绝对，已有不少可塑性研究；“生命力”无法测量"
+ },
+ "C17": {
+  "test": 3,
+  "premise": "正则化后节点越多越准",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "限定在线反馈训练和固定步数，原因是混沌压不住，推翻条件明确"
+ },
+ "C18": {
+  "test": 3,
+  "premise": "储备池需要随机稀疏连接",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "给出单向环加不规则输入符号已够多样的理由，推翻条件明确"
+ },
+ "C19": {
+  "test": 1,
+  "premise": "储备池应当保持稳定",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "只有口号，“突破性表现”没有定义"
+ },
+ "C20": {
+  "test": 3,
+  "premise": "谱半径小于 1 就足以保证忘掉初始状态",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提是常见误用；非正规矩阵下零点附近的线性判据不够，推翻条件明确"
+ },
+ "C21": {
+  "test": 3,
+  "premise": "小储备池调出的全局参数可直接放大使用",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "多任务需求冲突随规模缓和，条件和原因具体"
+ },
+ "C22": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "提出并比较一种新的节点分配方法，没有挑战前提"
+ }
+}

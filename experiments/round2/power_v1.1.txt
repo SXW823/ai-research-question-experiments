@@ -1,0 +1,26 @@
+baseline scenario base=.40 S=1.5 G=.7 scorer err 5%: true gain -> pass / rules out 15pp / inconclusive
+0 [0.   0.84 0.16]
+0.05 [0.01 0.56 0.43]
+0.1 [0.07 0.25 0.68]
+0.15 [0.26 0.08 0.66]
+0.2 [0.55 0.02 0.44]
+0.25 [0.83 0.   0.17]
+0.3 [0.96 0.   0.04]
+sensitivity, true gain .20/.25/.30 pass prob
+base .2 [0.59, 0.86, 0.97]
+base .6 [0.57, 0.84, 0.98]
+difficulty sd .8 [0.55, 0.8, 0.95]
+difficulty sd 2.5 [0.59, 0.86, 0.97]
+item response sd 0 [0.57, 0.86, 0.97]
+item response sd 1.5 [0.48, 0.76, 0.91]
+scorer err 0 [0.69, 0.93, 0.99]
+scorer err 10% [0.43, 0.69, 0.9]
+irrelevant hurts 10pp [0.72, 0.89, 0.98]
+irrelevant helps 5pp [0.36, 0.66, 0.89]
+R1: chance that the best family shows min(gap vs none, gap vs irrelevant)>=15pp on dev
+3 families x 8 true 0 enter R2 one model 0.16 either of two models(null-indep) 0.3 mean observed when entering 0.2
+3 families x 8 true 0.1 enter R2 one model 0.49 either of two models(null-indep) 0.74 mean observed when entering 0.22
+3 families x 8 true 0.25 enter R2 one model 0.93 either of two models(null-indep) 1.0 mean observed when entering 0.29
+2 families x 12 true 0 enter R2 one model 0.05 either of two models(null-indep) 0.09 mean observed when entering 0.19
+2 families x 12 true 0.1 enter R2 one model 0.27 either of two models(null-indep) 0.47 mean observed when entering 0.21
+2 families x 12 true 0.25 enter R2 one model 0.85 either of two models(null-indep) 0.98 mean observed when entering 0.26

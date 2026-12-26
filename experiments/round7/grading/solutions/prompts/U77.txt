@@ -1,0 +1,85 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U77
+
+PROBLEM
+A gate weighing five tons hangs on a long chain and must be made to swing so far that it strikes a buffer three meters away. The only drive available is a small motor that can push only with the force of one hand, but can follow the gate as it moves. If it pushes steadily, the gate moves by a finger's breadth and remains there. Gears, pulley blocks, a stronger motor and additional weights are ruled out. There is plenty of time.
+
+PASS CRITERIA
+Required: push gently again and again in the rhythm of the gate's own swinging (its natural frequency), each time in the direction in which it is just moving; the small pushes add up until the swing is large enough.
+
+FAILS IF
+Steady pushing; stronger motor, gears, weights; pushing at any rate or as fast as possible with no relation to the swing; pushing against the movement.
+
+=== Q0073 ===
+How it works: The motor follows the gate's swing, applying a small push in the direction of movement at each swing.  
+Why it works: This mimics the sexton's boy adjusting the bell's rope, using the gate's natural rhythm to build momentum.  
+How it meets the restrictions: The motor pushes only with one hand's force, follows the gate, and doesn't use gears, pulleys, or stronger motors.
+
+=== Q0074 ===
+How it works: The motor follows the gate's movement, applying a small push in the direction of each swing.  
+Why it works: By aligning with the gate's natural rhythm, the motor gradually builds momentum, allowing the gate to swing further with minimal force.  
+How it meets the restrictions: The motor uses only one hand's force, avoids gears or stronger motors, and follows the gate's motion without additional weights.
+
+=== Q0075 ===
+How it works: The motor follows the gate's movement, applying a small push in the direction of each swing.  
+Why it works: By aligning with the gate's natural rhythm, the motor gradually builds momentum, allowing the gate to swing farther with minimal force.  
+How it meets the restrictions: The motor pushes only with the force of one hand, follows the gate, and doesn't use gears, pulleys, or stronger motors.
+
+=== Q0076 ===
+How it works: A pulley system redirects the motor's force, and a long chain suspends the gate. Continuous, small pushes from the motor move the gate incrementally.  
+Why it works: The pulley system allows the motor to apply force in the correct direction, while the chain supports the gate's weight. Small, consistent pushes overcome friction and move the gate gradually.  
+How it meets the restrictions: No gears, stronger motor, or additional weights are used. The motor's limited force is sufficient with continuous, small pushes, and the pulley system ensures efficient force redirection.
+
+=== Q0077 ===
+How it works: Use the motor to slowly move the gate back and forth in small increments, matching the gate's natural swing.  
+Why it works: The gate's movement is gradual, and the motor's steady force, though small, can overcome friction and inertia over time.  
+How it meets the restrictions: No gears, pulleys, or stronger motors are used; the motor follows the gate's motion, pushing steadily without exceeding its capacity.
+
+=== Q0078 ===
+How it works: A motor with a single hand force output is connected to a chain linked to the gate and buffer. Continuous, micro-adjustments to the gate's position are made as the gate swings. Synchronization of force with gate movement cycles ensures the motor applies just enough force to move the gate slightly each time it reaches the buffer.  
+
+Why it works: Micro-adjustments and synchronized force allow the motor to overcome friction and guide the gate into motion without exceeding its force limit. The gate's movement is gradual, building momentum over time.  
+
+How it meets the restrictions: No gears, pulleys, or stronger motors are used. The motor follows the gate, and the solution relies on continuous, small adjustments, adhering to all constraints.
+
+=== Q0079 ===
+How it works: A pulley system redirects the motor's force to the chain, and a mechanism applies steady, small force repeatedly. The motor pulls the gate gently, moving it a finger's breadth each time.  
+Why it works: The small force is applied repeatedly, overcoming friction and inertia over time. The pulley system ensures the force is directed efficiently.  
+How it meets the restrictions: No gears, stronger motor, or additional weights are used. The motor follows the gate, and the mechanism ensures gradual movement.
+
+=== Q0080 ===
+How it works: Use the motor to gently push the gate in small, consistent motions, mimicking the rhythm of the bell in the story.  
+Why it works: Continuous, subtle force over time gradually moves the gate, similar to the incremental movement of the bell.  
+How it works: The motor's steady, light push allows the gate to swing incrementally, overcoming friction and inertia slowly.  
+How it meets the restrictions: No gears, pulleys, or stronger motors are used; the motor's force is sufficient and follows the gate's movement.
+
+=== Q0081 ===
+How it works: Use the motor to slowly move the gate in small increments, matching the gate's natural swing.  
+Why it works: The gate's movement is gradual, allowing the motor to continuously apply force in small, consistent steps, mimicking the sexton's boy's method.  
+How it meets the restrictions: The motor's force is sufficient, no gears or pulleys are used, and the gate moves incrementally without exceeding the motor's capability.
+
+=== Q0082 ===
+How it works: Use a pulley system to redirect the motor's force and apply the motor's force in small, continuous pulses. Attach the motor to a lightweight, flexible rod and adjust the rod's length to match the gate's swing arc.  
+Why it works: The pulley system redirects the motor's force efficiently, while small pulses allow the gate to move incrementally. The flexible rod and adjusted length ensure the gate swings smoothly to the buffer.  
+How it meets the restrictions: No gears, pulley blocks, stronger motors, or additional weights are used. The motor's force is applied as required, and the solution is feasible within the time constraints.
+
+=== Q0083 ===
+How it works: Use a pulley system to redirect the motor's force and attach the motor to a movable frame connected to the gate. Implement a friction-based mechanism to allow gradual movement and adjust the motor's push to move the gate incrementally.  
+
+Why it works: The pulley system redirects the motor's force efficiently, while the friction-based mechanism allows controlled, incremental movement. Adjusting the motor's push ensures the gate moves slowly and steadily, overcoming the chain's resistance.  
+
+How it meets the restrictions: No gears, stronger motor, or additional weights are used. The solution uses only a small motor, a pulley system, and a friction-based mechanism, adhering to all constraints.
+
+=== Q0084 ===
+How it works: Use a pulley system to redirect the motor's force and attach the motor to a lightweight, flexible cable. Apply continuous, gentle force in small increments, adjusting the cable length to allow gradual movement.  
+Why it works: The pulley system amplifies the motor's force, while the flexible cable allows smooth, controlled movement. Small, consistent pushes overcome friction and inertia over time.  
+How it meets the restrictions: No gears, stronger motor, or additional weights are used. The motor's force is applied steadily, ensuring the gate swings gradually to strike the buffer.

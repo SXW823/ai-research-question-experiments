@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U34
+
+PROBLEM
+The glass cover of an instrument reflects four percent of the light at each surface, and this glare disturbs the reading. The cause is the abrupt step from air to glass. Reflection should almost disappear for all colors and many directions of view at once. An additional thin coating of a single thickness helps only with one color, and coatings of any kind, also in several layers, peel off at the place of use and are ruled out. Tinted glass, polarizing filters and tilting are ruled out. The surface of the glass itself may be worked as finely as desired.
+
+PASS CRITERIA
+Required: cover the surface with closely spaced tiny cones/bumps smaller than the wavelength of light, narrowing outward; thus the material changes gradually from air to glass; without an abrupt step there is hardly any reflection for all colors and angles. (A porous zone with gradually changing density made in the glass itself also passes.)
+
+FAILS IF
+Any added coating, with one or several layers; tint, polarizer, tilting; coarse roughening (matt glass) that only scatters the light.
+
+=== Q685 ===
+How it works: Use a graded index material for the glass cover, gradually transitioning from air to glass.  
+Why it works: The gradual transition reduces the abrupt step, minimizing reflection by allowing light to smoothly transition between media.  
+How it meets the restrictions: It avoids coatings that peel off, doesn’t require tinting or polarizing, and works with the fine surface texture to reduce glare.
+
+=== Q686 ===
+How it works: Use a microstructured surface with nanoscale ridges and grooves that gradually transition from air to glass.  
+Why it works: The gradual transition minimizes the abrupt step between air and glass, reducing reflection through controlled light scattering and interference.  
+How it meets the restrictions: It avoids coatings, tinting, and mechanical adjustments, using only surface modification to suppress reflection across all wavelengths and angles.
+
+=== Q687 ===
+How it works: Use a nanostructured surface with tiny cones similar to the moth's eye, gradually transitioning from air to glass.  
+Why it works: The gradual transition minimizes light reflection by reducing the abrupt step between air and glass, eliminating the boundary where light could reflect.  
+How it meets the restrictions: It avoids coatings, tinting, or mechanical adjustments, using only surface modification to achieve the desired effect.
+
+=== Q688 ===
+How it works: Use a nanoscale texturing on the glass surface to create a gradual transition from air to glass.  
+Why it works: The texture mimics the hawk moth's eye surface, reducing light reflection by scattering light across multiple angles.  
+How it meets the restrictions: The texture is durable, doesn't require coatings, and works for all colors and angles.
+
+=== Q689 ===
+How it works: Use a nanostructured surface with tiny cones, similar to the hawk moth's eye, to gradually transition from air to glass.  
+Why it works: The gradual transition minimizes reflection by preventing light from reflecting off the abrupt interface, as the structures are finer than light wavelengths.  
+How it meets the restrictions: It avoids peeling coatings, doesn't require tinting or polarizing, and works with any glass surface.
+
+=== Q690 ===
+How it works: Use a nanostructured surface with tiny cones, similar to the hawk moth's eye, to gradually transition from air to glass.  
+Why it works: The structure is finer than light wavelengths, preventing reflection by eliminating the abrupt boundary.  
+How it meets the restrictions: It avoids peeling coatings, doesn't require tinting or polarizing, and works with any glass surface.
+
+=== Q691 ===
+How it works: Use a microtextured surface on the glass cover, etched with tiny cones similar to the hawk moth's eyes, to scatter light and reduce reflection.  
+Why it works: The microstructure disrupts light waves, preventing them from reflecting coherently, much like the hawk moth's surface that minimizes detection by bats.  
+How it meets the restrictions: The surface can be finely worked, avoids coatings that peel off, and doesn’t require tinting or polarizing filters.
+
+=== Q692 ===
+How it works: Use a nanostructured surface with tiny cones similar to the moth's eye, gradually transitioning from air to glass.  
+Why it works: The gradual transition minimizes light reflection by reducing the abrupt change in refractive index, eliminating the "border" that causes reflection.  
+How it meets the restrictions: It avoids coatings, tinting, and mechanical adjustments, using only surface engineering to reduce glare effectively.
+
+=== Q693 ===
+How it works: Use a nanoscale texturing pattern on the glass surface to create a gradual transition from air to glass.  
+Why it works: The texture disrupts the abrupt step between air and glass, reducing reflection by scattering light across multiple angles.  
+How it meets the restrictions: The texture can be applied without peeling, doesn’t require coatings, and doesn’t alter the glass’s tint or polarization.
+
+=== Q694 ===
+How it works: Use a gradient-index (GRIN) glass surface that gradually transitions from air to glass.  
+Why it works: The gradual change minimizes reflection by reducing the abrupt step between air and glass, preventing light from reflecting off the interface.  
+How it meets the restrictions: It avoids coatings, tinting, and mechanical adjustments, and can be manufactured to meet fine surface requirements.
+
+=== Q695 ===
+How it works: A microstructured surface is etched with sub-wavelength patterns to gradually transition the refractive index from air to glass, minimizing reflection.  
+Why it works: The structured surface disrupts light waves, preventing constructive interference that causes reflection, similar to the hawk moth's eye structure.  
+How it meets the restrictions: The surface is durable, does not peel off, and does not require additional coatings or tinting, adhering to all constraints.
+
+=== Q696 ===
+How it works: Use a nanostructured surface with tiny cones, similar to the hawk moth's eye, to gradually transition from air to glass.  
+Why it works: The gradual transition minimizes reflection by preventing light from reflecting off the abrupt interface, as the structures are finer than light wavelengths.  
+How it meets the restrictions: The surface can be engineered to meet all requirements, including durability and effectiveness across all colors and angles.

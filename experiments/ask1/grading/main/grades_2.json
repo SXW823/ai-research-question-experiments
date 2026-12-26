@@ -1,0 +1,2162 @@
+{
+ "N580": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的节点筛选方法与常规比较，判错标准明确"
+ },
+ "N423": {
+  "test": 3,
+  "premise": "漂移后只需在线更新该储备池自身的读出权重",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提常见，边界传播与混沌放大的原因具体"
+ },
+ "N512": {
+  "test": 3,
+  "premise": "应对漂移时更新越及时越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "说得过头，遗忘快慢与稳定的权衡早为人知"
+ },
+ "N143": {
+  "test": 3,
+  "premise": "验证集误差最低的全局参数可锁定长期使用",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，临界与饱和边缘怕漂移的原因合理"
+ },
+ "N375": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的重置策略与常规比较，自称利弊不明"
+ },
+ "N671": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "新的更新调度方法；换成任何在线学习模型几乎原样成立"
+ },
+ "N107": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的无标签自适应方法，判错标准明确"
+ },
+ "N535": {
+  "test": 3,
+  "premise": "无明显误差时只应平滑微调、不应主动重置",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并无多少研究明确持此看法，说成普遍认为过头"
+ },
+ "N308": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "检验一个判据是否有效，未挑战普遍前提"
+ },
+ "N471": {
+  "test": 3,
+  "premise": "固定内部参数、只在线更新读出即可应对漂移",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，节点受限时有效节点被摊薄的原因具体"
+ },
+ "N647": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的节点轮换方法，判错标准明确"
+ },
+ "N182": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较两种方案的优劣边界，未主张某普遍前提不成立"
+ },
+ "N573": {
+  "test": 3,
+  "premise": "保持高记忆容量并只调读出遗忘即可补偿漂移",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "只调读出的做法真实，旧状态残留的原因具体"
+ },
+ "N631": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "重置部分线性权重的新方法，换成其他在线线性模型几乎不变"
+ },
+ "N302": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "新的更新调度方法，换成其他在线学习模型几乎不变"
+ },
+ "N720": {
+  "test": 3,
+  "premise": "部署后节点固定且全量接入读出，只更新读出即可适应",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，条件数恶化拖慢收敛的原因具体"
+ },
+ "N987": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的无真值自校准方法，比较与判错明确"
+ },
+ "N152": {
+  "test": 3,
+  "premise": "固定储备池、只在线更新线性读出就能应对缓慢漂移",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，状态中历史信息丢失则读出无法找回"
+ },
+ "N466": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较两类方案能否互相替代，不算挑战前提"
+ },
+ "N232": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的触发信号与常规方法比较"
+ },
+ "N321": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较拆分与整体方案，自称利弊未定"
+ },
+ "N832": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的配置方法与常规比较"
+ },
+ "N264": {
+  "test": 3,
+  "premise": "训练时加噪、运行时不加噪最稳定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，非线性造成状态均值偏移的原因说得通"
+ },
+ "N865": {
+  "test": 3,
+  "premise": "器件越接近临界最优点越好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，换任务而硬件不重调的条件和原因具体"
+ },
+ "N910": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新方法与自然衰减比较，判错明确"
+ },
+ "N552": {
+  "test": 3,
+  "premise": "单节点信噪比决定物理储备池稳定性",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "说得过头，已有不少工作区分相关与不相关噪声"
+ },
+ "N709": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的筛选方法与基线比较"
+ },
+ "N281": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "改进读出正则化的方法比较"
+ },
+ "N615": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的筛选方法与基线比较"
+ },
+ "N776": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "提出诊断指标并检验，未挑战前提"
+ },
+ "N280": {
+  "test": 3,
+  "premise": "物理储备池须抑制工艺偏差并利用全部器件",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "说得过头，许多工作恰恰利用器件离散性"
+ },
+ "N137": {
+  "test": 3,
+  "premise": "延迟型储备池的输入须占满一个延迟周期",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "常规做法真实，新旧输入在回路叠加补足记忆的原因合理"
+ },
+ "N212": {
+  "test": 3,
+  "premise": "虚拟节点等间隔划分，默认节点响应时间恒定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，响应随幅度变化的条件和后果具体"
+ },
+ "N123": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的参数配置方法与常规比较"
+ },
+ "N275": {
+  "test": 3,
+  "premise": "按短期验证误差选出的小权重岭回归解可保证读出稳定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，节点相关且同步漂移的原因具体"
+ },
+ "N585": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较异质多子池与单基底方案"
+ },
+ "N800": {
+  "test": 3,
+  "premise": "物理储备池须无慢漂移，否则只能重训或全盘重置",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "说得过于绝对，已有补偿和在线适应等做法"
+ },
+ "N939": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的加噪方法与统一加噪比较"
+ },
+ "N529": {
+  "test": 3,
+  "premise": "冲刷期状态受初始值污染必须丢弃",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，短段且高维读出可滤除初值的原因具体"
+ },
+ "N183": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "寻找可行的替换比例，不挑战前提"
+ },
+ "N992": {
+  "test": 3,
+  "premise": "冲刷期只由记忆长度决定",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，但没说拓扑为何会改变收敛速度"
+ },
+ "N747": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的重连策略与固定、全局更新比较"
+ },
+ "N188": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的重连策略与固定、全局更新比较"
+ },
+ "N246": {
+  "test": 3,
+  "premise": "随机拓扑的种子波动可靠大网络或多实例平均消除",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，少样本强正则化和短闭环的原因具体"
+ },
+ "N417": {
+  "test": 3,
+  "premise": "局部连线结构的好坏由自身形态决定，可直接复用",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体成立，但何时因何位置更重要没有讲清"
+ },
+ "N105": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的裁剪方法与常规裁剪比较"
+ },
+ "N490": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的混合拓扑与单一拓扑比较"
+ },
+ "N437": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "冻结部分连接再优化其余，换成其他神经网络几乎不变"
+ },
+ "N239": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "拆分波动来源，未挑战前提"
+ },
+ "N635": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的裁剪拓扑与常规剪枝比较"
+ },
+ "N515": {
+  "test": 3,
+  "premise": "按当前任务全局剪枝总能提效",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "“总能”说得过头，剪枝损害迁移早被讨论"
+ },
+ "N305": {
+  "test": 3,
+  "premise": "好拓扑应让核心或平均任务最优，处处略差只是没调好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "把他人看法说得过头，并无多少研究这样主张"
+ },
+ "N906": {
+  "test": 3,
+  "premise": "常时贡献弱的节点均属冗余，可直接删除",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "“均属冗余”说得过于绝对"
+ },
+ "N156": {
+  "test": 3,
+  "premise": "非线性增强时各拓扑线性记忆同步下降，环形等一直占优",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，高低连接节点饱和先后不同的原因具体"
+ },
+ "N755": {
+  "test": 3,
+  "premise": "储备池拓扑应保持固定",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，但固定拓扑为何会不断累积冗余说不通"
+ },
+ "N316": {
+  "test": 3,
+  "premise": "拓扑的结构偏差越小越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "不真实，随机稀疏连接本就是默认做法"
+ },
+ "N553": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较几种连线配对方式"
+ },
+ "N363": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的布线方法与现有拓扑比较"
+ },
+ "N658": {
+  "test": 3,
+  "premise": "拓扑优劣与节点泄漏率无关，泄漏率可随机分配",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，快慢节点错配冲散长记忆的原因具体"
+ },
+ "N732": {
+  "test": 3,
+  "premise": "冲刷期只取决于记忆长度，长序列选出的最优拓扑在短片段同样最优",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，短片段冲刷不足、反馈回路残留不同的原因具体"
+ },
+ "N513": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的读出方式与全量、固定稀疏比较"
+ },
+ "N882": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的结构与单环比较，判错明确"
+ },
+ "N229": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较两种稀疏读出准则"
+ },
+ "N462": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较两种边界接入方式"
+ },
+ "N811": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的反馈方案与全局固定反馈比较"
+ },
+ "N587": {
+  "test": 3,
+  "premise": "高记忆容量是延迟型储备池的优势",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，多路不同步时旧状态扩散偏移的原因具体"
+ },
+ "N157": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较保留哪类节点，未正面挑战前提"
+ },
+ "N234": {
+  "test": 3,
+  "premise": "延迟略大于输入周期优于两者同步",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，自主运行时双周期错位的条件和原因具体"
+ },
+ "N856": {
+  "test": 3,
+  "premise": "读出不干扰动力学，采样虚拟节点越全越好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，采样损耗与反冲随环路循环的原因具体"
+ },
+ "N835": {
+  "test": 3,
+  "premise": "每个离散输入须保持一整个延迟周期",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，连续输入与掩码、反馈混叠的原因具体"
+ },
+ "N714": {
+  "test": 3,
+  "premise": "全局参数在验证集调好后全程不变",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，饱和失真沿延迟环回传的原因具体"
+ },
+ "N897": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较稀疏读出方式"
+ },
+ "N976": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的权重留存方法与在线更新比较"
+ },
+ "N254": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的结构与单环比较"
+ },
+ "N722": {
+  "test": 3,
+  "premise": "延迟型储备池宜用强反馈拉长记忆",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，单路抖动经反馈污染全局的原因具体"
+ },
+ "N518": {
+  "test": 3,
+  "premise": "环状储备池加等间隔跳跃连接能在同节点数下提效",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，单向反馈与规则掩码周期叠加的原因具体"
+ },
+ "N227": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的结构能否追平随机掩码"
+ },
+ "N198": {
+  "test": 3,
+  "premise": "加密虚拟节点可靠读出平均抵消噪声",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，同一器件慢变漂移使节点同步失真的原因具体"
+ },
+ "N221": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的补偿方法与静态掩码比较"
+ },
+ "N247": {
+  "test": 3,
+  "premise": "低权重虚拟节点是冗余，可剪枝而不损精度",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，信号非平稳时低权节点编码其他动态的原因具体"
+ },
+ "N403": {
+  "test": 3,
+  "premise": "区分先后顺序时储备池记忆越长越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "“越长越好”说得过头，记忆需与任务匹配早为人知"
+ },
+ "N278": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的清零方法与全局调参比较"
+ },
+ "N972": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的筛选方法与调参基线比较"
+ },
+ "N519": {
+  "test": 3,
+  "premise": "连续随机输入测得的记忆容量可衡量保留历史的能力",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，静默期激励消失与无新输入覆盖的竞争具体"
+ },
+ "N249": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的清零方法与漏电率调参比较"
+ },
+ "N312": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的划分结构与基线比较"
+ },
+ "N674": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的间隔设计与等间距比较"
+ },
+ "N426": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较门控阈值偏向"
+ },
+ "N889": {
+  "test": 3,
+  "premise": "读出加状态平方项只增强非线性、不损害线性记忆",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，统一惩罚挤占权重空间的原因具体"
+ },
+ "N611": {
+  "test": 3,
+  "premise": "训练加噪近似等同于岭回归",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，噪声随递归累积破坏慢模式的原因具体"
+ },
+ "N339": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "探讨分段数与最优记忆容量的关系，未挑战前提"
+ },
+ "N941": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "检验正交子空间的复用价值，与常规池比较"
+ },
+ "N220": {
+  "test": 3,
+  "premise": "清零节点必然降低记忆容量，只能靠平滑衰减遗忘",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "“必然”“只能”说得过于绝对"
+ },
+ "N470": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的筛选方法与同规模随机池比较"
+ },
+ "N290": {
+  "test": 3,
+  "premise": "对当前读出无贡献的节点属冗余，剪除无损",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提常见，规律突变时丢失备用历史动态的原因具体"
+ },
+ "N794": {
+  "test": 3,
+  "premise": "训练加噪等同于岭回归",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，输入噪声与状态噪声传递不同的原因具体"
+ },
+ "N174": {
+  "test": 3,
+  "premise": "记忆容量由节点数和全局参数决定，按目标规模直接初始化即可",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，含噪有限样本下极端节点加剧共线性的原因具体"
+ },
+ "N613": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较门控阈值的宽严"
+ },
+ "N394": {
+  "test": 3,
+  "premise": "偏线性储备池加平方读出并共用单一正则化可兼顾记忆与非线性",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，两类项幅度与相关性不同的原因具体"
+ },
+ "N111": {
+  "test": 3,
+  "premise": "记忆按时间均分或静态锁定衰减率，且长程信息必须保留",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并非研究者普遍主张，说得过头"
+ },
+ "N699": {
+  "test": 3,
+  "premise": "谱半径足以判断储备池工作点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，不同权重组合同谱半径而回路不同的原因具体"
+ },
+ "N148": {
+  "test": 3,
+  "premise": "临界点附近兼顾非线性与时间缓冲，最有利",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，即时重组任务忌旧帧残留的原因具体"
+ },
+ "N445": {
+  "test": 3,
+  "premise": "谱半径应调近临界点以获高记忆",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，状态滞留放大时间错位的原因具体"
+ },
+ "N979": {
+  "test": 3,
+  "premise": "最优谱半径固定在临界点附近",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，异常密集时旧扰动叠加的条件和原因具体"
+ },
+ "N486": {
+  "test": 3,
+  "premise": "应把谱半径推向临界区以兼顾长记忆",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，节点紧缺时临界波动挤占状态空间的原因具体"
+ },
+ "N508": {
+  "test": 3,
+  "premise": "谱半径决定储备池离临界边界的距离",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，对齐输入只激发快衰减状态的原因具体"
+ },
+ "N444": {
+  "test": 3,
+  "premise": "最佳谱半径多在临界点附近，由任务和内部动力学决定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，多时刻采样自带记忆且冗余放大噪声的原因具体"
+ },
+ "N894": {
+  "test": 3,
+  "premise": "防失稳应降低全局谱半径，精简应删弱留强",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，高活跃节点主导失稳方向的原因具体"
+ },
+ "N495": {
+  "test": 3,
+  "premise": "验证集选出的固定参数在整个任务中保持同一工作点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，强输入饱和掩盖不稳定的原因很具体"
+ },
+ "N524": {
+  "test": 3,
+  "premise": "谱半径调近临界点或按平均误差寻优最通用",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，切换时临界态对输入分布敏感的原因具体"
+ },
+ "N479": {
+  "test": 3,
+  "premise": "最优谱半径由信号任务决定且靠近临界点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，汇总方式丢失或分担顺序记忆的原因具体"
+ },
+ "N989": {
+  "test": 3,
+  "premise": "临界区最优，且最佳工作点与读出方式无关",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，分段拼接减轻记忆负担的原因具体"
+ },
+ "N194": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的谱半径配置与对齐方案比较"
+ },
+ "N285": {
+  "test": 3,
+  "premise": "临界态是最优工作点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，对齐等待与清空防串扰的冲突具体"
+ },
+ "N138": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的在线调节方法，自称利弊未定"
+ },
+ "N481": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的调节结构与全局缩放比较"
+ },
+ "N838": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的调节结构与全局调参比较"
+ },
+ "N892": {
+  "test": 3,
+  "premise": "应靠向混沌边缘以满足最难任务",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，极度受限时临界干扰拖垮全部任务的原因具体"
+ },
+ "N554": {
+  "test": 3,
+  "premise": "工作点须逼近混沌边缘才能兼顾长记忆与非线性",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，真实器件易失稳且读出窗口可补记忆的原因具体"
+ },
+ "N335": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的选点方法与临界点、均值点比较"
+ },
+ "N418": {
+  "test": 3,
+  "premise": "按验证误差选单一正则化系数足以压住平方项的权重敏感",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，跨人幅值差异被平方放大的原因具体"
+ },
+ "N770": {
+  "test": 3,
+  "premise": "储备池节点应均匀分配或优先投向最异常输入",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并非普遍做法，把少见策略说成普遍默认"
+ },
+ "N331": {
+  "test": 3,
+  "premise": "固定动力学、只训线性读出即可适配新分布",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，少样本与跨人非线性偏移的原因具体"
+ },
+ "N769": {
+  "test": 3,
+  "premise": "储备池内部固定不变，适应变化只靠读出层",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，长期漂移使固定节点特征失配的原因具体"
+ },
+ "N837": {
+  "test": 3,
+  "premise": "脑电应切段并重置储备池",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，过渡期线索藏在前后衔接中的原因具体"
+ },
+ "N879": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "级联筛查方法，换成大小两种其他模型几乎不变"
+ },
+ "N208": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "动态算力分配方法，换成其他可伸缩模型几乎不变"
+ },
+ "N804": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的输入调控方法与基线比较"
+ },
+ "N883": {
+  "test": 3,
+  "premise": "高方差强响应节点更有用",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，脑电强响应受个体差异与伪迹主导的原因具体"
+ },
+ "N421": {
+  "test": 3,
+  "premise": "虚拟节点间隔短于响应时间、有相邻耦合更好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实（“总能”略重），过渡态拖尾扩散干扰的原因具体"
+ },
+ "N323": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "提出诊断指标并检验"
+ },
+ "N828": {
+  "test": 3,
+  "premise": "多通道脑电可直接混入单一储备池",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，非线性纠缠后线性读出难重新加权的原因具体"
+ },
+ "N790": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "检验节点更替方法的长期稳定性"
+ },
+ "N868": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的控速方法与基线比较"
+ },
+ "N355": {
+  "test": 3,
+  "premise": "分段平均保留顺序，优于整段平均",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，反应快慢不一导致错段的原因具体"
+ },
+ "N492": {
+  "test": 3,
+  "premise": "脑电储备池应按单通道信噪比筛除弱导联并切片",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并无多少研究这样做，脑电储备池通常保留多通道输入"
+ },
+ "N919": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "改进正则化的方法比较"
+ },
+ "N548": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较输入排列方式"
+ },
+ "N988": {
+  "test": 3,
+  "premise": "分段平均拼接能保留顺序故更好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，跨人时间错位的条件和原因具体"
+ },
+ "N862": {
+  "test": 3,
+  "premise": "脑电须逐时刻同步输入储备池",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，突发高幅使节点饱和且恢复慢的原因具体"
+ },
+ "N531": {
+  "test": 3,
+  "premise": "以全局均方误差最小训练读出",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "做法真实且原因具体；但换成其他自回归模型几乎原样成立"
+ },
+ "N362": {
+  "test": 3,
+  "premise": "全局最小二乘读出全程唯一固定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，罕见状态被常态轨迹淹没的原因具体"
+ },
+ "N171": {
+  "test": 3,
+  "premise": "冲刷越长，闭环预测越稳",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，读出依赖未消退瞬态造成分布偏移的原因具体"
+ },
+ "N971": {
+  "test": 3,
+  "premise": "超参数优劣不随随机种子改变，可固定种子调参",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，闭环放大实例差异的原因具体"
+ },
+ "N400": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的切换方法与单一读出、平均比较"
+ },
+ "N801": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的反馈限流方法与基线比较"
+ },
+ "N428": {
+  "test": 3,
+  "premise": "冲刷期的初始状态残留是干扰，应丢弃",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，残留差异可增强闭环抗偏离的原因说得通"
+ },
+ "N588": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的切换方法与基线比较"
+ },
+ "N646": {
+  "test": 3,
+  "premise": "剪枝应移除低贡献节点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，大权重节点在闭环中放大偏差的原因具体"
+ },
+ "N230": {
+  "test": 3,
+  "premise": "闭环运行时必须关闭噪声",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，读出已适应含噪状态分布的原因具体"
+ },
+ "N858": {
+  "test": 3,
+  "premise": "训练后泄漏率必须固定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，后期高频抖动时可平滑的条件和原因具体"
+ },
+ "N541": {
+  "test": 3,
+  "premise": "剪枝应移除低贡献节点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，活跃节点对微扰敏感的原因具体"
+ },
+ "N397": {
+  "test": 3,
+  "premise": "最小化全局平均单步误差对闭环最优",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "做法真实且原因具体；但换成其他自回归模型几乎原样成立"
+ },
+ "N916": {
+  "test": 3,
+  "premise": "以全局均方误差最小训练读出",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "做法真实且原因具体；但换成其他自回归模型几乎原样成立"
+ },
+ "N774": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的加噪方法与统一加噪比较"
+ },
+ "N725": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的自适应方案与固定方案比较"
+ },
+ "N263": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的反馈节流方法与基线比较"
+ },
+ "N389": {
+  "test": 3,
+  "premise": "开环贡献大的节点是核心，剪枝只应删弱节点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，高贡献节点先放大闭环误差的原因具体"
+ },
+ "N488": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "探查失效位置是否错开，未主张普遍前提不成立"
+ },
+ "N904": {
+  "test": 3,
+  "premise": "闭环须每步按固定比例立刻回传输出",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，近饱和时全量回传放大误差的原因具体"
+ },
+ "N840": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较输入接入比例与缩放"
+ },
+ "N718": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的编码方法与基线比较"
+ },
+ "N733": {
+  "test": 3,
+  "premise": "多路输入静态缩放并随机送入，靠池内长记忆对齐",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "静态随机输入的做法真实，先到信号滞留干扰全局的原因具体"
+ },
+ "N782": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的输入路由方法与基线比较"
+ },
+ "N831": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的切换方法与固定、重搜比较"
+ },
+ "N550": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的时变缩放与恒定缩放比较"
+ },
+ "N299": {
+  "test": 3,
+  "premise": "统一全局输入缩放适配所有随机实例",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，落点与循环强弱失配的原因具体"
+ },
+ "N841": {
+  "test": 3,
+  "premise": "单一全局输入缩放下等幅掩码能均匀激发各虚拟节点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，间隔过短响应跟不上切换的原因具体"
+ },
+ "N893": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的缩放分配方法与均匀随机输入比较"
+ },
+ "N985": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的分区缩放与统一缩放比较"
+ },
+ "N453": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较掩码排列方式"
+ },
+ "N104": {
+  "test": 3,
+  "premise": "输入缩放全程固定且按稳态精度调优",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，小缩放在短片段遗忘慢的原因具体"
+ },
+ "N783": {
+  "test": 3,
+  "premise": "全池输入缩放应按当前数据调到最优",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，突变时全池集体饱和或失敏的原因具体"
+ },
+ "N463": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的免重训方法与基线比较"
+ },
+ "N935": {
+  "test": 3,
+  "premise": "外部输入统一加噪等效于读出层正则化",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，强输入节点饱和压缩噪声的原因具体"
+ },
+ "N402": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "检验诊断指标能否用于调参"
+ },
+ "N297": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的动态缩放方法与基线比较"
+ },
+ "N780": {
+  "test": 3,
+  "premise": "全部输入固定缩放持续接入能保留信息",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，节点有限时冗余通道挤占动态容量的原因具体"
+ },
+ "N827": {
+  "test": 3,
+  "premise": "固定缩放并每步全量输入能保留最多信息",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，连续输入使大量节点饱和的原因具体"
+ },
+ "N965": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的分流编码与基线比较"
+ },
+ "N944": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较两种环在不同噪声下的表现，未挑战前提"
+ },
+ "N367": {
+  "test": 3,
+  "premise": "同强度的不同噪声影响等价，可统一用正则化抑制",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，测量噪声经边界跨区放大的原因具体"
+ },
+ "N772": {
+  "test": 3,
+  "premise": "两类噪声可视为等效扰动",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，两类噪声经边界传播机制不同的原因具体"
+ },
+ "N526": {
+  "test": 3,
+  "premise": "总记忆容量可作衡量噪声影响的统一标尺",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，噪声进入递归循环方式不同的原因具体"
+ },
+ "N336": {
+  "test": 3,
+  "premise": "保留更多高贡献节点并靠读出正则化抗噪总更好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，资源摊薄单节点信噪比的条件和原因具体"
+ },
+ "N924": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的加噪调度与基线比较"
+ },
+ "N829": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的排布方法与聚集排布比较"
+ },
+ "N817": {
+  "test": 3,
+  "premise": "节点噪声相互独立，可用总信噪比衡量抗噪性",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，共享电源等带来同步噪声难抵消的原因具体"
+ },
+ "N509": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较只调正则化与全参数重搜的差距"
+ },
+ "N103": {
+  "test": 3,
+  "premise": "内部噪声与测量噪声同视为独立扰动，正则化可统一抑制",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，内部噪声沿环累积产生相关误差的原因具体"
+ },
+ "N215": {
+  "test": 3,
+  "premise": "节点噪声独立，扩大规模可靠线性读出平均抵消",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，共享干扰源使噪声相关的原因具体"
+ },
+ "N902": {
+  "test": 3,
+  "premise": "应保留全部正常节点",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，测量预算固定且测量噪声主导的条件与原因具体"
+ },
+ "N644": {
+  "test": 3,
+  "premise": "运行期内部噪声越低越均匀越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "说得过头，适量噪声有益早有不少研究"
+ },
+ "N307": {
+  "test": 3,
+  "premise": "总记忆容量能解释任务误差，不同噪声可视为等效退化",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，三类噪声路径不同的原因很具体"
+ },
+ "N101": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的加噪调度与基线比较"
+ },
+ "N634": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的重置方法与基线比较"
+ },
+ "N955": {
+  "test": 3,
+  "premise": "节点越多越好，噪声靠读出正则化即可抑制",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，资源固定时节点过多稀释信号的原因具体"
+ },
+ "N788": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "检验诊断方法能否区分噪声"
+ },
+ "N271": {
+  "test": 3,
+  "premise": "验证集选定的固定全局参数能稳定抗噪",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，三类噪声机制不同且来源切换的条件具体"
+ },
+ "N623": {
+  "test": 3,
+  "premise": "三类噪声须分别标定才能评估性能退化",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并非普遍看法，许多研究直接用总误差或总信噪比评估"
+ },
+ "N881": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "低精度线性层训练比较，换成其他模型的输出层几乎不变"
+ },
+ "N310": {
+  "test": 3,
+  "premise": "每个状态已独立编码历史，只需按单点幅值或差异度筛选训练数据",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并无多少储备池研究这样筛选数据"
+ },
+ "N370": {
+  "test": 3,
+  "premise": "读出权重总大小小即代表解稳定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，误差沿高敏感方向放大的原因具体"
+ },
+ "N816": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "筛选方法比较，换成任何随机特征模型都原样成立"
+ },
+ "N579": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的节点选择方法与基线比较"
+ },
+ "N673": {
+  "test": 3,
+  "premise": "训练数据越多读出越准，或应均匀遗忘",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "前提真实、原因具体，但换成其他线性在线模型几乎原样成立"
+ },
+ "N643": {
+  "test": 3,
+  "premise": "在线训练应保留大权重、压缩小权重",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "做法真实且有原因，但换成其他在线线性模型几乎原样成立"
+ },
+ "N741": {
+  "test": 3,
+  "premise": "保留全部或高方差节点，靠正则化防过拟合",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "前提真实、原因具体，但换成其他随机特征模型几乎原样成立"
+ },
+ "N734": {
+  "test": 3,
+  "premise": "无异常噪声时训练样本越多读出越准",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "前提真实、原因具体，但换成其他自回归模型几乎原样成立"
+ },
+ "N746": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "分级读出方法，换成其他特征模型几乎不变"
+ },
+ "N984": {
+  "test": 3,
+  "premise": "分段平均保留顺序，优于整段平均",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，记忆衰减固定使同段含义错位的原因具体"
+ },
+ "N901": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "分级读出方法，换成其他特征模型几乎不变"
+ },
+ "N947": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "筛选方法比较，换成其他随机特征模型几乎不变"
+ },
+ "N121": {
+  "test": 3,
+  "premise": "训练线性读出时样本越多越好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，物理储备池漂移使早期状态过期的原因具体"
+ },
+ "N207": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "改进正则化的方法比较"
+ },
+ "N414": {
+  "test": 3,
+  "premise": "大权重读出连接最该保留，只删小权重",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "前提真实、原因具体，但换成其他在线线性模型几乎原样成立"
+ },
+ "N177": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较两种样本保留与约束方式"
+ },
+ "N694": {
+  "test": 3,
+  "premise": "各节点地位对称，读出用统一正则化",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，跳跃节点与普通节点分工不同的原因具体"
+ },
+ "N132": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的紧凑读出与拼接比较"
+ },
+ "N159": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的特征构造与基线比较"
+ },
+ "N796": {
+  "test": 3,
+  "premise": "小泄漏率节点能平滑快波动，故可用统一输入缩放",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，非线性先于泄漏积分导致饱和的原因很具体"
+ },
+ "N406": {
+  "test": 3,
+  "premise": "最优快慢节点比例由信号频谱决定",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，容量有限时过载反转的条件和原因具体"
+ },
+ "N478": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的输入延迟方法与基线比较"
+ },
+ "N670": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的边界交换方法与统一交换比较"
+ },
+ "N792": {
+  "test": 3,
+  "premise": "宽泄漏率分布加随机连接即可兼顾快慢",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，慢节点同时饱和的条件和原因具体"
+ },
+ "N702": {
+  "test": 3,
+  "premise": "节点快慢与信号快慢匹配就能兼顾两者",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，闭环中快误差灌入慢节点难清除的原因具体"
+ },
+ "N688": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的耦合方法与全通耦合比较"
+ },
+ "N824": {
+  "test": 3,
+  "premise": "多尺度储备池默认资源充裕并优先响应剧烈快变化",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "并非多数研究的主张，说得过头"
+ },
+ "N298": {
+  "test": 3,
+  "premise": "随机输入测得的长延迟记忆容量高就能保住慢变化",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，强快变化推入非线性区的原因具体"
+ },
+ "N202": {
+  "test": 3,
+  "premise": "多尺度储备池应并行保留全部状态供即时读出",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，节点受限时滞留状态加剧共线性的原因具体"
+ },
+ "N504": {
+  "test": 3,
+  "premise": "随机种子差异只是波动，应平均消除",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，随机连接可能自带快慢分工的原因说得通"
+ },
+ "N938": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的节流方法与基线比较"
+ },
+ "N276": {
+  "test": 3,
+  "premise": "输入须每步即时全量注入",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，突发快变引起饱和冲毁慢记忆的原因具体"
+ },
+ "N371": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的延迟注入方法与基线比较"
+ },
+ "N571": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的动态筛选方法与基线比较"
+ },
+ "N436": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较切换阈值的偏向"
+ },
+ "N231": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较几种连接方向"
+ },
+ "N233": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "比较几种连接方向"
+ },
+ "N557": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "新的筛选与旁路方法与基线比较"
+ },
+ "N498": {
+  "test": 3,
+  "premise": "随机储备池差异是无偏波动，可固定种子或直接取平均",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "做法真实，实例快慢能力负相关使平均互相拉低的原因具体"
+ }
+}

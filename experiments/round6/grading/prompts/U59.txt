@@ -1,0 +1,86 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U59
+
+PROBLEM
+Twelve devices in a factory share one single radio channel. If two transmit at once, both messages are lost. There is no central station, no common clock and no second channel, and the devices cannot hear reliably whether another is about to start. Some have much to say, others almost nothing. Nevertheless there must be no collisions at all, and each device must get its turn after a limited time. All devices know their order and all of them can hear each message.
+
+PASS CRITERIA
+Required: a single right to transmit (token) is passed in a fixed order from device to device by a message; only its holder may transmit; one that has nothing to say passes it on at once; a limit on the time/amount per turn ensures that everyone's turn comes. Optional: replacing a lost token.
+
+FAILS IF
+Central station, common clock with time slots, second channel; random waiting or listen-before-send with possible collisions; no limit or no rule for passing on.
+
+=== Q949 ===
+How it works: Devices use a slotted ALOHA protocol with fixed time slots. Each device listens for its assigned slot to transmit. If no one transmits, it waits until its slot.  
+Why it works: Fixed slots ensure predictable transmission times, reducing collisions. Devices know their slots, so they transmit only when it's their turn.  
+How it meets the restrictions: No central control, no clock, no second channel. Devices hear messages and know their order, ensuring no collisions and fair turn-taking.
+
+=== Q950 ===
+How it works: Devices use a token-passing protocol where a "token" is passed around the ring of devices. Only the device holding the token can transmit. Once it sends, it passes the token to the next device.
+
+Why it works: The token ensures only one device transmits at a time, preventing collisions. Each device gets a turn in a fixed order, ensuring no overlaps.
+
+How it meets the restrictions: No central station is needed as the token circulates. Devices can hear messages, and the order is fixed. No collisions occur since only the token holder can transmit.
+
+=== Q951 ===
+How it works: Devices use a token-passing system where a "right to transmit" is passed sequentially. When a device has its turn, it sends a short message, then passes the right to the next device. If a device cannot transmit, it waits and listens for the token.  
+Why it works: The token ensures only one device transmits at a time, preventing collisions. Short messages and reliable listening allow devices to pass the token without conflict.  
+How it meets the restrictions: No central station is needed, as devices pass the token among themselves. No common clock is required since the order is predefined. Devices can hear messages, allowing them to pass the token correctly.
+
+=== Q952 ===
+How it works: Devices use a token-passing protocol where a "right to transmit" is passed sequentially. When a device has its turn, it sends a short message, then passes the right to the next device. If a device cannot transmit, it waits and passes the right.  
+Why it works: The token ensures only one device transmits at a time, preventing collisions. Short messages and orderly passing guarantee no data loss.  
+How it meets the restrictions: No central station, no clock, and no second channel. Devices hear messages and pass the token reliably, ensuring fair, collision-free transmission within a limited time.
+
+=== Q953 ===
+How it works: Devices use a time-division multiple access (TDMA) protocol, where each device is assigned a specific time slot in a cyclic schedule.  
+Why it works: TDMA ensures each device transmits only during its assigned slot, preventing collisions and allowing reliable communication.  
+How it meets the restrictions: It avoids collisions, provides fair turn-based access, and doesn't require a central controller or common clock, relying on pre-synchronized time slots.
+
+=== Q954 ===
+How it works: Devices pass a token (carved stick) around the fire, with each device getting a turn when it holds the token. Once a device finishes, it passes the token to the next.  
+Why it works: The token ensures fair, sequential transmission, preventing collisions. Each device knows its turn and can hear the token to know when to transmit.  
+How it meets the restrictions: No central control, no clock, no second channel. Devices hear each other and follow the token passing, ensuring no collisions and limited turn time.
+
+=== Q955 ===
+How it works: Devices use a token-passing protocol where a "token" is passed around the ring of devices. Only the device holding the token can transmit. Once it transmits, it passes the token to the next device in order.
+
+Why it works: The token ensures only one device transmits at a time, preventing collisions. Since devices know their order, they can reliably pass the token without interference.
+
+How it meets the restrictions: No central station is needed as the token circulates among devices. Devices can hear messages, and the token ensures no collisions. Each device gets a turn in a fixed order within a limited time.
+
+=== Q956 ===
+How it works: Devices pass a token (carved stick) around the fire, hearing each message. The token grants the right to transmit. Once a device has its turn, it passes the token to the next.  
+Why it works: The token ensures only one device transmits at a time, preventing collisions. The passing order guarantees fairness and limits turn duration.  
+How it meets the restrictions: No central control, no clock, no second channel. Devices hear messages and pass the token reliably, ensuring no collisions and limited turns.
+
+=== Q957 ===
+How it works: Devices use a time-division multiple access (TDMA) protocol, where each device is assigned a specific time slot in a cyclic schedule.  
+Why it works: TDMA ensures each device transmits only during its assigned slot, preventing collisions and ensuring fair access.  
+How it meets the restrictions: No central control is needed as devices follow a pre-shared schedule. No clock is required since slots are fixed and known in advance. Devices can rely on their assigned time to transmit without needing to detect others.
+
+=== Q958 ===
+How it works: Devices pass a token (carved stick) around the fire, hearing each message. The token moves clockwise, with each device holding it until it's their turn. When a device has its turn, it transmits its message and passes the token to the next device.
+
+Why it works: The token ensures fair, sequential transmission. Only one device transmits at a time, preventing collisions. The token passing guarantees that each device gets a turn in order.
+
+How it meets the restrictions: No central control, no clock, no second channel. Devices hear messages and pass the token, ensuring no collisions and limited time per device.
+
+=== Q959 ===
+How it works: Devices use a token-passing protocol where a "token" is passed around the ring of devices. Only the device holding the token can transmit. After transmission, the token is passed to the next device in order.
+
+Why it works: The token ensures only one device transmits at a time, preventing collisions. The orderly passing guarantees each device gets a turn without interference.
+
+How it meets the restrictions: No central station is needed as the token circulates among devices. No common clock is required since the order is predefined. Devices can hear messages, and the token system ensures no collisions and limited transmission time.
+
+=== Q960 ===
+How it works: Devices use a token-passing protocol where a "right to transmit" is passed sequentially. When a device has its turn, it sends a short message, then passes the right to the next device. If a device cannot transmit, it waits and listens for the token.  
+Why it works: The token ensures only one device transmits at a time, preventing collisions. Short messages and orderly passing ensure efficient use of the channel.  
+How it meets the restrictions: No central station is needed as devices pass the token among themselves. No common clock is required since the order is predefined. Devices can hear messages and pass the token reliably.

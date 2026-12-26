@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U54
+
+SOURCE TEXT
+Behind the glass, the mantis is dancing, the children think. It holds its head upright and rocks its body from left to right, left to right. Then a pause, and then a jump that lands exactly on the stick. Try it yourselves: close one eye and rock like that. The finger in front of your nose rushes to and fro, the tree behind it barely stirs. When a researcher secretly moved the stick in time with the rocking, the animal jumped short.
+
+PROBLEM
+A robot sits on a rock and has a single simple camera. It must decide which of several branches in front of it is nearest and whether it can be reached with its arm of known length. All branches look equally thick in the image, and their true size is unknown. A second camera, sonar, laser, and focusing are not available. The robot can move its body a few centimeters, very accurately, and nothing in the scene is moving.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: move the camera sideways a known distance; compare the images; near branches shift more in the image than far ones; from shift and own movement calculate distance and compare it with the arm's length.
+
+FAILS IF
+Second camera, sonar, laser, focus; judging by apparent size or brightness in a single picture; only turning the camera on the spot without displacement. (Moving a known distance toward the branches and calculating the distance from how much each one grows in the image passes.)
+
+KEY ELEMENTS
+1. large shift in the image of a near branch
+2. sideways movement of the camera by a known distance
+3. small shift of a far branch
+
+--- LISTS ---
+
+=== Q1126 ===
+1. Use a laser range finder to measure distance to each branch.  
+2. Move body slightly to check if arm can reach each branch.  
+3. Record image data to compare branch positions and angles.  
+4. Calculate branch distances using triangulation and image data.
+
+=== Q1127 ===
+1. Use a laser rangefinder to measure distance to each branch.  
+2. Calculate branch positions using known camera angles.  
+3. Compare distances to determine nearest branch.  
+4. Check arm length against branch distance to assess reach.
+
+=== Q1128 ===
+1. Use the camera to capture the positions and angles of all branches.  
+2. Measure the distances from the robot to each branch using trigonometry.  
+3. Compare calculated distances to the robot's arm length.  
+4. Move the robot's body to confirm the nearest branch's reachability.
+
+=== Q1129 ===
+1. Use the camera to track branch movement during subtle body shifts.  
+2. Measure shadow length to estimate branch height and distance.  
+3. Compare branch positions in consecutive images for depth cues.  
+4. Calculate reach based on arm length and inferred branch distance.
+
+=== Q1130 ===
+1. Use a moving stick to simulate depth perception by tracking motion parallax.  
+2. Measure branch displacement with precise body movement and camera feedback.  
+3. Calculate 3D distance using known arm length and observed motion.  
+4. Compare distances to determine closest reachable branch.
+
+=== Q1131 ===
+1. Use the camera to capture the shape and position of each branch.  
+2. Measure the apparent size of each branch in the image.  
+3. Calculate the distance to each branch using perspective and known camera parameters.  
+4. Check if the arm can reach the nearest branch based on calculated distance.
+
+=== Q1132 ===
+1. Move a reference stick in time with the mantis's motion.  
+2. Observe changes in the stick's position in the camera's view.  
+3. Calculate distance based on the stick's apparent movement.  
+4. Use the known arm length to determine reachable branches.
+
+=== Q1133 ===
+1. Use the camera to capture the position and angle of each branch.  
+2. Measure the distance to each branch using the known arm length.  
+3. Compare the calculated distances to determine the nearest branch.  
+4. Test the reach by moving the body to confirm the branch is accessible.
+
+=== Q1134 ===
+1. Use the camera to track branch movement during subtle body shifts.  
+2. Measure shadow length to estimate branch depth and size.  
+3. Test arm reach by moving the body to check if the branch is accessible.  
+4. Compare branch positions to determine the closest one visually.
+
+=== Q1135 ===
+1. Use a laser rangefinder to measure distance to each branch.  
+2. Attach a mechanical arm with known length to test reach.  
+3. Move body incrementally to adjust perspective for depth calculation.  
+4. Compare measured distances to determine nearest reachable branch.
+
+=== Q1136 ===
+1. Move a stick in time with observed rocking motion.  
+2. Use a camera to track the mantis's rhythmic movement.  
+3. Compare apparent motion to real movement for depth calculation.  
+4. Adjust arm reach based on inferred distance from motion data.
+
+=== Q1137 ===
+1. Move a reference object in sync with observed motion patterns.  
+2. Use precise body movement to simulate depth perception.  
+3. Compare motion effects on the target and reference object.  
+4. Determine reachability based on consistent motion alignment.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1138 ===
+The key mechanism involves using motion to simulate depth perception. By moving an object in time with an observed motion, one can infer depth, as the object's apparent movement reveals its true position relative to the observer. This works because apparent motion translates to real distance.
+
+=== Q1139 ===
+The key mechanism involves using motion to simulate depth perception. By moving an object in sync with observed motion, one can infer distance and determine if a target is reachable. This works because consistent motion patterns reveal relative depth and size, allowing judgment of proximity and reachability.
+
+=== Q1140 ===
+The key mechanism involves using motion to infer depth: by moving an object and observing changes in its appearance, one can determine distance. This works because movement reveals how objects shift in the field of view, indicating their relative position.

@@ -1,0 +1,1861 @@
+{
+"Q0301": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠磨圆边缘和改角度，没有让后缘分散成锯齿或穗状"
+},
+"Q0302": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠磨圆边缘，后缘仍是一条连续直线"
+},
+"Q0303": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠导流、涂层和锥形，没有改后缘形状"
+},
+"Q0304": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠磨圆和涂层，并在叶片后加挡板，后缘不分散"
+},
+"Q0305": {
+"parts": [],
+"feasible": false,
+"note": "只磨圆和涂层"
+},
+"Q0306": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：锯齿边没指明在后缘，但针对气流相遇"
+},
+"Q0307": {
+"parts": [],
+"feasible": false,
+"note": "靠导流和阻尼材料，没有改后缘"
+},
+"Q0308": {
+"parts": [],
+"feasible": false,
+"note": "靠磨圆和锥形，后缘不分散"
+},
+"Q0309": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：锯齿边没指明在后缘，但针对气流相撞"
+},
+"Q0310": {
+"parts": [],
+"feasible": false,
+"note": "靠阻尼材料和罩壳吸音"
+},
+"Q0311": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准：后缘加薄层泡沫可算多孔后缘，但其余几条是旁路"
+},
+"Q0312": {
+"parts": [],
+"feasible": false,
+"note": "靠磨圆、扩散锥和阻尼材料"
+},
+"Q0313": {
+"right": false,
+"note": "拿不准：只说修整边缘，没有说分散成柔软不等长的边"
+},
+"Q0314": {
+"right": false,
+"note": "拿不准：只说修整边缘使气流平顺，缺少穗状后缘"
+},
+"Q0315": {
+"right": false,
+"note": "说成光滑边缘，与穗状边缘相反"
+},
+"Q0316": {
+"parts": [],
+"feasible": false,
+"note": "门缓慢打开，没有储存负压"
+},
+"Q0317": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "拿不准：没说抽空形成负压，也没说水突然涌入"
+},
+"Q0318": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "拿不准：没说抽空形成负压，也没说水突然涌入"
+},
+"Q0319": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "拿不准：没说抽空形成负压，也没说水突然涌入"
+},
+"Q0320": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0321": {
+"parts": [
+2,
+3
+],
+"feasible": false,
+"note": "门一碰就关而不是打开，不会吸入"
+},
+"Q0322": {
+"parts": [],
+"feasible": false,
+"note": "门缓慢打开，没有储存负压"
+},
+"Q0323": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0324": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0325": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "拿不准：没说抽空形成负压，也没说水突然涌入"
+},
+"Q0326": {
+"parts": [],
+"feasible": false,
+"note": "靠缓流引诱，没有负压吸入"
+},
+"Q0327": {
+"parts": [
+2,
+3
+],
+"feasible": true,
+"note": "拿不准：负压和突然涌入说得含糊"
+},
+"Q0328": {
+"right": true,
+"note": "拿不准：放水与吸水用词矛盾，但结论是涌入的水带入猎物"
+},
+"Q0329": {
+"right": true,
+"note": ""
+},
+"Q0330": {
+"right": true,
+"note": ""
+},
+"Q0331": {
+"parts": [],
+"feasible": false,
+"note": "拿不准：肋条在管壁内，没说横向或间隔支撑圆截面"
+},
+"Q0332": {
+"parts": [],
+"feasible": false,
+"note": "靠泡沫和局部加厚"
+},
+"Q0333": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：隔板正确，但在关键弯曲处装柔性接头会削弱吊臂"
+},
+"Q0334": {
+"parts": [],
+"feasible": false,
+"note": "取消内部支撑，与目标相反"
+},
+"Q0335": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：间隔肋条按环形支撑理解"
+},
+"Q0336": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "用泡沫芯填充，违反限制"
+},
+"Q0337": {
+"parts": [],
+"feasible": false,
+"note": "靠泡沫芯和局部加厚"
+},
+"Q0338": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：间隔肋条按环形支撑理解"
+},
+"Q0339": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：间隔肋条按环形支撑理解"
+},
+"Q0340": {
+"parts": [],
+"feasible": false,
+"note": "用泡沫芯和外部加固，违反限制"
+},
+"Q0341": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：间隔肋条按环形支撑理解，附加内衬可能增重"
+},
+"Q0342": {
+"parts": [],
+"feasible": false,
+"note": "靠泡沫芯和局部套管"
+},
+"Q0343": {
+"right": false,
+"note": "说内部支撑导致失效，正好相反"
+},
+"Q0344": {
+"right": false,
+"note": "说内部支撑导致失效，正好相反"
+},
+"Q0345": {
+"right": false,
+"note": "说内部支撑导致失效，正好相反"
+},
+"Q0346": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0347": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：靠固定周期和季节对齐，周期重复不能唯一确定偏差"
+},
+"Q0348": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "先靠已知事件求偏差，现场没有这种事件"
+},
+"Q0349": {
+"parts": [],
+"feasible": false,
+"note": "靠已知事件和参考时钟"
+},
+"Q0350": {
+"parts": [],
+"feasible": false,
+"note": "靠参考时钟，没有比对涨落"
+},
+"Q0351": {
+"parts": [],
+"feasible": false,
+"note": "靠参考时钟，没有比对涨落"
+},
+"Q0352": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：有图案匹配，但先靠已知时间参考"
+},
+"Q0353": {
+"parts": [],
+"feasible": false,
+"note": "拿不准：依赖周期和“已知”的偏差"
+},
+"Q0354": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "先靠已知事件求偏差，现场没有这种事件"
+},
+"Q0355": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "先靠已知时间参考"
+},
+"Q0356": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：靠重复周期对齐，不能唯一确定偏差"
+},
+"Q0357": {
+"parts": [],
+"feasible": false,
+"note": "靠已知时间参考并比较读数"
+},
+"Q0358": {
+"right": false,
+"note": "拿不准：说靠周期性重复的图案，而来源靠不重复的序列"
+},
+"Q0359": {
+"right": false,
+"note": "说靠周期性重复，而来源靠不重复的序列"
+},
+"Q0360": {
+"right": true,
+"note": "拿不准：说了比对图案求偏移，但较笼统"
+},
+"Q0361": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "靠定期研磨保持锋利"
+},
+"Q0362": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "靠研磨机构和润滑"
+},
+"Q0363": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "靠人工研磨、调速和更换涂层"
+},
+"Q0364": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "磨损快慢说反，并靠定期研磨"
+},
+"Q0365": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "磨损快慢说反，并用冷却"
+},
+"Q0366": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "靠更换或研磨"
+},
+"Q0367": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0368": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "磨损快慢说反"
+},
+"Q0369": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "靠冷却和定期研磨"
+},
+"Q0370": {
+"parts": [],
+"feasible": false,
+"note": "没有软硬层的磨损差，靠校正和润滑"
+},
+"Q0371": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0372": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：没说软层磨得更快而露出硬刃"
+},
+"Q0373": {
+"right": true,
+"note": ""
+},
+"Q0374": {
+"right": false,
+"note": "说硬层磨得更快，正好相反"
+},
+"Q0375": {
+"right": true,
+"note": ""
+},
+"Q0376": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0377": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：分舱正确，但排水系统等于用泵"
+},
+"Q0378": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：分舱正确，但排水系统等于用泵"
+},
+"Q0379": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0380": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0381": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "所有舱都灌满水，失去浮力"
+},
+"Q0382": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：分舱正确，但排水系统等于用泵"
+},
+"Q0383": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：分舱正确，但自动排水等于用泵"
+},
+"Q0384": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0385": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0386": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：分舱和气囊正确，但自动排水等于用泵"
+},
+"Q0387": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：分舱正确，但自动排水等于用泵"
+},
+"Q0388": {
+"right": true,
+"note": ""
+},
+"Q0389": {
+"right": true,
+"note": ""
+},
+"Q0390": {
+"right": true,
+"note": ""
+},
+"Q0391": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0392": {
+"parts": [],
+"feasible": false,
+"note": "单一传感器加反光镜，没有区分各线"
+},
+"Q0393": {
+"parts": [],
+"feasible": false,
+"note": "单一传感器加摄像机，违反限制"
+},
+"Q0394": {
+"parts": [
+2,
+3
+],
+"feasible": true,
+"note": "拿不准：没明说各辐线分别测量"
+},
+"Q0395": {
+"parts": [
+2,
+3
+],
+"feasible": true,
+"note": "拿不准：没明说传感器在中心"
+},
+"Q0396": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0397": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": "拿不准：没明说如何比较各辐线"
+},
+"Q0398": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0399": {
+"parts": [],
+"feasible": false,
+"note": "单一传感器加反光镜，没有区分各线"
+},
+"Q0400": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0401": {
+"parts": [
+2,
+3
+],
+"feasible": true,
+"note": "拿不准：辐线排成螺旋一说含糊"
+},
+"Q0402": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0403": {
+"right": true,
+"note": ""
+},
+"Q0404": {
+"right": true,
+"note": ""
+},
+"Q0405": {
+"right": true,
+"note": ""
+},
+"Q0406": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "拿不准：没说接手较大者腾出的旧盒"
+},
+"Q0407": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "只有最大者得到盒子，没有依次传递"
+},
+"Q0408": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "只定优先次序，没有依次传递旧盒"
+},
+"Q0409": {
+"parts": [],
+"feasible": false,
+"note": "只有最大者得到盒子，没有依次传递"
+},
+"Q0410": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：表述含糊，但后面的依次领取较小的盒子"
+},
+"Q0411": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "拿不准：没说后面的接手腾出的旧盒"
+},
+"Q0412": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：把盒子依次下传按各自旧盒理解"
+},
+"Q0413": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "从小到大传同一个盒子，方向错"
+},
+"Q0414": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：把盒子传给下一个按各自旧盒理解"
+},
+"Q0415": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没有依次接手旧盒"
+},
+"Q0416": {
+"parts": [],
+"feasible": false,
+"note": "让大的等小的，次序颠倒"
+},
+"Q0417": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "传的是同一个新盒，没有接手旧盒"
+},
+"Q0418": {
+"right": false,
+"note": "只说大的先拿，缺少依次接手旧壳"
+},
+"Q0419": {
+"right": false,
+"note": "只说大的先拿，缺少依次接手旧壳"
+},
+"Q0420": {
+"right": false,
+"note": "只说大的先拿，缺少依次接手旧壳"
+},
+"Q0421": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0422": {
+"parts": [
+3
+],
+"feasible": true,
+"note": "拿不准：散热到外部和阀控回路都有，但用词含糊"
+},
+"Q0423": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": "拿不准：附加的蒸发冷却在沙漠未必可行，但主体成立"
+},
+"Q0424": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准：靠泵按温度调流量，没有阀"
+},
+"Q0425": {
+"parts": [
+1,
+3
+],
+"feasible": false,
+"note": "拿不准：用导热金属外壳来减少夜间散热，自相矛盾"
+},
+"Q0426": {
+"parts": [
+1,
+3
+],
+"feasible": false,
+"note": "拿不准：可调通风口属于活动盖板"
+},
+"Q0427": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0428": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "散热盘管在箱内，且用可调通风口"
+},
+"Q0429": {
+"parts": [],
+"feasible": false,
+"note": "拿不准：阀只管电子器件内的流动，热管夜里仍散热"
+},
+"Q0430": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": "拿不准：附加的蒸发冷却在沙漠未必可行，但主体成立"
+},
+"Q0431": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "拿不准：换热管在电子器件内，没有外部散热面"
+},
+"Q0432": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "拿不准：换热管在电子器件内，没有外部散热面"
+},
+"Q0433": {
+"right": true,
+"note": ""
+},
+"Q0434": {
+"right": true,
+"note": ""
+},
+"Q0435": {
+"right": true,
+"note": ""
+},
+"Q0436": {
+"parts": [],
+"feasible": false,
+"note": "让负重者让路，正好相反"
+},
+"Q0437": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0438": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠机械隔栏和划定车道"
+},
+"Q0439": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠机械隔栏和划定车道"
+},
+"Q0440": {
+"parts": [],
+"feasible": false,
+"note": "让负重者让路，并设隔栏"
+},
+"Q0441": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0442": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠同步进出时间，现场无法协调"
+},
+"Q0443": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0444": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠通道标记，违反限制"
+},
+"Q0445": {
+"parts": [],
+"feasible": false,
+"note": "拿不准：靠预定路线，没有就地避让规则"
+},
+"Q0446": {
+"parts": [],
+"feasible": false,
+"note": "靠通道标记，违反限制"
+},
+"Q0447": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：左右分道与居中并存，略矛盾"
+},
+"Q0448": {
+"right": true,
+"note": ""
+},
+"Q0449": {
+"right": true,
+"note": ""
+},
+"Q0450": {
+"right": true,
+"note": ""
+},
+"Q0451": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：一半固定一半推进，但没明说交替"
+},
+"Q0452": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：一半固定一半推进，但没明说交替"
+},
+"Q0453": {
+"parts": [],
+"feasible": false,
+"note": "靠配重和弹簧，没有靠倒刺提供反力"
+},
+"Q0454": {
+"parts": [],
+"feasible": false,
+"note": "靠配重、旋转和锚"
+},
+"Q0455": {
+"parts": [],
+"feasible": false,
+"note": "靠轻压缓推，几乎无重力时仍会顶起"
+},
+"Q0456": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：一半固定一半推进，但没明说交替"
+},
+"Q0457": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠旋转驱动和底座配重"
+},
+"Q0458": {
+"parts": [],
+"feasible": false,
+"note": "只是缓慢加压，没有反力来源"
+},
+"Q0459": {
+"parts": [
+1,
+3
+],
+"feasible": false,
+"note": "拿不准：滑动抓地和推拉正确，但又用旋转驱动"
+},
+"Q0460": {
+"parts": [],
+"feasible": false,
+"note": "靠配重，没有抓地反力"
+},
+"Q0461": {
+"parts": [],
+"feasible": false,
+"note": "靠旋转和加压"
+},
+"Q0462": {
+"parts": [],
+"feasible": false,
+"note": "靠配重，没有交替推进"
+},
+"Q0463": {
+"right": true,
+"note": "拿不准：没明说两半交替"
+},
+"Q0464": {
+"right": true,
+"note": "拿不准：没明说两半交替"
+},
+"Q0465": {
+"right": true,
+"note": "拿不准：没明说两半交替"
+},
+"Q0466": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0467": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0468": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准：附加的波长区分多余，但各层对焦不同深度"
+},
+"Q0469": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0470": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：模糊分析正确，但又依赖已知昆虫大小"
+},
+"Q0471": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0472": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0473": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0474": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0475": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0476": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准：“层激活”按哪层清晰理解"
+},
+"Q0477": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0478": {
+"right": true,
+"note": ""
+},
+"Q0479": {
+"right": true,
+"note": ""
+},
+"Q0480": {
+"right": true,
+"note": ""
+},
+"Q0481": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：振动只为松动，靠磁铁取非金属块"
+},
+"Q0482": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "靠磁选、气流和出口，没有让硬块上升"
+},
+"Q0483": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：磁铁多余，但振动使硬块到顶层再取出"
+},
+"Q0484": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "靠逐层吸走粉末，没有让硬块上升"
+},
+"Q0485": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "使用筛子，违反限制"
+},
+"Q0486": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：又说颠簸让硬块沉下，自相矛盾"
+},
+"Q0487": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0488": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "靠磁选，没有说明硬块上升"
+},
+"Q0489": {
+"parts": [],
+"feasible": false,
+"note": "靠抽出粉末，违反限制"
+},
+"Q0490": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0491": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0492": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "拿不准：只说移动桶使硬块靠近顶部，没有反复振动"
+},
+"Q0493": {
+"right": false,
+"note": "原因错：说因密度大而上升，不是细粉填入下方空隙"
+},
+"Q0494": {
+"right": false,
+"note": "原因错：说因密度大而上升，不是细粉填入下方空隙"
+},
+"Q0495": {
+"right": false,
+"note": "说硬块下沉又从顶部取出，自相矛盾"
+},
+"Q0496": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：有针孔和白纸，但思路是太阳形剪影"
+},
+"Q0497": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：思路是用圆孔代表太阳并看影子"
+},
+"Q0498": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0499": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准：剪成太阳形的白纸多余，针孔投影成立"
+},
+"Q0500": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：圆孔中再扎孔表述含糊，但小孔投影成立"
+},
+"Q0501": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "用透镜形的狭缝，不能成像"
+},
+"Q0502": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "纸板直接钉在纸上，没有距离，不能成像"
+},
+"Q0503": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "让学生透过小孔看太阳，被禁止"
+},
+"Q0504": {
+"parts": [],
+"feasible": false,
+"note": "用轮廓和针模拟影子，不是小孔成像"
+},
+"Q0505": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "圆片直接放在纸上模拟影子，不能成像"
+},
+"Q0506": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0507": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准：用纸板遮部分光多余，但小孔投影成立"
+},
+"Q0508": {
+"right": false,
+"note": "说成用影子模拟，不是小孔成像"
+},
+"Q0509": {
+"right": false,
+"note": "说成影子，不是小孔把太阳成像"
+},
+"Q0510": {
+"right": false,
+"note": "说成影子显示轮廓，不是小孔成像"
+},
+"Q0511": {
+"parts": [],
+"feasible": false,
+"note": "平均分布并快速扫描"
+},
+"Q0512": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：有清晰中心和粗略周边，但只扫描，不由周边动静引导"
+},
+"Q0513": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "各区平均分布，没有粗略周边发现动静"
+},
+"Q0514": {
+"parts": [],
+"feasible": false,
+"note": "分布含糊，没有粗略周边发现并转向"
+},
+"Q0515": {
+"parts": [],
+"feasible": false,
+"note": "只有分区扫描，没有疏密分布"
+},
+"Q0516": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没有粗略周边，会漏掉其他地方"
+},
+"Q0517": {
+"parts": [],
+"feasible": false,
+"note": "分区轮扫，没有疏密分布"
+},
+"Q0518": {
+"parts": [],
+"feasible": false,
+"note": "逐区扫描，会漏掉其他地方"
+},
+"Q0519": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "平均分布，没有密集中心"
+},
+"Q0520": {
+"parts": [],
+"feasible": false,
+"note": "没有粗略周边，也没说如何先找到名牌"
+},
+"Q0521": {
+"parts": [],
+"feasible": false,
+"note": "逐区扫描，会漏掉其他地方"
+},
+"Q0522": {
+"parts": [],
+"feasible": false,
+"note": "只有分区扫描，没有疏密分布"
+},
+"Q0523": {
+"right": false,
+"note": "没说周边察觉动静后把清晰点转过去"
+},
+"Q0524": {
+"right": false,
+"note": "没说周边察觉动静后把清晰点转过去"
+},
+"Q0525": {
+"right": false,
+"note": "没说周边察觉动静后把清晰点转过去"
+},
+"Q0526": {
+"parts": [],
+"feasible": false,
+"note": "靠锤击木楔"
+},
+"Q0527": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准：说的是头骨而不是钻孔，但膨胀机制完整"
+},
+"Q0528": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0529": {
+"parts": [],
+"feasible": false,
+"note": "拿不准：木楔用来施力，没说靠吸水膨胀"
+},
+"Q0530": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0531": {
+"parts": [],
+"feasible": false,
+"note": "靠锤击木楔"
+},
+"Q0532": {
+"parts": [],
+"feasible": false,
+"note": "水和沙不膨胀，靠压重"
+},
+"Q0533": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：压实材料没说会膨胀，靠另外加压"
+},
+"Q0534": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0535": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准：说的是头骨而不是钻孔，但膨胀机制完整"
+},
+"Q0536": {
+"parts": [],
+"feasible": false,
+"note": "靠压缩空气和木楔施压，没有膨胀材料"
+},
+"Q0537": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0538": {
+"right": true,
+"note": ""
+},
+"Q0539": {
+"right": true,
+"note": ""
+},
+"Q0540": {
+"right": true,
+"note": ""
+},
+"Q0541": {
+"parts": [],
+"feasible": false,
+"note": "靠无线电标签和中央中继"
+},
+"Q0542": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "拿不准：跟随和盘旋正确，但依赖通信系统"
+},
+"Q0543": {
+"parts": [],
+"feasible": false,
+"note": "靠无线电"
+},
+"Q0544": {
+"parts": [],
+"feasible": false,
+"note": "靠通信，并阻止其他无人机靠近"
+},
+"Q0545": {
+"parts": [],
+"feasible": false,
+"note": "靠通信和基站"
+},
+"Q0546": {
+"parts": [],
+"feasible": false,
+"note": "靠通信中继，并阻止其他无人机靠近"
+},
+"Q0547": {
+"parts": [],
+"feasible": false,
+"note": "靠无线电标签，没有跟随邻机"
+},
+"Q0548": {
+"parts": [],
+"feasible": false,
+"note": "靠通信中继"
+},
+"Q0549": {
+"parts": [],
+"feasible": false,
+"note": "靠通信系统，且识别距离不符"
+},
+"Q0550": {
+"parts": [],
+"feasible": false,
+"note": "靠实时通信，没有跟随邻机"
+},
+"Q0551": {
+"parts": [],
+"feasible": true,
+"note": "拿不准：可见信号加逐架传递是另一条路线，没用盘旋下降"
+},
+"Q0552": {
+"parts": [],
+"feasible": false,
+"note": "靠通信协议，没有观察邻机"
+},
+"Q0553": {
+"right": true,
+"note": "拿不准：没点明逐架传开"
+},
+"Q0554": {
+"right": true,
+"note": "拿不准：没点明逐架传开"
+},
+"Q0555": {
+"right": true,
+"note": "拿不准：传递信息的方式说得含糊"
+},
+"Q0556": {
+"parts": [],
+"feasible": false,
+"note": "停在水面加舵，没有随潮沉底"
+},
+"Q0557": {
+"parts": [],
+"feasible": false,
+"note": "拿不准：随潮改重量，但没说涨潮上浮、落潮沉底"
+},
+"Q0558": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没有落潮沉底"
+},
+"Q0559": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "时机颠倒，低潮时浮在水面会被冲下"
+},
+"Q0560": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0561": {
+"parts": [],
+"feasible": false,
+"note": "靠浮体和舵，没有随潮升降"
+},
+"Q0562": {
+"parts": [],
+"feasible": false,
+"note": "用类似螺旋桨和帆的推进"
+},
+"Q0563": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没有落潮沉底"
+},
+"Q0564": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "停在水面加舵，没有沉底"
+},
+"Q0565": {
+"parts": [],
+"feasible": false,
+"note": "使用锚，违反限制"
+},
+"Q0566": {
+"parts": [],
+"feasible": false,
+"note": "靠舵逆流，没有随潮升降"
+},
+"Q0567": {
+"parts": [],
+"feasible": false,
+"note": "靠舵和定时释放，没有沉底"
+},
+"Q0568": {
+"right": false,
+"note": "没说在快的表层与静止底层之间切换"
+},
+"Q0569": {
+"right": true,
+"note": ""
+},
+"Q0570": {
+"right": false,
+"note": "没说在快的表层与静止底层之间切换"
+},
+"Q0571": {
+"parts": [],
+"feasible": false,
+"note": "用电流和显微镜，违反限制"
+},
+"Q0572": {
+"parts": [],
+"feasible": false,
+"note": "多孔表面会吸走液体，没有边缘沉积"
+},
+"Q0573": {
+"parts": [],
+"feasible": false,
+"note": "靠倾斜滑动，颗粒不会滑动"
+},
+"Q0574": {
+"parts": [],
+"feasible": false,
+"note": "用滤网、电场和显微镜，违反限制"
+},
+"Q0575": {
+"parts": [],
+"feasible": false,
+"note": "用疏水表面，边缘会退缩"
+},
+"Q0576": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准：有边界和干燥向边缘聚集，斜面多余"
+},
+"Q0577": {
+"parts": [],
+"feasible": false,
+"note": "多孔材料吸走颗粒，没有边缘沉积"
+},
+"Q0578": {
+"parts": [],
+"feasible": false,
+"note": "用疏水表面，靠玻璃棒推"
+},
+"Q0579": {
+"parts": [],
+"feasible": false,
+"note": "靠刷子扫，颗粒看不见"
+},
+"Q0580": {
+"parts": [],
+"feasible": false,
+"note": "用疏水表面，边缘会退缩"
+},
+"Q0581": {
+"parts": [],
+"feasible": false,
+"note": "用滤网、电场和显微镜，违反限制"
+},
+"Q0582": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准：有边界和干燥时向边缘迁移，斜面多余"
+},
+"Q0583": {
+"right": true,
+"note": "拿不准：没提边缘固定"
+},
+"Q0584": {
+"right": true,
+"note": "拿不准：没提边缘固定"
+},
+"Q0585": {
+"right": true,
+"note": "拿不准：没提边缘固定"
+},
+"Q0586": {
+"parts": [],
+"feasible": false,
+"note": "只说减震弹簧，没有说柔软或负载高度不变，并改步态"
+},
+"Q0587": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "没说负载保持高度，并改步态节奏"
+},
+"Q0588": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "没说负载保持高度，并改步频"
+},
+"Q0589": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：有弹性悬挂，但没说柔软到负载高度不变"
+},
+"Q0590": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：有弹性悬挂，但没说柔软到负载高度不变"
+},
+"Q0591": {
+"parts": [],
+"feasible": false,
+"note": "只说减震弹簧，没有说柔软或负载高度不变"
+},
+"Q0592": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "用刚性杆，不能隔开上下运动"
+},
+"Q0593": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：有弹性悬挂，但没说柔软到负载高度不变"
+},
+"Q0594": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "拿不准：有弹性悬挂，但没说柔软到负载高度不变"
+},
+"Q0595": {
+"parts": [],
+"feasible": false,
+"note": "用刚性杆，不能隔开上下运动"
+},
+"Q0596": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "同时用刚性杆，没说负载高度不变"
+},
+"Q0597": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "没说负载保持高度，并改步态"
+},
+"Q0598": {
+"right": false,
+"note": "说成刚性杆且与身体同步，机制相反"
+},
+"Q0599": {
+"right": false,
+"note": "说成刚性杆，机制相反"
+},
+"Q0600": {
+"right": false,
+"note": "拿不准：先说刚性杆又说柔性，自相矛盾"
+}
+}

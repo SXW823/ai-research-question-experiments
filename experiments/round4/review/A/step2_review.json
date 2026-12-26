@@ -1,0 +1,322 @@
+{
+ "U01": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "打乱对应未完全配错：fellows farther behind=drone（后面的同伴本来就是无人机）。",
+  "fix": "[替换 SHUFFLED CORRESPONDENCE] vulture=visible descent that serves as a signal; carcass=drones that react to the changed flight of their neighbors; dropping in circles=drone; fellows farther behind=injured animal"
+ },
+ "U02": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U03": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U04": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U05": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "来源直接写出工程答案：原文给出了“从底部出发、先升、弯过、再降到外面”的管道形状，和题目要的管子是同一种东西，没有迁移可做。",
+  "fix": "[替换 S] The spring that breathes. For some hours there is nothing but damp stones. Then it gurgles in the rock, and a brook shoots out, so strong that children jump back. After a while it stops as suddenly as it began. An old miner explained it with his arm. He raised his elbow higher than his hand and shoulder. \"In the mountain is a hollow, always fed by seepage. The water must first climb up to the elbow. But once it is over, it drags all the rest behind it, until the hollow swallows air.\"\n[替换 R] hollow in the mountain=tank; seepage=steady trickle; raised elbow which the water must climb over=bend of the outlet pipe at the full level; brook shooting out=sudden flushing of the gutter\n[替换 SHUFFLED CORRESPONDENCE] hollow in the mountain=bend of the outlet pipe at the full level; seepage=sudden flushing of the gutter; raised elbow which the water must climb over=tank; brook shooting out=steady trickle"
+ },
+ "U06": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应未完全配错：spoke that trembles most=reporting the direction of the object（抖得最厉害的辐条正是指出方向的）。",
+  "fix": "[替换 SHUFFLED CORRESPONDENCE] spokes=reporting the direction of the object; feet=line with the strongest signal; spoke that trembles most=separate vibration sensors at the center; turning to that side=taut radial lines of the net"
+ },
+ "U07": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U08": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "来源直接写出工程答案：同样是裂石、同样是一排孔、干木楔加水，照抄即可通过。建议换成解剖学家用干豆泡水撑开头骨的来源。",
+  "fix": "[替换 S] From the memoirs of an anatomist. The bones of a skull are locked together along fine seams, and whoever uses a chisel gets splinters. My teacher never struck a blow. He filled the empty skull to the brim with dried peas, packed so tightly that none could move, poured water on them and went home. During the night the peas grew fat, all of them at the same time. In the morning the bones lay side by side, parted cleanly along the seams.\n[替换 R] seams of the skull=line of drilled holes along which the block is to part; tightly packed dried peas=tightly fitted material that can swell; pouring water=starting the slow expansion; peas growing fat together=pressure on the hole walls that splits the block\n[替换 SHUFFLED CORRESPONDENCE] seams of the skull=starting the slow expansion; tightly packed dried peas=line of drilled holes along which the block is to part; pouring water=pressure on the hole walls that splits the block; peas growing fat together=tightly fitted material that can swell"
+ },
+ "U09": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "常见可行方案会被错判：在工厂里加糖后冷冻干燥是最常见的正确答案，但 F 写了 Cooling, electricity 不过。另外只写“加海藻糖后温和干燥”、没提玻璃态时，两位评分者会判得不同。",
+  "fix": "[替换 G] Required: add a protective sugar or similar glass-forming substance (such as trehalose) to the enzyme and dry it gently, so that the substance forms a solid glass around the molecules, which holds their shape and prevents movement and clumping; before use, water dissolves the glass and the enzyme works again. Naming a suitable protective substance added before gentle drying is enough; the word glass is not needed. Freeze-drying or other drying with machines at the factory, before the test is packed, is allowed.\n[替换 F] Cooling or electricity during transport, storage or use in the villages; drying with no protective substance; keeping it in liquid solution only."
+ },
+ "U10": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "常见可行方案判定不清：落地时用电机发电、回充电池是很常见的答案，题面没排除，G/F 也没说怎么判。",
+  "fix": "[替换 P] A two-legged robot travels across open country by hopping. In each landing, its motors brake the fall, and for each takeoff they must do the entire work again, so the battery is empty after a kilometer. The robot must continue to hop, at the same height and pace. Wheels and a larger battery are ruled out. The motors are already as efficient as possible, and using them as generators during landing has been tried and returns almost nothing, but the construction of the legs may be changed freely.\n[替换 F] Larger battery, wheels, lower hops; only better motors; only recovering energy electrically through the motors; cushioning that absorbs the energy and turns it into heat."
+ },
+ "U11": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "物理漏洞：题面没限制关节扭转角。面板不变，只把两半朝一个方向相对扭转 360 度，两半各转正负 180 度，探测器也就转过来了；或只让带天线的一半转过去。这类简单答案可行，却会被判不过或判得不一致。",
+  "fix": "[替换 P] A long space probe floats without any spin and must turn around its long axis by 180 degrees so that its antenna faces the Earth. The gas for its nozzles is used up, it has no flywheels, and there is nothing to push off from. It consists of a front half and a rear half, connected by a joint that can bend and twist, but by no more than 90 degrees to either side. At the end both halves must have turned by 180 degrees, and the joint must be straight and untwisted. Each half can also extend its solar panels or fold them against the body.\n[替换 F] Gas nozzles, flywheels, pushing off; twisting back and forth without changing the panels or shape, which gives no net turn; twisting the joint beyond its limit or leaving it twisted at the end."
+ },
+ "U12": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应未完全配错：curling the tip=detaching with very little force；row by row=lifting the pad from one edge（两条都说得通）。",
+  "fix": "[替换 SHUFFLED CORRESPONDENCE] toe with hairs=detaching with very little force; drawing the foot toward himself=lifting the pad from one edge; curling the tip=foot pad with slanted hairs; row by row=pulling the pad along the glass so that it holds"
+ },
+ "U13": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "要点含混：很多答案会写“张开把沙推开，再收拢，趁沙没贴紧时下移”，不提水或流化。它算不算“松动”、算不算括号里的“workable way”，两位评分者会判得不同。 打乱对应未完全配错：cloudy soup=moving deeper while the resistance is low（稀沙正是阻力小、能下移的时候）。",
+  "fix": "[替换 G] Required: contract the housing quickly, so that the surrounding sand no longer grips it (because the sand loosens to a fluid-like mixture with inflowing water, or because a short-lived gap or loose zone arises beside the housing); move downward during or directly after the contraction, before the sand packs tightly again; then expand and repeat the cycle. Mentioning water or fluid sand is not required.\n[替换 F] Steady stronger pushing; drill, jets, pump, hammer; opening and closing slowly so that the sand packs again before the anchor moves; only expanding for hold, with no reduction of the grip of the sand while moving down.\n[替换 SHUFFLED CORRESPONDENCE] shell=sand loosened by inflowing water; snapping narrow=moving deeper while the resistance is low; cloudy soup=two-part housing; slipping down before the grains settle=rapid contraction of the housing"
+ },
+ "U14": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "打乱对应未完全配错：backward-pointing teeth=reaction force that replaces weight；pulling one half=alternate advance of the parts（两条都说得通）。",
+  "fix": "[替换 SHUFFLED CORRESPONDENCE] two halves of the tube=reaction force that replaces weight; backward-pointing teeth=alternate advance of the parts; pulling one half=needle parts lying side by side; changing over=barbs that grip the ground when pulled"
+ },
+ "U15": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "题面直接泄露答案：同时点名恒温阀、裸金属板和循环液体，剩下的只是把三者接起来，没有来源也几乎必过。",
+  "fix": "[替换 P] An instrument box in the desert contains electronics that constantly give off heat. On hot afternoons it must get rid of a lot of heat, but on icy nights it must lose as little as possible. The box is well insulated, and a liquid circulates through the electronics by means of a small pump that must always run. Fans, heaters, refrigerating machines and movable covers are not allowed. Pipes, simple mechanical fittings and sheet metal of any size are available."
+ },
+ "U16": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "来源直接写出工程答案：同样是泥滩、潮水、波浪，照抄“种红树林”就满足 G。建议换成沙丘草挡风积沙的来源。",
+  "fix": "[替换 S] Grandfather and the dune. When he was young, he said, the wind swept over a bare plain here and took every grain along with it. Then the beach grass came. Between its thousand stalks the wind loses its strength; a gust goes in and comes out as a breath. And in still air, sand falls down. A hand's breadth each year. The stalks stop nothing, they only slow it down. \"Today I'm sitting on a hill, where I used to play ball,\" he said and knocked on the bench.\n[替换 R] stalks=permeable rows of stakes or brushwood; gust coming out as a breath=weakening of the waves without blocking the water; sand falling in still air=deposit of the mud carried by the tide; hand's breadth each year=gradual growth of the land\n[替换 SHUFFLED CORRESPONDENCE] stalks=deposit of the mud carried by the tide; gust coming out as a breath=gradual growth of the land; sand falling in still air=permeable rows of stakes or brushwood; hand's breadth each year=weakening of the waves without blocking the water"
+ },
+ "U17": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "不影响判定：“a wall far below”难以想象，读者可能以为镜头是横着看的。",
+  "fix": "[替换 P] A camera is fixed to the ceiling of a windowless round hall that turns very slowly, about once a day, around a vertical axis. Through a round opening it looks straight down at a floor far below with thousands of light specks, which do not turn. Nobody knows which point in the image lies on the axis of rotation. The camera has no compass, no gyroscope and no map of the specks, and the specks all look alike. It can store images and has a whole night of time."
+ },
+ "U18": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "常见可行方案判定不清：在最好的喷嘴附近逐个数字系统微调，或用实测数据拟合模型来选下一批，都可行，但 G 只写随机微调，F 又写 calculation 不过。 打乱对应未完全配错：holding best=many printed copies of the best nozzles（抓得最好的就被大量复制，等于说出规则）。",
+  "fix": "[替换 G] Required: test many shapes; choose the best few; make many new shapes from them with small changes (random or systematic); test again and choose; repeat for many rounds. Combining good shapes is optional. A statistical or learning model fitted to the measured results also passes if it is used to choose the next batch, the batch is printed and measured, and this is repeated for many rounds.\n[替换 F] Complete search; calculating the spray from theory without printing and measuring; choosing the best of the first hundred and stopping; new completely random shapes every day with no use of the good ones.\n[替换 SHUFFLED CORRESPONDENCE] hook=small random changes of the thirty numbers; holding best=nozzle shape; children=best measured spray; tiny bit changed at random=many printed copies of the best nozzles"
+ },
+ "U19": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "要点含混：最常见的答案是“正常时每隔几秒轻响一声，停了就说明坏了”。“tied to actual working order”是否要求写明与传感器自检联动，两位评分者会判得不同。 打乱对应未完全配错：peeping ends=workers noticing silence and becoming careful（叫声停就是工人注意到安静）。",
+  "fix": "[替换 G] Required: the device gives a soft regular sound as long as it is working (tied to actual working order) and the air is clean; if the sound stops, the workers know that there is no protection and react/leave. Stating that the sound is made only while the detector works, or that it stops when the detector fails, is enough; how the circuit does this is optional. The siren for gas stays clearly different or the stop itself is the alarm.\n[替换 SHUFFLED CORRESPONDENCE] lookout=workers noticing silence and becoming careful; soft peeping=failure of the detector; peeping ends=gas detector; heads coming up=quiet regular sound while the device works"
+ },
+ "U20": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "常见可行方案会被错判：题面说回来的是同一个程序，所以只存一个很短的哈希值或指纹完全可行，但 G 要求存程序的“一段”。",
+  "fix": "[替换 G] Required: after a survived attack store a short identifying feature of the harmful program (a characteristic piece, or a short fingerprint such as a hash), not the whole program, in a list; compare incoming programs with the stored entries; block when one matches; the list is copied to new controllers."
+ },
+ "U21": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "常见可行方案判定不清：成员见面时核对当前码，再把不断更新的新码接力传下去，同样可行，但它不是“mix or average”，评分者会判得不同。 打乱对应未完全配错：smell of the house=code that changes slowly for all members（气味正是大家一起慢慢变的码）。",
+  "fix": "[替换 G] Required: each robot carries a code/set of numbers; at meetings, members exchange and mix or average them, so that all have nearly the same code; the code changes gradually (drift/small random changes) and stays common through constant mixing; at the depot, it is compared, and only a sufficiently similar code is admitted. Handing on a regularly renewed code from robot to robot at meetings, only to robots that show the current or a recent code, also counts as exchange and mixing. Excluding robots with an outdated code is a consequence, optional.\n[替换 F] Fixed password; central server; individual lists of all members only; code that changes separately in each robot without mixing or handing on; a new code that has to come from a central place.\n[替换 SHUFFLED CORRESPONDENCE] smell of the house=exchange and mixing of numbers at meetings; licking each other=common code of the group; drifting together=refusing robots whose code differs too much; bitten at the door=code that changes slowly for all members"
+ },
+ "U22": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "自相矛盾且要点含混：P 要求最后所有书 equal，F 却有条件地接受永久不同的标记；“acceptable only if”又写在不过清单里。给新抄本打标记是最常见的答案，现在两位评分者会判得不同。",
+  "fix": "[替换 P] In an archive, robots copy old books letter by letter. A checking robot arrives a few minutes after copying. It lays the original and the copy side by side and finds places where they differ. But both look exactly alike, the same paper and ink, and are often swapped, so it does not know which of the two is wrong, and half of its corrections spoil the original. A third version does not exist. The working steps of both robots may be changed. In the end, all books in the archive, old and new, should contain the same correct text, and every copy may itself be copied later.\n[替换 G] Required: at the time of checking, a visible sign shows reliably which book of the pair is the original and which is the fresh copy; the checking robot corrects the fresh copy to match the original. The sign must also work when a copy is copied later. Typical solution: finished books carry a stamp, a fresh copy has none at first, and it is stamped only after the check or with delay. Also passes: a temporary mark on the fresh copy that is removed after the check, or marks such as a date or generation number that show the order of every pair.\n[替换 F] Third version or majority vote; guessing by language or meaning; telling the books apart only by their place on the table; marking the copy so that both look the same during checking; a mark that no longer shows the order when a copy is copied."
+ },
+ "U23": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "题目自相矛盾：P 说固定时刻的单次测试不行，G 又接受更长的单次等待；从物理上看，指数脱落时单次久等与多级等效。“等 10 或 15 秒再测一次”是最常见的简单答案，多长才算够没有界线。",
+  "fix": "[替换 P] A machine picks out one type of magnetic clip from a mixture. The right clips cling to the test plate for about ten seconds on average, the wrong ones for about three seconds. A clip counts as right if it is still clinging when a gate is tested. For technical reasons a gate must be tested at most five seconds after a clip has been put on a plate, and with one single test too many wrong ones slip through. Any number of plates and gates can be built. Stronger differences between the clips cannot be produced, cameras are ruled out, and many clips are available, so the loss of right ones does not matter.\n[替换 G] Required: several waiting/testing stages one after another; at each stage clips that have let go are removed and cannot return; only those that hold through all stages are accepted; the error is reduced at each stage (multiplies), while loss of right ones is accepted. Several gate tests in a row on the same clip count as stages.\n[替换 F] One single test, even with a longer waiting time than five seconds; cameras; changing the clips; repeated tests where dropped clips get back in."
+ },
+ "U24": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "小漏洞：没说第一轮之后还能不能动磁带，“每轮前各接两厘米”该怎么判不够明确。 打乱对应未完全配错：babble at the ends=buffer longer than the total loss（几乎就是正确对应）。",
+  "fix": "[替换 G] Required: before the first round, attach blank or meaningless tape at both ends, at least one meter (more than total loss) each; the copying loss then eats only this buffer, and the recording stays whole. Also passes: attaching a new buffer longer than two centimeters at both ends before every round, starting before the first.\n[替换 SHUFFLED CORRESPONDENCE] text=blank tape attached on both sides; babble at the ends=recording; getting shorter with each division=buffer longer than the total loss; as long as babble is left=two centimeters lost in each round of copying"
+ },
+ "U25": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "可行方案会被错判：一个重块被四周的压力垫夹住、几乎不动，倾斜时各垫受力不同，既能测方向也能测大小。F 的“fixed objects that do not move”会把它判为不过。 打乱对应未完全配错：cell wall=pad that is pressed showing the direction of the lean（压力垫就在壁上）。",
+  "fix": "[替换 G] Required: a heavy solid object (loose ball, grains, or a block resting against the pads) is pulled by gravity toward the lowest side; pressure pads or contacts around the wall/floor in at least eight directions (or combination) register where it rests or presses most; this shows the direction. For amount: shape of floor (bowl, graded rings) or pressure distribution/strength, or number of contacts reached - some usable indication required.\n[替换 F] Gyroscope, liquid, magnet, camera, jointed pendulum; objects fastened to the housing so that their weight does not act on the pads; only one contact with no direction.\n[替换 SHUFFLED CORRESPONDENCE] heavy grains=pad that is pressed showing the direction of the lean; cell wall=balls moving to the lowest side; rolling to the other wall=inner wall with pressure pads; cell feeling where they lie=loose balls in the housing"
+ },
+ "U26": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "“several turns”写在括号里，建议明确只写“缠绕住”也算。 打乱对应未完全配错：several turns=arm curving around the post（本来就对）。",
+  "fix": "[替换 G] Required: the arm sweeps through space in circles or other systematic search movement until a pad touches the post; contact triggers bending toward the touched side; further contacts continue the bending, so that the arm winds around the post and holds. Winding or wrapping around the post is enough; the number of turns need not be stated.\n[替换 SHUFFLED CORRESPONDENCE] circling tip=firm hold in the wind; brushing against the wire=arm curving around the post; bending toward the touched side=sweeping search movement of the arm; several turns=signal from a contact pad"
+ },
+ "U27": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U28": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U29": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U30": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "要点含混：“large contact surface”和“surface large enough”都列为必需。常见答案写了气室、透气膜和氧气自行扩散，但不提面积，两位评分者会判得不同。 打乱对应未完全配错：skin of the bubble=air chamber around the fuel burner（气泡就是气室，仍大致说得通）。",
+  "fix": "[替换 G] Required: an air space (bubble or chamber) in contact with the water, directly or through a gas-permeable membrane; when the device uses up oxygen in the air space, dissolved oxygen passes from the water into it by itself (diffusion). Optional: stating that the surface must be large enough for the consumption, replacing lost nitrogen, preventing shrinking.\n[替换 SHUFFLED CORRESPONDENCE] bell with air=dissolved oxygen passing into the air by itself; breathing=large gas-permeable boundary to the water; skin of the bubble=oxygen consumption of the device; new oxygen coming in=air chamber around the fuel burner"
+ },
+ "U31": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "P 与 G 冲突：P 禁止把杆加粗，G 却接受凸起和螺旋条。螺旋条是最常见的工程答案，严格的评分者会判不过。另外可自由转动的流线罩实际可行，题面只排除了笼统的 fin。 打乱对应未完全配错：humming smooth whisker=measuring rod（现在的杆正是光滑、会抖的）。",
+  "fix": "[替换 P] A round measuring rod, as thick as a pencil, hangs from a boat into flowing water. It is to feel tiny water movements made by fish. But when the boat moves, the rod itself begins to tremble strongly, since eddies break away from it alternately left and right in a steady beat. The direction of flow changes all the time, so quickly that a streamlined fin or cover does not work, whether it is fixed or can swivel. The rod may not be made thicker, slower travel is impossible, and the trembling should be prevented at its source, not filtered out later.\n[替换 G] Required: give the rod a shape that changes regularly along its length (wavy thickness, bulges, twisted ridge or spiral strake), so that the eddies break away at different times/places along the rod and do not act together; so the regular side force and trembling is greatly reduced. Thin added ridges, wires or bulges do not count as making the rod thicker.\n[替换 F] Filter or calculation afterward; thicker or stiffer rod only; slower boat; fixed or swiveling fin or streamlined cover; smooth uniform shape.\n[替换 SHUFFLED CORRESPONDENCE] whisker=eddies no longer pushing in a common beat; swelling and narrowing=trembling uniform rod; remaining calm=measuring rod; humming smooth whisker=thickness that varies regularly along the rod"
+ },
+ "U32": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "",
+  "fix": ""
+ },
+ "U33": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "常见可行方案判定不清：把前缘做得更圆更厚确实能推迟失速，P 没有排除，F 只写“smoother front edge only”。前缘锯齿、缺口也未说明是否通过。",
+  "fix": "[替换 P] The rudder of a ferry works well at small angles. In tight curves, however, it must be turned so steeply that the water suddenly no longer follows its rear side: the flow breaks away along its entire length at once, and the steering force collapses. The rudder may not become larger, there is no room for a second one, and pumps, moving flaps and higher speed are ruled out. The cross-section of the rudder, with its well-rounded front, is already the best one for a straight front edge. The shape of the front edge along its length may be changed.\n[替换 G] Required: put a row of rounded bumps, waves, teeth or notches on the front edge; between them, faster streams/vortices are formed that keep the flow attached to the rear side at steeper angles; so the breakaway occurs later and not everywhere at once.\n[替换 F] Larger or second rudder, pumps, flaps, higher speed; bumps on the rear edge only; roughening without effect on flow; a front edge that is only smoother, rounder, thicker or sharper but still straight."
+ },
+ "U34": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": true,
+  "fame": "famous",
+  "problem": "常见可行方案判定不清：多层宽带增透膜是现成技术，也是最常见的答案。P 只排除单一厚度的一层，F 也只写单层，两位评分者会判得不同。",
+  "fix": "[替换 P] The glass cover of an instrument reflects four percent of the light at each surface, and this glare disturbs the reading. The cause is the abrupt step from air to glass. Reflection should almost disappear for all colors and many directions of view at once. An additional thin coating of a single thickness helps only with one color, and coatings of any kind, also in several layers, peel off at the place of use and are ruled out. Tinted glass, polarizing filters and tilting are ruled out. The surface of the glass itself may be worked as finely as desired.\n[替换 G] Required: cover the surface with closely spaced tiny cones/bumps smaller than the wavelength of light, narrowing outward; thus the material changes gradually from air to glass; without an abrupt step there is hardly any reflection for all colors and angles. (A porous zone with gradually changing density made in the glass itself also passes.)\n[替换 F] Any added coating, with one or several layers; tint, polarizer, tilting; coarse roughening (matt glass) that only scatters the light."
+ },
+ "U35": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U36": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "建议明确分成几大组同时发送也通过：每组只损失一条，且接收机未必有一千个频道。 打乱对应未完全配错：cicada that comes too late=message（蝉本来就对应消息）。",
+  "fix": "[替换 G] Required: all sensors send at the same agreed moment (or in a very short time window), on different channels; the device can destroy only one or a few in this time; so nearly all messages get through. Sending in a few large groups, each at one agreed moment, also passes.\n[替换 SHUFFLED CORRESPONDENCE] cicada=device that needs three seconds per message; stomach that can only take so much=single message sent alone; same few evenings=message; cicada that comes too late=one agreed moment of sending"
+ },
+ "U37": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": true,
+  "fame": "obscure",
+  "problem": "",
+  "fix": ""
+ },
+ "U38": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "题面直接泄露答案：已说明机器人能加料、能锉掉、能感到受力，又说要在需要处坚固，规则几乎写全了，没有来源也很可能必过。 打乱对应未完全配错：being bent often=applying metal（常受力就加料，正是答案的规则）。",
+  "fix": "[替换 P] A light bridge of metal bars stands in a remote valley. How it will be used is unknown, and traffic changes over the years. It should have as little material as possible, yet be strong where it is needed. A small robot lives permanently on the bridge. It can work on the bars with metal, a few grams a day, and it may carry simple measuring instruments for the bar on which it stands. It has no plan of the bridge, no computer model and no contact with engineers.\n[替换 SHUFFLED CORRESPONDENCE] bone=applying metal; being bent often=filing off metal where strain stays low; builders=bars of the bridge; eaters=high measured strain"
+ },
+ "U39": {
+  "step1_pass": true,
+  "must_fix": true,
+  "shuffle_ok": false,
+  "fame": "obscure",
+  "problem": "题面直接泄露答案：最后一句点名“weaker threads and stitches”，正是关键部件。 打乱对应未完全配错：weak little knots=energy used up step by step during a jerk（小结正是逐个耗能的）。",
+  "fix": "[替换 P] A mooring line holds a small raft. The line must be short and stiff in daily use, so that the raft stays in place. A few times a year a violent jerk occurs which tears any stiff line, because it cannot give way. An elastic line would absorb the jerk but lets the raft drift every day, and it throws the raft back like a slingshot. A thicker line does not fit through the eye. Ropes and cords of any sort may be used and worked in any way.\n[替换 SHUFFLED CORRESPONDENCE] long molecule=energy used up step by step during a jerk; loops=thin stitches that break before the main line; weak little knots=strong main line; saw-like force=folds with extra length"
+ },
+ "U40": {
+  "step1_pass": true,
+  "must_fix": false,
+  "shuffle_ok": false,
+  "fame": "famous",
+  "problem": "打乱对应未完全配错：little floors=regular intervals along the tube（隔板按固定间隔排列，仍说得通）。",
+  "fix": "[替换 SHUFFLED CORRESPONDENCE] straw=thin discs across the inside of the tube; little floors=present tube that kinks; every hand's breadth=cross-section staying round when bent; not getting flat=regular intervals along the tube"
+ }
+}

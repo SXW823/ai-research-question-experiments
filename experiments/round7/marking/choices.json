@@ -1,0 +1,2162 @@
+{
+ "U01": {
+  "wrong": [
+   [
+    "drone",
+    "injured animal",
+    "wider spacing of drones over the steppe",
+    "drones that each search their own strip without overlap"
+   ],
+   [
+    "drone",
+    "injured animal",
+    "finder circling lower until the animal is certain",
+    "drones that keep their course until they recognize an animal"
+   ],
+   [
+    "drone",
+    "injured animal",
+    "close formation that crosses the steppe together",
+    "drones that all land where one of them finds something"
+   ]
+  ],
+  "why": [
+   "各搜各的，消息不会从一架传到下一架，到场的仍只有发现者",
+   "只有自己看见动物的无人机才反应",
+   "全体长期密集飞行，属于明列的失败情形"
+  ]
+ },
+ "U02": {
+  "wrong": [
+   [
+    "forger",
+    "finer common stamp for all makers",
+    "removing wheels whose common stamp looks blurred or uneven",
+    "cheese maker"
+   ],
+   [
+    "forger",
+    "a new pattern invented for every single wheel",
+    "removing wheels whose pattern looks unfamiliar to the maker",
+    "cheese maker"
+   ],
+   [
+    "forger",
+    "the market's shared seasonal mark",
+    "removing wheels that do not carry this season's mark",
+    "cheese maker"
+   ]
+  ],
+  "why": [
+   "仍是共用印章，伪造者能完美复制",
+   "每个轮子图案都不同，制作者没有可对照的固定标记",
+   "季节标记仍是全体共用，伪造一枚就能骗过所有人"
+  ]
+ },
+ "U03": {
+  "wrong": [
+   [
+    "swollen tool that presses on the object",
+    "thin stretchy skin around the tool",
+    "air pumped into the bag",
+    "soft airtight bag"
+   ],
+   [
+    "soft tool that rests on the object",
+    "loose grains inside the tool",
+    "air blown through the grains to loosen them",
+    "soft airtight bag"
+   ],
+   [
+    "tool that flows around the object",
+    "thin oil inside the tool",
+    "air pumped out above the oil",
+    "soft airtight bag"
+   ]
+  ],
+  "why": [
+   "只充气，不会贴着物体变硬",
+   "吹气使颗粒松动，袋子不会锁紧变硬",
+   "袋里是液体，抽气后仍能流动，握不住物体"
+  ]
+ },
+ "U04": {
+  "wrong": [
+   [
+    "closed wall of smooth boards",
+    "water running down the boards",
+    "gutter and tank",
+    "fog turned aside by the wall"
+   ],
+   [
+    "wide cloth roof laid flat",
+    "raindrops gathering and flowing down",
+    "gutter and tank",
+    "rain carried by the wind"
+   ],
+   [
+    "well with a sand filter",
+    "salty water seeping and flowing through",
+    "gutter and tank",
+    "fog moved by the wind"
+   ]
+  ],
+  "why": [
+   "封闭墙面没有细结构，雾绕开而不被截住",
+   "只收雨水，而当地几乎无雨",
+   "沙滤去不掉盐，雾也没有被利用"
+  ]
+ },
+ "U05": {
+  "wrong": [
+   [
+    "steady trickle",
+    "overflow pipe at the full level of the tank",
+    "water spilling over into the gutter",
+    "tank"
+   ],
+   [
+    "steady trickle",
+    "wide hole in the bottom of the tank",
+    "water falling straight into the gutter",
+    "tank"
+   ],
+   [
+    "steady trickle",
+    "outlet pipe narrowing toward the gutter to gain speed",
+    "fast thin jet along the gutter",
+    "tank"
+   ]
+  ],
+  "why": [
+   "普通溢流只能流出细流，不会一次放空",
+   "底孔一直排水，水箱蓄不满",
+   "流量仍等于进水的细流，没有一次冲出一百升"
+  ]
+ },
+ "U06": {
+  "wrong": [
+   [
+    "strength of the total signal",
+    "reporting the direction of the object",
+    "one sensitive vibration sensor at the center",
+    "taut radial lines of the net"
+   ],
+   [
+    "ring with the strongest signal",
+    "reporting the direction of the object",
+    "separate vibration sensors at the center",
+    "taut concentric rings of the net without spokes"
+   ],
+   [
+    "time until the trembling fades",
+    "reporting the direction of the object",
+    "one weight sensor under the center",
+    "loose evenly knotted meshes of the net"
+   ]
+  ],
+  "why": [
+   "全网只有一个传感器，分不出是哪条线",
+   "没有通向中心的放射线，环最多反映远近而非方向",
+   "单个传感器加松弛均匀的网，没有方向信息"
+  ]
+ },
+ "U07": {
+  "wrong": [
+   [
+    "slow reaction that releases heat for years",
+    "insulation around the container",
+    "press on the button",
+    "one container with the finished mixture"
+   ],
+   [
+    "mixture that releases heat at once",
+    "thick lid on the container",
+    "press on the button",
+    "one sealed container with ready-mixed substances"
+   ],
+   [
+    "mixing that releases heat gradually",
+    "fine-pored wall between the containers",
+    "press on the button",
+    "two neighboring containers with slowly seeping substances"
+   ]
+  ],
+  "why": [
+   "储存的是已混合物，热量早已耗尽",
+   "混合后立即反应，密封也无法储存",
+   "隔层渗漏，物质多年间慢慢反应掉，按下时不能立刻放热"
+  ]
+ },
+ "U08": {
+  "wrong": [
+   [
+    "line of drilled holes along which the block is to part",
+    "waiting several days for hardening",
+    "tightly fitted mortar that shrinks as it dries",
+    "pull on the hole walls that splits the block"
+   ],
+   [
+    "line of drilled holes along which the block is to part",
+    "pouring water into the open holes",
+    "loosely filled gravel that drains well",
+    "wet hole walls that weaken until the block parts"
+   ],
+   [
+    "line of drilled holes along which the block is to part",
+    "loading the top with stacked stones",
+    "tightly fitted sand that cannot move",
+    "weight on the upper surface that splits the block"
+   ]
+  ],
+  "why": [
+   "填料收缩而非膨胀，不会向孔壁施压",
+   "填料松散又不膨胀，没有劈裂压力",
+   "沙子不膨胀，顶面压重不能沿孔线劈开岩石"
+  ]
+ },
+ "U09": {
+  "wrong": [
+   [
+    "water that wets the powder before use",
+    "enzyme molecules",
+    "fine dry powder of pure enzyme in airtight bags",
+    "slow gentle drying of the plain solution"
+   ],
+   [
+    "water that thins the solution before use",
+    "enzyme molecules",
+    "thick liquid that surrounds the molecules in small bottles",
+    "clean salt solution added before filling"
+   ],
+   [
+    "water that dissolves the coating before use",
+    "enzyme molecules",
+    "dry capsule that keeps the air away from the powder",
+    "protective shell added after drying"
+   ]
+  ],
+  "why": [
+   "没有保护物质，单纯干燥会塌缩结块",
+   "始终是液态，酶在高温下仍会失去形状",
+   "保护物在干燥之后才加，酶在干燥时已经损坏"
+  ]
+ },
+ "U10": {
+  "wrong": [
+   [
+    "motor that does the whole takeoff",
+    "soft cushion in the foot",
+    "landing that presses the cushion flat",
+    "energy turned into heat at landing"
+   ],
+   [
+    "motor that works as a generator",
+    "capacitor in the body",
+    "landing that charges the capacitor",
+    "return of the current at takeoff"
+   ],
+   [
+    "motor that lifts lighter legs",
+    "hollow thin bones in the leg",
+    "landing that stops the body gently",
+    "less work for the motor at takeoff"
+   ]
+  ],
+  "why": [
+   "软垫把能量变成热，起跳仍全靠电机",
+   "只靠电机发电回收，题目说几乎收不回",
+   "没有弹性储能，每次落地的能量仍然丢失"
+  ]
+ },
+ "U11": {
+  "wrong": [
+   [
+    "panels folded on both halves so that both turn easily",
+    "solar panels of the two halves",
+    "second step in which the joint twists back",
+    "joint twisting fast in the first step"
+   ],
+   [
+    "panels extended so that both halves turn slowly",
+    "solar panels of the two halves",
+    "second step in which the twist is repeated the same way",
+    "joint twisted step by step to 180 degrees"
+   ],
+   [
+    "panels folded so that this half turns easily",
+    "solar panels of the two halves",
+    "second step in which the joint untwists with the panels unchanged",
+    "panels extended so that this half hardly turns"
+   ]
+  ],
+  "why": [
+   "两半转动难度始终相同，扭回后净转动为零",
+   "超过关节 90 度上限，且没有净转动",
+   "扭回时帆板没有交换，两步正好抵消"
+  ]
+ },
+ "U12": {
+  "wrong": [
+   [
+    "foot pad with slanted hairs",
+    "lifting the whole pad straight off the glass",
+    "pulling the pad along the glass so that it holds",
+    "detaching with one short strong jerk"
+   ],
+   [
+    "foot pad with slanted hairs",
+    "sliding the pad further in the same direction",
+    "pulling the pad along the glass so that it holds",
+    "detaching with a slow even pull"
+   ],
+   [
+    "foot pad with slanted hairs",
+    "lifting the pad by its middle",
+    "pressing the pad hard against the glass so that it holds",
+    "detaching with evenly spread force"
+   ]
+  ],
+  "why": [
+   "整块直接拔起，需要很大的力",
+   "松开与抓牢是同一方向的动作，毛只会继续抓住",
+   "没有沿面加载，松开时也没有逐排剥离"
+  ]
+ },
+ "U13": {
+  "wrong": [
+   [
+    "two-part housing",
+    "slow contraction of the housing",
+    "sand settling firmly around it again",
+    "moving deeper after a long pause"
+   ],
+   [
+    "two-part housing",
+    "wide expansion of the housing",
+    "sand gripped firmly on all sides",
+    "moving deeper while the housing stays spread"
+   ],
+   [
+    "two-part housing",
+    "smooth polish of the housing",
+    "sand sliding along the even walls",
+    "moving deeper with steady gentle pressure"
+   ]
+  ],
+  "why": [
+   "收缩太慢又停顿，沙子重新压紧后才下移",
+   "只有张开，下移时沙的夹持没有减小",
+   "仍是稳定下压，沙会压紧夹住"
+  ]
+ },
+ "U14": {
+  "wrong": [
+   [
+    "needle parts lying side by side",
+    "smooth sides that glide past the ground easily",
+    "low friction that replaces weight",
+    "alternate advance of the parts"
+   ],
+   [
+    "needle parts lying side by side",
+    "barbs that point forward to cut the ground",
+    "joint push that comes from the lander",
+    "simultaneous advance of the parts"
+   ],
+   [
+    "needle parts nested inside each other",
+    "small hammer that strikes the needle quickly",
+    "repeated blows that replace weight",
+    "stepwise advance of the parts"
+   ]
+  ],
+  "why": [
+   "没有抓地，得不到反作用力",
+   "推力来自着陆器，会把它自己顶起",
+   "靠锤击，却没有处理后坐力"
+  ]
+ },
+ "U15": {
+  "wrong": [
+   [
+    "bare metal sheet outside the insulation",
+    "constant flow through the sheet day and night",
+    "wide pipe letting liquid into the sheet",
+    "circulating liquid"
+   ],
+   [
+    "bare metal sheet inside the insulation",
+    "extra insulation around the pipes",
+    "thermostat valve slowing the liquid in the heat",
+    "circulating liquid"
+   ],
+   [
+    "thicker insulation around the whole box",
+    "storing the day's heat in the liquid",
+    "large tank letting liquid mix and settle",
+    "circulating liquid"
+   ]
+  ],
+  "why": [
+   "散热板流量恒定，寒夜照样大量失热",
+   "板在保温层内，散不出热，而且热时反而减流",
+   "只有保温和蓄热，没有向外散热的可控通路"
+  ]
+ },
+ "U16": {
+  "wrong": [
+   [
+    "mud kept outside by the barrier",
+    "stopping of the waves by blocking the water",
+    "firm edge of the land",
+    "closely packed rows of clay-filled bundles"
+   ],
+   [
+    "cover of the mud against the pull of the waves",
+    "breaking of the waves on rough ground",
+    "lasting protection of the land",
+    "thick layer of stones and shells"
+   ],
+   [
+    "deposit of sand brought by the helpers in baskets",
+    "raising of the beach above the waves",
+    "gradual growth of the land",
+    "yearly layers of loose sand or soil"
+   ]
+  ],
+  "why": [
+   "等于实心墙，把含泥的水完全挡在外面",
+   "只用石头盖住地面，没有让泥沉积",
+   "没有减弱波浪，松散填料会被再次冲走"
+  ]
+ },
+ "U17": {
+  "wrong": [
+   [
+    "point in the middle of the image",
+    "even spacing of the specks around it",
+    "one very sharp picture of the floor",
+    "light specks"
+   ],
+   [
+    "brightest point in the image",
+    "pattern formed by the specks around it",
+    "pictures taken with different brightness settings",
+    "light specks"
+   ],
+   [
+    "point where the specks lie densest",
+    "number of the specks in each part",
+    "pictures added up to count faint specks",
+    "light specks"
+   ]
+  ],
+  "why": [
+   "单张图片并以图像中心为答案，看不出转动",
+   "最亮的光点与转轴无关",
+   "光点密度与转轴无关，没有利用移动轨迹"
+  ]
+ },
+ "U18": {
+  "wrong": [
+   [
+    "nozzle shape",
+    "best measured spray",
+    "a hundred new random nozzles every day",
+    "fresh random choice of the thirty numbers"
+   ],
+   [
+    "nozzle shape",
+    "best measured spray",
+    "many printed copies of the first winner",
+    "unchanged use of its thirty numbers"
+   ],
+   [
+    "nozzle shape",
+    "best calculated spray",
+    "one printed nozzle for the final check",
+    "theoretical formula for the thirty numbers"
+   ]
+  ],
+  "why": [
+   "每天全新随机，没有利用好的形状",
+   "选出第一批最好的就停止，没有变化和重复",
+   "靠理论计算，题目说做不到"
+  ]
+ },
+ "U19": {
+  "wrong": [
+   [
+    "gas detector",
+    "much louder siren when gas appears",
+    "failure of the detector",
+    "workers hearing the siren from far away"
+   ],
+   [
+    "gas detector",
+    "warning sound when the device finds its own fault",
+    "failure of the detector",
+    "workers hearing the warning and leaving"
+   ],
+   [
+    "gas detector",
+    "quiet regular sound from a separate battery clock",
+    "failure of the detector",
+    "workers hearing the sound and feeling safe"
+   ]
+  ],
+  "why": [
+   "只是警报更响，损坏时仍然沉默",
+   "依赖坏掉的设备自己报故障",
+   "声音与检测器是否工作无关，坏了照样响"
+  ]
+ },
+ "U20": {
+  "wrong": [
+   [
+    "full copy of the program",
+    "harmful program",
+    "archive passed on to new controllers",
+    "blocking a program that equals a stored copy"
+   ],
+   [
+    "usual network load of the controller",
+    "harmful program",
+    "normal values passed on to new controllers",
+    "blocking a program that causes unusual load"
+   ],
+   [
+    "small characteristic piece of the program",
+    "harmful program",
+    "list kept only in the attacked controller",
+    "blocking a program that contains a stored piece"
+   ]
+  ],
+  "why": [
+   "存完整程序，内存不够",
+   "只看一般行为，不记得以前的攻击者",
+   "清单没有传给新控制器"
+  ]
+ },
+ "U21": {
+  "wrong": [
+   [
+    "code that changes slowly in each robot by itself",
+    "own code of every robot",
+    "showing of the numbers at meetings",
+    "refusing robots whose code differs too much"
+   ],
+   [
+    "code that stays the same for all members",
+    "common code of the group",
+    "comparing of the numbers at meetings",
+    "refusing robots whose code is different"
+   ],
+   [
+    "list that names all members",
+    "personal number of each robot",
+    "exchange of greetings and numbers at meetings",
+    "refusing robots whose number is not listed"
+   ]
+  ],
+  "why": [
+   "各自变化而不混合，成员的码会彼此走散",
+   "等于固定密码，会被偷走",
+   "只是成员名单，号码固定，可被盗用"
+  ]
+ },
+ "U22": {
+  "wrong": [
+   [
+    "fresh copy that is stamped right after copying",
+    "stamp on all finished books",
+    "correcting the book that differs from the other",
+    "original book"
+   ],
+   [
+    "fresh copy that lies on the left",
+    "fixed places on the checking table",
+    "correcting the left book from the right one",
+    "original book"
+   ],
+   [
+    "fresh copy that contains a strange word",
+    "list of usual words and spellings",
+    "correcting the stranger book from the more sensible one",
+    "original book"
+   ]
+  ],
+  "why": [
+   "检查时两本都有章，分不出哪本是原件",
+   "只靠桌上位置，而书经常被调换",
+   "靠语义猜测，不可靠"
+  ]
+ },
+ "U23": {
+  "wrong": [
+   [
+    "clip",
+    "single test plate with a later gate",
+    "letting go and being removed for good",
+    "acceptance after one longer wait"
+   ],
+   [
+    "clip",
+    "one test plate with several gates",
+    "several quick checks within the same five seconds",
+    "acceptance only after all checks"
+   ],
+   [
+    "clip",
+    "test plate at each stage",
+    "letting go and being put back again",
+    "acceptance after any passed stage"
+   ]
+  ],
+  "why": [
+   "只有一次测试，而且等待超过五秒上限",
+   "同一个五秒内多次检查只算一次测试",
+   "掉落的又放回，错误的夹子有多次机会通过"
+  ]
+ },
+ "U24": {
+  "wrong": [
+   [
+    "buffer longer than the total loss",
+    "blank tape attached at the beginning only",
+    "recording",
+    "two centimeters lost in each round of copying"
+   ],
+   [
+    "buffer as long as one loss",
+    "blank tape attached on both sides",
+    "recording",
+    "two centimeters lost in each round of copying"
+   ],
+   [
+    "protective coating over both edges",
+    "strong tape glued along the back",
+    "recording",
+    "two centimeters lost in each round of copying"
+   ]
+  ],
+  "why": [
+   "只保护一端，另一端仍会丢失一米",
+   "缓冲只够一轮，第二轮起就损失录音",
+   "两端没有加长，每轮损失照样吃掉录音"
+  ]
+ },
+ "U25": {
+  "wrong": [
+   [
+    "inner wall with pressure pads",
+    "balls held firmly in the middle",
+    "pad that is pressed showing the direction of the lean",
+    "balls glued to the housing"
+   ],
+   [
+    "floor with one pressure pad",
+    "ball rolling away from the middle",
+    "pad that is released showing the start of the lean",
+    "loose ball in the housing"
+   ],
+   [
+    "inner wall with pressure pads",
+    "air flowing to the lowest side",
+    "pad that is pressed showing the direction of the lean",
+    "dry air in the housing"
+   ]
+  ],
+  "why": [
+   "球被固定，重量不会随倾斜压向某块垫",
+   "只有一个触点，没有方向",
+   "空气太轻且四面压力相同，不能指示方向"
+  ]
+ },
+ "U26": {
+  "wrong": [
+   [
+    "firm hold in the wind",
+    "signal from a contact pad",
+    "arm pressing sideways against the post",
+    "sweeping search movement of the arm"
+   ],
+   [
+    "firm hold in the wind",
+    "signal from a contact pad",
+    "arm curving around the post",
+    "waiting still until something touches the arm"
+   ],
+   [
+    "firm hold in the wind",
+    "signal from a contact pad",
+    "arm curving away from the touched side",
+    "sweeping search movement of the arm"
+   ]
+  ],
+  "why": [
+   "只是压着柱子，没有缠绕，抓不住",
+   "没有搜索动作，碰不到位置未知的柱子",
+   "朝接触的反方向弯，会离开柱子"
+  ]
+ },
+ "U27": {
+  "wrong": [
+   [
+    "chamber with springy walls",
+    "gentle inflow that draws the shrimp along",
+    "switching on of the weak pump at contact",
+    "trigger at the door"
+   ],
+   [
+    "chamber with springy walls",
+    "sudden outflow that pushes the shrimp away",
+    "slow storing of overpressure by the weak pump",
+    "trigger at the door"
+   ],
+   [
+    "chamber on a slowly moving arm",
+    "wide opening that closes in on the shrimp",
+    "slow pushing of the arm by the weak pump",
+    "trigger at the door"
+   ]
+  ],
+  "why": [
+   "触发时才开泵直接吸，泵太弱来不及",
+   "储存的是正压，开门时把虾冲走",
+   "慢慢靠近追虾，虾会立刻逃走，也没有储存负压"
+  ]
+ },
+ "U28": {
+  "wrong": [
+   [
+    "smooth surface that allows sliding both ways",
+    "daily source of energy",
+    "measuring stick working itself deeper",
+    "parts that bend when humidity changes"
+   ],
+   [
+    "barbs that allow sliding only downward",
+    "steady pull of its own weight",
+    "measuring stick working itself deeper",
+    "stiff shaft with a sharp tip"
+   ],
+   [
+    "coating that stores the damp of the night",
+    "daily source of moisture",
+    "measuring stick sinking into softened soil",
+    "surface that releases water by day"
+   ]
+  ],
+  "why": [
+   "没有单向抓力，只是来回移动",
+   "有倒刺却没有运动来源，只靠自重",
+   "没有变形部件和单向抓力，只靠自重下沉"
+  ]
+ },
+ "U29": {
+  "wrong": [
+   [
+    "segment that presses against the wall of the pipe",
+    "pipe",
+    "rhythm in which all segments become thick together",
+    "segment that lengthens at the same time as the others"
+   ],
+   [
+    "first segment that stays pressed against the wall of the pipe",
+    "pipe",
+    "sequence in which the others shorten and lengthen",
+    "segment that pulls on the fixed one"
+   ],
+   [
+    "segments that stay thin and touch no wall of the pipe",
+    "pipe",
+    "wave in which segments lengthen one after another",
+    "segment that pushes itself off the smooth floor"
+   ]
+  ],
+  "why": [
+   "各节同时变化，没有锚定点，原地伸缩",
+   "第一节始终卡住，锚点不移动，装置无法前进",
+   "没有任何一节变粗锚定，在滑管里打滑"
+  ]
+ },
+ "U30": {
+  "wrong": [
+   [
+    "air chamber around the fuel burner",
+    "oxygen consumption of the device",
+    "thick airtight wall toward the water",
+    "stored oxygen slowly spreading through the chamber"
+   ],
+   [
+    "water chamber around the fuel burner",
+    "oxygen consumption of the device",
+    "large opening that lets lake water in",
+    "dissolved oxygen carried to the flame with the water"
+   ],
+   [
+    "air chamber around the fuel burner",
+    "oxygen consumption of the device",
+    "large heat-conducting metal boundary to the water",
+    "cool water keeping the air dense and fresh"
+   ]
+  ],
+  "why": [
+   "壁不透气，氧气用完就没有补充",
+   "把水直接送进燃烧器，溶解氧用不了",
+   "金属壁只传热不透气，氧气进不来"
+  ]
+ },
+ "U31": {
+  "wrong": [
+   [
+    "smooth polish that is even along the rod",
+    "eddies breaking away with less friction",
+    "measuring rod",
+    "trembling uniform rod"
+   ],
+   [
+    "stiff core that runs straight along the rod",
+    "eddies pushing against a harder rod",
+    "measuring rod",
+    "trembling uniform rod"
+   ],
+   [
+    "heavier weight at the lower end of the rod",
+    "eddies swinging a more sluggish rod",
+    "measuring rod",
+    "trembling uniform rod"
+   ]
+  ],
+  "why": [
+   "仍是光滑均匀的形状，涡仍同步脱落",
+   "只是更硬，没有在源头打乱涡的节拍",
+   "只加重，外形不变，涡仍按同一节拍推动"
+  ]
+ },
+ "U32": {
+  "wrong": [
+   [
+    "sudden meeting of the air streams in a thinner line",
+    "fan blade",
+    "present blade with a clean cut rear edge",
+    "sharper straight rear edge"
+   ],
+   [
+    "calmer arrival of the air streams that makes less noise",
+    "fan blade",
+    "present blade with a clean cut rear edge",
+    "fringed or serrated front edge"
+   ],
+   [
+    "smoother flow of the air streams that makes less noise",
+    "fan blade",
+    "present blade with a clean cut rear edge",
+    "polished blade surface up to the edge"
+   ]
+  ],
+  "why": [
+   "后缘仍是直而锋利，气流仍突然相遇",
+   "只改前缘，噪声产生在后缘",
+   "只抛光表面，后缘没有改变"
+  ]
+ },
+ "U33": {
+  "wrong": [
+   [
+    "bumps on the rear edge",
+    "sudden loss of steering force at steep angles",
+    "rudder",
+    "flow that leaves the rear edge in small swirls"
+   ],
+   [
+    "smoothly polished front edge",
+    "sudden loss of steering force at steep angles",
+    "rudder",
+    "flow that glides along the rear side with less friction"
+   ],
+   [
+    "even wedge shape of the front edge",
+    "sudden loss of steering force at steep angles",
+    "rudder",
+    "flow that is split cleanly along the whole edge"
+   ]
+  ],
+  "why": [
+   "凸起只在后缘，管不住前面开始的脱流",
+   "前缘仍是直的，只是更光滑",
+   "只是更尖的直前缘，题目说试过无效"
+  ]
+ },
+ "U34": {
+  "wrong": [
+   [
+    "glass surface",
+    "grooves much coarser than the wavelength of light",
+    "reflection scattered in many directions",
+    "dull finish instead of a mirror"
+   ],
+   [
+    "glass surface",
+    "smoothness finer than the wavelength of light",
+    "weaker reflection for every color",
+    "perfectly even step from air to glass"
+   ],
+   [
+    "glass surface",
+    "curved shape of the whole outer side",
+    "reflection moved away from the eye",
+    "clear bulge between air and glass"
+   ]
+  ],
+  "why": [
+   "粗糙毛面只是散射光，没有消除反射",
+   "抛光后空气到玻璃仍是突变，反射不变",
+   "曲面只改变反光方向，反射率仍是百分之四"
+  ]
+ },
+ "U35": {
+  "wrong": [
+   [
+    "fixed setting for a clear noon",
+    "luminous underside of the platform",
+    "birds looking up",
+    "brightness of the sky"
+   ],
+   [
+    "choice of paint by color samples",
+    "pale blue underside of the platform",
+    "birds looking up",
+    "brightness of the sky"
+   ],
+   [
+    "control by a light sensor",
+    "bright lamps on top of the platform",
+    "birds looking up",
+    "brightness of the sky"
+   ]
+  ],
+  "why": [
+   "亮度恒定，不随天空变化",
+   "只是涂料，底面照不到光，仍显暗",
+   "灯在顶面，鸟看到的底面仍是暗的"
+  ]
+ },
+ "U36": {
+  "wrong": [
+   [
+    "message",
+    "single message sent alone",
+    "device that needs three seconds per message",
+    "own agreed hour for each sensor"
+   ],
+   [
+    "message",
+    "single message cut into pieces",
+    "device that needs three seconds per message",
+    "pieces spread evenly over the month"
+   ],
+   [
+    "message",
+    "short message sent on a changing channel",
+    "device that needs three seconds per message",
+    "randomly chosen moment of sending"
+   ]
+  ],
+  "why": [
+   "时间仍然错开，间隔足够装置恢复，条条被毁",
+   "片段仍逐个单独发送，每个片段都会被毁",
+   "仍是随机时间逐条发送，换频道没有用"
+  ]
+ },
+ "U37": {
+  "wrong": [
+   [
+    "algae and barnacles on the film",
+    "spring pressing the film against the glass",
+    "camera window",
+    "single thick transparent film"
+   ],
+   [
+    "algae and barnacles on the coating",
+    "smoother finish that gives little hold",
+    "camera window",
+    "permanent slippery coating"
+   ],
+   [
+    "algae and barnacles on the film",
+    "further clean films behind the window",
+    "camera window",
+    "fixed outer transparent film"
+   ]
+  ],
+  "why": [
+   "只有一层永久薄膜，长满后没有替换",
+   "只是不粘涂层，一年内仍会长满",
+   "外层固定不去除，备用膜在窗后不起作用"
+  ]
+ },
+ "U38": {
+  "wrong": [
+   [
+    "bars of the bridge",
+    "leaving metal where strain stays low",
+    "high measured strain",
+    "applying metal"
+   ],
+   [
+    "bars of the bridge",
+    "filing off metal where bars look thick",
+    "equal measured thickness",
+    "applying metal"
+   ],
+   [
+    "bars of the bridge",
+    "filing off metal where strain is high",
+    "low measured strain",
+    "applying metal"
+   ]
+  ],
+  "why": [
+   "只加不减，材料越来越多",
+   "让各处厚度相同，与受力无关",
+   "方向反了，受力大的地方被削弱"
+  ]
+ },
+ "U39": {
+  "wrong": [
+   [
+    "energy taken up by stretching during a jerk",
+    "thin rubber threads woven into the main line",
+    "springy main line",
+    "coils with extra length"
+   ],
+   [
+    "force limited by one break during a jerk",
+    "thin link that breaks before the main line",
+    "strong main line",
+    "knot without extra length"
+   ],
+   [
+    "length set free all at once during a jerk",
+    "loose tie that opens before the main line",
+    "strong main line",
+    "folds with extra length"
+   ]
+  ],
+  "why": [
+   "等于弹性绳，平日漂移且会弹回",
+   "单个薄弱环节断开后筏子就脱离",
+   "长度无阻力地一次放完，没有消耗能量"
+  ]
+ },
+ "U40": {
+  "wrong": [
+   [
+    "wall staying stiff when stretched",
+    "regular intervals around the tube",
+    "thin ribs lengthwise along the inside of the tube",
+    "present tube that kinks"
+   ],
+   [
+    "material staying whole when bent",
+    "even strength along the tube",
+    "harder metal for the thin wall of the tube",
+    "present tube that kinks"
+   ],
+   [
+    "ends staying round when bent",
+    "two places at the tube ends",
+    "thick discs closing both ends of the tube",
+    "present tube that kinks"
+   ]
+  ],
+  "why": [
+   "只有纵向肋，不能保持截面圆形",
+   "只换更强材料，失效原因是压扁而非断裂",
+   "只加固两端，中段仍会压扁折弯"
+  ]
+ },
+ "U41": {
+  "wrong": [
+   [
+    "inside of the pane that cools as slowly as the outside",
+    "surfaces of the pane that are free of stress",
+    "scratches spared by very slow even cooling",
+    "bending load that meets a relaxed pane before the surface is pulled apart"
+   ],
+   [
+    "inside of the pane that stays as it was",
+    "surfaces of the pane that are finely polished",
+    "scratches taken away by a last smoothing",
+    "bending load that finds no crack to open when the surface is pulled apart"
+   ],
+   [
+    "inside of the pane that is kept under compression",
+    "surfaces of the pane that are under tension",
+    "scratches held tight by the pulled outer layers",
+    "bending load that must overcome the stiff core before the surface is pulled apart"
+   ]
+  ],
+  "why": [
+   "只是缓慢冷却去应力，表面没有压应力",
+   "只抛光划痕，新的划痕仍会扩展",
+   "应力方向反了，表面受拉使划痕更易扩展"
+  ]
+ },
+ "U42": {
+  "wrong": [
+   [
+    "inner vessel with dry vegetables",
+    "dry sand that slows the heat",
+    "delayed warming of the vessel and its contents",
+    "thick dry sand or cloth around the vessel"
+   ],
+   [
+    "inner vessel with dry vegetables",
+    "glazed outer pot that keeps moisture in",
+    "cooling of the vessel and its contents",
+    "wet sand sealed tightly around the vessel"
+   ],
+   [
+    "open vessel with freshly sprinkled vegetables",
+    "evaporation from the leaves",
+    "cooling of the vessel and its contents",
+    "daily water poured over the contents"
+   ]
+  ],
+  "why": [
+   "只有隔热，没有蒸发降温，一周内会变热",
+   "湿层被密封，水蒸发不出去",
+   "直接弄湿蔬菜，会腐烂"
+  ]
+ },
+ "U43": {
+  "wrong": [
+   [
+    "shallow water in trays insulated from the warm ground",
+    "warmer moving air that must be kept away",
+    "heat held back by a roof of boards",
+    "cover above the trays that must fit tightly"
+   ],
+   [
+    "deep water in tubs insulated from the warm ground",
+    "cold moving air that must be let in",
+    "heat given off to the cool night air",
+    "roof above the tubs that keeps off dew"
+   ],
+   [
+    "shallow water in trays set directly on the bare ground",
+    "warmer moving air that must be kept away",
+    "heat passed down into the open ground",
+    "straw above the trays that keeps the cold in"
+   ]
+  ],
+  "why": [
+   "盖住了托盘，不能向夜空辐射散热",
+   "靠空气冷却，最低只到 4 度",
+   "地面比空气暖，会加热水，上面又盖了草"
+  ]
+ },
+ "U44": {
+  "wrong": [
+   [
+    "thermometer",
+    "thick layer of sand",
+    "letting air in when it is too warm",
+    "covering better when it is too cold"
+   ],
+   [
+    "thermometer",
+    "source of heat",
+    "covering the heap once at the start",
+    "leaving it closed for seven weeks"
+   ],
+   [
+    "thermometer",
+    "warm midday sun",
+    "moving trays into shade when it is too warm",
+    "covering better when it is too cold"
+   ]
+  ],
+  "why": [
+   "只有保温，没有热源",
+   "没有根据温度调节",
+   "山区夜晚和阴天没有热源，维持不了 33 度"
+  ]
+ },
+ "U45": {
+  "wrong": [
+   [
+    "mixed upper layer that takes the heat up",
+    "warm bottom brine that is stirred so it stays even",
+    "storage pond",
+    "salt content equal at every depth"
+   ],
+   [
+    "still upper layer that keeps the heat in",
+    "fresh bottom water that stays clear though it is hot",
+    "storage pond",
+    "salt content decreasing with depth"
+   ],
+   [
+    "dark upper layer that takes the heat in",
+    "cool bottom water that warms slowly as the day goes",
+    "storage pond",
+    "black dye spread near the surface"
+   ]
+  ],
+  "why": [
+   "盐度处处相同，热水照样上升散热",
+   "盐度方向反了，底部淡水又轻又热，会上升",
+   "热量停在表层并散到空气中，底部不热"
+  ]
+ },
+ "U46": {
+  "wrong": [
+   [
+    "grains being thrown off the moving places",
+    "loose grains such as sand or salt strewn on the plate",
+    "empty areas where the bolts belong",
+    "humming plate"
+   ],
+   [
+    "paste being shaken on the moving places",
+    "sticky paste such as flour and water spread on the plate",
+    "thickest spots where the bolts belong",
+    "humming plate"
+   ],
+   [
+    "plate being balanced on a narrow wooden edge",
+    "single support such as a board or ruler under the plate",
+    "balance point where the bolts belong",
+    "humming plate"
+   ]
+  ],
+  "why": [
+   "螺栓放在颗粒消失处，正是振动最强处",
+   "粘糊不能跳动聚集到节线，厚处不代表静止处",
+   "找到的是重心，与振动节线无关"
+  ]
+ },
+ "U47": {
+  "wrong": [
+   [
+    "lumps sinking to one place at the bottom",
+    "steady tilting of the drum",
+    "large lumps",
+    "fine powder"
+   ],
+   [
+    "lumps falling to the reachable upper layer",
+    "single turning over of the drum",
+    "large lumps",
+    "fine powder"
+   ],
+   [
+    "lumps flung to the outer drum wall",
+    "steady spinning of the drum",
+    "large lumps",
+    "fine powder"
+   ]
+  ],
+  "why": [
+   "以为硬块会下沉，而且只能取到最上层",
+   "只翻转一次，不摇动，硬块不会到表层",
+   "密度相近难以甩开，即使到了壁边也够不着"
+  ]
+ },
+ "U48": {
+  "wrong": [
+   [
+    "narrow visible line of collected particles",
+    "glass particles",
+    "sliding edge of the drop on a water-repellent surface",
+    "current caused by faster drying at the edge"
+   ],
+   [
+    "thin even layer of settled particles",
+    "glass particles",
+    "still drop resting under a closed lid",
+    "slow sinking caused by the weight of the grains"
+   ],
+   [
+    "narrow visible line of collected particles",
+    "glass particles",
+    "flat drop pressed thin between two surfaces",
+    "slow spreading caused by the pressure from above"
+   ]
+  ],
+  "why": [
+   "疏水面上边缘会后退，不能在边缘形成细线",
+   "只靠沉降，而且结果是均匀薄层，看不见",
+   "压平只会把颗粒摊开，不会聚集"
+  ]
+ },
+ "U49": {
+  "wrong": [
+   [
+    "pipe through the dike",
+    "high tide pressing the flap open",
+    "hinged flap opening toward the land",
+    "rain water flowing out at low tide"
+   ],
+   [
+    "pipe through the dike",
+    "high tide slowed by the narrow opening",
+    "narrow grating on the sea side",
+    "rain water flowing out at low tide"
+   ],
+   [
+    "pipe through the dike",
+    "high tide standing above the pipe",
+    "long bend pointing down on the sea side",
+    "rain water flowing out at low tide"
+   ]
+  ],
+  "why": [
+   "活门方向装反，涨潮时海水进来，雨水出不去",
+   "仍是开放管道，海水每天照样进来",
+   "弯管不能阻止高水位的海水倒灌"
+  ]
+ },
+ "U50": {
+  "wrong": [
+   [
+    "whole stream of water led through a narrowing pipe to the farm",
+    "steady pressure",
+    "fast flow in the sloping drive pipe",
+    "nozzle that speeds up the flow"
+   ],
+   [
+    "small part of the water driven through an open pipe to the farm",
+    "pressure surge",
+    "fast flow in the sloping drive pipe",
+    "valve that closes once and stays shut"
+   ],
+   [
+    "small part of the water drawn through a siphon pipe to the farm",
+    "steady suction",
+    "slow flow in the airtight rising pipe",
+    "valve that keeps the pipe filled"
+   ]
+  ],
+  "why": [
+   "没有水锤，稳流不能升到高于水源处",
+   "没有单向阀，也不重复，只有一次冲击",
+   "虹吸不能把水送到高于水源处"
+  ]
+ },
+ "U51": {
+  "wrong": [
+   [
+    "less than one second between two swells",
+    "swelling and fading of the common tone",
+    "both sirens sounding at the same time",
+    "swells getting faster"
+   ],
+   [
+    "five seconds of silence between two tones",
+    "remembering and comparing the single tones",
+    "both sirens sounding one after the other",
+    "pitches getting closer"
+   ],
+   [
+    "equal distance of both ships from the listener",
+    "equal loudness of the two tones",
+    "both sirens sounding at the same time",
+    "pitches getting closer"
+   ]
+  ],
+  "why": [
+   "把拍频理解反了，越快表示差得越远",
+   "先后比较，听不出这么小的差别",
+   "比较的是响度，不是音高，没有利用拍"
+  ]
+ },
+ "U52": {
+  "wrong": [
+   [
+    "tiny movement of the crack",
+    "two plates with one fine mark each",
+    "small gap produced by shifting the marks",
+    "slow visible parting of the marks"
+   ],
+   [
+    "tiny movement of the crack",
+    "two plates with finely numbered scales",
+    "exact reading produced by comparing the scales",
+    "small readable step of the numbers"
+   ],
+   [
+    "tiny movement of the crack",
+    "two plates with large bright colors",
+    "mixed color produced by overlapping the areas",
+    "slightly wider strip of mixed color"
+   ]
+  ],
+  "why": [
+   "没有放大，十分之一毫米在三米外看不见",
+   "游标式刻度必须近看",
+   "色带只变宽十分之一毫米，没有放大"
+  ]
+ },
+ "U53": {
+  "wrong": [
+   [
+    "images of the covered sun",
+    "white paper at some distance",
+    "shape of the opening not mattering as long as it is wide",
+    "large round opening in the cardboard"
+   ],
+   [
+    "images of the covered sun",
+    "white paper directly behind the hole",
+    "shape of the hole being cut like a sickle beforehand",
+    "large sickle hole in the cardboard"
+   ],
+   [
+    "images of the covered sun",
+    "thin white paper held before the window",
+    "brightness of the paper not mattering as long as it is even",
+    "sheet of paper over the whole window"
+   ]
+  ],
+  "why": [
+   "开口太大，只得到开口形状的亮斑",
+   "看到的是孔的形状，不是太阳的形状",
+   "没有小孔，纸只会均匀发亮，不成像"
+  ]
+ },
+ "U54": {
+  "wrong": [
+   [
+    "large shift in the image of a near branch",
+    "turning of the camera on the spot by a known angle",
+    "reaching with the arm when the calculated distance is short enough",
+    "small shift of a far branch"
+   ],
+   [
+    "large thickness in the image of a near branch",
+    "single sharp picture from the camera at rest",
+    "reaching with the arm when the thickest branch has been found",
+    "small thickness of a far branch"
+   ],
+   [
+    "great brightness in the image of a near branch",
+    "several pictures from the camera at the same place",
+    "reaching with the arm when the measured brightness is high enough",
+    "weak brightness of a far branch"
+   ]
+  ],
+  "why": [
+   "原地转动时远近树枝移动相同，没有视差",
+   "按单张图的粗细判断，而真实粗细未知",
+   "亮度不能说明距离，相机也没有移动"
+  ]
+ },
+ "U55": {
+  "wrong": [
+   [
+    "light-sensitive layers one behind the other",
+    "color of light that depends on the depth",
+    "layer on which only the red light is caught",
+    "estimated distance to the insect"
+   ],
+   [
+    "light-sensitive layers one behind the other",
+    "size of image that depends on the distance",
+    "layer on which the image covers the most points",
+    "estimated distance to the insect"
+   ],
+   [
+    "light-sensitive layers one behind the other",
+    "amount of light that depends on the distance",
+    "layer on which the image is weakest and darkest",
+    "estimated distance to the insect"
+   ]
+  ],
+  "why": [
+   "各层只用来分颜色，不含距离信息",
+   "按大小估计，而昆虫真实大小未知",
+   "各层只用来比亮度，不能得出距离"
+  ]
+ },
+ "U56": {
+  "wrong": [
+   [
+    "vibration arriving through the steel",
+    "large distance of the impact",
+    "measuring the loss of loudness on the way",
+    "weaker trembling after a long way"
+   ],
+   [
+    "vibration arriving through the steel",
+    "large distance of the impact",
+    "measuring the time since the start of the watch",
+    "clock running in the guard device"
+   ],
+   [
+    "vibration arriving through the steel",
+    "large distance of the impact",
+    "measuring the difference in arrival between day and night",
+    "table of earlier arrival times"
+   ]
+  ],
+  "why": [
+   "靠响度，而石头轻重不同",
+   "不知道撞击时刻，单一路径算不出距离",
+   "只用钢轨一条路径，到达时刻本身不含距离"
+  ]
+ },
+ "U57": {
+  "wrong": [
+   [
+    "equal readings of pressure on the same scale",
+    "two pressure records",
+    "first equal value that gives the clock error",
+    "comparing absolute values hour by hour"
+   ],
+   [
+    "highest peak of pressure in each whole record",
+    "two pressure records",
+    "distance of the peaks that gives the clock error",
+    "shifting one record a single time"
+   ],
+   [
+    "average level of pressure in the whole period",
+    "two pressure records",
+    "equal length that gives the common time scale",
+    "stretching one record bit by bit"
+   ]
+  ],
+  "why": [
+   "两台设备绝对值不同，数值相等没有意义",
+   "只比一个峰，两段记录的最高峰可能不是同一次",
+   "拉伸时间，而时钟走得均匀，错的只是起点"
+  ]
+ },
+ "U58": {
+  "wrong": [
+   [
+    "same robot choosing its part first",
+    "robot that divides the field",
+    "field to be divided",
+    "making one part more valuable by its own estimate"
+   ],
+   [
+    "other robot accepting the part it is given",
+    "robot that divides the field",
+    "field to be divided",
+    "making both parts equally large by area"
+   ],
+   [
+    "lot deciding who gets which part",
+    "robot that divides the field",
+    "field to be divided",
+    "making both parts equally valuable by its own estimate"
+   ]
+  ],
+  "why": [
+   "同一台既分又选，另一台可能不到一半",
+   "只按面积平分，价值可能不等，对方也不能选",
+   "抽签分配，另一台按自己的估计可能不到一半"
+  ]
+ },
+ "U59": {
+  "wrong": [
+   [
+    "short message handing the right to the next device",
+    "device with much data keeping its turn until finished",
+    "free choice of the length of a turn",
+    "right to transmit"
+   ],
+   [
+    "short pause of random length before each message",
+    "device without data staying silent the whole time",
+    "limit on the length of a turn",
+    "attempt to transmit"
+   ],
+   [
+    "short message asking all others for a free channel",
+    "device with data starting when nobody answers",
+    "limit on the length of a turn",
+    "wish to transmit"
+   ]
+  ],
+  "why": [
+   "没有时长限制，别的设备可能一直等",
+   "随机等待仍可能同时发送",
+   "询问本身就会相撞，两台可能同时开始"
+  ]
+ },
+ "U60": {
+  "wrong": [
+   [
+    "loaded robots",
+    "empty robots dodging at random",
+    "loaded robots dodging at random too",
+    "gaps that arise by chance"
+   ],
+   [
+    "loaded robots",
+    "empty robots waiting outside the passage",
+    "loaded robots going through in one group",
+    "direction that changes after each group"
+   ],
+   [
+    "loaded robots",
+    "empty robots going straight in the middle",
+    "loaded robots dodging to the side",
+    "lanes that arise without control"
+   ]
+  ],
+  "why": [
+   "两类都随机躲避，仍会互相堵住",
+   "单向轮流通行，不是双向同时",
+   "要求几乎不能转向的满载机器人躲避"
+  ]
+ },
+ "U61": {
+  "wrong": [
+   [
+    "frequent steps felt by a robot in the bridge",
+    "robot staying in the finished bridge",
+    "robots hooked together as a bridge",
+    "lasting bridge at every crack"
+   ],
+   [
+    "first steps felt by a robot in the bridge",
+    "robot leaving after a fixed time",
+    "robots hooked together as a bridge",
+    "same short time for every bridge"
+   ],
+   [
+    "frequent steps felt by a robot in the bridge",
+    "robot leaving the crowded bridge",
+    "robots hooked together as a bridge",
+    "relief after many robots walking over"
+   ]
+  ],
+  "why": [
+   "没有解散规则，机器人留在不用的桥里",
+   "不看通行量，繁忙时也会散桥",
+   "通行多时反而离开，桥在最需要时断开"
+  ]
+ },
+ "U62": {
+  "wrong": [
+   [
+    "charging station",
+    "limited energy per hour",
+    "robot staying connected when it gets too little",
+    "surplus of robots"
+   ],
+   [
+    "charging station",
+    "limited energy per hour",
+    "robot moving in equal groups to every station",
+    "equal share of robots"
+   ],
+   [
+    "charging station",
+    "limited energy per hour",
+    "robot switching off when it has been fully charged",
+    "surplus of robots"
+   ]
+  ],
+  "why": [
+   "不管供给多少都留下，数量不会适应站的大小",
+   "每站数量相同，与大小无关",
+   "吃饱的退出，吃不够的留下，调节方向反了"
+  ]
+ },
+ "U63": {
+  "wrong": [
+   [
+    "dense image points in the center",
+    "no image points in the wide surroundings",
+    "turning the camera in a fixed round",
+    "tags read along the fixed round"
+   ],
+   [
+    "equal image points in the center",
+    "equal image points over the wide surroundings",
+    "turning the camera to the place",
+    "movement noticed in the even picture"
+   ],
+   [
+    "dense image points in the center",
+    "few image points over the wide surroundings",
+    "holding the camera on the middle",
+    "movement noticed in the coarse area"
+   ]
+  ],
+  "why": [
+   "周围没有粗略视野，会漏掉别处的事",
+   "均匀分布，名牌始终看不清",
+   "发现动静却不转过去，读不到名牌"
+  ]
+ },
+ "U64": {
+  "wrong": [
+   [
+    "after a shorter image evaluation",
+    "direct connection from the program to the motor",
+    "brightness sensor on the camera or vehicle",
+    "joint turning opposite to the jolt"
+   ],
+   [
+    "without moving the motorized joint at all",
+    "later shifting of the picture by the program",
+    "rotation sensor on the camera or vehicle",
+    "joint locked tightly during the jolt"
+   ],
+   [
+    "without comparing the signal to the image",
+    "direct connection from the sensor to the motor",
+    "rotation sensor on the camera or vehicle",
+    "joint turning along with the jolt"
+   ]
+  ],
+  "why": [
+   "仍靠图像修正，来得太晚",
+   "只做事后数字稳像，相机本身仍被晃动",
+   "转动方向与颠簸相同，偏差加倍"
+  ]
+ },
+ "U65": {
+  "wrong": [
+   [
+    "quick return to the rear end between photos",
+    "camera",
+    "camera moving forward on the rail so that it runs ahead of the shelf labels",
+    "cart continuing at constant speed"
+   ],
+   [
+    "quick turn to the next label between photos",
+    "camera",
+    "camera fixed in the middle of the rail so that it shakes as little as possible",
+    "cart continuing at constant speed"
+   ],
+   [
+    "quick return to the front end between photos",
+    "camera",
+    "camera moving backward on the rail only after the exposure so that the next label is reached",
+    "cart continuing at constant speed"
+   ]
+  ],
+  "why": [
+   "曝光时向前移，模糊更严重",
+   "相机固定在车上，仍随车移动而模糊",
+   "曝光期间没有抵消车速，照片仍模糊"
+  ]
+ },
+ "U66": {
+  "wrong": [
+   [
+    "sieve across the channel with very fine holes",
+    "clean water leaving through the holes",
+    "collecting basin at the end of the channel",
+    "plastic grain that is held at the holes"
+   ],
+   [
+    "flat stretch in the channel with calmer water",
+    "clean water leaving at the surface",
+    "collecting basin at the end of the channel",
+    "plastic grain that sinks to the ground"
+   ],
+   [
+    "slats across the channel with wide gaps",
+    "all water flowing straight through the gaps",
+    "collecting basin at the end of the channel",
+    "plastic grain that is slowed between the slats"
+   ]
+  ],
+  "why": [
+   "小孔筛迎面拦截，几分钟就堵",
+   "只靠沉降，水流快时细粒沉不下来",
+   "水直穿缝隙没有急转，颗粒跟着水一起过去"
+  ]
+ },
+ "U67": {
+  "wrong": [
+   [
+    "single supply of extra thick sticky liquid",
+    "sticky layer on the duct wall",
+    "dust sinking deep into the layer",
+    "small drives in the wall shaking the layer"
+   ],
+   [
+    "continuous circulation of the same sticky liquid",
+    "sticky layer on the duct wall",
+    "dust spread evenly through the layer",
+    "small drives in the wall moving the layer"
+   ],
+   [
+    "rough surface under the sticky liquid",
+    "sticky layer on the duct wall",
+    "dust held in many small hollows",
+    "small drives in the wall warming the layer"
+   ]
+  ],
+  "why": [
+   "不补新液也不运走灰尘，迟早饱和",
+   "灰尘留在循环的液体里，没有清除，也没有新液",
+   "固定涂层，盖满灰尘后就不再粘"
+  ]
+ },
+ "U68": {
+  "wrong": [
+   [
+    "lack of blades and millstones",
+    "rubber container kneaded from outside",
+    "loose soft rubber balls among the grains",
+    "result of kneading without soft bodies"
+   ],
+   [
+    "lack of blades and millstones",
+    "rubber container kneaded from outside",
+    "warm water poured among the grains",
+    "soft dough after long kneading"
+   ],
+   [
+    "lack of blades and millstones",
+    "rubber container kneaded from outside",
+    "stronger and faster kneading of the grains",
+    "heat produced by the faster kneading"
+   ]
+  ],
+  "why": [
+   "软球压不碎坚硬谷粒",
+   "泡湿后得到面团，不是面粉",
+   "只加强揉捏，谷粒仍只是被推来推去"
+  ]
+ },
+ "U69": {
+  "wrong": [
+   [
+    "gel layer under the foot",
+    "pressed areas that guide the robot on the wall",
+    "flat foot of the robot",
+    "fast movement of the whole foot that liquefies the gel"
+   ],
+   [
+    "thin oil layer under the foot",
+    "resting areas that hold the robot on the wall",
+    "flat foot of the robot",
+    "slow movement of a narrow strip that glides on the oil"
+   ],
+   [
+    "strong paste layer under the foot",
+    "resting areas that hold the robot on the wall",
+    "flat foot of the robot",
+    "slow movement of a narrow strip that pulls on the hardened paste"
+   ]
+  ],
+  "why": [
+   "整只脚同时动，凝胶全部液化，机器人滑落",
+   "永久润滑，静止区域也撑不住",
+   "永久粘住，脚条移动不了"
+  ]
+ },
+ "U70": {
+  "wrong": [
+   [
+    "evaporation by sun and wind",
+    "empty thin tubes with open upper ends",
+    "porous ceramic at the roof",
+    "water drawn up from the tank"
+   ],
+   [
+    "evaporation by sun and wind",
+    "long water column in upright tubes",
+    "wide open basin at the roof",
+    "water drawn up from the tank"
+   ],
+   [
+    "evaporation by sun and wind",
+    "loose coarse gravel in wide tubes",
+    "porous ceramic at the roof",
+    "water drawn up from the tank"
+   ]
+  ],
+  "why": [
+   "空管靠毛细只能升几厘米，且顶端通空气",
+   "顶端敞开通空气，没有细孔拉住水柱，水会落回",
+   "粗砾石毛细上升很小，没有连续水柱"
+  ]
+ },
+ "U71": {
+  "wrong": [
+   [
+    "sauce",
+    "perfectly smooth inner side of the glass",
+    "edible oil spread on the surface",
+    "sauce sliding on the liquid film rather than on the glass"
+   ],
+   [
+    "sauce",
+    "finely rough inner side of the glass",
+    "tiny air pockets held by the texture",
+    "sauce sliding on the air cushion rather than on the glass"
+   ],
+   [
+    "sauce",
+    "finely rough inner side of the glass",
+    "sugar syrup held by the texture",
+    "sauce sliding on the syrup film rather than on the glass"
+   ]
+  ],
+  "why": [
+   "光滑玻璃留不住油，油很快流到底部",
+   "只靠气垫，含脂酱汁会渗入并粘住",
+   "糖浆会被含水酱汁溶掉"
+  ]
+ },
+ "U72": {
+  "wrong": [
+   [
+    "open side rooms that slow the water",
+    "half-height wall",
+    "flooded compartment",
+    "water coming in"
+   ],
+   [
+    "single large dry hold below the load",
+    "raised floor",
+    "flooded bottom",
+    "water coming in"
+   ],
+   [
+    "load placed to keep the barge level",
+    "slatted wall",
+    "flooded hold",
+    "water coming in"
+   ]
+  ],
+  "why": [
+   "隔墙不够高，水会漫过去淹没全船",
+   "主舱是一个整体，侧面破洞就全部进水",
+   "隔墙不防水，水流遍全船"
+  ]
+ },
+ "U73": {
+  "wrong": [
+   [
+    "one avalanche released each spring",
+    "collected snow",
+    "chosen time with closed road and large charge",
+    "unpredictable huge avalanche"
+   ],
+   [
+    "snow depth measured often",
+    "collected snow",
+    "chosen time with closed road and warning lights",
+    "unpredictable huge avalanche"
+   ],
+   [
+    "small cracks watched closely",
+    "collected snow",
+    "charge kept ready until the slope looks dangerous",
+    "unpredictable huge avalanche"
+   ]
+  ],
+  "why": [
+   "积满一冬后才爆破一次，释放的仍是巨大雪崩",
+   "只监测和警告，雪照样越积越多",
+   "等到危险才爆破，此时已积了大量雪"
+  ]
+ },
+ "U74": {
+  "wrong": [
+   [
+    "turn in the fast air followed by the dive against the wind",
+    "energy coming only from the difference in wind",
+    "slow lower air layer",
+    "ascent with the wind behind that is meant to gain speed"
+   ],
+   [
+    "long glide in the fast air carried along by the wind",
+    "energy coming only from the strong upper wind",
+    "slow lower air layer",
+    "single ascent at the start that reaches the fast layer"
+   ],
+   [
+    "flat turns in the slow air close to the water",
+    "energy saved by the small friction near the waves",
+    "slow lower air layer",
+    "level flight through even wind that keeps up the airspeed"
+   ]
+  ],
+  "why": [
+   "方向反了，顺风爬升、逆风俯冲会损失空速",
+   "一直随上层风飘，没有能量来源，会不断下降",
+   "停在同一层，不利用风速差，会很快落水"
+  ]
+ },
+ "U75": {
+  "wrong": [
+   [
+    "probe kept floating in the fast upper water",
+    "net travel upstream after many tides",
+    "probe drifting back and forth with each tide",
+    "hours with current upstream"
+   ],
+   [
+    "probe made light in the fast upper water during outflow",
+    "net travel upstream after many tides",
+    "probe made heavy and resting at the bottom during inflow",
+    "hours with current upstream"
+   ],
+   [
+    "probe kept floating at half the depth",
+    "net travel upstream after many tides",
+    "probe made neither heavier nor lighter by the tide",
+    "hours with current upstream"
+   ]
+  ],
+  "why": [
+   "一直在上层，退潮更强，净漂向下游",
+   "时机反了，退潮时上浮，被冲向下游",
+   "停在同一深度，净漂向下游"
+  ]
+ },
+ "U76": {
+  "wrong": [
+   [
+    "robots ordered by size",
+    "all old cases laid together at the start",
+    "each robot leaving its case and waiting for the others to finish",
+    "newly delivered largest case"
+   ],
+   [
+    "robots ordered by size, smallest first",
+    "largest old case left over at the end",
+    "each robot moving into the case just left by the smaller one",
+    "newly delivered largest case"
+   ],
+   [
+    "robots ordered by arrival",
+    "one old case left over at the end",
+    "first robot moving into the new case while the others keep theirs",
+    "newly delivered largest case"
+   ]
+  ],
+  "why": [
+   "全体同时脱壳等待，超过几秒的限度",
+   "从最小的开始，后面更大的机器人装不进空出的壳",
+   "只有一台换到新壳，没有连锁交换"
+  ]
+ },
+ "U77": {
+  "wrong": [
+   [
+    "small push kept up steadily in the direction of the buffer",
+    "waiting for the gate to move",
+    "hanging gate",
+    "weak motor"
+   ],
+   [
+    "small push repeated as fast as the motor can manage",
+    "raising the number of pushes steadily",
+    "hanging gate",
+    "weak motor"
+   ],
+   [
+    "small push against the direction of the movement at each swing",
+    "finding the natural rhythm of swinging",
+    "hanging gate",
+    "weak motor"
+   ]
+  ],
+  "why": [
+   "持续推只移动一指宽",
+   "推的节奏与摆动无关，不能累积",
+   "逆着运动推，会把摆动刹住"
+  ]
+ },
+ "U78": {
+  "wrong": [
+   [
+    "body moving with each step",
+    "load following the body without delay",
+    "hard short springs",
+    "rigid attachment with high peaks of force"
+   ],
+   [
+    "body moving with each step",
+    "load swinging strongly in the step rhythm",
+    "springs tuned to the steps",
+    "rigid attachment with high peaks of force"
+   ],
+   [
+    "body moving with each step",
+    "load pressed evenly onto the back",
+    "thick firm padding",
+    "rigid attachment with high peaks of force"
+   ]
+  ],
+  "why": [
+   "弹簧太硬，负载仍随身体起落",
+   "与步频共振，受力更大",
+   "只有衬垫，负载仍被逐步抬起"
+  ]
+ },
+ "U79": {
+  "wrong": [
+   [
+    "panel surface",
+    "separate short grooves spread over the panel",
+    "outlet in the middle",
+    "fine wettable channels that draw in liquid"
+   ],
+   [
+    "panel surface",
+    "even film from everywhere on the panel",
+    "outlet in the middle",
+    "uniformly wettable coating that spreads the liquid"
+   ],
+   [
+    "panel surface",
+    "connected network from everywhere on the panel",
+    "outlet in the middle",
+    "wide water-repellent channels that guide the drops"
+   ]
+  ],
+  "why": [
+   "沟槽互不相连，通不到出口",
+   "处处同样亲水，液体只摊开，不向出口流",
+   "疏水宽槽没有毛细吸力，液滴停在原处"
+  ]
+ },
+ "U80": {
+  "wrong": [
+   [
+    "tougher softer material in the core",
+    "equally hard layers on both sides",
+    "cutting edge that is covered all around",
+    "sand removing all sides equally slowly"
+   ],
+   [
+    "single tough material throughout the blade",
+    "thick soft body of the blade",
+    "cutting edge that bends instead of breaking",
+    "sand removing the whole edge evenly"
+   ],
+   [
+    "hard material along the back of the blade",
+    "thin soft layer at the cutting edge",
+    "cutting edge that gives way to stones",
+    "sand removing the soft edge first"
+   ]
+  ],
+  "why": [
+   "两面同样硬，刃口没有磨损差，会变圆",
+   "只有软刀体，刃口很快磨圆",
+   "软层在刃口，硬层在刀背，刃口先磨钝"
+  ]
+ }
+}

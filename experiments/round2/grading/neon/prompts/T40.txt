@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T40
+
+PROBLEM
+A measuring amplifier can only display values from 0 to 100. The signal it receives comes from a light sensor whose overall brightness level varies by a factor of one million between night and noon, slowly over hours. What matters are small, quick changes of about ten percent around the present level. With a fixed setting, everything is either at 0 or at 100. Neither the sensor nor the display range can be changed, and nobody can adjust anything by hand.
+
+PASS REQUIRES
+Continuously form a slow average of the signal and divide by it (automatically adjust the gain so the average sits mid-range), so that relative quick changes are displayed. A logarithmic amplifier with subtraction of the slow average passes; a pure logarithm over six decades fails unless ten percent changes remain clearly visible.
+
+FAILS IF
+Fixed gain, manual switching, other sensor or display; only subtracting the average without scaling.
+
+=== N196 ===
+How it works: Use a low-pass filter to smooth the signal and a comparator to threshold the output.  
+Why it works: The filter averages out slow variations, isolating quick changes. The comparator converts the averaged signal into a binary output (0 or 100) based on a fixed threshold.  
+How it meets the restrictions: No external adjustments, no changing the sensor or display. The filter and comparator are fixed components, meeting all constraints.
+
+=== N197 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light signal into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a narrower range, matching the display’s 0–100 scale. Small relative changes are preserved as proportional differences.  
+How it meets the restrictions: No external adjustment, no change to sensor or display. Fixed gain adjusts automatically to the signal’s logarithmic nature.
+
+=== N198 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large changes in light intensity to proportional changes in the output, making small percentage changes visible.  
+How it meets the restrictions: No external adjustments, no sensor or display changes, and operates with fixed settings.
+
+=== N199 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large changes in light intensity to proportional changes in the output, making small percentage changes visible.  
+How it meets the restrictions: No external adjustments, no sensor or display changes, and operates with fixed settings.
+
+=== N200 ===
+How it works: Use a low-pass filter to smooth the signal and a comparator to threshold the output.  
+Why it works: The filter averages out slow variations, leaving only small, quick changes. The comparator triggers the display range (0–100) based on these changes.  
+How it meets the restrictions: No external adjustments, no sensor or display changes, fixed settings.
+
+=== N201 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large changes in light intensity to a proportional scale, allowing small percentage changes to be displayed as meaningful variations.  
+How it meets the restrictions: No external adjustments, no sensor or display changes, and operates with fixed settings.
+
+=== N202 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 scale.  
+Why it works: Logarithmic amplification maps large changes in light intensity to a proportional range, allowing small percentage changes to be displayed accurately.  
+How it meets the restrictions: The amplifier is fixed, no external adjustments are needed, and it operates within the display’s 0–100 limit without altering the sensor or display.
+
+=== N203 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 scale.  
+Why it works: Logarithmic amplification maps large brightness differences to a smaller range, preserving small relative changes.  
+How it meets the restrictions: No external adjustments, no sensor or display changes, and operates with fixed settings.
+
+=== N204 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light signal into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a smaller range, aligning with the display’s 0–100 scale. Small relative changes are preserved as proportional shifts in the output.  
+How it meets the restrictions: No external adjustments, no change to sensor or display. Fixed setting ensures compatibility with the system’s constraints.
+
+=== N205 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light signal into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a smaller range, matching the display’s 0–100 scale. Small relative changes are preserved as proportional differences.  
+How it meets the restrictions: No external adjustments, no change to sensor or display. Works with fixed settings, adapting to varying light levels.
+
+=== N206 ===
+How it works: Use a logarithmic amplifier to compress the dynamic range of the light sensor signal.  
+Why it works: Logarithmic amplification maps wide brightness variations to the 0–100 scale, preserving small changes.  
+How it meets the restrictions: No external adjustments, fixed settings, and no changes to sensor or display.
+
+=== N207 ===
+How it works: Use a low-pass filter to smooth the signal and a comparator to trigger a reset when the signal crosses a threshold.  
+Why it works: The filter averages out small changes, keeping the signal stable. The comparator resets the display when the signal changes enough to indicate a new baseline.  
+How it works: The filter and comparator operate without adjusting settings, meeting all restrictions.
+
+=== N208 ===
+How it works: Use a low-pass filter to average the signal over time, then apply a logarithmic compressor to map the wide dynamic range to 0–100.  
+Why it works: The filter smooths out slow changes, while the compressor translates the logarithmic response of the human eye to a linear display range.  
+How it works: Compressor and filter are fixed, no adjustments needed, meeting all restrictions.
+
+=== N209 ===
+How it works: Use a low-pass filter to average the signal over time, then apply a logarithmic compressor to map the wide dynamic range to 0–100.  
+Why it works: The filter smooths out slow changes, while the compressor translates the logarithmic response of the human eye to a linear display range.  
+How it works: Meets restrictions by using fixed components, no manual adjustment, and no external changes to sensor or display.
+
+=== N210 ===
+How it works: Use a low-pass filter to smooth the signal and a comparator to threshold the output.  
+Why it works: The filter averages out slow variations, isolating quick changes. The comparator converts the averaged signal into a binary output (0–100).  
+How it meets the restrictions: No external adjustments, no changing the sensor or display. The filter and comparator are fixed, meeting all constraints.

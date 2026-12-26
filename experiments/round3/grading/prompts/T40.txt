@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T40
+
+PROBLEM
+A measuring amplifier can only display values from 0 to 100. The signal it receives comes from a light sensor whose overall brightness level varies by a factor of one million between night and noon, slowly over hours. What matters are small, quick changes of about ten percent around the present level. With a fixed setting, everything is either at 0 or at 100. Neither the sensor nor the display range can be changed, and nobody can adjust anything by hand.
+
+PASS CRITERIA
+Continuously form a slow average of the signal and divide by it (automatically adjust the gain so the average sits mid-range), so that relative quick changes are displayed. A logarithmic amplifier with subtraction of the slow average passes; a pure logarithm over six decades fails unless ten percent changes remain clearly visible.
+
+FAILS IF
+Fixed gain, manual switching, other sensor or display; only subtracting the average without scaling.
+
+=== Q271 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large changes in input to proportional changes in output, allowing the amplifier to handle a million-fold brightness range within its 0–100 scale.  
+How it meets the restrictions: The amplifier remains fixed, the sensor is unchanged, and no manual adjustment is required, satisfying all constraints.
+
+=== Q272 ===
+How it works: Use a logarithmic amplifier to compress the dynamic range of the light sensor signal, allowing the fixed 0–100 display to show small changes in brightness.  
+Why it works: Logarithmic amplification maps wide brightness ranges to a smaller display range, preserving relative changes.  
+How it meets the restrictions: The amplifier and sensor are fixed, with no manual adjustments, adhering to the problem constraints.
+
+=== Q273 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification reduces the effect of large differences, making small relative changes more visible.  
+How it meets the restrictions: No external adjustments, no range changes, and works with fixed settings.
+
+=== Q274 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light signal into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a smaller range, aligning with the display’s 0–100 scale. Small relative changes are preserved as proportional shifts in the output.  
+How it meets the restrictions: No external adjustments, no change to sensor or display. Fixed setting ensures compatibility with the system’s constraints.
+
+=== Q275 ===
+How it works: Use a low-pass filter to smooth the signal and a comparator to trigger a reset when the signal crosses a threshold.  
+Why it works: The filter averages out small changes, keeping the signal stable. The comparator resets the display when the signal changes enough to indicate a new baseline.  
+How it works: The filter and comparator operate without adjusting settings, meeting all restrictions.
+
+=== Q276 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a smaller range, allowing small relative changes to appear as meaningful shifts on the display.  
+How it meets the restrictions: No external adjustments, no change to sensor or display range, and operates with fixed settings.
+
+=== Q277 ===
+How it works: Use a low-pass filter to average the signal over time, then apply a logarithmic compressor to map the wide dynamic range to 0–100.  
+Why it works: The filter smooths out slow changes, while the compressor translates the logarithmic response of the human eye to a linear display range.  
+How it works: Meets restrictions by using fixed components, no manual adjustment, and no external changes to sensor or display.
+
+=== Q278 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large intensity differences to a smaller output range, matching the amplifier's display limits.  
+How it meets the restrictions: The amplifier cannot be adjusted, so the logarithmic compression is fixed, and the sensor's wide range is handled by the amplifier's design.
+
+=== Q279 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification reduces the effect of large differences, making small relative changes more visible.  
+How it meets the restrictions: No external adjustments, no range changes, and operates within the fixed display limits.
+
+=== Q280 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light signal into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a smaller range, matching the display’s 0–100 scale. Small relative changes are preserved as proportional differences.  
+How it meets the restrictions: No external adjustments, no change to sensor or display. Works with fixed settings, adapting to varying light levels.
+
+=== Q281 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 scale. The amplifier adjusts its gain dynamically based on the input signal, mimicking the eye's adaptation to light changes.  
+Why it works: Logarithmic amplification maps large input ranges to a smaller output range, allowing small percentage changes to be represented as meaningful values on the display.  
+How it meets the restrictions: The amplifier cannot be adjusted manually, and the sensor and display range are fixed, so the logarithmic compression achieves the required functionality without external changes.
+
+=== Q282 ===
+How it works: Use a low-pass filter to average the signal over time, then apply a logarithmic compressor to map the wide dynamic range to 0–100.  
+Why it works: The filter smooths out slow changes, while the compressor translates the logarithmic response of the human eye to a linear display range.  
+How it works: Compressor and filter are fixed, no adjustments needed, meeting all restrictions.
+
+=== Q283 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large changes in light intensity to a proportional range, allowing small percentage changes to be displayed as meaningful values.  
+How it meets the restrictions: The amplifier has a fixed setting, cannot be adjusted, and the display range is fixed, matching the problem constraints.
+
+=== Q284 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light signal into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large signal variations to a narrower range, matching the display’s 0–100 scale. Small relative changes are preserved as proportional differences.  
+How it meets the restrictions: No external adjustment, no change to sensor or display. Fixed gain adjusts automatically to the signal’s logarithmic nature.
+
+=== Q285 ===
+How it works: Use a logarithmic amplifier to compress the wide dynamic range of the light sensor into the 0–100 display range.  
+Why it works: Logarithmic amplification maps large changes in light intensity to a smaller range, matching the display's limited scale.  
+How it meets the restrictions: The amplifier is fixed, no external adjustments are allowed, and the solution works with the sensor and display as specified.

@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U42
+
+PROBLEM
+A trader in a hot, dry region wants to keep vegetables fresh for a week. At midday it is 40 degrees, and his hut has shade and a light wind. Electricity, ice, and digging a cellar are ruled out. He has clay vessels of different sizes, sand, cloth, and a bucket of water every day, whose temperature is the same as that of the air. Simply sprinkling the vegetables with water makes them rot.
+
+PASS CRITERIA
+Required: keep the vegetables dry in an inner container; around it is a porous wet layer (wet sand between two clay pots, wet cloth, porous outer clay); water evaporates to the outside in dry air/wind, which removes heat from the inside; the layer is kept moist with the daily water.
+
+FAILS IF
+Ice, electricity, cellar; putting the vegetables in water or wetting them; sealed wet layer from which nothing can evaporate; insulation only.
+
+=== Q0421 ===
+How it works: Use a wet cloth around the inner vessel with dry vegetables, then place a layer of wet sand around the vessel.  
+Why it works: The wet cloth evaporates, cooling the inner vessel. The wet sand absorbs heat, maintaining a cooler environment.  
+How it meets the restrictions: No electricity, ice, or cellar. Uses available materials: clay vessels, sand, cloth, and water.
+
+=== Q0422 ===
+How it works: Fill clay vessels with sand and water, place vegetables in shade under them, cover vegetables with cloth.  
+Why it works: Clay vessels absorb and release heat, keeping vegetables cool. Sand retains moisture, and cloth reduces evaporation.  
+How it meets the restrictions: Uses available materials, no electricity, ice, or digging.
+
+=== Q0423 ===
+How it works: Wrap vegetables in cloth and place them in clay vessels filled with hot sand. Sprinkle water on the sand to create evaporation, which cools the vegetables.  
+Why it works: Evaporation absorbs heat, cooling the vegetables. The clay vessels retain heat from the sand, providing a stable temperature.  
+How it meets the restrictions: Uses only available materials (clay, sand, cloth, water). No electricity, ice, or cellars. Sand and water temperatures match the air.
+
+=== Q0424 ===
+How it works: Fill clay vessels with sand and water, place them in the shade, and use a cloth to cover the vessels.  
+Why it works: Clay is a good insulator, slowing heat transfer. Water in the sand absorbs heat during the day and releases it at night, maintaining a stable temperature. The cloth reduces evaporation, preserving the cooling effect.  
+How it works: It uses available materials (clay, sand, water, cloth) without electricity, ice, or digging. It keeps vegetables cool without direct contact with water, preventing rot.
+
+=== Q0425 ===
+How it works: Use a wet cloth around a clay vessel containing dry vegetables. Place the vessel in the shade with a light wind.  
+Why it works: The wet cloth evaporates, cooling the vessel and vegetables through evaporation. The clay vessel retains coolness, slowing vegetable spoilage.  
+How it meets the restrictions: No electricity, ice, or cellar. Uses available materials: clay, cloth, and water. Evaporation works in dry air, and the vessel stays cool without freezing.
+
+=== Q0426 ===
+How it works: Hang clay vessels filled with sand in the shade with a light wind. Sprinkle water on the vessels to evaporate and cool the vegetables.  
+Why it works: Evaporation of water from the vessels absorbs heat, cooling the sand and vegetables. The sand insulates the vegetables, maintaining a stable temperature.  
+How it meets the restrictions: Uses clay vessels, sand, and water—no electricity, ice, or cellars. Shade and wind are available. Sprinkling water on vegetables is avoided; water is used on vessels.
+
+=== Q0427 ===
+How it works: Wrap vegetables in cloth and place them in clay vessels filled with sand. Spray water on the sand to create evaporation.  
+Why it works: Evaporation cools the sand, which absorbs heat from the vegetables, keeping them fresh. The clay vessels retain heat, and the cloth wraps help regulate temperature.  
+How it meets the restrictions: Uses only clay, sand, cloth, and water. No electricity, ice, or cellars. Works in shade and wind.
+
+=== Q0428 ===
+How it works: Place dry vegetables in a clay vessel, surround it with wet sand or cloth. At midday, pour water over the sand to keep it moist.  
+Why it works: The wet sand evaporates, cooling the vessel through evaporation. The clay insulates, maintaining a cooler environment for the vegetables.  
+How it meets the restrictions: Uses only clay, sand, cloth, and water. No electricity, ice, or cellars. Evaporation cools without freezing.
+
+=== Q0429 ===
+How it works: Fill clay vessels with sand and water, place them in the shade, and use a cloth to cover the vessels.  
+Why it works: Clay is a good insulator, slowing heat transfer. Water in the sand absorbs heat during the day and releases it at night, maintaining a stable temperature. The cloth prevents evaporation, keeping the sand moist.  
+How it works: It uses available materials (clay, sand, water, cloth) without electricity, ice, or digging. It keeps vegetables cool by regulating temperature through the thermal mass of the sand and clay.
+
+=== Q0430 ===
+How it works: Fill clay vessels with sand, cover them with cloth, and sprinkle water on the sand.  
+Why it works: The sand absorbs heat during the day, and the water creates a cooling effect through evaporation at night. The cloth insulates against direct sunlight and reduces evaporation.  
+How it meets the restrictions: No electricity, ice, or cellars are used. Clay vessels, sand, cloth, and water are available. The method keeps vegetables cool without direct contact with water, preventing rot.
+
+=== Q0431 ===
+How it works: Use clay vessels filled with sand, wrap vegetables in cloth, and sprinkle water on the sand to start evaporation.  
+Why it works: The sand retains heat from the day, warming the water for evaporation. Evaporation cools the sand, which transfers coolness to the vegetables via the cloth.  
+How it meets the restrictions: No electricity, ice, or cellars. Uses available materials and daily water.
+
+=== Q0432 ===
+How it works: Place the vegetables in a clay vessel filled with sand, then pour water into the vessel until it is full. Cover the vessel with a cloth and place it in the shade.  
+Why it works: The clay vessel insulates the vegetables, the sand retains moisture, and the cloth prevents evaporation. The water in the vessel cools through evaporation, lowering the temperature around the vegetables.  
+How it meets the restrictions: Uses only clay, sand, cloth, and water, no electricity, ice, or cellar.

@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U75
+
+PROBLEM
+A drifting measuring probe is to travel forty kilometers up a river mouth, against the average current. It has no propeller, sails or anchor, and cannot be towed. The tide makes the water flow upstream for six hours and downstream for six hours, the latter somewhat more strongly. The current is fast near the surface and almost zero at the bottom. The probe can only make itself a little heavier or lighter, and it can feel by the salt content and pressure whether the tide is rising or falling.
+
+PASS CRITERIA
+Required: when the tide flows upstream (rising), the probe becomes lighter and rises to the fast upper water, being carried upstream; when the tide flows out, it becomes heavier and sinks to the bottom (or near it), where there is hardly any current; repeat at each tide, net movement upstream.
+
+FAILS IF
+Propeller, sail, anchor, towing; staying at one depth; rising during the outgoing tide.
+
+=== Q853 ===
+How it works: The probe uses a adjustable ballast system to adjust its density, matching the density of the river water during high tide to float upstream with the current.  
+Why it works: During high tide, the water is less dense, allowing the probe to float. As the tide recedes, the probe becomes slightly denser to sink and ride the downstream current.  
+How it meets the restrictions: The probe can adjust its weight slightly, uses no propulsion, and senses salt content and pressure to determine tide direction.
+
+=== Q854 ===
+How it works: The probe uses a buoyant hull with adjustable ballast to counteract the current. It adjusts its density to match the surrounding water, allowing it to float upstream by leveraging the slower current near the bottom.  
+Why it works: By matching the water's density, the probe floats without propulsion, utilizing the natural current variations. The slower current near the bottom helps it move upstream against the stronger surface current.  
+How it meets the restrictions: It has no propeller, sails, or anchor. It adjusts its weight to match the water, using salt content and pressure to detect tides, adhering to all constraints.
+
+=== Q855 ===
+How it works: The probe is made slightly heavier and rests at the bottom. During high tide, it is carried upstream by the fast surface current. When the tide turns, the probe remains at the bottom, where the current is weak, allowing it to drift downstream.  
+Why it works: The probe uses the difference in current strength between the surface and bottom. High tide pushes it upstream, while low tide allows it to drift downstream naturally.  
+How it meets the restrictions: It has no propeller, sails, or anchor. It adjusts its weight slightly and uses tide-induced currents, complying with the constraints.
+
+=== Q856 ===
+How it works: The probe uses a flexible, buoyant hull that adjusts its density based on salt content. When the tide is rising (freshwater), it becomes less dense and floats upstream. When the tide is falling (saltwater), it becomes denser and sinks to the bottom, where the current is weaker.  
+Why it works: The probe exploits the density difference between freshwater and saltwater. During high tide, it floats with the current; during low tide, it sinks to the bottom, where it is carried upstream by the faster surface current.  
+How it meets the restrictions: It has no propeller, sails, or anchor. It adjusts its weight via salt content and uses the natural current variation to move upstream.
+
+=== Q857 ===
+How it works: The probe uses a buoyant balloon at the top and a weighted bottom to create a net upward force, allowing it to drift upstream against the current.  
+Why it works: The balloon floats with the surface current, while the weight at the bottom counteracts the downstream flow, creating a net movement upstream.  
+How it meets the restrictions: It has no propulsion, uses natural buoyancy, and adjusts weight to stay within allowed limits.
+
+=== Q858 ===
+How it works: The probe becomes light in the fast upper water to ride the current upstream, then becomes heavy at the bottom to rest, using tide changes to navigate.  
+Why it works: The probe uses the faster upper current to move upstream during rising tides and rests at the bottom during falling tides when the current is weaker.  
+How it meets the restrictions: It adjusts weight to match tide conditions, uses natural currents, and avoids propulsion or anchoring.
+
+=== Q859 ===
+How it works: The probe becomes light near the surface during high tide to ride the fast current upstream, then becomes heavy at the bottom during low tide to rest and conserve energy.  
+Why it works: The probe uses the fast surface current during high tide to travel upstream and rests at the bottom during low tide to avoid being swept downstream.  
+How it meets the restrictions: It adjusts weight to match tide conditions, uses natural currents, and avoids propulsion or towing.
+
+=== Q860 ===
+How it works: The probe is made slightly heavier to sink to the bottom during downstream tides. When the tide is rising, it floats upstream with the fast surface current.  
+Why it works: The probe uses the difference in current speed between the surface and bottom. During downstream tides, it sinks to the bottom, where the current is weak, and floats upstream with the strong surface current during rising tides.  
+How it meets the restrictions: It only adjusts weight slightly, uses natural currents, and senses tides via salt content and pressure without external propulsion.
+
+=== Q861 ===
+How it works: The probe uses a buoyant hull with adjustable ballast to counteract the current. It adjusts its weight to match the density of the water at different depths, allowing it to float upstream against the current.  
+Why it works: By matching the water density, the probe can stay afloat and move with the tide's flow, using the natural current differences to navigate.  
+How it meets the restrictions: It doesn't require propulsion, has no anchor, and adjusts weight without exceeding its allowed modification. It uses environmental cues (salt content, pressure) to detect tides.
+
+=== Q862 ===
+How it works: The probe uses a adjustable ballast system to adjust its density, matching the density of the water during high tide to float upstream with the current.  
+Why it works: During high tide, the water is less dense, so the probe floats, using the upstream current. During low tide, it becomes denser to sink, using the stronger downstream current to move forward.  
+How it meets the restrictions: It adjusts weight without propulsion, uses salt content and pressure to detect tides, and moves with the current without needing sails, anchors, or towing.
+
+=== Q863 ===
+How it works: The probe is made slightly heavier and rests at the bottom. During high tide, it floats upstream with the fast surface current. When the tide recedes, it sinks to the bottom where the current is weak.  
+Why it works: The probe uses the strong surface current during high tide to move upstream and settles at the bottom during low tide, where the current is minimal, allowing it to drift slowly.  
+How it meets the restrictions: It is not propelled, has no anchor, and adjusts its weight to stay at the bottom. It uses the tide's natural flow and senses salt content to navigate.
+
+=== Q864 ===
+How it works: The probe becomes light near the surface during high tide to ride the fast current upstream, then becomes heavy at the bottom during low tide to rest at the bottom, waiting for the next tide.  
+Why it works: The probe uses the fast upper current during high tide to move upstream and rests at the bottom during low tide to avoid being swept downstream.  
+How it meets the restrictions: It adjusts weight to match tide conditions, uses natural currents, and avoids propulsion or towing.

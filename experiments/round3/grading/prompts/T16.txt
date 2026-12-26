@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T16
+
+PROBLEM
+A long underground cable tunnel in flat country has an opening at each end and becomes stuffy. Wind blows nearly every day from changing directions, but it passes over the two openings, which are both flush with the ground, and the air inside does not move. Fans, electricity and moving parts are ruled out. Additional shafts may not be dug. Only the shape of the ground or masonry around the two openings may be changed.
+
+PASS CRITERIA
+Make the openings different: raise one (mound/chimney with sharp rim) and leave the other low, so that wind of any direction makes a pressure difference and draws air through the tunnel.
+
+FAILS IF
+Fans or moving parts; same shape for both openings; scoops that work only with one wind direction without mention; new shafts.
+
+=== Q496 ===
+How it works: Dig a slight slope at one opening to create a natural airflow path.  
+Why it works: The slope causes wind to push air into the lower opening and draw it out through the higher one, creating a continuous flow.  
+How it meets the restrictions: Only the ground shape is altered, avoiding masonry changes and additional shafts.
+
+=== Q497 ===
+How it works: Create a slight elevation difference at one opening, making it a raised rim while keeping the other flush.  
+Why it works: Wind will be slower near the ground, so it will be drawn into the lower opening and expelled through the higher one, creating airflow.  
+How it meets the restrictions: Only the ground shape is altered, no new shafts or structures, and no mechanical components are used.
+
+=== Q498 ===
+How it works: Raise one opening's rim slightly to create a small crater, while keeping the other flush. This creates a slight elevation difference, allowing wind to flow into the higher opening and exit through the lower one, creating a natural airflow.  
+Why it works: The elevation difference generates a pressure differential, directing wind through the tunnel and circulating air.  
+How it meets the restrictions: Only the shape of the ground around the openings is modified, avoiding excavation, electrical systems, or moving parts.
+
+=== Q499 ===
+How it works: Raise one opening slightly above the other, creating a small height difference.  
+Why it works: Wind flows from higher to lower elevation, drawing air through the tunnel. The higher opening allows air to escape, while the lower one lets fresh air in, creating a natural airflow.  
+How it meets the restrictions: Only the shape of the ground is altered, not masonry. No new shafts or mechanical systems are added.
+
+=== Q500 ===
+How it works: Dig a shallow, wide trench along the lower opening and a steep, narrow channel along the higher opening.  
+Why it works: The shallow trench allows air to enter easily, while the steep channel forces air to rise and exit, creating a natural airflow.  
+How it meets the restrictions: No new shafts are dug, only the ground shape is altered, and no moving parts or electricity are used.
+
+=== Q501 ===
+How it works: Install a low, wide opening and a high, narrow opening at each end of the tunnel, both flush with the ground. Use the natural wind speed difference near the ground and higher up to create an air pressure difference, drawing air in through the low opening and expelling it through the high one.  
+Why it works: The pressure difference caused by wind speed variation naturally moves air through the tunnel, improving ventilation without mechanical aids.  
+How it meets the restrictions: The solution only modifies the shape of the ground around the openings, avoiding the need for additional shafts, fans, or moving parts.
+
+=== Q502 ===
+How it works: Create a slight slope at one opening to form a raised rim, while keeping the other opening flat.  
+Why it works: The slope causes wind to be deflected downward, creating a pressure difference that draws air through the tunnel.  
+How it meets the restrictions: Only the ground shape is altered, avoiding masonry changes and additional shafts.
+
+=== Q503 ===
+How it works: Dig a shallow, wide ramp at one opening and a steep, narrow channel at the other, altering the ground shape to create a natural air flow.  
+Why it works: The wide ramp allows slower, ground-level wind to enter, while the steep channel directs faster wind to exit, creating a pressure difference that moves air.  
+How it meets the restrictions: Only ground shape is altered, no new shafts or mechanical components are added.
+
+=== Q504 ===
+How it works: Raise one opening's rim slightly to create a slight elevation, making it a "crater" effect, while keeping the other flush. This creates a small pressure difference between the two openings.  
+Why it works: The raised rim acts as a natural diffuser, directing wind into the tunnel through the lower opening and expelling it through the higher one, creating airflow.  
+How it meets the restrictions: Only the shape of the ground around the openings is modified, avoiding excavation of additional shafts or mechanical solutions.
+
+=== Q505 ===
+How it works: Create a slight slope at one opening to act as a natural air vent, and a slight depression at the other to trap air.  
+Why it works: The slope allows wind to push air into the depression, creating a natural airflow that circulates the air.  
+How it meets the restrictions: Only the ground shape is altered, avoiding the need for additional shafts or mechanical systems.
+
+=== Q506 ===
+How it works: Raise one opening slightly to create a slight elevation difference, forming a small crater-like rim. This creates a natural airflow path from the higher opening to the lower one.  
+Why it works: The elevation difference generates a pressure differential, causing air to flow from the higher to the lower opening, circulating the air in the tunnel.  
+How it meets the restrictions: Only the shape of the ground around the openings is modified, without altering masonry, digging additional shafts, or using mechanical systems.
+
+=== Q507 ===
+How it works: Modify the ground shape around one opening to create a slight slope, directing wind to flow more efficiently through the tunnel.  
+Why it works: The slope changes the wind's path, creating a natural airflow that moves air through the tunnel without mechanical aids.  
+How it meets the restrictions: Only the ground shape is altered, avoiding the need for additional shafts, fans, or electricity.
+
+=== Q508 ===
+How it works: Dig a shallow, sloped channel from one opening to the other, creating a natural airflow path.  
+Why it works: The slope causes wind to naturally flow from the higher opening to the lower one, replacing stale air.  
+How it meets the restrictions: No new shafts or moving parts are added; only the ground shape is altered, staying within allowed changes.
+
+=== Q509 ===
+How it works: Install a low, wide opening and a high, narrow opening at each end of the tunnel, both flush with the ground.  
+Why it works: Wind creates a pressure difference, drawing air out of the high opening and pulling fresh air in through the low opening, improving airflow.  
+How it meets the restrictions: No additional shafts are dug, and only the shape of the ground around the openings is modified, adhering to the constraints.
+
+=== Q510 ===
+How it works: Dig a slight slope at one opening to create a natural airflow path.  
+Why it works: The slope causes wind to flow into the lower opening and exit through the higher one, creating a continuous airflow.  
+How it meets the restrictions: Only the ground shape is altered, avoiding masonry changes and additional shafts.

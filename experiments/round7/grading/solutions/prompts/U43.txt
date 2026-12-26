@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U43
+
+PROBLEM
+At a research station in a dry desert, water is to be frozen in winter. The air never gets colder than 4 degrees, even at night. The nights are clear and windless, the ground is warmer than the air. There is no electricity, no cooling machine, no chemicals and no ice from elsewhere. Trays, straw, boards and unlimited space outdoors are available. Water that stood in a deep tub in a shed merely became as cold as the air.
+
+PASS CRITERIA
+Required: shallow water in open trays with a free view of the clear night sky, so that it loses heat by radiation to the sky and becomes colder than the air; insulated from the warm ground (straw, boards) and protected from wind/warm air. At least the open sky exposure, shallow layer and insulation from the ground must be present.
+
+FAILS IF
+Waiting for cold air; covering the trays from above; deep tub; machine or salts; evaporation alone claimed with no open sky (evaporation in addition is fine).
+
+=== Q0721 ===
+How it works: Place water in shallow trays on warm ground and allow night-time still air to facilitate heat transfer.  
+Why it works: Still air allows heat to transfer from the warmer ground to the water, freezing it despite the air temperature.  
+How it meets the restrictions: Uses only available materials (trays, ground), no electricity or chemicals, and leverages natural conditions (still, windless nights).
+
+=== Q0722 ===
+How it works: Place water in a shallow tray of straw and bury it in the ground.  
+Why it works: The ground is warmer than the air, so the water cools slowly from below. The clear, windless nights allow the ground to retain heat, and the straw insulates the water from the cold air.  
+How it meets the restrictions: Uses only straw, trays, and ground; no electricity, chemicals, or ice.
+
+=== Q0723 ===
+How it works: Place water in shallow trays of straw or wood on the ground.  
+Why it works: The ground is warmer than the air, so the water freezes from the bottom up, utilizing the ground's heat.  
+How it meets the restrictions: No electricity, chemicals, or machines are used. Straw and wood are available, and the method works in clear, windless nights with minimal temperature variation.
+
+=== Q0724 ===
+How it works: Shallow water in trays insulated from the warm ground is placed under the pear tree. The water radiates heat to the clear night sky.  
+Why it works: The clear, windless night allows heat to escape directly into space, cooling the water more effectively than in a deep tub. The insulation from the warm ground prevents heat from the ground from warming the water.  
+How it meets the restrictions: No electricity, chemicals, or ice is used. Trays, straw, and boards are available. The solution uses natural cooling via radiation and insulation, fitting the desert environment.
+
+=== Q0725 ===
+How it works: Place water in shallow trays on warm ground, uncovered at night.  
+Why it works: The warm ground retains heat, and the clear plastic cover traps radiative cooling, allowing the water to freeze by losing heat through the ground and the plastic.  
+How it meets the restrictions: No electricity, chemicals, or ice; uses available materials and conditions.
+
+=== Q0726 ===
+How it works: Shallow water in trays insulated from the warm ground is placed under the pear tree. The water is exposed to the clear night sky, allowing heat to radiate away.  
+Why it works: On clear, windless nights, heat escapes more efficiently into the sky than into the ground. The insulation prevents ground warmth from warming the water, enabling it to freeze below the air temperature.  
+How it meets the restrictions: Uses only trays, straw, and outdoor space; no electricity, chemicals, or ice. Radiated heat loss works in a clear sky, matching the desert's conditions.
+
+=== Q0727 ===
+How it works: Place water in shallow trays to maximize surface area exposure and position them near the ground where warmth is retained.  
+Why it works: The ground is warmer than the air, and shallow trays allow faster heat transfer from the ground to the water, freezing it without external aids. Night-time heat loss is allowed since the trays are uncovered.  
+How it meets the restrictions: No electricity, cooling machines, or chemicals are used. Shallow trays and outdoor placement comply with available resources and environmental conditions.
+
+=== Q0728 ===
+How it works: Place water in shallow trays of straw or boards on the ground.  
+Why it works: The ground is warmer than the air, so heat from the ground warms the water from below, preventing it from freezing.  
+How it meets the restrictions: Uses only available materials, no electricity or chemicals, and leverages the warmer ground to freeze water without external cooling.
+
+=== Q0729 ===
+How it works: Shallow water in trays insulated from the warm ground is placed under the pear tree. The water radiates heat to the clear night sky.  
+Why it works: Clear, windless nights allow heat to radiate efficiently to space. The insulation from the warm ground minimizes heat loss through the tray's base.  
+How it meets the restrictions: No electricity, chemicals, or ice. Trays, straw, and outdoor space are available. Water freezes because the radiated heat is lost to the cold sky, not the warmer ground.
+
+=== Q0730 ===
+How it works: Use shallow trays filled with water and cover them with straw. Position the trays under the warmest part of the ground at night.  
+Why it works: The ground is warmer than the air, and the straw retains heat and protects from wind. The shallow trays maximize surface area, allowing the water to absorb more heat from the ground.  
+How it meets the restrictions: No electricity, chemicals, or ice is used. Straw and trays are available, and the solution works in clear, windless nights.
+
+=== Q0731 ===
+How it works: Place water in shallow, insulated containers under the warmest part of the ground.  
+Why it works: The ground retains heat better than air, and shallow containers allow heat to transfer more efficiently to the water.  
+How it meets the restrictions: No electricity, chemicals, or ice is used. Containers are uncovered to let cold air pass, but insulation retains ground heat. Straw is not needed as the ground is already warm.
+
+=== Q0732 ===
+How it works: Place water in shallow trays under the warmest part of the ground at night. Cover trays with straw to insulate and retain heat.  
+Why it works: The ground is warmer than the air, so water in shallow trays absorbs more heat from the ground. Straw insulates the water, preventing heat loss.  
+How it meets the restrictions: No electricity, chemicals, or ice. Uses available materials (trays, straw) and exploits natural warmth from the ground.

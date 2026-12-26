@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U31
+
+SOURCE TEXT
+Blindfolded seal, day 11. Henry wears a mask over his eyes and still follows the track of the toy boat half a minute later. The secret is in his whiskers. We expected them to flutter in the current like any wire. They remain calm. When I roll one between my fingers, I feel that it is not round and even: it is flat, and it swells and narrows again and again along its length, a row of gentle waves. The whiskers of the sea lion are smooth, and they hum.
+
+PROBLEM
+A round measuring rod, as thick as a pencil, hangs from a boat into flowing water. It is to feel tiny water movements made by fish. But when the boat moves, the rod itself begins to tremble strongly, since eddies break away from it alternately left and right in a steady beat. The direction of flow changes all the time, so quickly that a streamlined fin or cover does not work, whether it is fixed or can swivel. The rod may not be made thicker, slower travel is impossible, and the trembling should be prevented at its source, not filtered out later.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: give the rod a shape that changes regularly along its length (wavy thickness, bulges, twisted ridge or spiral strake), so that the eddies break away at different times/places along the rod and do not act together; so the regular side force and trembling is greatly reduced. Thin added ridges, wires or bulges do not count as making the rod thicker.
+
+FAILS IF
+Filter or calculation afterward; thicker or stiffer rod only; slower boat; fixed or swiveling fin or streamlined cover; smooth uniform shape.
+
+KEY ELEMENTS
+1. thickness that varies regularly along the rod
+2. eddies no longer pushing in a common beat
+
+--- LISTS ---
+
+=== Q0796 ===
+1. Flexible, wave-like material for the measuring rod  
+2. Embedded sensors along the rod's length  
+3. Adjustable damping mechanism at the rod's base  
+4. Real-time feedback system to adjust rod position
+
+=== Q0797 ===
+1. Flexible, wave-like rod made of thin, resilient material  
+2. Rod ends in a streamlined, fin-like appendage  
+3. Rod vibrates in sync with water flow patterns  
+4. Rod's movement triggers mechanical sensor mechanism
+
+=== Q0798 ===
+1. Flexible, wave-like whisker-like sensors attached to the rod  
+2. Sensors designed to flex and narrow in response to water flow  
+3. Sensors positioned to detect alternating eddies in water movement  
+4. Sensors arranged to directly translate water motion into mechanical response
+
+=== Q0799 ===
+1. Dampening material wrapped around the rod to reduce vibrations.  
+2. Adjustable fins tuned to the water flow direction and speed.  
+3. Sensors embedded to detect and counteract tremors in real time.  
+4. Mechanism to stabilize the rod's position in changing currents.
+
+=== Q0800 ===
+1. Flexible, wave-like material for the measuring rod  
+2. Embedded sensors to detect whisker-like vibrations  
+3. Adjustable mounting to align with water flow  
+4. Real-time feedback system to adjust rod position
+
+=== Q0801 ===
+1. Flexible, segmented material for the measuring rod to absorb eddies.  
+2. Embedded sensors to detect tremor patterns and adjust in real time.  
+3. Adjustable fins along the rod to redirect water flow dynamically.  
+4. A damping system using fluid resistance to stabilize the rod’s motion.
+
+=== Q0802 ===
+1. Damped housing to absorb oscillations from water eddies  
+2. Adjustable fins to counteract changing flow directions  
+3. Material with high damping properties to reduce vibrations  
+4. Real-time flow sensor to adjust rod position dynamically
+
+=== Q0803 ===
+1. Flexible, wave-like material for the measuring rod  
+2. Embedded sensors along the rod's length  
+3. Adjustable dampening mechanism at the base  
+4. Real-time feedback system to adjust rod position
+
+=== Q0804 ===
+1. Dampening material embedded in the rod's core to reduce vibrations.  
+2. Adjustable fins along the rod's length to stabilize water flow.  
+3. Mechanical dampers linked to the rod's movement to absorb tremors.  
+4. Real-time flow sensors to adjust fin positions dynamically.
+
+=== Q0805 ===
+1. Flexible sensor rod with sensitive filaments to detect water vibrations.  
+2. Adjustable dampers to absorb and neutralize rhythmic eddy forces.  
+3. Feedback system that adjusts rod position in real time to counter vibrations.  
+4. Encased in a streamlined, water-tight housing to minimize external interference.
+
+=== Q0806 ===
+1. Attach flexible, oscillating vanes to the rod's end.  
+2. Use lightweight, torsion-resistant material for the vanes.  
+3. Position vanes perpendicular to the flow direction.  
+4. Adjust vanes in real-time using a feedback mechanism.
+
+=== Q0807 ===
+1. Attach flexible, oscillating fins to the rod's end.  
+2. Use a lightweight, aerodynamic material for the rod.  
+3. Position fins to counteract eddy forces directly.  
+4. Ensure fins can adjust to changing water flow directions.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0808 ===
+The key mechanism involves using a sensitive sensor that detects water movement by responding to rhythmic fluctuations. The sensor's design allows it to directly sense and counteract vibrations caused by flowing water, preventing tremors by addressing the issue at the source rather than trying to filter them out later.
+
+=== Q0809 ===
+The solution involves using a flexible, wave-like structure that mimics natural movement to detect subtle water currents. Its design allows it to adapt to changing flows, preventing tremors by aligning with water motion rather than resisting it. This ensures stability and accurate detection.
+
+=== Q0810 ===
+The solution involves using natural sensing mechanisms, like whiskers, to detect subtle water movements. The whiskers' flexible, wave-like structure allows them to sense changes in flow direction and strength, adapting to constant water movement without external aids. This sensitivity prevents tremors by directly responding to water dynamics.

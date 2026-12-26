@@ -1,0 +1,56 @@
+claude agree 0.9344 disputed 63 unresolved 0
+claude-neon agree 0.8708333333333333 kappa 0.7292822705357955 C+N- 116 C-N+ 8 ambiguous []
+
+claude 80 {'source': 17.9, 'map': 58.8, 'parts': 65.8, 'plainmap': 31.7}
+  plainmap-source: +13.8 [+5.0,+22.9] p=0.00469
+  parts-source: +47.9 [+37.9,+57.9] p=0.00001
+  map-parts: -7.1 [-17.1,+2.9] p=0.19885
+  map-plainmap: +27.1 [+16.7,+37.5] p=0.00001
+  map-source: +40.8 [+31.2,+50.4] p=0.00001
+  plainmap-parts: -34.2 [-45.4,-22.9] p=0.00001
+
+claude famous 49 {'source': 18.4, 'map': 58.5, 'parts': 66.7, 'plainmap': 34.7}
+  plainmap-source: +16.3 [+6.1,+27.2] p=0.00612
+  parts-source: +48.3 [+35.4,+61.2] p=0.00001
+  map-parts: -8.2 [-19.7,+2.7] p=0.20544
+  map-plainmap: +23.8 [+10.9,+36.7] p=0.00125
+  map-source: +40.1 [+28.6,+51.7] p=0.00001
+  plainmap-parts: -32.0 [-45.6,-18.4] p=0.00003
+
+claude obscure 31 {'source': 17.2, 'map': 59.1, 'parts': 64.5, 'plainmap': 26.9}
+  plainmap-source: +9.7 [-5.4,+25.8] p=0.29914
+  parts-source: +47.3 [+31.2,+63.4] p=0.00005
+  map-parts: -5.4 [-24.7,+14.0] p=0.66110
+  map-plainmap: +32.3 [+15.1,+49.5] p=0.00216
+  map-source: +41.9 [+24.7,+58.1] p=0.00013
+  plainmap-parts: -37.6 [-54.8,-19.4] p=0.00065
+
+neon 80 {'source': 14.2, 'map': 42.9, 'parts': 50.8, 'plainmap': 21.2}
+  plainmap-source: +7.1 [-0.8,+15.0] p=0.10296
+  parts-source: +36.7 [+25.8,+47.5] p=0.00001
+  map-parts: -7.9 [-18.3,+2.5] p=0.16664
+  map-plainmap: +21.7 [+11.2,+31.7] p=0.00005
+  map-source: +28.7 [+19.6,+38.3] p=0.00001
+  plainmap-parts: -29.6 [-40.4,-18.7] p=0.00001
+
+neon famous 49 {'source': 13.6, 'map': 46.3, 'parts': 52.4, 'plainmap': 23.8}
+  plainmap-source: +10.2 [+2.0,+19.7] p=0.03690
+  parts-source: +38.8 [+25.2,+52.4] p=0.00002
+  map-parts: -6.1 [-18.4,+5.4] p=0.37563
+  map-plainmap: +22.4 [+8.8,+36.1] p=0.00321
+  map-source: +32.7 [+21.1,+44.9] p=0.00001
+  plainmap-parts: -28.6 [-43.5,-12.9] p=0.00101
+
+neon obscure 31 {'source': 15.1, 'map': 37.6, 'parts': 48.4, 'plainmap': 17.2}
+  plainmap-source: +2.2 [-12.9,+17.2] p=0.88998
+  parts-source: +33.3 [+16.1,+50.5] p=0.00105
+  map-parts: -10.8 [-30.1,+9.7] p=0.34739
+  map-plainmap: +20.4 [+5.4,+35.5] p=0.01758
+  map-source: +22.6 [+7.5,+37.6] p=0.01130
+  plainmap-parts: -31.2 [-46.2,-16.1] p=0.00056
+plainmap-source {'claude': True, 'neon': False}
+parts-source {'claude': True, 'neon': True}
+map-parts {'claude': False, 'neon': False}
+map-plainmap {'claude': True, 'neon': True}
+map-source {'claude': True, 'neon': True}
+plainmap-parts {'claude': False, 'neon': False}

@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T06
+
+PROBLEM
+An underwater measuring device sends short sound pulses and measures the time until the echo returns. To follow fast fish it must send a new pulse every 10 milliseconds, but echoes from distant rocks take up to 18 milliseconds. A returning echo can therefore belong to the last pulse or to the one before it, and distances are often wrong. The pulse rate and loudness must remain the same, and a second device is not possible.
+
+PASS REQUIRES
+Give successive pulses distinguishable features (e.g. at least two different pitches or codes in alternation) and assign each echo to its pulse by this feature before computing distance.
+
+FAILS IF
+Lower pulse rate, changed loudness, second device; statistical filtering only; identical pulses.
+
+=== N016 ===
+How it works: Use a time-stamped buffer to store the latest two echo returns. When a new pulse is sent, the buffer checks the latest two echoes. If the echo time is within 10 ms of the last pulse, it is assigned to the last pulse; otherwise, it is assigned to the previous one.  
+
+Why it works: The buffer distinguishes between echoes from the last and previous pulses based on their time relative to the pulse interval, avoiding ambiguity.  
+
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses no additional devices, and resolves echo ambiguity without changing system parameters.
+
+=== N017 ===
+How it works: Use a time-stamped buffer to store the last two echo times. When a new pulse is sent, compare the return time with the last two stored times. If the return time matches the last stored time, it belongs to the most recent pulse; if it matches the second last, it belongs to the previous pulse.  
+Why it works: The buffer resolves ambiguity by matching echo times to the correct pulse sequence, ensuring accurate distance calculation.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device, and works with the given time constraints.
+
+=== N018 ===
+How it works: Use a time-stamped buffer to store the last two echo arrivals. When a new echo is detected, compare its time with the last two stored times to determine which pulse it belongs to.  
+Why it works: The buffer allows distinguishing between echoes from the last and previous pulses by their arrival times, even if they are close.  
+How it works: The solution meets the restrictions by using existing hardware without adding new devices or changing pulse rate/loudness.
+
+=== N019 ===
+How it works: Use a time-stamped buffer to store the last two echo returns. When a new pulse is sent, compare the echo's return time with the stored times to determine which pulse it belongs to.  
+Why it works: The buffer allows distinguishing between echoes from the last and previous pulses by their timing, reducing distance errors.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device, and relies on existing hardware.
+
+=== N020 ===
+How it works: Use a buffer to store the last two echo times. When a new pulse is sent, the buffer holds the previous echo. If the echo time is within 10 ms of the last pulse, it is assigned to the last pulse; otherwise, it is assigned to the previous one.  
+Why it works: The buffer ensures each echo is correctly matched to the nearest pulse, reducing distance errors by resolving ambiguity in echo timing.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses no second device, and handles echo ambiguity without additional hardware.
+
+=== N021 ===
+How it works: Use a time-stamped buffer to store the last two echo returns. When a new pulse is sent, compare the echo's return time with the stored times to determine which pulse it belongs to.  
+Why it works: The buffer allows distinguishing between echoes from the last and previous pulses by their time stamps, reducing distance errors.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device, and processes echoes without altering the system's operation.
+
+=== N022 ===
+How it works: Use a time-stamped pulse generator to assign each sound pulse a unique timestamp.  
+Why it works: Timestamps allow distinguishing between pulses and their corresponding echoes, preventing misassignment.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device.
+
+=== N023 ===
+How it works: Use a time-stamped buffer to store recent echo arrivals. When an echo arrives, check if it matches the expected time for the most recent or previous pulse. If ambiguous, use the louder echo as it likely comes from the most recent pulse.  
+Why it works: Loudness helps distinguish between echoes from different pulses, resolving ambiguity when return times overlap.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses no second device, and resolves distance errors through sound intensity.
+
+=== N024 ===
+How it works: Use a time-stamped pulse generator to assign each sound pulse a unique timestamp.  
+Why it works: Timestamps allow distinguishing between pulses and their echoes, preventing misassignment.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device.
+
+=== N025 ===
+How it works: Use a time-stamped pulse sequence and compare echo timing with the pulse interval. If an echo is within 10 ms of the last pulse, assign it to that pulse; if it's within 10 ms of the previous pulse, assign it to that one.  
+Why it works: This method distinguishes between echoes from the last and previous pulses based on their timing relative to the 10 ms interval, reducing distance errors.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses no second device, and relies on timing comparisons alone.
+
+=== N026 ===
+How it works: Use a time-stamped signal generator to assign unique timestamps to each pulse.  
+Why it works: Timestamps allow distinguishing between echoes from different pulses, even if their echoes overlap.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and doesn’t require a second device.
+
+=== N027 ===
+How it works: Use a time-stamped pulse sequence and compare echo arrival times with pulse timestamps to determine which pulse the echo belongs to.  
+Why it works: Time stamps allow distinguishing between echoes from the last pulse and the one before, reducing distance errors.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device, and relies on existing hardware.
+
+=== N028 ===
+How it works: Use a buffer to store the last two echo responses. When a new pulse is sent, the buffer checks the latest two echoes to determine which pulse they belong to.  
+Why it works: The buffer ensures that each echo is matched to the correct pulse by comparing arrival times, reducing distance errors.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses only one device, and avoids needing a second device.
+
+=== N029 ===
+How it works: Use a time-stamped signal generator to differentiate between pulses. Each pulse is assigned a unique timestamp, and echoes are matched to the closest timestamp.  
+Why it works: Timestamps allow distinguishing between echoes from the most recent and previous pulses, even if their echo times overlap.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and doesn't require a second device.
+
+=== N030 ===
+How it works: Use a buffer to store the last two echo times. When a new pulse is sent, the buffer holds the previous echo. If the echo time is within 10 ms of the last pulse, it is assigned to the last pulse; otherwise, it is assigned to the previous one.  
+Why it works: The buffer ensures each echo is correctly matched to the nearest pulse, reducing distance errors by resolving ambiguity in echo timing.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and uses only one device without external assistance.

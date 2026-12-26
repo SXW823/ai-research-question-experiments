@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U57
+
+PROBLEM
+Two measuring stations on the same mountain recorded the air pressure once an hour, for years. The clock of the second station was wrong from the beginning, by an unknown number of days and hours, but it ran evenly. Now both records should be joined, exactly to the hour. No event was noted down in both, and the devices show different absolute values as they were set differently. At least for several months both stations were running at the same time.
+
+PASS CRITERIA
+Required: shift one record against the other step by step (hour by hour) and compare the pattern of ups and downs (changes, not absolute values) in the overlapping period; the shift with the best match is the clock error; then join them.
+
+FAILS IF
+Comparing absolute values only; comparing a single peak; relying on noted events or the clock; stretching the time.
+
+=== Q733 ===
+How it works: Align the records by shifting the second station's data hour by hour until the pressure patterns match.  
+Why it works: Pressure changes follow a consistent rhythm, so shifting aligns the periodic patterns despite clock errors.  
+How it meets the restrictions: It uses only relative changes, not absolute values, and matches the recorded tunes (pressure trends) without relying on event notes.
+
+=== Q734 ===
+How it works: Align the records by matching the pattern of pressure changes, ignoring absolute values.  
+Why it works: The repeating pattern of pressure rings allows identification of the correct time alignment, compensating for the clock error.  
+How it meets the restrictions: It uses relative changes, not absolute values, so no events are needed, and it matches the records despite different starting points.
+
+=== Q735 ===
+How it works: Align the records by matching the pattern of pressure changes, ignoring absolute values. Use the consistent relative changes to synchronize the two records.  
+Why it works: The relative pressure patterns are the same, so aligning them based on these patterns ensures accuracy despite the time difference.  
+How it meets the restrictions: It uses only relative data, avoiding absolute values. It doesn’t require knowing the exact time offset, and it works with the given data without additional events.
+
+=== Q736 ===
+How it works: Align the records by matching the pattern of air pressure fluctuations, treating the clock error as a consistent offset.  
+Why it works: The consistent clock error means the second station's data is a shifted version of the first. By identifying matching pressure patterns, the offset can be calculated and applied.  
+How it meets the restrictions: The method uses only the relative patterns, not absolute times, so it works even with unknown clock errors and different initial settings.
+
+=== Q737 ===
+How it works: Align the records by shifting the second station's data hour by hour until the pressure patterns match.  
+Why it works: Pressure changes follow a consistent rhythm, so shifting aligns the periodic patterns despite clock errors.  
+How it meets the restrictions: It uses only relative changes, not absolute values, and matches the recorded tunes (pressure trends) without relying on noted events.
+
+=== Q738 ===
+How it works: Align the records by shifting the second station's data hour by hour until the pressure patterns match.  
+Why it works: The pressure changes follow a consistent pattern over time, so shifting the second record aligns the relative trends, compensating for the clock error.  
+How it meets the restrictions: It uses only the relative changes, not absolute values, and matches the pressure tunes as in the passage, ensuring no events are lost.
+
+=== Q739 ===
+How it works: Align the records by matching the pattern of pressure changes, ignoring absolute values and focusing on relative trends. Use the consistent, even rate of the faulty clock to synchronize the data.  
+Why it works: The relative patterns of pressure changes are consistent over time, allowing alignment regardless of the initial offset. The even rate of the faulty clock ensures accurate synchronization.  
+How it meets the restrictions: It avoids relying on absolute values, uses only relative trends, and accounts for the faulty clock's even rate, ensuring accurate merging of records.
+
+=== Q740 ===
+How it works: Align the records by matching the pattern of pressure changes, ignoring absolute values.  
+Why it works: The repeating pattern of pressure rings allows identification of the correct time alignment, compensating for the clock error.  
+How it meets the restrictions: It uses relative changes, not absolute values, so no events are needed, and it matches the records despite different starting points.
+
+=== Q741 ===
+How it works: Align the records by matching the pattern of pressure changes, ignoring absolute values.  
+Why it works: The repeating pattern of pressure rings allows synchronization despite clock errors.  
+How it meets the restrictions: Matches the ups and downs, ignores absolute values, and aligns records without noted events.
+
+=== Q742 ===
+How it works: Align the records by matching the pattern of air pressure fluctuations, ignoring absolute values. Use the consistent rhythm of the rings (pressure changes) to synchronize the two records.  
+Why it works: The repeating pattern of pressure changes allows identification of corresponding points, compensating for the clock error.  
+How it meets the restrictions: It uses only the relative changes, not absolute values, and matches the rhythmic pattern to align the records without relying on exact timestamps.
+
+=== Q743 ===
+How it works: Align the records by matching the pattern of air pressure variations, ignoring absolute values. Use the consistent rhythm of pressure changes to synchronize the two records.  
+Why it works: The rhythmic ups and downs in the pressure data correspond to the same environmental conditions, allowing for alignment despite clock errors.  
+How it meets the restrictions: The method ignores absolute values, focuses on relative patterns, and does not require event notes, satisfying the problem's constraints.
+
+=== Q744 ===
+How it works: Align the records by matching the pattern of pressure changes, ignoring absolute values and focusing on relative trends.  
+Why it works: Pressure changes follow consistent patterns over time, allowing synchronization through relative differences rather than absolute measurements.  
+How it meets the restrictions: It avoids needing exact time alignment, uses relative data to bypass the clock error, and ensures no events are double-counted.

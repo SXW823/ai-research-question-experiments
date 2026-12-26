@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U35
+
+PROBLEM
+A flat camera platform hangs thirty meters above a colony of shy seabirds. The birds look up, see its dark outline against the bright sky, and flee. The platform cannot hang higher or anywhere else. Painting its underside white was not enough, as the underside gets no light and still looks dark. The brightness of the sky changes with clouds and time of day. Electric power and light sensors are available on the platform.
+
+PASS CRITERIA
+Required: the underside carries lamps or a luminous surface; its brightness (and preferably color) is matched to the sky behind it; a light sensor measures the sky above and constantly adjusts it, so that the outline disappears.
+
+FAILS IF
+Only paint or mirrors; permanently constant light without matching; higher or other position; covering that itself is dark.
+
+=== Q805 ===
+How it works: Install dynamic LED panels on the platform that adjust brightness based on ambient light levels and cloud cover.  
+Why it works: The LEDs mimic the natural light patterns, making the platform less visible to the seabirds by matching the sky's brightness.  
+How it meets the restrictions: Uses available power and sensors, avoids adding weight or structural changes, and remains within the 30-meter height limit.
+
+=== Q806 ===
+How it works: Install a dynamic LED lighting system on the platform that adjusts brightness and color based on sky conditions and time of day.  
+Why it works: The LED system mimics the squid's bioluminescence, creating a bright, contrasting surface that overwhelms the birds' vision, making the platform more visible.  
+How it meets the restrictions: The system uses available electric power and light sensors, avoids altering the platform's structure, and adapts to changing environmental conditions.
+
+=== Q807 ===
+How it works: The platform uses a light sensor to detect sky brightness and adjusts its underside LED lights to match the surrounding light levels.  
+Why it works: The LEDs mimic the natural brightness of the sky, making the platform less visible to the birds. When the sky is bright, the LEDs brighten; when it's dark, they dim.  
+How it meets the restrictions: The system uses available power and sensors, avoids painting the underside, and stays at the required height.
+
+=== Q808 ===
+How it works: The platform uses a light sensor to detect sky brightness and adjusts the intensity of its underside lights accordingly.  
+Why it works: The lights match the sky's brightness, making the platform appear as a dark outline against the sky, similar to the squid's adaptation.  
+How it meets the restrictions: The system uses available power and sensors, avoids altering the platform's position, and doesn't paint the underside, staying within constraints.
+
+=== Q809 ===
+How it works: The platform uses a light sensor to detect cloud cover and time of day, adjusting the brightness of its underside LEDs to match the sky's brightness.  
+Why it works: The LEDs mimic the squid's bioluminescence, making the platform's underside appear as bright as the sky, confusing the seabirds and preventing them from fleeing.  
+How it meets the restrictions: The system uses available power and sensors, avoids painting, and stays at the required height.
+
+=== Q810 ===
+How it works: The platform uses a light sensor to detect sky brightness and adjusts its underside illumination via electric power to match the sky's brightness.  
+Why it works: By matching the underside's brightness to the sky, the platform appears less contrasting to the birds, reducing their flight response.  
+How it meets the restrictions: It doesn't raise the platform, doesn't paint the underside, and uses available electric power and light sensors.
+
+=== Q811 ===
+How it works: Install dynamic LED panels on the platform that adjust brightness based on ambient light levels and cloud cover.  
+Why it works: The LEDs mimic the natural light patterns, making the platform appear lighter from below, confusing the birds and reducing their flight response.  
+How it meets the restrictions: The system uses available power and sensors to adjust brightness, avoiding the need for additional infrastructure or changes to the platform's position.
+
+=== Q812 ===
+How it works: Install dynamic LED panels on the platform that adjust brightness based on ambient light levels and cloud cover.  
+Why it works: The LEDs mimic the reflective surface of water, making the platform appear lighter and less conspicuous to the seabirds.  
+How it meets the restrictions: The system uses available power and sensors to adjust brightness, avoiding the need for additional infrastructure or changes to the platform's position.
+
+=== Q813 ===
+How it works: The platform is equipped with an adaptive LED lighting system that mimics the squid's bioluminescence, adjusting brightness and color based on sky conditions and time of day.  
+Why it works: The dynamic lighting creates a bright, contrasting appearance against the sky, making the platform visible to birds even when painted white.  
+How it meets the restrictions: The system uses available electric power and light sensors, operates at a fixed 30-meter height, and avoids adding extra weight or structural changes.
+
+=== Q814 ===
+How it works: The platform uses a light sensor to detect cloud cover and time of day, adjusting the brightness of its underside LEDs to match the sky's brightness.  
+Why it works: The LEDs mimic the squid's bioluminescence, making the platform's underside appear as bright as the sky, confusing the seabirds and preventing them from fleeing.  
+How it meets the restrictions: The system uses available power and sensors, avoids altering the platform's position, and does not paint the underside, staying within physical and environmental constraints.
+
+=== Q815 ===
+How it works: The platform uses a light sensor to detect sky brightness and adjusts the platform's underside illumination via electric power to match the sky's brightness.  
+Why it works: By matching the underside's brightness to the sky, the platform appears less contrasting to the birds, reducing their flight response.  
+How it meets the restrictions: It doesn't raise the platform, doesn't paint the underside, and uses available power and sensors.
+
+=== Q816 ===
+How it works: The platform is painted white on the underside and equipped with adjustable lights that change based on sensor input.  
+Why it works: The white color reflects the bright sky, making the platform less visible to the birds, while the lights mimic the squid's glow, making it more visible to the birds and encouraging them to flee.  
+How it meets the restrictions: The platform cannot be raised or moved, so the solution uses reflective white and adaptive lighting to comply with the constraints.

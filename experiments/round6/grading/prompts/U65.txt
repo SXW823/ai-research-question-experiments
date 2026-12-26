@@ -1,0 +1,82 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U65
+
+PROBLEM
+A cart drives at constant speed along shelves and is to photograph the labels. The light is weak, so the camera must expose for half a second, and in this time the picture blurs because of the travel. The cart may neither stop nor go slower. Additional light, a more sensitive camera and subsequent calculation are ruled out. The camera sits on a rail on the cart, twenty centimeters long, on which a motor can push it quickly forward and backward.
+
+PASS CRITERIA
+Required: during the exposure the camera moves backward on the rail at the speed of the cart, so it stands still relative to the shelf; then it is quickly moved forward to the front end; repeat with next photo.
+
+FAILS IF
+Stopping or slowing, light, sensitive camera, calculation; camera fixed on the cart; moving the camera forward during exposure.
+
+=== Q589 ===
+How it works: The rail motor moves the camera back and forth along the 20 cm rail during the 0.5 second exposure, counteracting the cart's motion.  
+Why it works: This motion cancels the cart's movement, keeping the camera still relative to the labels.  
+How it meets the restrictions: The cart doesn't stop or slow, and no additional light or equipment is used.
+
+=== Q590 ===
+How it works: The camera moves backward on the rail at the same rate the cart moves forward, making the camera stationary relative to the shelf. During the 0.5-second exposure, the camera remains still, preventing blur.  
+Why it works: By matching the cart's speed with the camera's rail movement, the camera stays still relative to the shelf, ensuring sharp images despite the cart's motion.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing is required, and the solution uses existing components without adding external light or equipment.
+
+=== Q591 ===
+How it works: The rail is attached to the cart, and the camera is moved back and forth on the rail at a speed that matches the cart's speed. This motion cancels out the cart's movement, keeping the camera steady relative to the labels.  
+Why it works: The camera's movement along the rail compensates for the cart's forward motion, effectively freezing the scene during the 0.5-second exposure.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing is required, and no additional light or equipment is used.
+
+=== Q592 ===
+How it works: The camera moves backward on the rail at the same speed as the cart, making it appear stationary relative to the shelf. Quick return to the front end between photos ensures the camera is ready for the next shot.  
+Why it works: The camera remains still relative to the shelf during exposure, preventing blur. The quick movement allows rapid repositioning without stopping the cart.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing, and no additional light or equipment is used.
+
+=== Q593 ===
+How it works: The rail motor moves the camera back and forth along the 20 cm rail during the 0.5 second exposure, counteracting the cart's movement.  
+Why it works: This motion creates a stable image by balancing the cart's speed with the camera's oscillation, reducing blur.  
+How it meets the restrictions: The cart doesn't stop or slow, and no additional light or equipment is used.
+
+=== Q594 ===
+How it works: The rail is synchronized with the cart's movement so that the camera moves backward at the same speed the cart moves forward. This cancels out the motion, keeping the camera still relative to the labels.  
+Why it works: Relative motion is canceled, preventing blur during the 0.5-second exposure.  
+How it meets the restrictions: No stopping, slowing, or additional light is needed; the rail allows precise, rapid movement without violating constraints.
+
+=== Q595 ===
+How it works: The camera moves backward on the rail at the same speed as the cart, making it appear stationary relative to the shelf. Quick return to the front end between photos ensures the camera is ready for the next shot without stopping.  
+Why it works: The camera remains still relative to the shelf during exposure, preventing blur. The quick return allows continuous operation without changing speed.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing, and no additional light or equipment is used.
+
+=== Q596 ===
+How it works: The camera moves backward on the rail at the same rate the cart moves forward, so the camera remains still relative to the shelf. The cart continues at constant speed, and the camera quickly returns to the front end between photos to capture the next image.  
+Why it works: The camera's backward movement cancels the cart's forward motion, keeping the subject steady during the 0.5-second exposure.  
+How it meets the restrictions: The cart doesn’t stop or slow, and no additional light or equipment is used.
+
+=== Q597 ===
+How it works: The camera moves backward on the rail at the same speed as the cart, making it stationary relative to the shelf. Quick return to the front end between photos ensures the camera is ready for the next shot.  
+Why it works: The camera remains still relative to the shelf during exposure, preventing blur. The quick return allows continuous operation without stopping.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing, and the solution uses existing components without additional light or equipment.
+
+=== Q598 ===
+How it works: The camera is mounted on a rail that can move quickly forward and backward. The rail is synchronized with the cart's movement so that the camera moves in the opposite direction of the cart's travel during the 0.5-second exposure. This counter-movement cancels the blur caused by the cart's motion.  
+
+Why it works: By moving the camera in the opposite direction at the same speed as the cart, the relative motion between the camera and the labels is minimized, resulting in a sharp image.  
+
+How it meets the restrictions: The cart cannot stop or slow down, but the camera's rail can move independently, allowing for blur cancellation without violating the cart's speed constraints.
+
+=== Q599 ===
+How it works: The camera moves backward on the rail at the same rate the cart moves forward, so the camera remains still relative to the shelf. The cart continues at constant speed, and the camera quickly returns to the front end between photos to capture the next image.  
+Why it works: The camera's backward movement cancels the cart's forward motion, keeping the subject steady during the 0.5-second exposure.  
+How it meets the restrictions: The cart doesn't stop or slow, and no additional light or equipment is used.
+
+=== Q600 ===
+How it works: The rail on the cart is aligned with the direction of motion. The camera is mounted on the rail, which moves at the same speed as the cart. The rail's motor moves the camera back and forth at a frequency that matches the frame rate of the camera, creating a stable image.  
+
+Why it works: The back-and-forth motion of the camera on the rail compensates for the cart's movement, keeping the camera steady relative to the labels. This stabilizes the image despite the cart's motion.  
+
+How it meets the restrictions: The solution does not stop or slow the cart, uses no additional light or camera, and operates within the cart's movement constraints.

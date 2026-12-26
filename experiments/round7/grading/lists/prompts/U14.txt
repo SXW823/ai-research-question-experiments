@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U14
+
+SOURCE TEXT
+Forester's notebook. The wasp sat on the trunk, thin as she is, and sank a hair-fine egg tube into solid pine wood, as deep as my finger is long. She did not lean on it at all. Under the magnifier I saw why. The tube is made of two halves that slide along each other. Both have tiny teeth that point backward. One half grips the wood and is pulled, while the other is pushed deeper by the same amount. Then they change over.
+
+PROBLEM
+A lander weighing only as much as a cat stands on a tiny asteroid with almost no gravity. It is to drive a sampling needle one meter deep into firm but crumbly ground. If it presses the needle down, the lander lifts off instead. A rotating drill would make it spin. Anchors, harpoons, and rocket thrust are not possible. The needle may consist of several long parts lying next to each other.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: divide the needle lengthwise into two or more parts with backward-pointing teeth or barbs that slide against each other; one part is pulled and grips the ground, which gives the reaction force to push the other one deeper; alternate. So hardly any net push on the lander is needed.
+
+FAILS IF
+Pressing the lander down, weight, anchors, thrusters, rotating single drill; hammering without explaining the recoil; halves moving without grip.
+
+KEY ELEMENTS
+1. barbs that grip the ground when pulled
+2. reaction force that replaces weight
+3. alternate advance of the parts
+
+--- LISTS ---
+
+=== Q0451 ===
+1. Interlocking jaws grip wood as they slide into it.  
+2. One jaw stays fixed while the other is pushed deeper.  
+3. Teeth on both parts bite into the surface securely.  
+4. Force is transferred efficiently without external support.
+
+=== Q0452 ===
+1. Interlocking jaws grip wood as they slide into it.  
+2. One jaw stays fixed while the other is pushed forward.  
+3. Teeth on both parts bite into the surface tightly.  
+4. Force is transferred efficiently without external support.
+
+=== Q0453 ===
+1. A flexible, lightweight needle made of titanium for deep penetration.  
+2. A counterweight system to stabilize the lander during insertion.  
+3. A spring-loaded mechanism to absorb impact and prevent lift-off.  
+4. A friction-enhancing surface on the needle to prevent slippage.
+
+=== Q0454 ===
+1. Adjustable needle with friction-resistant segments  
+2. Counterweight system to balance downward force  
+3. Rotating mechanism to prevent vertical lift  
+4. Low-mass anchor to secure the needle in place
+
+=== Q0455 ===
+1. Adjustable needle with segmented sections for controlled penetration.  
+2. Low-force motor to apply gradual pressure without lifting the lander.  
+3. Feedback system to monitor ground resistance and adjust force in real time.  
+4. Damping mechanism to prevent sudden jolts that could cause lift-off.
+
+=== Q0456 ===
+1. Interlocking jaws grip the ground with teeth that bite into the surface.  
+2. One jaw remains fixed while the other is pushed into the ground.  
+3. The mechanism slides along the surface to create a deep, secure hold.  
+4. The lander uses the gripping action to drive the needle without lifting.
+
+=== Q0457 ===
+1. Needle with interlocking teeth to grip the ground.  
+2. Rotating mechanism to stabilize and drive the needle.  
+3. Weight-distributing base to prevent lift-off.  
+4. Sequential pressing and retraction to maintain contact.
+
+=== Q0458 ===
+1. A flexible, hollow needle made of durable material  
+2. A mechanism to slowly apply pressure without sudden force  
+3. A system to lock the needle in place once embedded  
+4. A method to stabilize the lander during insertion
+
+=== Q0459 ===
+1. Flexible needle segments that slide and grip the ground.  
+2. Mechanism to alternately push and pull the needle.  
+3. Rotational movement to stabilize and drive the needle.  
+4. System to prevent lift by balancing forces during insertion.
+
+=== Q0460 ===
+1. Retractable needle with a locking mechanism to secure in place  
+2. Friction-enhancing surface on the needle tip to prevent slippage  
+3. Counterweight system to balance the lander during insertion  
+4. Sequential deployment of needle segments to distribute force evenly
+
+=== Q0461 ===
+1. A flexible, hollow needle made of durable, lightweight material  
+2. A mechanism to rotate the needle slowly and steadily  
+3. A system to apply pressure without exceeding the asteroid's gravity  
+4. A method to lock the needle in place once it reaches the desired depth
+
+=== Q0462 ===
+1. Retractable needle with friction grip to secure in loose soil  
+2. Counterweight system to balance downward force without lifting  
+3. Adjustable resistance mechanism to control penetration depth  
+4. Interlocking segments that lock together upon insertion into ground
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0463 ===
+The mechanism involves two interlocking parts that grip and pull into a surface. One part stays fixed while the other is pushed, creating a secure hold without needing external force. This allows deep penetration into hard materials by transferring force efficiently.
+
+=== Q0464 ===
+The mechanism involves two interlocking parts that grip and pull into a surface. One part stays fixed while the other is pushed, creating a secure hold without needing extra force. This allows deep penetration without lifting.
+
+=== Q0465 ===
+The mechanism involves two interlocking parts that grip and pull into a surface. One part stays fixed while the other is pushed, creating a secure hold without needing external force. This allows deep penetration into hard materials by transferring force efficiently.

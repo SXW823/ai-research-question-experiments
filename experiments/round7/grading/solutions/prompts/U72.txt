@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U72
+
+PROBLEM
+A long unmanned barge travels in waters with sharp rocks and has already sunk twice because of a single hole. The hole can appear at any spot. Pumps, repair robots, self-sealing materials and a thicker hull are ruled out. The barge carries only as much load as would fill half of its interior. It should bring its load to port even with a hole of any size, and the inside may be divided and arranged as one likes.
+
+PASS CRITERIA
+Required: divide the hull by watertight walls into many separate compartments; a hole floods only the one(s) hit; remaining dry compartments have enough buoyancy to keep barge and load afloat. (Filling the free half of the space with closed-cell foam or sealed tanks/buoyancy bodies in many separate units also passes.)
+
+FAILS IF
+Pumps, repair, self-sealing, thicker hull; walls that are not watertight or do not reach high enough; one single undivided space.
+
+=== Q0121 ===
+How it works: Divided compartments to isolate and contain water leakage.  
+Why it works: The barge is divided into sections, each with its own sealed chamber. A hole allows water to enter only one compartment, which is isolated and contains the water without spreading.  
+How it meets the restrictions: The barge can be divided as needed, and the solution does not require pumps, repair robots, or a thicker hull. It handles any hole size by containing water within a single compartment.
+
+=== Q0122 ===
+How it works: The barge is divided into dry compartments separated by watertight walls. Each compartment is filled with the load, arranged so that no single compartment holds more than half the total load.  
+Why it works: If a hole appears, water enters only one compartment. Since no compartment holds more than half the load, the barge remains afloat as the rest of the compartments remain dry and buoyant.  
+How it meets the restrictions: Compartments are dry, watertight walls prevent water spread, and the load is arranged to meet the half-interior limit. No pumps, robots, or thicker hulls are needed.
+
+=== Q0123 ===
+How it works: Divide the barge into separate compartments sealed from each other. Use flexible, watertight barriers between sections.  
+Why it works: Each compartment can function independently in case of a leak, preventing the entire barge from filling with water. The tree’s chamber analogy shows that damage can be contained.  
+How it meets the restrictions: Compartments allow partial flooding, maintain stability with half-load, and avoid needing pumps or thickening the hull.
+
+=== Q0124 ===
+How it works: The barge is divided into dry compartments separated by watertight walls. Each compartment is filled with the load, arranged to fill half the interior.  
+Why it works: Watertight walls prevent water from spreading beyond the hole. Even if a hole appears, the compartments remain dry and buoyant.  
+How it meets the restrictions: Compartments are divided as desired. The barge stays afloat with half the interior filled. It avoids pumps, repair robots, and thicker hulls.
+
+=== Q0125 ===
+How it works: The barge is divided into dry compartments, each sealed by watertight walls. These compartments are arranged to hold the load, with only half the interior filled.  
+Why it works: If a hole appears, water enters only one compartment, which is isolated by the watertight walls. The remaining compartments stay dry, keeping the barge afloat.  
+How it meets the restrictions: Compartments are dry, watertight, and the barge carries only half its interior. It can handle any hole size without pumps or repairs.
+
+=== Q0126 ===
+How it works: Divided compartments isolate the damaged section, with reinforced partitions preventing water spread. Load is redistributed across intact sections.  
+Why it works: Isolated compartments contain water, preventing total submersion. Reinforced walls stop rot and water from spreading. Load redistribution ensures stability even with a hole.  
+How it meets the restrictions: Compartments allow division of interior. No pumps or thickening hull. Self-sealing materials not needed. Works with any hole size.
+
+=== Q0127 ===
+How it works: Divided compartments to isolate and contain water ingress, reinforced partitions to prevent water from spreading, and pre-planned load distribution to minimize structural stress.  
+Why it works: Divided compartments contain water damage, preventing it from spreading. Reinforced partitions strengthen the structure against water penetration. Load distribution ensures even stress, reducing risk of collapse.  
+How it meets the restrictions: Compartments allow division of the interior. Reinforced partitions and load distribution comply with no pumps, robots, or thicker hulls. The barge can handle any hole size by containing water and distributing stress.
+
+=== Q0128 ===
+How it works: The barge is divided into independent compartments, each sealed with flexible, pressure-resistant membranes. Each compartment is filled with a buoyant, non-reactive material that floats independently.  
+Why it works: If a hole forms, only the affected compartment loses buoyancy, but the others remain afloat, keeping the barge stable. The buoyant material compensates for the loss.  
+How it meets the restrictions: Compartments are sealed, no pumps or thick hulls needed. The barge can carry half its interior load, and the design works with any hole size.
+
+=== Q0129 ===
+How it works: Divided compartments to isolate and contain water ingress, with modular sections that can be detached and replaced.  
+Why it works: Compartmentalization prevents water from spreading, while modular sections allow quick replacement of damaged parts.  
+How it meets the restrictions: It avoids pumps and thickening the hull, uses pre-placed buoyancy materials in critical areas, and allows internal division without exceeding load capacity.
+
+=== Q0130 ===
+How it works: The barge is divided into sealed, independent compartments, each filled with a flexible, buoyant material that expands to fill any hole.  
+Why it works: The material fills the hole, restoring buoyancy and preventing water from entering. The barge remains afloat as each compartment compensates for the hole.  
+How it meets the restrictions: No pumps, robots, or thickening are needed. The barge is loaded to half capacity, leaving enough space for the material to expand without overflow.
+
+=== Q0131 ===
+How it works: The barge is divided into independent compartments, each sealed with flexible, pressure-resistant membranes. Each compartment is filled with a buoyant, non-reactive material that floats independently.  
+Why it works: If a hole forms, only the affected compartment is compromised, while others remain intact. The buoyant material ensures the barge stays afloat by maintaining overall buoyancy.  
+How it meets the restrictions: Compartments are isolated, preventing water from spreading. The design uses no pumps, robots, or thickening materials, and the load is distributed to fill half the interior, ensuring stability even with a hole.
+
+=== Q0132 ===
+How it works: Divide the barge into sealed compartments using flexible, watertight barriers. Fill each compartment with buoyant, non-reactive material.  
+Why it works: Sealed compartments prevent water from spreading beyond the hole, maintaining buoyancy. Buoyant material compensates for water ingress, keeping the barge afloat.  
+How it meets the restrictions: Compartments are independently pressurized and separated, avoiding need for pumps or thick hull. Load is distributed evenly, ensuring stability even with a hole.

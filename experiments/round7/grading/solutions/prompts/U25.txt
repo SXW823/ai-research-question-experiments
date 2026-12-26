@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U25
+
+PROBLEM
+A pole in deep mud must report to which of eight directions it is leaning and roughly how much. The sensor has to sit in a closed housing the size of a walnut and work for decades. Gyroscopes, liquids, magnets, cameras and pendulums on joints are ruled out. Available are simple contacts or pads that react to pressure and may be fixed to the inside of the housing, and any small solid objects.
+
+PASS CRITERIA
+Required: a heavy solid object (loose ball, grains, or a block resting against the pads) is pulled by gravity toward the lowest side; pressure pads or contacts around the wall/floor in at least eight directions (or combination) register where it rests or presses most; this shows the direction. For amount: shape of floor (bowl, graded rings) or pressure distribution/strength, or number of contacts reached - some usable indication required.
+
+FAILS IF
+Gyroscope, liquid, magnet, camera, jointed pendulum; objects fastened to the housing so that their weight does not act on the pads; only one contact with no direction.
+
+=== Q0325 ===
+How it works: A container with openings allows small solid objects to move within a fluid. Pressure-sensitive pads detect their position. Heavy particles settle under gravity, bending the root-like structure inside, causing the pads to register direction and angle.  
+Why it works: Gravity causes heavy particles to settle, mimicking a root's response. Pressure pads translate this movement into directional data.  
+How it meets the restrictions: Closed housing protects the system. No gyroscopes, magnets, or cameras. Simple pads and solid objects meet size and durability needs.
+
+=== Q0326 ===
+How it works: Small objects are embedded in the housing to mark gravity direction. Pressure-sensitive pads detect their movement as the housing tilts, recording position to determine tilt direction and angle.  
+Why it works: The embedded objects settle toward gravity, and pressure pads track their movement, indicating tilt. Microscopic cell behavior is analogized to the object's response to gravity.  
+How it meets the restrictions: Uses no gyroscopes, liquids, or cameras. Relies on simple pressure pads and embedded objects, fitting the walnut-sized housing and long-term durability.
+
+=== Q0327 ===
+How it works: Small solid objects are placed in the housing. As the pole leans, the objects shift due to gravity, pressing on pressure-sensitive pads. The direction and magnitude of the lean are determined by the positions of the objects on the pads.  
+Why it works: Gravity causes the objects to move toward the lower side, creating pressure on the pads. The arrangement of the objects indicates the direction and degree of the lean.  
+How it meets the restrictions: Uses only pressure-sensitive pads and small objects, no electronics, gyroscopes, or external sensors. Works in a closed housing, durable for decades.
+
+=== Q0328 ===
+How it works: Small solid objects are placed inside the housing. As the pole leans, these objects press against pressure-sensitive contacts, indicating direction and magnitude of the lean.  
+Why it works: The objects move with the housing's tilt, triggering contacts that signal the direction and degree of lean through electrical signals.  
+How it meets the restrictions: Uses only pressure-sensitive contacts, no moving parts, no external components, and operates reliably for decades.
+
+=== Q0329 ===
+How it works: A pad inside the housing detects pressure from the mud, showing the direction of lean. Small solid objects (grains) roll to the lowest side due to gravity.  
+Why it works: The grains align with gravity, indicating direction, while the pad confirms the lean's direction.  
+How it meets the restrictions: Uses no gyroscopes, liquids, or magnets. Grains and pads are simple, durable, and fit in a walnut-sized housing.
+
+=== Q0330 ===
+How it works: Use small, heavy objects placed on pressure-sensitive pads inside the housing. As the pole leans, the objects roll toward the lower side due to gravity. The pads detect the movement and signal the direction and angle of the lean.  
+Why it works: Gravity causes the objects to move toward the lowest point, indicating the direction of the lean. The movement is detected by pressure sensors, providing a reliable signal.  
+How it meets the restrictions: Uses only pressure sensors and small objects, no electronics, liquids, or external components. Works in harsh environments for decades.
+
+=== Q0331 ===
+How it works: Small objects are embedded in the housing and aligned with cardinal directions. When gravity acts, the objects roll to the side indicating lean direction and angle. Pressure-sensitive pads detect this movement and record positions.  
+Why it works: The objects respond to gravity, and their movement is detected by pads, allowing direction and angle determination without complex components.  
+How it meets the restrictions: Uses only simple contacts, small objects, and no gyroscopes, liquids, or cameras, fitting the walnut-sized housing and long-term durability.
+
+=== Q0332 ===
+How it works: Embed small objects in the housing to mark the direction of gravity. Record the positions of the objects to determine the tilt direction. Use pressure-sensitive pads to detect movement of the objects.  
+Why it works: The objects align with gravity, and their movement indicates tilt. Pressure-sensitive pads track changes in position, revealing direction and angle.  
+How it meets the restrictions: No gyroscopes, liquids, or cameras. Small objects and pads fit in a walnut-sized housing and endure long-term use.
+
+=== Q0333 ===
+How it works: Small objects are placed inside the housing. As the pole leans, the objects roll toward the direction of the lean due to gravity. Pressure sensors detect the movement and report the direction and angle.  
+Why it works: Gravity causes objects to roll toward the lower side, indicating the direction of lean. Pressure sensors translate this motion into data.  
+How it works: No moving parts, no power consumption, and no external components. It uses simple physics and existing pressure sensors, meeting all size and durability requirements.
+
+=== Q0334 ===
+How it works: Small solid objects are placed inside the housing. As the pole leans, the objects settle toward gravity, shifting pressure on pads. Pads record the direction and angle of settlement.  
+Why it works: Gravity causes objects to settle toward the ground, indicating lean direction. Pressure pads detect this shift, translating it into directional data.  
+How it meets the restrictions: Uses only pressure pads and solid objects, no gyroscopes, liquids, or cameras. Works in mud, durable, and self-sustaining.
+
+=== Q0335 ===
+How it works: Small balls are placed in the housing. As the pole leans, the balls roll to the lowest side due to gravity. Pressure pads detect the balls' position, indicating the direction and angle of the lean.  
+Why it works: Gravity causes the balls to move to the lowest point, and pressure pads translate this movement into directional data.  
+How it meets the restrictions: Uses simple contacts/pads, no moving parts, no power source, and works in harsh environments for decades.
+
+=== Q0336 ===
+How it works: Small solid objects are placed on the inside of the housing. Gravity causes them to align with the tilt. Pressure pads detect where they settle. Sensor reads pressure changes to determine lean direction and magnitude.  
+Why it works: Objects align with gravity, pressure pads detect their position, and the sensor translates this into direction and tilt.  
+How it meets the restrictions: Uses only pressure pads and simple contacts, no gyroscopes, liquids, magnets, cameras, or pendulums. Works in deep mud, durable, and self-sustaining.

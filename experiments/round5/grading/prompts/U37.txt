@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U37
+
+PROBLEM
+The window of an underwater camera in a warm harbor becomes overgrown with slime, algae and barnacles within three weeks. Wipers wear out, poison and electric current are forbidden, and nobody can dive down for cleaning. The camera must see clearly for a year. The growth always begins with a thin slime on the outermost surface and holds only to that. There is room for up to a few millimeters of material in front of the window, and a small spring drive is available.
+
+PASS CRITERIA
+Required: several thin transparent layers/films (or a supply of film, or slowly dissolving/eroding layer) lie over the window; from time to time the outermost is removed together with all growth, and a clean one appears beneath; number/interval suited to a year (a rough idea is enough).
+
+FAILS IF
+Wipers, poison, electric current, divers; a single permanent layer; only non-stick coating.
+
+=== Q421 ===
+How it works: A microfluidic filter system is installed ahead of the camera window, capturing and retaining the slime, algae, and barnacles before they can reach the window.  
+Why it works: The filter traps the growth layer by layer, preventing it from adhering to the window. The system uses a small spring drive to periodically flush the filter, maintaining clear visibility.  
+How it meets the restrictions: It avoids diving, uses no poison or electricity, and fits within the available space, ensuring continuous operation for a year.
+
+=== Q422 ===
+How it works: A stack of transparent films is mounted in front of the camera window, with the first film covered in slime. As slime builds up, it peels off the outer film and falls into a collection channel. The next film in the stack is then exposed, remaining clean.  
+Why it works: The system mimics the red weed's natural shedding, allowing the camera to stay clear by continuously replacing the contaminated layer.  
+How it meets the restrictions: The stack uses no water, no power beyond the spring drive, and avoids contact with the window, complying with the no-dive and no-poison rules.
+
+=== Q423 ===
+How it works: A microfluidic filter is installed ahead of the camera window, capturing and retaining up to a few millimeters of growth. The filter uses a small spring drive to periodically release accumulated material.  
+Why it works: The filter traps slime, algae, and barnacles before they reach the window, maintaining clarity. The periodic release prevents clogging and ensures continuous operation.  
+How it meets the restrictions: It avoids diving, uses no poison or electricity, and fits within the available space, operating reliably for a year.
+
+=== Q424 ===
+How it works: A small spring drive rotates a transparent, self-cleaning membrane in front of the camera window. The membrane sheds the accumulated slime, algae, and barnacles as it rotates, keeping the window clear.  
+Why it works: The rotation continuously removes the outer layer of growth, which is naturally shed, preventing buildup. The membrane is designed to allow the growth to detach easily.  
+How it meets the restrictions: The spring drive is compact and uses no power, fitting the small drive requirement. The membrane allows up to a few millimeters of material in front of the window and does not require diving, wipers, or electricity.
+
+=== Q425 ===
+How it works: A camera window is coated with an outermost transparent film. As slime and algae grow, they stick to the outer film. A spring drive periodically pushes the film forward, shedding the dirty layer. Further clean films are stacked behind, ensuring a fresh surface is always exposed.
+
+Why it works: The outermost film sheds growth, preventing clogging. Clean films in the stack replace the dirty one, maintaining clarity.
+
+How it meets the restrictions: No diving, wipers, or electricity needed. The spring drive is small, and the stack allows up to a few mm of growth.
+
+=== Q426 ===
+How it works: The camera window is coated with an outermost transparent film. As slime and algae grow, they adhere to the outermost film. A small spring drive periodically pushes the film forward, shedding the contaminated layer. Further clean films are stacked behind, ready to replace the old one.  
+Why it works: The outermost film sheds growth, preventing it from reaching the camera window. The stacked films ensure continuous clean surfaces.  
+How it meets the restrictions: No diving, wipers, or electricity are needed. The system uses mechanical movement and fits within the available space.
+
+=== Q427 ===
+How it works: A thin, biocompatible membrane is installed behind the camera window, attracting and trapping the slime, algae, and barnacles before they reach the window.  
+Why it works: The membrane's surface properties promote the adherence of the fouling organisms, allowing them to accumulate and detach in a controlled manner.  
+How it meets the restrictions: The membrane is thin enough to fit within the available space, does not require diving or electrical power, and allows the camera to maintain clear vision for a year.
+
+=== Q428 ===
+How it works: A camera window is coated with an outermost transparent film. As slime and algae grow, they adhere to the outer film. A spring drive periodically pushes the film forward, shedding the contaminated layer. Further clean films are stacked behind, ensuring a continuous clean surface.  
+Why it works: The outer film sheds growth, preventing clogging. Clean films replace the dirty ones, maintaining clarity.  
+How it meets the restrictions: No diving, wipers, or electricity needed. Films are thin and stackable, fitting the space limit.
+
+=== Q429 ===
+How it works: A small spring drive rotates a microbrush just ahead of the camera window, continuously removing the thin slime layer before it adheres.  
+Why it works: The brush gently lifts and removes the outermost layer of slime, algae, and barnacles before they can settle on the window, maintaining clarity.  
+How it meets the restrictions: The microbrush uses minimal power, avoids contact with water, and does not require diving or electrical systems, fitting within the harbor’s constraints.
+
+=== Q430 ===
+How it works: A small spring drive rotates a microbrush at the front of the window, continuously removing the thin slime layer before it hardens.  
+Why it works: The brush gently removes the outermost layer of slime, algae, and barnacles before they settle and adhere permanently, maintaining clear visibility.  
+How it meets the restrictions: The microbrush operates without water contact, avoiding wear from wipers or diving. It uses minimal power, fitting the spring drive, and keeps growth within the allowed space in front of the window.
+
+=== Q431 ===
+How it works: A stack of transparent films is mounted in front of the camera window, with the first film covered in slime. As slime builds up, it peels off the outer film and falls into a drainage channel. The next film in the stack is automatically exposed, remaining clean.  
+Why it works: The system mimics the tide pool weed’s natural shedding, allowing continuous cleaning without physical contact. Slime is directed away, preventing buildup on the camera window.  
+How it meets the restrictions: No water, poison, or electricity is needed. The spring drive powers the film stack, and the system operates entirely underwater.
+
+=== Q432 ===
+How it works: A stack of transparent films is mounted in front of the camera window, with the first film covered in slime. As slime builds up, it peels off the outer film and falls into a drainage channel. The next film in the stack is clean and ready to take over.  
+Why it works: The system mimics the tide pool weed's natural shedding process, allowing the camera to stay clear by continuously replacing the contaminated layer.  
+How it meets the restrictions: The stack uses no water, no electricity, and no physical contact, fitting the constraints of the environment and the small spring drive.

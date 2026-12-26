@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U46
+
+PROBLEM
+A thin metal plate in a machine hums loudly at one fixed frequency. Heavy bolts for holding it are to be put only at places which do not move during the humming, so that they neither rattle loose nor change the vibration. Where these places are cannot be calculated, since the plate has an irregular shape. Measuring instruments, cameras, lasers and touching with the hand are not available. The plate can be laid level and made to hum at will. Ordinary household materials are at hand.
+
+PASS CRITERIA
+Required: strew fine loose grains (sand, salt, sugar) on the level plate; let it hum at its frequency; grains bounce away from moving places and collect at places that do not move (nodal lines); put the bolts there.
+
+FAILS IF
+Calculation, measuring instruments, touching; placing the bolts where the grains have disappeared; bolts at the center or edge by guess.
+
+=== Q505 ===
+How it works: Attach small weights to the plate at various points and observe where the plate remains still when hummed. The still points are where the vibrations are minimal.  
+Why it works: Vibrations are most intense at nodes, where the plate does not move. By testing with weights, engineers identify these nodes.  
+How it meets the restrictions: No instruments are needed; weights and observation are used, and the plate can be controlled to hum.
+
+=== Q506 ===
+How it works: Place the plate on a flat surface and hum it until it vibrates at its fixed frequency. Mark the points where the plate does not vibrate by placing small objects or using a string to trace the still areas.  
+Why it works: These marked points are nodes in the vibration pattern, where the plate does not move, making them safe places for bolts.  
+How it meets the restrictions: No instruments or touching are needed; the plate is laid level and hummed at will, using only household materials.
+
+=== Q507 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: The plate's vibration will cause strings over nodes (points of no movement) to stay taut, while those over antinodes (points of maximum movement) will loosen.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows determining stable points for bolts.
+
+=== Q508 ===
+How it works: Place the plate on a flat surface and shake it gently to observe where it stops. Mark the points where the plate remains still during shaking. These points are the non-moving places.  
+Why it works: The plate's vibration stops at stationary points, which are the locations where bolts should be placed.  
+How it meets the restrictions: No instruments or cameras are used; only the plate, shaking, and marking are needed.
+
+=== Q509 ===
+How it works: Place the plate on a flat surface and shake it gently to simulate the humming motion. Observe where the plate remains still during the shaking. These still points are the locations where bolts should be placed.  
+Why it works: The still points correspond to areas of the plate that do not move during vibration, as confirmed by the physical movement.  
+How it meets the restrictions: No instruments or cameras are used; only the plate, shaking, and observation are required.
+
+=== Q510 ===
+How it works: Place the plate on a flat surface and hum it until it stops. Mark the points where the plate stops moving by placing small objects like marbles or pebbles. These points are where the plate does not vibrate.  
+Why it works: The plate stops vibrating at nodes where there is no motion, so placing objects there identifies the stable points.  
+How it meets the restrictions: Uses only the plate, household materials, and manual observation, avoiding instruments and direct contact.
+
+=== Q511 ===
+How it works: Place the plate on a flat surface and hum it until it stabilizes. Mark the points where the plate feels still under your hand. These are the non-moving areas.  
+Why it works: The still points correspond to the areas where the plate does not vibrate, as the humming stops at stable frequencies.  
+How it meets the restrictions: Uses only hand touch and the plate itself, no instruments or materials.
+
+=== Q512 ===
+How it works: Place the plate on a flat surface and strike it at various points to induce vibrations. Observe where the plate remains still or where vibrations are minimized. These points are where the plate does not move during humming.  
+Why it works: Vibrations are strongest at nodes of the plate's natural frequency. Areas that do not vibrate are nodes, where the plate is stable.  
+How it meets the restrictions: No instruments or touching are needed. The plate can be leveled and hummed as required.
+
+=== Q513 ===
+How it works: Place the plate on a flat surface and hum it until it stops. Mark the points where the plate stops moving by placing small objects like marbles or coins on the plate. These points are where the plate is stationary during humming.  
+Why it works: The plate stops humming when it reaches its natural resonance, and the stationary points are where the vibrations are minimal.  
+How it meets the restrictions: Uses only the plate, a flat surface, and household materials. No measuring instruments or cameras are needed.
+
+=== Q514 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: When the plate vibrates, the strings will go slack at nodes (points of no movement). Taut strings indicate antinodes (points of maximum movement).  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows identifying stationary points for bolt placement.
+
+=== Q515 ===
+How it works: Place the plate on a flat surface and sprinkle salt over it. Observe where the salt remains still during the humming. These spots are the non-moving areas.  
+Why it works: Salt particles settle in areas where the plate does not vibrate, as they are not thrown off by movement.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and identifies stable points for bolt placement.
+
+=== Q516 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: When the plate vibrates, the strings at nodes (points of no movement) will stay taut, while those at antinodes (points of maximum movement) will loosen.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows identifying stable points for bolt placement.

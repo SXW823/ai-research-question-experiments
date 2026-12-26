@@ -1,0 +1,113 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U05
+
+SOURCE TEXT
+The spring that breathes. For some hours there is nothing but damp stones. Then it gurgles in the rock, and a brook shoots out, so strong that children jump back. After a while it stops as suddenly as it began. An old miner explained it with his arm. He raised his elbow higher than his hand and shoulder. "In the mountain is a hollow, always fed by seepage. The water must first climb up to the elbow. But once it is over, it drags all the rest behind it, until the hollow swallows air."
+
+PROBLEM
+A thin trickle of water, about one liter a minute, flows steadily into a tank beside an animal stable. The gutter in the stable gets clean only when 100 liters rush through it at once. This should happen again and again, by itself, day and night. Electricity, motors, valves, floats, tipping parts and people are ruled out. Only the shape of the tank and rigid pipes may be chosen.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: a siphon, that is, an outlet pipe starting near the bottom of the tank, rising to a bend at the desired full level and then descending to below the tank's bottom or outlet; when the water passes the bend the siphon starts and empties the tank in a rush; when air enters it stops, and slow filling begins again.
+
+FAILS IF
+Valves, floats, tipping buckets, electricity; a simple overflow, which passes only a trickle; a hole in the bottom that drains continuously.
+
+KEY ELEMENTS
+1. bend of the outlet pipe at the full level
+
+--- LISTS ---
+
+=== Q1141 ===
+1. Tank shaped like a cone to collect and concentrate water.  
+2. Pipe leading to a narrow outlet to build up pressure.  
+3. Overflow pipe to release water when it reaches a level.  
+4. Daily reset mechanism to restart the flow cycle.
+
+=== Q1142 ===
+1. A sloped tank to direct water toward the gutter.  
+2. A narrow pipe to control water flow rate.  
+3. A sudden drop in the pipe to create a rush.  
+4. A timed opening to release stored water periodically.
+
+=== Q1143 ===
+1. Inclined tank to collect water and create a sudden surge.  
+2. Narrow pipe at the bottom to control flow rate and build pressure.  
+3. Overflow rim to trigger rapid drainage when volume reaches 100 liters.  
+4. Sloped surface to direct water toward the overflow rim automatically.
+
+=== Q1144 ===
+1. Tank with a narrow inlet to control water flow rate.  
+2. Pipe leading to the gutter with a steep slope for rapid flow.  
+3. Overflow pipe to release excess water when it reaches 100 liters.  
+4. Sloped bottom of the tank to encourage water accumulation and sudden release.
+
+=== Q1145 ===
+1. Tank with a narrow outlet to control water flow.  
+2. Pipe leading to the gutter to direct the surge.  
+3. Slope in the tank to create a natural rise in water level.  
+4. Valve that opens when water reaches a certain level.
+
+=== Q1146 ===
+1. Tank shaped like a cone to slowly collect water.  
+2. Pipe leading to a narrow opening in the tank.  
+3. Overflow pipe to release water when full.  
+4. Daily manual refill to reset the system.
+
+=== Q1147 ===
+1. Tank shaped like an inverted U to store water gradually.  
+2. Pipe leading to a narrow outlet to build up pressure.  
+3. Outlet valve that opens suddenly when water level rises.  
+4. Daily reset mechanism to restart the flow cycle.
+
+=== Q1148 ===
+1. Inclined tank to collect water and create a steady flow.  
+2. Overflow pipe to direct excess water into a holding basin.  
+3. Holding basin to accumulate 100 liters before release.  
+4. Gravity-fed outlet to release the 100 liters at once.
+
+=== Q1149 ===
+1. Tank with a narrow, sloped bottom to collect and concentrate water.  
+2. Pipes angled to direct water into the tank at varying rates.  
+3. A valve that opens and closes periodically to control flow.  
+4. A mechanism to trigger the valve at intervals matching the water's natural rhythm.
+
+=== Q1150 ===
+1. Inclined bottom to collect and concentrate water flow.  
+2. Narrow outlet pipe to control flow rate and create backpressure.  
+3. Overflow rim at 100 liters to trigger sudden release.  
+4. Rigid pipe system to maintain steady, directed flow.
+
+=== Q1151 ===
+1. Tank with a sloping bottom to collect and concentrate water.  
+2. Pipes angled to direct water into the tank at varying rates.  
+3. A valve that opens and closes to regulate water flow periodically.  
+4. A mechanism to trigger the valve at intervals matching the natural flow pattern.
+
+=== Q1152 ===
+1. Tank with a narrow inlet and wide outlet to control flow rate.  
+2. Sloped bottom to direct water toward the gutter.  
+3. Overflow pipe to release water when it reaches the gutter.  
+4. Gradual slope leading to the gutter to build up flow before release.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1153 ===
+A hollow in a mountain fills slowly with water, then rushes out suddenly as the water level rises, dragging more water behind it. This creates a periodic flow by gravity and the shape of the hollow.
+
+=== Q1154 ===
+A hollow underground source feeds water upward, then drains it rapidly, creating a surge. The water rises to a point, then flows quickly downward, carrying excess water, ensuring periodic large flows.
+
+=== Q1155 ===
+A system uses a natural flow cycle to build up water pressure. When water accumulates, it suddenly releases in a surge, cleaning the gutter. This happens because the water rises to a point, then flows rapidly, carrying all the stored water downstream.

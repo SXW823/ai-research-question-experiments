@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U18
+
+SOURCE TEXT
+What happens in a swollen gland, told for children. Millions of guards live there, and each carries a differently shaped hook. A stranger comes in. Almost no hook fits, but two or three catch on a little. These guards are allowed to have children, very many. The children's hooks are not quite like their parents': a tiny bit is changed at random. Again it is tested who holds best, and only these have children. After two weeks the hooks fit as if made for it.
+
+PROBLEM
+A factory needs a spray nozzle for a new thick liquid. The shape is described by thirty numbers, and nobody understands how they influence the spray. Calculation is impossible. However, a machine can print a hundred nozzles a day and automatically measure how well each one sprays. Trying all combinations would take longer than the age of the Earth. Among the first hundred random shapes, a few spray slightly better than the rest.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: test many shapes; choose the best few; make many new shapes from them with small changes (random or systematic); test again and choose; repeat for many rounds. Combining good shapes is optional. A statistical or learning model fitted to the measured results also passes if it is used to choose the next batch, the batch is printed and measured, and this is repeated for many rounds.
+
+FAILS IF
+Complete search; calculating the spray from theory without printing and measuring; choosing the best of the first hundred and stopping; new completely random shapes every day with no use of the good ones.
+
+KEY ELEMENTS
+1. many printed copies of the best nozzles
+2. small random changes of the thirty numbers
+
+--- LISTS ---
+
+=== Q0916 ===
+1. Machine prints hundred nozzles daily with 30-variable shapes.  
+2. Each nozzle is tested for spray performance automatically.  
+3. Best-performing nozzles are selected for further refinement.  
+4. Random variations are introduced to explore new designs.
+
+=== Q0917 ===
+1. Machine prints hundred nozzles daily with thirty-number shapes.  
+2. Each nozzle is automatically measured for spray performance.  
+3. Best-performing nozzles are selected for reproduction.  
+4. Random variations are introduced in each new generation of nozzles.
+
+=== Q0918 ===
+1. Use a 3D printer to create the first hundred nozzle shapes.  
+2. Measure spray performance of each nozzle with automated sensors.  
+3. Analyze data to identify patterns in better-performing nozzles.  
+4. Refine the design based on statistical insights from the test results.
+
+=== Q0919 ===
+1. Machine prints hundred nozzles daily.  
+2. Each nozzle is measured for spraying performance.  
+3. Better-performing nozzles are selected for reproduction.  
+4. Random variations are retained and tested over time.
+
+=== Q0920 ===
+1. Machine prints hundred nozzles daily with thirty-number shapes.  
+2. Each nozzle is automatically measured for spray performance.  
+3. Best-performing nozzles are selected for reproduction.  
+4. Random variations are introduced in each new generation of nozzles.
+
+=== Q0921 ===
+1. Use a 3D printer to create the first hundred nozzle shapes.  
+2. Measure spray performance of each nozzle with automated sensors.  
+3. Identify top-performing nozzles based on spray efficiency metrics.  
+4. Apply statistical analysis to find patterns in successful designs.
+
+=== Q0922 ===
+1. Machine prints hundred nozzles daily.  
+2. Each nozzle is measured for spraying performance.  
+3. Best-performing nozzles are selected for reproduction.  
+4. Random variations are introduced in each new generation.
+
+=== Q0923 ===
+1. Machine prints and tests hundred nozzles daily.  
+2. Measures spray performance of each nozzle.  
+3. Selects top-performing nozzles for reproduction.  
+4. Randomly varies nozzle shapes for next generation.
+
+=== Q0924 ===
+1. Machine prints hundred nozzles daily with 30-variable shapes.  
+2. Each nozzle is automatically tested for spray performance.  
+3. Best-performing nozzles are selected for further generations.  
+4. Random mutations are applied to improve nozzle designs.
+
+=== Q0925 ===
+1. Use a 3D printer to create hundred nozzles daily.  
+2. Measure spray performance of each nozzle automatically.  
+3. Select top-performing nozzles for further testing.  
+4. Repeat testing with new combinations of nozzle shapes.
+
+=== Q0926 ===
+1. Machine prints hundred nozzles daily with thirty-number shapes.  
+2. Each nozzle is automatically measured for spray performance.  
+3. Best-performing nozzles are selected for reproduction.  
+4. Random variations are introduced in each new generation of nozzles.
+
+=== Q0927 ===
+1. Print hundred nozzles daily using a machine.  
+2. Measure spray performance of each nozzle.  
+3. Select nozzles with slightly better spray results.  
+4. Repeat process to refine nozzle shape over time.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0928 ===
+A process where random variations are tested, and only the best ones are kept. Over time, small changes lead to improvement, mimicking natural selection. This works because better traits are more likely to be passed on, gradually improving the outcome.
+
+=== Q0929 ===
+A process where random variations are tested, and the best ones are selected to produce the next generation. Over time, this leads to improvement through natural selection-like mechanisms.
+
+=== Q0930 ===
+A process where random variations are tested, and only the better ones are kept. Over time, small changes lead to improvement, mimicking natural selection. This works because better traits are more likely to be passed on, gradually enhancing the solution.

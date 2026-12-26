@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U61
+
+SOURCE TEXT
+Film log, scene 7, rainforest floor. The first ant stops at the gap, stretches, and hangs on to the edge. The next climbs over it and hooks itself on farther out. Soon a chain of bodies spans the gap, and the traffic streams across. Those underneath do not move. Scene 9: we divert the stream. Only now and then does someone still run across. One of the hanging ants stirs, lets go, and runs after the others. A minute later the bridge is gone.
+
+PROBLEM
+A swarm of two hundred small robots runs along a path over ground full of cracks. Each crack is wider than one robot, but narrower than ten. The robots can hook onto each other and carry several others. They have no radio, no camera and no leader. They can only feel the ground under their own feet, and whether another robot is walking over them, and how often. The bridges should be made where they are needed, and no robot should remain in a bridge that is no longer used.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: a robot stopping at a gap holds on at the edge, and others climb over and hook on until the gap is spanned; a robot stays in place as long as others frequently walk over it; when nobody walks over it for a certain time, it lets go and moves on.
+
+FAILS IF
+Leader, radio, central plan; bridge parts brought along; no rule for dissolving or dissolving while traffic is still high.
+
+KEY ELEMENTS
+1. frequent steps felt by a robot in the bridge
+2. robots hooked together as a bridge
+3. time without anyone walking over
+
+--- LISTS ---
+
+=== Q0106 ===
+1. Robots hook onto each other across cracks to form bridges.  
+2. Robots sense ground and other robots to adjust movement.  
+3. Bridges are removed when no longer needed by letting go.  
+4. Robots carry multiple others to span wide gaps efficiently.
+
+=== Q0107 ===
+1. Robots detect cracks and decide to form a bridge.  
+2. Robots link together to span gaps wider than themselves.  
+3. Robots release themselves when the bridge is no longer needed.  
+4. Robots follow a rule to avoid remaining in unused bridges.
+
+=== Q0108 ===
+1. Robots link together across cracks to form bridges.  
+2. Robots sense ground and other robots’ positions.  
+3. Robots remove themselves from unused bridges.  
+4. Robots carry multiple others to span wide gaps.
+
+=== Q0109 ===
+1. Robots detect cracks and decide to bridge them by sensing ground and nearby robots.  
+2. Robots hook onto each other to form temporary bridges across cracks.  
+3. Robots release themselves from bridges when they detect the bridge is no longer needed.  
+4. Robots carry multiple others to span wide cracks efficiently and safely.
+
+=== Q0110 ===
+1. Robots link together across cracks to form temporary bridges.  
+2. Robots sense ground texture and neighboring robots' positions.  
+3. Robots release connections when no longer needed to remove bridges.  
+4. Robots follow dynamic rules to adjust bridge structure in real time.
+
+=== Q0111 ===
+1. Robots detect cracks and decide to form a bridge.  
+2. Robots link together to span gaps wider than one robot.  
+3. Robots release themselves when the bridge is no longer needed.  
+4. Robots carry multiple others to form stable temporary structures.
+
+=== Q0112 ===
+1. Robots detect cracks and initiate bridge formation by linking over gaps.  
+2. Robots share load by hooking onto each other to span wider cracks.  
+3. Robots release themselves when a crack is crossed to allow new bridges.  
+4. Robots sense ground stability to dismantle bridges when no longer needed.
+
+=== Q0113 ===
+1. Robots detect cracks and decide to bridge them by sensing ground and nearby robots.  
+2. Robots link together to form temporary bridges across cracks.  
+3. Robots release themselves from bridges when the path is no longer needed.  
+4. Robots carry multiple others to span wide cracks efficiently.
+
+=== Q0114 ===
+1. Robots form chains to span gaps by linking together over cracks.  
+2. Robots detect nearby robots to coordinate bridge-building efforts.  
+3. Robots release themselves from bridges when the path is clear.  
+4. Robots adjust their spacing to distribute weight across cracks.
+
+=== Q0115 ===
+1. Robots form temporary bridges by linking over cracks.  
+2. Robots detect crack width and adjust connections accordingly.  
+3. Robots release connections when moving to new paths.  
+4. Robots share load distribution across linked structures.
+
+=== Q0116 ===
+1. Robots form chains to span gaps by linking together over cracks.  
+2. Robots detect nearby robots to coordinate bridge-building efforts.  
+3. Robots release themselves from bridges when the path is clear.  
+4. Robots adjust their grip strength based on the crack width and load.
+
+=== Q0117 ===
+1. Robots detect cracks and decide to form bridges over them.  
+2. Robots hook onto each other to span gaps wider than their size.  
+3. Robots release themselves when they detect less traffic on a bridge.  
+4. Robots carry multiple others to build and maintain dynamic bridges.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0118 ===
+Robots form temporary bridges by linking together across cracks. They sense their environment and adjust connections dynamically, removing unused bridges to avoid waste. This behavior ensures efficient, self-organizing movement without centralized control.
+
+=== Q0119 ===
+Robots form temporary bridges by hooking onto each other across cracks. They adjust dynamically, removing bridges when unused. This works because robots sense their environment and adjust behavior based on local interactions, ensuring efficient, self-organizing movement without centralized control. (60 words)
+
+=== Q0120 ===
+Robots form temporary bridges by linking together across cracks. They sense their environment and adjust connections dynamically, removing unused bridges to avoid waste. This self-organizing behavior ensures efficient, adaptive movement without centralized control.

@@ -1,0 +1,99 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T34
+
+PROBLEM
+Two thousand battery-powered sensors have been scattered at random over a field. To save energy, only a few should be awake, spread out so that every sleeping sensor has an awake one next to it, but no two awake ones are neighbors. All sensors are identical and do not know their position or number. There is no central station. Each can send a weak signal that reaches only its direct neighbors, and can measure how strongly it receives such signals.
+
+PASS CRITERIA
+Each sensor sends an inhibiting signal to its neighbors; small random differences (random value/random waiting time) are amplified or decide: the one that wins stays awake and keeps signaling, neighbors that receive the signal go to sleep; sensors that hear no awake neighbor become awake.
+
+FAILS IF
+Central station, positions, fixed duty schedule or random sleeping without neighbor inhibition; two adjacent awake sensors not prevented.
+
+=== Q136 ===
+How it works: Sensors randomly send weak signals to neighbors. Stronger signals indicate more active neighbors. Sensors compare signals; if a sensor receives a stronger signal, it becomes sleep. If it receives weaker signals, it becomes awake.  
+Why it works: The process mimics the fly's bristle formation, where a slight signal difference leads to a stable configuration. Stronger signals help sensors avoid clustering, ensuring awake sensors are spread out.  
+How it meets the restrictions: No central control, no position knowledge, only direct communication, and energy efficiency through minimal awake sensors.
+
+=== Q137 ===
+How it works: Use a distributed algorithm where each sensor randomly activates and sends a signal to its neighbors. Sensors that receive stronger signals from multiple neighbors remain asleep, while those with weaker signals become awake.  
+Why it works: The algorithm ensures that awake sensors are spaced out, as they only activate if they receive weak signals, preventing them from clustering.  
+How it meets the restrictions: No central control is needed, and only direct neighbors communicate, adhering to the signal range and no knowledge of global positions.
+
+=== Q138 ===
+How it works: Sensors randomly select a neighbor to "whisper" to, using the weak signal. If a sensor receives a whisper, it becomes awake. If multiple sensors whisper to the same neighbor, the one with the strongest signal becomes awake.  
+Why it works: The strongest signal ensures a single awake sensor per area, preventing conflicts. The random selection and signal strength resolve ties fairly.  
+How it meets the restrictions: No central control, no position knowledge, only direct neighbors communicate. Weak signals and signal strength measurement satisfy the problem constraints.
+
+=== Q139 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks signals from neighbors. If a sensor receives a stronger signal, it becomes awake, signaling its neighbors to stay asleep. This creates a sparse awake pattern.
+
+Why it works: The algorithm mimics the fly's bristle formation, where a stronger signal triggers activation, ensuring no two awake sensors are neighbors.
+
+How it meets the restrictions: It uses only direct neighbor communication, no central control, and relies on signal strength to determine activation, meeting all energy and coordination constraints.
+
+=== Q140 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks its neighbors' signals. If a sensor detects a stronger signal, it becomes asleep. If no strong signal is detected, it becomes awake.  
+Why it works: The algorithm ensures awake sensors are spaced out, as they only activate when no stronger signal is nearby, preventing clustering.  
+How it meets the restrictions: No central control, no position knowledge, and only direct neighbor communication are used.
+
+=== Q141 ===
+How it works: Sensors randomly select a neighbor to "whisper" to, using the weak signal. If a sensor receives a whisper, it becomes awake. If multiple sensors whisper to the same neighbor, the one with the strongest signal becomes awake.  
+Why it works: The strongest signal ensures a single awake sensor per area, preventing overcrowding. The random selection and signal strength handle the lack of central control.  
+How it meets the restrictions: No central station, no position knowledge, only direct neighbors communicate, and signals are weak.
+
+=== Q142 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks its neighbors' signals. If a sensor receives a stronger signal, it becomes a sleeping sensor. If it receives weaker signals, it becomes awake.  
+Why it works: The algorithm ensures that awake sensors are spaced out, as they only become awake if they are not adjacent to another awake sensor.  
+How it meets the restrictions: No central control is needed, and only direct neighbors communicate, adhering to the signal range and no knowledge of position or number.
+
+=== Q143 ===
+How it works: Sensors use a distributed algorithm where each sensor initially assumes it may become awake. It sends a signal to neighbors. If a sensor receives stronger signals, it becomes sleeping. The first sensor to become awake sends a stronger signal, encouraging neighbors to stay sleeping.  
+Why it works: The algorithm mimics the fly's bristle formation, where one sensor becomes awake, influencing neighbors to stay asleep, ensuring coverage without overlap.  
+How it meets the restrictions: No central control, only direct neighbor communication, and signal strength measurement ensure energy efficiency and compliance with the problem constraints.
+
+=== Q144 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks signals from neighbors. If a sensor receives stronger signals, it becomes awake, while others remain sleeping.  
+Why it works: The algorithm mimics the fly's bristle formation, where stronger signals influence neighbors to stay asleep, ensuring coverage without overlap.  
+How it meets the restrictions: No central control, only direct neighbor communication, and signals are weak enough to avoid interference.
+
+=== Q145 ===
+How it works: Use a distributed algorithm where each sensor initially assumes it is awake. Sensors compare signals from neighbors; if a sensor receives stronger signals, it becomes sleep. If a sensor receives weaker signals, it remains awake.  
+Why it works: This mimics the bristle formation in the text, where competition and communication lead to stable, non-adjacent awake sensors.  
+How it meets the restrictions: No central control, only direct neighbor communication, and no knowledge of global position or number.
+
+=== Q146 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks signals from neighbors. If a sensor receives weak signals, it becomes awake. If it receives strong signals, it stays asleep.  
+Why it works: This ensures awake sensors are spread out, as strong signals from neighbors prevent clustering. Weak signals indicate sparse coverage, allowing sensors to wake up without over-concentration.  
+How it meets the restrictions: No central control, no position knowledge, only direct neighbor communication, and energy efficiency through selective awakening.
+
+=== Q147 ===
+How it works: Sensors randomly send weak signals to neighbors. Stronger signals indicate higher likelihood of becoming awake. Sensors compare signals and become awake if they receive a stronger signal than their neighbors, ensuring no two awake sensors are adjacent.
+
+Why it works: The process mimics the text's "whispering" mechanism, where a slight advantage in signal strength leads to awakening, preventing clustering. It self-organizes without central control.
+
+How it meets the restrictions: No central station, no position knowledge, only direct neighbor communication, and energy efficiency through minimal awake sensors.
+
+=== Q148 ===
+How it works: Sensors use a distributed algorithm where each sensor periodically checks signals from neighbors. If a sensor receives weak signals, it becomes awake. If it receives strong signals, it remains asleep.  
+Why it works: This ensures awake sensors are spaced out, as strong signals from neighbors suppress activation. Only a few become awake, meeting the requirement.  
+How it meets the restrictions: No central control, no position knowledge, uses only direct neighbor communication, and conserves energy by minimizing awake sensors.
+
+=== Q149 ===
+How it works: Sensors randomly send weak signals to neighbors. Stronger signals indicate more active neighbors. Sensors compare signals to decide if they should wake up, ensuring no two awake sensors are adjacent.  
+Why it works: The signal comparison mimics the fly's bristle formation, where a slight advantage leads to awakening while maintaining spacing.  
+How it meets the restrictions: No central control, no position knowledge, only direct communication, and energy efficiency through sparse awakening.
+
+=== Q150 ===
+How it works: Sensors use a distributed algorithm where each sensor randomly selects to be awake or asleep. Awake sensors broadcast a weak signal. Sleeping sensors listen and choose the nearest awake neighbor based on signal strength. If multiple awake neighbors exist, a tie-breaker is introduced by randomly selecting one.  
+
+Why it works: The algorithm ensures coverage through random selection and signal strength measurement, preventing clusters of awake sensors. It leverages local communication and avoids centralized control.  
+
+How it meets the restrictions: No central station is needed. Sensors only communicate with neighbors. Randomness and signal measurement satisfy the energy-saving and coverage requirements.

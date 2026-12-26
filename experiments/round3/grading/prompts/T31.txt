@@ -1,0 +1,97 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T31
+
+PROBLEM
+Large, flat advertising boards along a coast are torn from their posts in every storm, because the wind presses on their entire surface. In normal weather they must be fully visible and flat. Stronger posts and foundations are too expensive, and holes in the board are not permitted. Nobody can come before a storm, and motors, sensors and electricity are ruled out. Material and fastening of the boards may be chosen freely.
+
+PASS CRITERIA
+Make boards or their mounting flexible so the wind itself bends, folds, rolls or swings them into a streamlined shape/orientation in strong wind and they return elastically (or by weight) afterwards.
+
+FAILS IF
+Stronger structure, holes, motors, sensors, manual removal; break-away parts without return.
+
+=== Q541 ===
+How it works: Boards are folded into a cone shape and secured at the base. During storms, the wind presses on the cone, causing it to unfold and flatten.  
+Why it works: The cone shape allows the board to resist wind pressure until a storm hits. Once unfolded, the board becomes flat and visible, utilizing the elastic return of the material.  
+How it meets the restrictions: No holes are needed, no electricity or motors, and the design allows for strong, cost-effective fastening at the base.
+
+=== Q542 ===
+How it works: The boards are made of a flexible, lightweight material that folds inward when wind blows, reducing surface area exposed to the wind.  
+Why it works: The folding mechanism minimizes wind resistance and prevents the board from being torn loose by adjusting to the wind's force.  
+How it meets the restrictions: The material is replaceable, no holes are needed, and the design allows for movement without electrical or mechanical intervention.
+
+=== Q543 ===
+How it works: The boards are made of a flexible, lightweight material that folds inward when wind blows.  
+Why it works: The material folds to reduce exposed surface area, minimizing wind pressure and preventing tearing.  
+How it meets the restrictions: It uses allowable materials, no holes, and remains visible when calm, adapting to storms without external intervention.
+
+=== Q544 ===
+How it works: Boards are made of a flexible, lightweight material that folds into a cone when wind rises.  
+Why it works: The cone shape reduces wind resistance and redistributes pressure, preventing tearing.  
+How it meets the restrictions: Flexible material allows bending without holes or modifications; no electronics or motors needed; strong foundations are unnecessary.
+
+=== Q545 ===
+How it works: Flexible, lightweight panels made of a durable, pliable material are attached to a rigid frame, allowing them to bend with the wind.  
+Why it works: The flexibility allows the panels to adjust to wind pressure without breaking, similar to the tulip tree leaves.  
+How it meets the restrictions: The material can be cut freely, no holes are needed, and the structure can be reinforced without excessive cost.
+
+=== Q546 ===
+How it works: Boards are made of a flexible, lightweight material that folds into a narrow cone when wind blows.  
+Why it works: The material bends without resistance, reducing wind pressure and preventing damage.  
+How it meets the restrictions: No holes or electronics; flexible material allows bending without structural compromise.
+
+=== Q547 ===
+How it works: Boards are made of a flexible, lightweight material and shaped like a cone. In normal weather, they remain flat and visible. During a storm, the wind causes them to bend into a cone shape, reducing the surface area exposed to the wind. After the storm, they return to their flat state due to the material's elasticity.
+
+Why it works: The cone shape minimizes wind force during storms, and the elastic material allows for safe, automatic recovery without external intervention.
+
+How it meets the restrictions: No holes, no electricity, no motors, and no external components. The design is simple, durable, and meets visibility requirements in normal weather.
+
+=== Q548 ===
+How it works: The boards are made of a flexible, lightweight material that folds inward when wind blows, reducing surface area exposed to the wind.  
+Why it works: The folding mechanism minimizes wind resistance, preventing damage during storms while maintaining visibility when wind is calm.  
+How it meets the restrictions: The material allows for no holes or modifications, uses no motors or electricity, and can be fully visible and flat in normal weather.
+
+=== Q549 ===
+How it works: Flexible, curved panels made from a durable, lightweight material are designed to bend and roll into a cone shape when wind pressure increases.  
+Why it works: The shape allows the panels to redistribute wind pressure, reducing stress and preventing damage similar to how tulip tree leaves adapt to wind.  
+How it meets the restrictions: The panels can be fully visible and flat in calm weather, bend without resistance in strong winds, and are cost-effective to manufacture and install.
+
+=== Q550 ===
+How it works: Boards are made of a flexible, lightweight material that can bend without breaking. They are attached to posts with a flexible hinge system that allows movement. During a storm, the board bends and folds into a cone shape to reduce wind resistance. After the storm, the board elastic returns to its flat, visible state.
+
+Why it works: The flexible material and hinge system allow the board to withstand high winds by reducing surface area exposed to the wind. The cone shape minimizes drag, preventing tearing. The elastic return ensures the board resets to its original position.
+
+How it meets the restrictions: No holes are needed for attachment. Flexible material and hinges allow for movement without electricity or mechanical systems. The design is cost-effective and meets visibility requirements after storms.
+
+=== Q551 ===
+How it works: The boards are designed with a flexible, accordion-like structure that folds inward when wind blows. Each section is connected by hinges, allowing the board to bend rather than break.  
+Why it works: The flexible design allows the board to conform to wind forces without resisting them, reducing stress and preventing tearing. The folding mechanism distributes the wind pressure evenly.  
+How it meets the restrictions: No holes or damage are needed. The structure is lightweight, cost-effective, and can be installed without electrical components or motors. It remains fully visible and flat in normal weather.
+
+=== Q552 ===
+How it works: Flexible, lightweight panels made of a durable, pliable material are attached to a frame that allows for movement. The panels adjust to the wind by bending and rolling into a cone, reducing surface area exposed to the wind.  
+Why it works: The flexibility allows the panels to adapt to wind without resistance, minimizing stress and preventing damage. The cone shape reduces wind resistance and helps the panel return to its original position.  
+How it meets the restrictions: The material is lightweight and durable, allowing for easy installation. No holes are needed, and the design does not require electricity or complex mechanisms.
+
+=== Q553 ===
+How it works: The boards are designed with a flexible, layered structure that folds inward when wind pressure increases.  
+Why it works: The folding mechanism reduces the effective surface area exposed to wind, minimizing force. The layers allow for controlled bending without tearing.  
+How it meets the restrictions: No holes or damage, fully visible in calm weather, no need for strong posts, and no electrical components.
+
+=== Q554 ===
+How it works: Boards are designed like the tulip leaf, with a flexible, lightweight material that folds into a narrow cone when wind rises.  
+Why it works: The folding mechanism reduces surface area exposed to wind, minimizing force. The material’s elasticity allows it to return to a flat state after the storm.  
+How it meets the restrictions: No holes or electronics. Flexible material and simple fastening allow it to bend without damage, remaining visible in normal weather.
+
+=== Q555 ===
+How it works: The boards are made of a flexible, lightweight material that can bend and fold like the tulip leaves. When wind hits the board, it folds into a cone shape to reduce surface area exposed to the wind.  
+Why it works: The folding mechanism reduces wind resistance, preventing the board from being torn from its post. The material's flexibility allows it to move with the wind without breaking.  
+How it meets the restrictions: The boards can be fully visible and flat in normal weather. They do not require holes or additional structural support, and can be replaced or adjusted during storms without external intervention.

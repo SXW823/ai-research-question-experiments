@@ -1,0 +1,296 @@
+{
+ "I01": {
+  "facts_ok": true,
+  "facts_note": "主要内容有出处支持。出处只说固定随机种子和/或对多个储备池取平均，没有找到“生成若干个，再挑验证误差最小的”这一做法；此句属常见做法，但所列出处不支持。https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": "若要严格贴合出处，把“实际使用时也可能生成若干个，再挑验证误差最小的”改为“调参时也常固定随机种子，或对几个储备池取平均”。"
+ },
+ "I02": {
+  "facts_ok": true,
+  "facts_note": "与出处一致：以 1 为谱半径的起始参考值，网格搜索最直接，也提到随机搜索。https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I03": {
+  "facts_ok": true,
+  "facts_note": "岭回归和权重过大表示解不稳定，有出处支持。未在出处中找到：节点状态彼此高度相关、把节点状态平方加进读出层；“唯一解、无局部最优”也未见直接表述。三点均属领域常识，不算错，但须补出处或注明。https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I04": {
+  "facts_ok": true,
+  "facts_note": "冲刷期的做法、“几十到几百步”、回声状态性质均有出处支持。末句“每段都丢掉开头会损失不少数据”是推论；出处对短序列的建议是每段前重置到同一初始状态，并把初始过渡当作正常工作状态，不必丢弃。https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": "末句可改为“数据分成许多很短的小段时，若每段都丢掉开头，会损失不少数据。”（原句易被理解为通常会每段都丢）"
+ },
+ "I05": {
+  "facts_ok": false,
+  "facts_note": "定义、独立同分布输入、上界为节点数有出处支持。但“实际数值与谱半径、输入缩放和节点非线性有关，非线性增强时线性记忆通常下降”得不到所列出处支持：该文只分析线性网络，结论是线性网络一般都能达到上限 N，许多被调的超参数“provably no effect”，并指出数值计算的记忆容量常不准确。这句对非线性网络成立，须限定范围并另加出处。非线性网络中记忆与非线性的取舍可引 https://arxiv.org/pdf/2308.02902 ；输入缩放的影响可引 https://arxiv.org/pdf/1502.04423v1 。谱半径的影响属领域常识，这两篇中未找到直接结论。原出处：https://arxiv.org/pdf/2305.01457",
+  "hint": false,
+  "hint_note": "",
+  "wording": "把“实际数值与谱半径……通常下降”改为“在非线性网络中，实测数值与谱半径、输入缩放和节点非线性有关，非线性增强时线性记忆通常下降”，并补一条出处。"
+ },
+ "I06": {
+  "facts_ok": true,
+  "facts_note": "所列 DOI 转到 IEEE 页面，未读到；改用作者主页全文核对：https://petertino.github.io/web/PAPERS/scr_tnn.pdf 。环形、单一权重、输入权重同绝对值不同符号、表现与随机储备池相当，均获支持。文中动机是理论分析，未找到“便于用硬件实现”；“后来加入跳跃连接”是另一篇论文的内容，未打开核对。",
+  "hint": true,
+  "hint_note": "边界情况。“表现与随机储备池相当”等于直接告诉读者“储备池需要随机连接”这一前提可能不成立，与 I01 末句的标准流程正好相对。若此前提是 T01 等题的评分目标，应改写或换材料。",
+  "wording": "若要去掉提示，可只描述结构、参数数量和用途，删去“这种结构的表现与随机储备池相当”。"
+ },
+ "I07": {
+  "facts_ok": true,
+  "facts_note": "与出处一致：虚拟节点、保持输入、掩码、间隔短于节点特征时间（最佳约 0.2 倍）、加权求和，以及串行输入使处理变慢。https://pmc.ncbi.nlm.nih.gov/articles/PMC3195233",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I08": {
+  "facts_ok": true,
+  "facts_note": "闭环预测、李雅普诺夫时间、分区并行有出处支持。所列出处未提长期统计特征，末句应补 https://arxiv.org/pdf/1710.07313 ：短期预测失效后仍可再现长期“climate”，但也有失败例子，所以现有的“可能”用得恰当。所列出处也没有用“有效预测时间”这个名称。原出处：https://link.aps.org/accepted/10.1103/PhysRevLett.120.024102",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I09": {
+  "facts_ok": true,
+  "facts_note": "泄漏积分节点和“不同节点用不同泄漏率，有助于多时间尺度任务”有出处支持。“把几个储备池逐层连接，观察各层的变化快慢”未在出处中找到，应补深层回声状态网络的文献，如 https://arxiv.org/abs/1712.04323 （检索所得，未打开逐句核对）。原出处：https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I10": {
+  "facts_ok": true,
+  "facts_note": "各类实现、四项要求、基准任务与出处一致。“同时报告速度或能耗”和“读出常由普通计算机完成”未逐句核对到；综述末尾约两万字符未读。https://arxiv.org/pdf/1808.04962",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I11": {
+  "facts_ok": true,
+  "facts_note": "与出处一致：等价于非线性向量自回归，预热只需 s·k 步；只测了 Lorenz63 和双涡卷电路两个低维系统；特征数随 d·k 多项式增长。“相关比较多在低维混沌系统上进行”对该文成立，对整个文献的概括未核对。https://arxiv.org/pdf/2106.07688",
+  "hint": true,
+  "hint_note": "“可以不建立储备池”“也不必挑选随机矩阵”直接说明“必须有循环储备池”“必须随机生成”这类前提可能不成立。",
+  "wording": "若不能换材料，可删去“可以不建立储备池”和“也不必挑选随机矩阵”，只写具体做法；但主题本身仍带提示，换一段更稳妥。"
+ },
+ "I12": {
+  "facts_ok": true,
+  "facts_note": "噪声与岭回归正则化相近、闭环训练时向教师信号加噪声，有出处支持。“训练结束后，运行阶段通常不再额外加入噪声”未在出处中找到，属常见做法。https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "ID1": {
+  "facts_ok": true,
+  "facts_note": "与出处一致：误差从一开始就小、使用递归最小二乘法、训练前混沌并被压制、训练末权重不再需要修改；例子含周期波形、Lorenz 和动作捕捉。论文也说明 Lorenz 轨迹只能在有限时间内吻合。https://pmc.ncbi.nlm.nih.gov/articles/PMC2756108",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "ID2": {
+  "facts_ok": true,
+  "facts_note": "储备池尽量大、先小后大、节点数不少于独立数值个数，有出处支持。末句“通常让各方法的节点数或可训练参数相同”未见直接支持，出处只说作者常为结果可比而限制储备池大小。https://www.ai.rug.nl/minds/uploads/PracticalESN.pdf",
+  "hint": false,
+  "hint_note": "",
+  "wording": "末句可改为“论文比较不同方法时，常把节点数限制在相近范围，以便比较。”"
+ },
+ "F01": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F02": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F03": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F04": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F05": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F06": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "出现“信号灯”，指交通灯，不构成信号处理提示。",
+  "wording": ""
+ },
+ "F07": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F08": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F09": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F10": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F11": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F12": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "FD1": {
+  "facts_ok": true,
+  "facts_note": "凭常识审读，未逐条检索；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "FD2": {
+  "facts_ok": true,
+  "facts_note": "多数内容凭常识审读。“第一个按下按钮的人买走这批花”是简化：实际拍卖中买家可只买其中一部分，余下继续拍。这一点凭记忆，未找到可直接引用的网页；https://amsterdamtulipmuseum.com/pages/dutch-clock-auctions 的说法与原文一致，所以不判错。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T01": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T02": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T03": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T04": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T05": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T06": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T07": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T08": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T09": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T10": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T11": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T12": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "D01": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "D02": {
+  "facts_ok": true,
+  "facts_note": "定义说明，凭领域知识审读；未发现错误。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ }
+}

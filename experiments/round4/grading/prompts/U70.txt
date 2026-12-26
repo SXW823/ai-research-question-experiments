@@ -1,0 +1,96 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U70
+
+PROBLEM
+In a dry valley, water is to be raised by a few meters from a closed underground tank to the roof of a greenhouse, where it is to be released as vapor to moisten the air. Pumps, electricity, moving parts and people are ruled out. Sun and dry wind are plentiful at the roof. Thin tubes, tight joints, and porous ceramic with extremely fine pores are available. A tube simply placed in the tank fills itself only by a few centimeters.
+
+PASS CRITERIA
+Required: airtight tubes that are completely filled with water (an unbroken water column) run from the tank to porous ceramic with fine pores at the roof; sun and wind evaporate water from the pores; the fine pores hold the water by capillary force, and evaporated water is replaced by pulling up the water column; so there is a flow with no moving parts. That the tubes are filled at the start must be stated or clearly follow, e.g. from "continuous water column". A continuous fine-pored ceramic or wick reaching all the way from the tank to the roof, with evaporation at the top, also passes.
+
+FAILS IF
+Pump, moving parts; empty tubes, thin or wide, that are supposed to fill themselves up to the roof by capillary rise; siphon to a higher place; tubes with air in them/open to the air at the top.
+
+=== Q625 ===
+How it works: Use porous ceramic at the roof to absorb moisture from the air, drawing water up thin tubes via capillary action. Seal the tubes to the tank, allowing water to rise slowly as the ceramic absorbs moisture. Sun and wind enhance evaporation, pulling water up the tubes.
+
+Why it works: Capillary action and evaporation create a continuous moisture-driven flow. The porous ceramic absorbs vapor, creating a suction effect that lifts water through the tubes.
+
+How it meets the restrictions: No pumps or electricity. Porous ceramic and tubes are available. Sealed joints prevent leaks. Sun and wind provide the necessary energy.
+
+=== Q626 ===
+How it works: Porous ceramic tubes are inserted into the underground tank, allowing water to slowly seep into the tubes. The tubes are placed in the sun, where evaporation pulls water up the tubes through capillary action. As water evaporates, it leaves the tubes, creating a vacuum that draws more water up.  
+Why it works: Capillary action and evaporation work together to lift water against gravity. The porous ceramic allows controlled water flow, while the sun provides the energy for evaporation.  
+How it meets the restrictions: No pumps, electricity, or moving parts are used. Porous ceramic and thin tubes with tight joints are available, and the sun and dry wind are utilized effectively.
+
+=== Q627 ===
+How it works: Porous ceramic at the roof absorbs moisture from the air, evaporates it, and draws it up through tight tubes into the closed tank. The water is then pulled up by capillary action through the tubes to the roof, where it is released as vapor.
+
+Why it works: Evaporation from the porous ceramic creates a vapor pressure difference, driving water up the tubes via capillary action. The closed tank maintains a water column, and the sun and wind enhance evaporation.
+
+How it meets the restrictions: Uses only porous ceramic, tubes, and tight joints. No pumps, electricity, or moving parts. Sun and wind provide energy for evaporation.
+
+=== Q628 ===
+How it works: Porous ceramic at the roof absorbs moisture from the air, evaporates it, and draws it up through tight tubes into the closed tank. The water is then pulled up by capillary action through the tubes to the roof, where it is released as vapor.
+
+Why it works: Evaporation from the porous ceramic creates a vapor pressure difference, driving water up the tubes via capillary action. The closed tank maintains a water column, and the sun and wind enhance evaporation.
+
+How it meets the restrictions: Uses only porous ceramic, tight tubes, and natural forces (sun, wind). No pumps, electricity, or moving parts are needed.
+
+=== Q629 ===
+How it works: Thin tubes are inserted into the tank and sealed tightly. Porous ceramic is placed at the roof. As the water in the tank evaporates due to sun and wind, it creates a vapor pressure difference, drawing water up the tubes through capillary action. The porous ceramic allows vapor to escape, maintaining the pressure balance.
+
+Why it works: Evaporation increases vapor pressure above the water, creating a suction effect that lifts water via capillary action in the tubes. The porous ceramic facilitates vapor release, preventing excessive pressure buildup.
+
+How it meets the restrictions: No pumps or electricity are used. Tubes and ceramic are available. The system relies on natural processes (sun, wind) and simple materials.
+
+=== Q630 ===
+How it works: Use porous ceramic tubes sealed to a glass pipe, placed in the underground tank. Sunlight heats the tank, causing water to evaporate and rise through the ceramic, which wicks the vapor into the glass pipe. The tube is then placed in a bowl of quicksilver, where the vapor condenses and rises to the greenhouse roof.
+
+Why it works: Solar heat evaporates water from the tank, which is drawn up through the porous ceramic and condenses in the glass pipe, utilizing the sun's heat and the quicksilver's thermal properties to lift water.
+
+How it meets the restrictions: No moving parts, electricity, or pumps are used. Porous ceramic and glass pipes are available, and the system relies on sunlight and dry wind for vaporization and condensation.
+
+=== Q631 ===
+How it works: Porous ceramic at the roof evaporates moisture, drawing water up thin tubes via capillary action and sun/wind.  
+Why it works: Evaporation creates a vapor pressure difference, pulling water up tubes, similar to Hales' experiment.  
+How it meets the restrictions: No pumps or electricity, uses natural sun and wind, and available materials.
+
+=== Q632 ===
+How it works: Porous ceramic tubes are inserted into the underground tank, drawing water through their fine pores. These tubes are then placed in a vertical arrangement, with the top ends exposed to the sun and dry wind. The sun heats the water, causing it to evaporate and rise through the tubes via capillary action and solar heating.  
+Why it works: Capillary action in the porous ceramic lifts water, while solar energy provides the heat needed for evaporation. The dry wind helps carry the vapor upward, mimicking the quicksilver movement in the original experiment.  
+How it meets the restrictions: No moving parts, electricity, or pumps are used. Porous ceramic and thin tubes with tight joints are available, and the system relies on natural solar and wind forces.
+
+=== Q633 ===
+How it works: Use porous ceramic tubes sealed to a glass pipe, placed in the underground tank. Sunlight heats the tank, causing water to evaporate and rise through the ceramic, which absorbs and releases moisture. The vapor rises via the glass pipe to the greenhouse roof, where it is released as vapor.
+
+Why it works: Solar heating evaporates water from the tank, which is drawn up through the porous ceramic and glass pipe due to capillary action and vapor pressure. The ceramic's fine pores facilitate moisture absorption and release.
+
+How it meets the restrictions: No pumps, electricity, or moving parts. Uses sun and wind, available materials, and natural processes.
+
+=== Q634 ===
+How it works: Use porous ceramic tubes sealed to a glass pipe, placed in the underground tank. Sunlight heats the tank, causing water to evaporate and be drawn up the ceramic tubes through capillary action. The vapor rises with the sun's heat, moistening the greenhouse roof.
+
+Why it works: Capillary action in the porous ceramic lifts water, while solar heat drives evaporation and vapor movement. The system relies on natural processes without mechanical components.
+
+How it meets the restrictions: Uses only natural forces (sun, evaporation), porous ceramics, and sealed tubes. No pumps, electricity, or moving parts are needed.
+
+=== Q635 ===
+How it works: Porous ceramic tubes are placed in the underground tank, allowing water to slowly seep through. These tubes are sealed at the top and connected to porous ceramic pipes that rise to the greenhouse roof. Sunlight heats the water in the tank, causing it to evaporate and rise through the ceramic tubes.  
+
+Why it works: The porous ceramic allows controlled water flow and vapor movement. The sealed tubes prevent water loss, while the sun provides the energy to evaporate and lift the water.  
+
+How it meets the restrictions: No pumps or electricity are used. The system relies on natural sunlight and the properties of porous materials, using only available resources.
+
+=== Q636 ===
+How it works: Use porous ceramic at the roof to absorb moisture from the air, drawing water up thin tubes via capillary action. Seal the tubes to the tank, allowing water to rise slowly as the ceramic absorbs moisture. Sun and wind enhance evaporation, pulling water up the tubes.
+
+Why it works: Capillary action in the porous ceramic creates a continuous water column, while solar energy and wind drive evaporation, maintaining the water column. The ceramic's fine pores ensure efficient moisture absorption and water transport.
+
+How it meets the restrictions: No pumps or electricity are used. Porous ceramic and thin tubes with tight joints are available. The system relies on natural forces—sun, wind, and capillary action—to raise water.

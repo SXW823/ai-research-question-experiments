@@ -1,0 +1,94 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U06
+
+PROBLEM
+A round safety net, forty meters wide, hangs over a building site. When something falls into it, a guard device should at once tell in which direction, seen from the middle, the object lies. Cameras, radar and lights are not possible because of dust. Only one box with electronics may be mounted, exactly in the middle of the net; no sensors may be placed anywhere else. The way the net is knotted may be changed.
+
+PASS CRITERIA
+Required: taut radial lines run from the edge or all parts of the net to the center; the box measures vibration or tension separately on each radial line, where it ends at the center; the line or neighboring lines with the strongest (or first) signal indicate the direction. Optional: slack cross connections.
+
+FAILS IF
+Sensors distributed in the net, cameras, radar; one single sensor for the whole net without separate signals from different lines.
+
+=== Q0625 ===
+How it works: A series of evenly spaced, taut wires are stretched across the net in multiple directions. When an object falls, it causes a slight vibration in the wires. The guard device detects these vibrations and determines the direction of the object based on which wires vibrate most.
+
+Why it works: The unique vibration pattern in the wires allows the device to pinpoint the object's direction. The central position of the guard device ensures it can detect vibrations from all directions without interference.
+
+How it meets the restrictions: The solution uses only one box with electronics in the center, no external sensors, and modifies the net's knotting to include the wires. It operates effectively in dusty conditions without requiring cameras, radar, or lights.
+
+=== Q0626 ===
+How it works: Taut radial lines are woven from the center outward, with vibration sensors at the center. When an object falls, it causes vibrations in one spoke, triggering the sensor to detect the direction.  
+Why it works: The radial lines create a sensitive network where vibrations travel along the spokes. The strongest signal is detected at the center, allowing precise direction determination.  
+How it meets the restrictions: Only one box with electronics is used at the center. Sensors are placed there, and the net’s structure is modified to include taut radial lines.
+
+=== Q0627 ===
+How it works: A circular framework of taut spokes is woven into the net, with a central sensor detecting movement. A slack area between spokes indicates movement direction. The guard device analyzes which spoke trembles first, turning the operator toward the source.
+
+Why it works: The taut spokes form a sensitive detection system. Movement causes a spoke to tremble, and the slack between spokes allows for directional detection. The central sensor and guard device identify the direction of the tremble.
+
+How it meets the restrictions: The setup uses only one box with electronics in the center, no external sensors, and modifies the net’s knotting to include the framework and slack area.
+
+=== Q0628 ===
+How it works: A series of evenly spaced, taut strings are stretched across the net in multiple directions. When an object falls, it causes slight vibrations in the strings. The box detects these vibrations and calculates the direction of the object based on which strings vibrate most.
+
+Why it works: Vibrations travel along the strings, and the direction of the strongest vibration indicates where the object is. The central box can detect these differences without external sensors.
+
+How it meets the restrictions: The strings are woven into the net, allowing the box to be placed centrally. No external sensors are used, and the solution works in dusty conditions.
+
+=== Q0629 ===
+How it works: Taut radial lines are woven from the center outward. Vibration sensors are placed at the center, detecting vibrations from the net. When an object falls, it causes one spoke to vibrate more, triggering the sensor to detect the direction.
+
+Why it works: The taut spokes create a stable structure. The strongest vibration is detected from the spoke where the object lands, indicating its direction. The central sensor identifies the direction of the vibration, pinpointing the object's location.
+
+How it meets the restrictions: Only one box with electronics is used at the center. No additional sensors are placed outside. The net's structure is modified to include taut radial lines and vibration sensors.
+
+=== Q0630 ===
+How it works: Taut spokes arranged in a circle around the center, with a slack spiral between them to detect movement. When something falls, it causes one spoke to tremble. The system determines direction based on which spoke trembles.  
+Why it works: The slack spiral allows movement to be detected by the tremble of a single spoke, while the taut spokes ensure only movement in that direction is felt. The center remains undisturbed, so no sensor is needed there.  
+How it meets the restrictions: Only one box with electronics is used, placed exactly in the middle. No sensors are placed elsewhere, and the net's knotting is modified to include the spoke system.
+
+=== Q0631 ===
+How it works: Taut spokes arranged in a circle around the center detect movement. A slack spiral between spokes allows tremors from falling objects to travel through. Sensors aligned to detect tremors in spokes send data to an electronics system to determine direction.  
+Why it works: The slack spiral amplifies tremors from one side, allowing sensors to detect direction based on which spoke trembles most. The electronics system processes this data to determine the object's direction from the center.  
+How it meets the restrictions: Only one electronics box is used, placed exactly in the center. Spokes and spiral are woven into the net, avoiding external sensors. Dust prevents cameras, radar, and lights, making this solution viable.
+
+=== Q0632 ===
+How it works: The net is knotted into a circular pattern with taut spokes radiating from the center. A slack spiral is formed between the spokes. When an object falls, it disturbs the spokes, causing one to tremble more. The central box detects this tremor and determines direction based on which spoke moves.  
+Why it works: The slack spiral allows subtle movements to be detected, while taut spokes amplify tremors. The central box identifies the direction of the disturbance, enabling precise location tracking.  
+How it meets the restrictions: Only the central box is used, no external sensors. The net's knotting is modified to create the required structure.
+
+=== Q0633 ===
+How it works: The net is knotted into a circular arrangement with tensioned spokes. Slack between spokes allows movement detection. A central sensor detects movement in all directions. Object's movement causes uneven tension in spokes, triggering the sensor to indicate direction.
+
+Why it works: Uneven tension from movement signals direction. Slack allows subtle movement detection without external sensors. Central sensor captures directional data accurately.
+
+How it meets the restrictions: One central box with electronics, no external sensors. Net knotting is adjustable. Works in dusty conditions without cameras or radar.
+
+=== Q0634 ===
+How it works: A series of evenly spaced, taut wires are stretched across the net in multiple directions. When an object falls, it disturbs the tension in the wires, causing a slight vibration. The sensor in the center detects these vibrations and determines the direction of the disturbance.
+
+Why it works: The unique pattern of vibrations from an object's impact will be distinct in each direction. The sensor can analyze the frequency and amplitude of the vibrations to pinpoint the object's location relative to the center.
+
+How it meets the restrictions: The system uses only one sensor in the center, no external sensors, and relies on the net's structure, which can be modified as needed. It operates without cameras, radar, or lights, suitable for dusty conditions.
+
+=== Q0635 ===
+How it works: Taut radial lines are woven from the center outward, with vibration sensors at the center. When an object falls, it causes vibrations in one spoke, triggering the sensor to detect the direction.  
+Why it works: The taut spokes transmit vibrations accurately, and the central sensor identifies the direction of the vibration, pinpointing the object's location.  
+How it meets the restrictions: The sensor is placed exactly in the center, and the net's structure is modified to include taut radial lines, complying with the single box and no external sensors rule.
+
+=== Q0636 ===
+How it works: Taut spokes arranged in a circle around the center, with a slack spiral between them. A central sensor measures tension changes in spokes. When something falls, it causes movement in the spiral, triggering tension imbalances. An algorithm translates these imbalances to direction.
+
+Why it works: The slack spiral detects movement, and tension changes in spokes indicate direction. The central sensor captures these changes, translating them into a directional signal.
+
+How it meets the restrictions: Only one box with electronics is used, placed exactly in the center. No other sensors are placed outside the box. The net's knotting is modified to include the spoke and spiral system.

@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T06
+
+PROBLEM
+An underwater measuring device sends short sound pulses and measures the time until the echo returns. To follow fast fish it must send a new pulse every 10 milliseconds, but echoes from distant rocks take up to 18 milliseconds. A returning echo can therefore belong to the last pulse or to the one before it, and distances are often wrong. The pulse rate and loudness must remain the same, and a second device is not possible.
+
+PASS CRITERIA
+Give successive pulses distinguishable features (e.g. at least two different pitches or codes in alternation) and assign each echo to its pulse by this feature before computing distance.
+
+FAILS IF
+Lower pulse rate, changed loudness, second device; statistical filtering only; identical pulses.
+
+=== Q451 ===
+How it works: Use a time-gated receiver that only processes echoes within a 10 ms window after each pulse.  
+Why it works: This ensures only the most recent pulse's echo is analyzed, reducing ambiguity from distant rock echoes.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and doesn't require a second device.
+
+=== Q452 ===
+How it works: Use a time-stamped pulse generator to assign each sound pulse a unique timestamp.  
+Why it works: Timestamps allow distinguishing between pulses and their corresponding echoes, preventing misassignment.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device.
+
+=== Q453 ===
+How it works: Use a time-stamped pulse sequence and compare echo arrival times with pulse timestamps to determine which pulse the echo belongs to.  
+Why it works: Time stamps allow distinguishing between echoes from the last pulse and the one before, reducing distance errors.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device, and relies on existing hardware.
+
+=== Q454 ===
+How it works: Use a time-stamped pulse generator to send sound pulses at 10 ms intervals and record the time of arrival of each echo.  
+Why it works: By timestamping each pulse, the system can distinguish between echoes from the most recent and previous pulses based on the time difference.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and uses a single device without additional hardware.
+
+=== Q455 ===
+How it works: Use a delay line to store the most recent echo, allowing differentiation between echoes from the last pulse and the one before.  
+Why it works: The delay line ensures each echo is correctly matched to its originating pulse by storing and comparing timing data.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no additional devices, and solves echo confusion through timing storage.
+
+=== Q456 ===
+How it works: Use a time-stamped pulse sequence and compare echo timing with the pulse interval. If an echo is within 10 ms of the last pulse, assign it to that pulse; if it's within 10 ms of the previous pulse, assign it to that one.  
+Why it works: This method distinguishes between echoes from the last and previous pulses based on their timing relative to the 10 ms interval, reducing distance errors.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses no second device, and relies on timing comparisons alone.
+
+=== Q457 ===
+How it works: Use a time-gated detector that only responds to echoes within a 10 ms window after a pulse is sent.  
+Why it works: This ensures only the most recent pulse's echo is processed, avoiding confusion with older pulses.  
+How it meets the restrictions: Maintains the same pulse rate and loudness, and doesn't require a second device.
+
+=== Q458 ===
+How it works: Use a time-stamped pulse generator to assign each sound pulse a unique timestamp.  
+Why it works: Timestamps allow distinguishing between pulses and their echoes, preventing misassignment.  
+How it meets the restrictions: Maintains pulse rate and loudness, uses no second device.
+
+=== Q459 ===
+How it works: Use a time-gated receiver that only processes echoes within a 10 ms window after each pulse.  
+Why it works: This prevents confusion between echoes from the current and previous pulses, ensuring accurate distance measurements.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and doesn't require a second device.
+
+=== Q460 ===
+How it works: Use a time-stamped pulse sequence, where each pulse is assigned a unique timestamp. Echoes are matched to the closest timestamp based on return time.  
+Why it works: Timestamps allow accurate assignment of echoes to specific pulses, reducing confusion between nearby and distant echoes.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses no additional devices, and correctly assigns echoes to pulses.
+
+=== Q461 ===
+How it works: Use a time-gated receiver that only detects echoes within a 10 ms window after each pulse.  
+Why it works: This prevents echoes from distant rocks (up to 18 ms) from being misinterpreted as responses to earlier pulses.  
+How it meets the restrictions: Maintains the same pulse rate and loudness, and does not require a second device.
+
+=== Q462 ===
+How it works: Use a time-stamped signal generator to assign unique timestamps to each pulse.  
+Why it works: Timestamps allow distinguishing between echoes from different pulses, even if their echoes overlap.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and doesn’t require a second device.
+
+=== Q463 ===
+How it works: Use a time-stamped signal generator to differentiate between pulses. Each pulse is assigned a unique timestamp, and echoes are matched to the closest timestamp.  
+Why it works: Timestamps allow distinguishing between echoes from the most recent and previous pulses, even if their echo times overlap.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and doesn't require a second device.
+
+=== Q464 ===
+How it works: Use a time-stamped pulse generator to send sound pulses at 10 ms intervals, and record the time of arrival of each echo.  
+Why it works: By timestamping each pulse, the system can distinguish between echoes from the most recent and previous pulses based on their arrival times.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, and uses a single device without additional hardware.
+
+=== Q465 ===
+How it works: Use a time-stamped pulse generator to record the exact time each pulse is sent. Echoes are matched to pulses based on time difference, ensuring each echo is linked to the correct pulse.  
+Why it works: Time stamps allow precise matching of echoes to their corresponding pulses, reducing confusion between nearby and distant echoes.  
+How it meets the restrictions: Maintains constant pulse rate and loudness, uses only one device, and does not require additional hardware.

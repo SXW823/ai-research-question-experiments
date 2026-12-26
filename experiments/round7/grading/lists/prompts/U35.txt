@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U35
+
+SOURCE TEXT
+Night trawl, 400 meters. In the bucket lay a little squid, its belly covered with rows of small lamps. Why would an animal that wants to hide make light? The biologist held her hand over her head. "Look up. My hand is black against the lamp. A hungry fish is waiting below and looking for just such spots." The squid's belly glows as brightly as the glimmer from above. If a cloud passes over the moon, it turns its lamps down.
+
+PROBLEM
+A flat camera platform hangs thirty meters above a colony of shy seabirds. The birds look up, see its dark outline against the bright sky, and flee. The platform cannot hang higher or anywhere else. Painting its underside white was not enough, as the underside gets no light and still looks dark. The brightness of the sky changes with clouds and time of day. Electric power and light sensors are available on the platform.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the underside carries lamps or a luminous surface; its brightness (and preferably color) is matched to the sky behind it; a light sensor measures the sky above and constantly adjusts it, so that the outline disappears.
+
+FAILS IF
+Only paint or mirrors; permanently constant light without matching; higher or other position; covering that itself is dark.
+
+KEY ELEMENTS
+1. control by a light sensor
+2. luminous underside of the platform
+
+--- LISTS ---
+
+=== Q0211 ===
+1. Install motion-sensitive lights on the platform to illuminate its underside.  
+2. Use reflective material on the platform’s underside to enhance visibility.  
+3. Adjust light intensity based on sky brightness and cloud cover.  
+4. Implement a timer to turn lights on during dusk and dawn.
+
+=== Q0212 ===
+1. Install motion-sensitive lights on the platform to illuminate its underside.  
+2. Use reflective materials to enhance the white color of the platform's underside.  
+3. Adjust light intensity based on sky brightness and cloud coverage.  
+4. Position sensors to trigger lights when seabirds detect the platform's outline.
+
+=== Q0213 ===
+1. Install motion-sensitive lights on the platform to illuminate its underside.  
+2. Use reflective materials to enhance the white color of the platform's underside.  
+3. Adjust light intensity based on cloud cover and time of day.  
+4. Position the platform to minimize visual contrast with the surrounding sky.
+
+=== Q0214 ===
+1. Install LED lights on the platform's underside to match sky brightness.  
+2. Use motion sensors to trigger lights when birds approach.  
+3. Adjust light intensity based on cloud cover and time of day.  
+4. Position lights to reflect off the water to create a visible glow.
+
+=== Q0215 ===
+1. Install reflective material on the platform's underside.  
+2. Use solar-powered LED lights to illuminate the platform.  
+3. Deploy motion sensors to trigger lights when birds approach.  
+4. Adjust light intensity based on cloud cover and time of day.
+
+=== Q0216 ===
+1. Install adjustable LED lights on the platform's underside.  
+2. Use sensors to detect sky brightness and cloud cover.  
+3. Program lights to dim or brighten based on environmental data.  
+4. Ensure lights match the natural glow of the surrounding ocean.
+
+=== Q0217 ===
+1. Install reflective material on the platform's underside.  
+2. Use a surface that changes reflectivity with ambient light.  
+3. Align the platform's color with the surrounding sky's brightness.  
+4. Monitor and adjust the platform's reflectivity in real time.
+
+=== Q0218 ===
+1. Reflective coating on the platform's underside.  
+2. Adjustment of coating based on ambient light levels.  
+3. Use of materials that change reflectivity with light.  
+4. Continuous monitoring and adjustment of light output.
+
+=== Q0219 ===
+1. Install adjustable LED lights on the platform to match sky brightness.  
+2. Use reflective material on the platform’s underside to increase visibility.  
+3. Deploy motion sensors to detect birds and adjust lighting accordingly.  
+4. Monitor weather conditions to optimize light settings in real time.
+
+=== Q0220 ===
+1. Install a bright, white light on the platform's top.  
+2. Use a light that mimics the natural sky brightness.  
+3. Adjust the light to match changing sky conditions.  
+4. Ensure the light reflects off the platform's surface.
+
+=== Q0221 ===
+1. Install reflective material on the platform's underside.  
+2. Use motion sensors to trigger lights when birds are detected.  
+3. Adjust light intensity based on ambient brightness levels.  
+4. Implement a cloud-cover detection system for adaptive lighting.
+
+=== Q0222 ===
+1. Install reflective material on the camera platform's underside.  
+2. Use solar-powered LED lights to illuminate the platform's bottom.  
+3. Deploy motion sensors to trigger lights when birds are detected.  
+4. Adjust light intensity based on cloud cover and time of day.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0223 ===
+A surface is made reflective to make it visible against a bright background, helping animals detect it. The reflection changes with environmental conditions, ensuring visibility regardless of light sources. This works because the surface's appearance changes to match the background's brightness.
+
+=== Q0224 ===
+A surface is made reflective to blend with its background, making it less visible to prey. The reflection changes with environmental conditions, ensuring visibility is maintained regardless of lighting. This works because the surface's appearance matches the background, confusing predators.
+
+=== Q0225 ===
+A light source is used to create a contrasting visual cue that deters animals by making the platform visible and unattractive. The contrast between the light and the surrounding environment tricks the animals into avoiding the platform.

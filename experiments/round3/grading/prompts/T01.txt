@@ -1,0 +1,111 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T01
+
+PROBLEM
+Twenty exploration robots must agree on the best of several possible sites for a base. Each site can be rated only by visiting it, and each rating is somewhat inaccurate. There is no leader, no vote count and no long-range radio. Robots meet at the starting point, where each can only make sounds and hear those standing nearby. Every site has its own agreed pitch, and all robots know the way to every site. At the end all of them should move to a very good site, even if a mediocre one was found first.
+
+PASS CRITERIA
+Required: robots returning from a site advertise it for longer or more strongly the better they rate it; others are recruited by the signals, visit and rate the site themselves; advertising stops or fades, so that weaker sites lose support; the group moves when most (or enough nearby) signals are for one site.
+
+FAILS IF
+Leader, central vote count or long-range radio; first site found wins; robots only average or exchange ratings with no way to reach agreement.
+
+=== Q421 ===
+How it works: Robots use sound signals to communicate site evaluations, with each site having a fixed pitch. Robots "dance" by emitting sound pulses, with the number of pulses indicating site quality. Higher quality sites generate more pulses. Robots follow signals, visit sites, and relay updated signals.
+
+Why it works: The system mimics bee communication, where stronger signals attract more robots. As robots visit and verify sites, they adjust their signals, ensuring the best site is identified through collective validation.
+
+How it works: The system mimics bee communication, where stronger signals attract more robots. As robots visit and verify sites, they adjust their signals, ensuring the best site is identified through collective validation.
+
+=== Q422 ===
+How it works: Robots use a decentralized communication protocol where each robot explores sites, sends acoustic signals about their findings, and listens to others. Upon receiving signals, robots update their site evaluations and share new information. The best site is identified through iterative signal exchange.
+
+Why it works: The system mimics the bee swarm's dance communication, allowing robots to share and refine site ratings without a central leader. Acoustic signals ensure reliable transmission in noisy environments.
+
+How it meets the restrictions: Robots only communicate locally, use pre-known paths, and avoid long-range radio. All robots converge on the best site through shared acoustic data.
+
+=== Q423 ===
+How it works: Robots use a rhythmic sound pattern to communicate site evaluations, with faster rhythms indicating better sites. Each robot visits sites, emits a sound based on its assessment, and others copy the rhythm.  
+Why it works: Faster rhythms signal better sites, encouraging robots to follow the best one. The system self-organizes without a leader, using sound to share information.  
+How it meets the restrictions: No leader, no radio, no voting. Robots only hear nearby sounds, and all know site locations. The system ensures movement to the best site.
+
+=== Q424 ===
+How it works: Robots use a communication protocol to share site evaluations, similar to bee dances. Each robot visits sites, evaluates them, and broadcasts a signal representing the site's quality. Other robots listen and decide based on the signals.
+
+Why it works: The protocol allows robots to gather accurate site ratings through repeated visits and shared information, mimicking the bees' dance language for communication.
+
+How it meets the restrictions: Robots only communicate locally, use pre-known routes, and no centralized control, aligning with the problem's constraints.
+
+=== Q425 ===
+How it works: Robots use a synchronized sound signal with unique pitches to identify sites. When a robot visits a site, it emits a signal at the site's agreed pitch. Other robots detect this and add the site to their list of candidates. Over time, robots that visit better sites emit stronger signals, encouraging others to follow.
+
+Why it works: Stronger signals from well-rated sites gain more followers, leading to consensus. The system self-organizes without a leader, using sound for communication.
+
+How it meets the restrictions: No leader, no radio, no voting. Robots use sound only for communication, and all know site locations. The process ensures they move to a good site even if a mediocre one is found first.
+
+=== Q426 ===
+How it works: Robots use sound signals to communicate, with each robot emitting a unique tone when visiting a site. The tone's duration and frequency represent the site's quality. Robots hear these signals and adjust their own tones based on others' signals, reinforcing better sites through repeated signals.
+
+Why it works: Stronger sites generate longer, more consistent signals, which are more likely to be followed and reinforced by other robots. This mimics the bee dance, where stronger sites are danced more frequently, leading to consensus.
+
+How it meets the restrictions: No leader or radio is needed; robots only communicate locally via sound. They visit sites to rate them, and all know the way to each site. The system ensures the best site is chosen even if a mediocre one is initially found.
+
+=== Q427 ===
+How it works: Robots use a synchronized sound signal with varying pitches to communicate. When a robot visits a site, it emits a unique pitch, and others hear it. If multiple robots emit the same pitch, they collectively reinforce it, indicating a good site. Over time, the strongest signal dominates, guiding robots to the best site.
+
+Why it works: The system leverages collective reinforcement of signals, similar to a dance round, where repeated signals indicate quality. Stronger signals attract more robots, leading to consensus on the best site.
+
+How it meets the restrictions: No leader or radio is needed. Robots only communicate via sound, and all know site locations. The process ensures they move to a good site, even if a mediocre one is initially chosen.
+
+=== Q428 ===
+How it works: Robots use sound signals to communicate site evaluations, with each site having a fixed pitch. Robots "dance" by emitting rhythmic sounds, with duration indicating site quality. Higher quality sites produce longer signals.
+
+Why it works: Longer signals attract more robots to visit the site, reinforcing its reputation. Robots follow signals, visit sites, and relay updated signals. Weak signals fade, leading robots to abandon less favorable sites.
+
+How it meets the restrictions: No leader or radio. Robots only communicate nearby. All know site locations. Signals replace votes, ensuring consensus on the best site.
+
+=== Q429 ===
+How it works: Robots use a sound-based dance protocol, where each robot visits a site, emits a unique tone based on its rating, and others listen to decide the best site.  
+Why it works: The protocol mimics bee dances, allowing robots to share and aggregate site evaluations through sound, converging on the best site through collective decision-making.  
+How it meets the restrictions: No leader or radio is needed; robots only communicate locally via sound, and all know site locations, ensuring compliance with constraints.
+
+=== Q430 ===
+How it works: Robots use a rhythmic sound pattern to communicate site quality, with faster rhythms indicating better sites. Each robot visits sites, emits a sound frequency based on its assessment, and others follow.  
+Why it works: The frequency signals allow robots to collectively assess site quality without direct communication, mimicking bee dances. Better sites attract more followers through consistent high-frequency signals.  
+How it meets the restrictions: No leader or radio needed; robots only communicate nearby, use known paths, and follow sound patterns, ensuring agreement on the best site.
+
+=== Q431 ===
+How it works: Robots use sound-based communication to share site evaluations, with higher-pitched sounds indicating better sites.  
+Why it works: Higher pitches mimic the "fine hollow" in the text, signaling quality, while lower pitches indicate poorer sites.  
+How it meets the restrictions: Robots only communicate nearby, use sound for communication, and follow agreed pitches for site identification.
+
+=== Q432 ===
+How it works: Robots use a decentralized communication protocol where each robot "dances" by broadcasting a signal strength proportional to its site evaluation. Others listen and follow if the signal matches their site's agreed pitch.  
+Why it works: The system mimics bee communication, allowing robots to share and verify site quality without centralized control, ensuring the best site is identified through collective exploration.  
+How it meets the restrictions: No leader, no radio, and no voting—robots only communicate locally and follow site-specific pitches, adhering to the problem constraints.
+
+=== Q433 ===
+How it works: Robots use a synchronized sound signal with unique pitches to identify sites. When a robot visits a site, it emits a signal at the site's agreed pitch. Nearby robots detect this and adjust their own signals to match, reinforcing the site's signal. Over time, the strongest signal dominates, indicating the best site.
+
+Why it works: The strongest signal represents the most visited and accurately rated site. As robots reinforce the signal, it becomes clear which site is best, even if initial ratings are inaccurate.
+
+How it meets the restrictions: No leader or radio is needed. Robots only communicate via sound, and all know the way to sites. The process ensures all robots eventually move to the best site without voting or counting.
+
+=== Q434 ===
+How it works: Robots use sound-based communication to share site evaluations, with higher-pitched sounds indicating better sites.  
+Why it works: Higher pitches mimic the "fine hollow" in the text, encouraging more robots to follow and verify better sites.  
+How it meets the restrictions: Robots only communicate nearby, use sound for communication, and follow agreed pitches for site evaluation.
+
+=== Q435 ===
+How it works: Robots use a decentralized communication protocol to share site evaluations through sound signals. Each robot visits sites, sends signals about their quality, and others relay this information. The best site is identified through cumulative signal strength and frequency.
+
+Why it works: The protocol mimics the bee dance, allowing robots to share and aggregate information without a central leader. Multiple visits and signal accumulation improve accuracy despite individual inaccuracy.
+
+How it meets the restrictions: No leader, no radio, and no voting. Robots only communicate nearby, use known paths, and move to the best site collectively.

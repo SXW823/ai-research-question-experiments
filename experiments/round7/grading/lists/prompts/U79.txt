@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U79
+
+SOURCE TEXT
+The lizard that drinks with its feet. It stands in a puddle, does not lower its head, and after a while it begins to chew. We dripped blue dye beside its toes. A fine blue net crept up the legs, over the back, against gravity, to the corners of the mouth. Between the scales there are narrow grooves, open only by a slit, all joined together. No muscle takes part in it. Even the shed skin, dead and dry, does the same thing.
+
+PROBLEM
+In a zero-gravity laboratory, thin watery fluid lies as scattered drops on a flat panel. It should move by itself to a small outlet in the middle of the panel, no matter where a drop lands. Pumps, suction, electricity, moving parts and wiping are ruled out. The surface of the panel may be worked or coated as you wish. On the present smooth, water-repellent panel the drops simply stay where they are.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: cover the panel with a connected network of very narrow, water-attracting (wettable) grooves/channels or a porous wick layer which leads to the outlet; capillary force draws in drops where they land and carries them along to the outlet. It is enough that the channels or the wick lead into the outlet; details of how the outlet takes up the liquid (narrowing channels, wick, reservoir) are optional. Also passes: a surface on which wettability increases toward the outlet from every side, or water-attracting wedge-shaped tracks that widen toward the outlet and cover the whole panel, so that surface tension pulls the drops there. A surface that is water-attracting to the same degree everywhere, with no channels, wick, gradient or wedges, does not pass.
+
+FAILS IF
+Pump, suction, wiping, gravity/tilt; water-repellent surface only; grooves which are not connected to the outlet.
+
+KEY ELEMENTS
+1. connected network from everywhere on the panel
+2. fine wettable channels that draw in liquid
+
+--- LISTS ---
+
+=== Q0091 ===
+1. Narrow, connected channels along the panel surface  
+2. Water-repellent material with hydrophilic grooves  
+3. Capillary action draws fluid through the channels  
+4. Gravity-assisted movement along the panel's slope
+
+=== Q0092 ===
+1. Hydrophobic grooves patterned to guide water flow.  
+2. Capillary action channels beneath the panel surface.  
+3. Microstructured texture to control drop movement.  
+4. Gravity-assisted alignment via controlled surface tension.
+
+=== Q0093 ===
+1. Gravity-induced capillary channels etched into the panel to guide water drops.  
+2. Hydrophobic coatings to prevent water from adhering to the panel surface.  
+3. Microchannels with controlled inlet and outlet to direct fluid movement.  
+4. Surface texture patterns to enhance capillary action and fluid flow.
+
+=== Q0094 ===
+1. Microchannel grooves patterned into the panel surface  
+2. Hydrophobic coating to direct fluid movement  
+3. Capillary action enhanced by structured channels  
+4. Gravity-independent fluid flow through wicking pathways
+
+=== Q0095 ===
+1. Microchannels etched into the panel to guide fluid flow.  
+2. Hydrophobic coating to repel water and direct movement.  
+3. Capillary action through narrow grooves to pull fluid.  
+4. Gravity-aligned pathways to ensure fluid moves toward the outlet.
+
+=== Q0096 ===
+1. Hydrophilic coating on the panel surface to attract water drops.  
+2. Microchannels leading to the center outlet for fluid flow.  
+3. Gravity-assisted slope to guide drops toward the outlet.  
+4. Vibration mechanism to dislodge and direct drops along the channels.
+
+=== Q0097 ===
+1. Microchannels etched into the panel to guide water flow.  
+2. Hydrophobic material with gradient texture to direct droplet movement.  
+3. Capillary action enhanced by structured surface patterns.  
+4. Controlled temperature to influence vapor pressure and droplet behavior.
+
+=== Q0098 ===
+1. Cones of ice around each drop to create localized temperature gradients.  
+2. Microchannels etched into the panel to guide water movement.  
+3. Hydrophobic coatings to repel water and direct flow.  
+4. Controlled air flow to induce capillary action and movement.
+
+=== Q0099 ===
+1. Microchannels etched into the panel to guide fluid flow.  
+2. Hydrophobic coatings to direct water along the channels.  
+3. Patterned surface with varying wetting properties.  
+4. Capillary action driven by channel geometry and material.
+
+=== Q0100 ===
+1. Microchannel grooves etched into the panel surface  
+2. Hydrophobic coating to direct fluid movement  
+3. Gravity-independent capillary action channels  
+4. Patterned texture to guide droplet migration
+
+=== Q0101 ===
+1. Microchannels etched into the panel to guide fluid flow.  
+2. Hydrophobic coating to repel water and direct movement.  
+3. Patterned surface with capillary action channels.  
+4. Gravity-independent design using fluid dynamics principles.
+
+=== Q0102 ===
+1. Narrow, slit-like grooves along the panel surface  
+2. Water-repellent coating to direct fluid movement  
+3. Capillary action channels to draw fluid toward the outlet  
+4. Gravity-assisted pathway design for fluid flow
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0103 ===
+The key mechanism involves a structure that allows fluid to move against gravity through interconnected pathways. The fluid is drawn along these channels without external force, using the natural flow and alignment of the pathways to guide the movement.
+
+=== Q0104 ===
+The key mechanism involves a structure that allows fluid to move against gravity through narrow, connected channels. The fluid is drawn along the path due to capillary action, which works because of the interaction between the fluid and the surface, enabling movement without external forces.
+
+=== Q0105 ===
+The key mechanism involves a structure that allows fluid to move against gravity through interconnected pathways. The fluid is drawn along these paths due to capillary action, facilitated by narrow, open channels that enable self-propelled movement without external forces.

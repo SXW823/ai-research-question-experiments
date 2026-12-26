@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U51
+
+PROBLEM
+Two sirens on two ships should have exactly the same pitch. They sound at about 440 vibrations per second, and the difference must be less than one vibration in five seconds. An assistant with ordinary hearing stands between them and can turn a screw on one of the sirens, which changes its pitch slightly. There are no measuring instruments, no computer, no tuning device, only a wristwatch. If the sirens sound one after the other, nobody can hear such a small difference.
+
+PASS CRITERIA
+Required: sound both sirens at the same time; the listener hears the loudness swelling and fading (beats), whose rate is equal to the difference in frequency; turn the screw until the swelling becomes slower and there are more than five seconds between beats, or it disappears.
+
+FAILS IF
+Comparison one after the other; measuring instruments; judging the pitch by feeling; beats interpreted wrongly (faster means closer).
+
+=== Q145 ===
+How it works: The assistant turns the screw on one siren until the two sirens sound in unison, listening for when the pitches match.  
+Why it works: By aligning the pitches, the assistant ensures the difference is less than one vibration in five seconds.  
+How it meets the restrictions: It uses only a wristwatch to time the interval between siren sounds and a screw to adjust pitch, meeting all constraints.
+
+=== Q146 ===
+How it works: The assistant uses the wristwatch to time the interval between the two sirens. When the sirens sound simultaneously, the assistant listens for the beat frequency created by the slight pitch difference. By adjusting the screw on one siren, the assistant changes the pitch until the beat frequency is minimized, indicating the pitches are nearly identical.
+
+Why it works: The beat frequency is the difference in frequencies of the two sirens. By listening for and minimizing this beat, the assistant ensures the pitches are nearly equal, meeting the requirement of less than one vibration in five seconds.
+
+How it meets the restrictions: It uses only a wristwatch for timing and no instruments or computers, adhering to the constraints. The method relies on human hearing and simple mechanical adjustment, which is feasible with ordinary hearing.
+
+=== Q147 ===
+How it works: The assistant strikes both siren tones simultaneously, listening for the "quarrel" between them. If the pitches differ, the assistant adjusts the screw until the tones align, hearing the difference as a rhythmic "wow" that slows as pitches converge.  
+Why it works: The human ear can detect subtle pitch differences when sounds are compared, especially when they are close in frequency. The "wow" effect indicates a mismatch, and adjusting the screw corrects it.  
+How it meets the restrictions: No instruments are needed, and the solution relies on timing and auditory perception, adhering to the constraint of using only a wristwatch and manual adjustment.
+
+=== Q148 ===
+How it works: The assistant uses the wristwatch to time the interval between the two sirens. When the sirens sound, the assistant listens for the beat frequency between them. If the pitch difference is too large, the assistant adjusts the screw on one siren until the beat frequency is less than one vibration every five seconds.
+
+Why it works: The beat frequency is the difference in pitch between the two sirens. By adjusting the siren until the beat frequency is within the allowed range, the assistant ensures the pitches are nearly identical.
+
+How it meets the restrictions: The solution uses only a wristwatch for timing and no measuring instruments, meeting the requirement of no computers or tuning devices. The assistant listens for the beat, which is audible, allowing them to adjust the siren without direct measurement.
+
+=== Q149 ===
+How it works: The assistant strikes both sirens simultaneously, listening for the beat frequency. As the pitches get closer, the beat slows. When the beat becomes slower than one vibration every five seconds, the assistant adjusts the screw to make the pitches match.
+
+Why it works: The beat frequency is the difference in pitch. By listening to the beat, the assistant can determine when the pitches are close enough.
+
+How it meets the restrictions: It uses only the wristwatch to time the beat and no instruments, meeting all constraints.
+
+=== Q150 ===
+How it works: The assistant uses the wristwatch to time the interval between the two sirens. When the pitches are nearly equal, the time between the sirens' sounds remains consistent. If the pitches differ, the time between sounds changes slightly.  
+Why it works: The difference in pitch affects the beat frequency, which is heard as a fluctuation in volume. By timing the interval, the assistant can detect when the beat frequency is minimized, indicating matching pitches.  
+How it meets the restrictions: It uses only a wristwatch, no instruments, and relies on human hearing to detect the beat, adhering to the problem's constraints.
+
+=== Q151 ===
+How it works: The assistant uses the wristwatch to time the interval between the two siren sounds. By adjusting the screw on one siren, the assistant changes its pitch. They listen for when the two sirens sound in perfect unison, indicating the same pitch.  
+Why it works: The human ear can detect when two sounds align in pitch, even without precise instruments. The wristwatch helps measure the timing needed to ensure the pitch difference is less than one vibration in five seconds.  
+How it meets the restrictions: No measuring instruments or computers are used, and the solution relies solely on a wristwatch and human auditory perception.
+
+=== Q152 ===
+How it works: The assistant strikes both siren tones simultaneously, listening for the "quarrel" between them. If the pitches differ, the assistant adjusts the screw until the tones align, hearing the change as a slowing "wow" sound.  
+Why it works: By listening for the interaction between the two tones, the assistant can detect pitch differences that are too small to be heard separately. The "wow" indicates the siren pitches are converging.  
+How it meets the restrictions: No instruments or technology are needed. The assistant uses auditory feedback and a wristwatch to time the adjustment, ensuring the difference is less than one vibration in five seconds.
+
+=== Q153 ===
+How it works: The assistant strikes both sirens simultaneously, listening for the beat frequency. As the pitches get closer, the beat slows. When the beat becomes slower than one vibration every five seconds, the assistant adjusts the screw to make the pitches match.
+
+Why it works: The beat frequency is the difference in pitches. By listening to the beat, the assistant can determine when the difference is within the allowed range.
+
+How it meets the restrictions: No instruments or computers are used, and the solution relies on human hearing and a wristwatch to time the beat.
+
+=== Q154 ===
+How it works: The assistant strikes both siren tones simultaneously, listening for the "quarrel" between them. If the pitches differ, the assistant adjusts the screw until the tones align, hearing the difference as a fluctuating beat.  
+Why it works: The beat frequency reveals pitch differences, allowing the assistant to fine-tune the siren to match the other.  
+How it meets the restrictions: No instruments or technology are needed, and the adjustment is done by ear, adhering to the problem's constraints.
+
+=== Q155 ===
+How it works: The assistant strikes both sirens simultaneously, listening for the beat frequency. As the pitches get closer, the beat slows. When the beat becomes a long silence (more than 5 seconds between swells), the pitches are nearly equal.  
+Why it works: The beat frequency is the difference in pitches. A long silence indicates the pitches are very close, meeting the requirement of less than one vibration in five seconds.  
+How it meets the restrictions: No instruments or computers are used, and the assistant uses only a wristwatch to time the silence between beats.
+
+=== Q156 ===
+How it works: Use the wristwatch to time the interval between the two sirens. When the pitches are slightly off, the assistant listens for a beat frequency, which is the difference in pitch. By turning the screw on one siren, the assistant adjusts the pitch until the beat frequency becomes imperceptible, indicating the pitches are nearly identical.  
+
+Why it works: The beat frequency method allows detection of small pitch differences through auditory cues, leveraging human hearing to identify when the frequencies align.  
+
+How it meets the restrictions: No instruments or technology are needed, and the solution relies solely on a wristwatch and human auditory perception, adhering to the problem's constraints.

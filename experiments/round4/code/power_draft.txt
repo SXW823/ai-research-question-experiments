@@ -1,0 +1,41 @@
+import json,re,numpy as np
+G='../grading/';K=json.load(open('key3.json'));g=[json.load(open(G+f'grades_{i}.json')) for i in(1,2)];adj=json.load(open(G+'adjudication.json'))
+C={a:(g[0][a]['pass'] if g[0][a]['pass']==g[1][a]['pass'] else adj[a]['pass']) for a in K}
+N={}
+for l in open(G+'neon3.txt'):
+    i,am,s,b=l.split();N.update({a:c=='1' for a,c in zip(sorted(a for a in K if K[a]['id']==i),b)})
+I=sorted({v['id'] for v in K.values()});rng=np.random.default_rng(1)
+def pi(F,c):return np.array([np.mean([F[a] for a in K if K[a]['id']==i and K[a]['cond']==c]) for i in I])
+def pv(x,S):return ((np.abs(S[:,:len(x)]@x/len(x))>=abs(x.mean())-1e-12).sum()+1)/(len(S)+1)
+S=rng.choice([-1.,1.],(1000,120))
+for nm,F in(('claude',C),('neon',N)):
+  s,m=pi(F,'source'),pi(F,'map');d=m-s
+  print(nm,'mean diff',d.mean(),'sd',d.std(ddof=1),'all-zero items',int(((s==0)&(m==0)).sum()))
+  for n in(40,60,80,100):
+    out=[]
+    for sh in(0,.5,.67,1):   # fraction of items carrying the observed effect; the rest get source-vs-source noise
+      hit=big=0;R=400
+      for _ in range(R):
+        j=rng.integers(0,40,n);on=rng.random(n)<sh
+        x=np.where(on,rng.binomial(3,m[j]),rng.binomial(3,s[j]))/3-rng.binomial(3,s[j])/3
+        ok=pv(x,S)<.05 and x.mean()>0;hit+=ok;big+=ok and x.mean()>=.10
+      out.append((sh,round(100*sh*d.mean(),1),hit/R,big/R))
+    print(n,out)
+b=json.load(open('../bank/bank3.json'))
+print('rhs parts',{len(o['R'].split(';')) for o in b})
+for o in b[4:9]:print(o['id'],o['R'])
+import re
+src=open('/tmp/pw.py').read().split("S=rng.choice")[0];exec(src)
+S=rng.choice([-1.,1.],(1000,80))
+J={(i,c):np.array([[C[a],N[a]] for a in K if K[a]['id']==i and K[a]['cond']==c],float) for i in I for c in('source','map','selfmap')}
+def draw(i,c):return J[i,c][rng.integers(0,3,3)].mean(0)
+def ok(x,t=.1):return all(x[:,r].mean()>=t and pv(x[:,r],S)<.05 for r in(0,1))
+for sh in(0,.5,.67,.8,1):
+  h=np.zeros(4);R=300
+  for _ in range(R):
+    m,s,f,z=[],[],[],[]
+    for j in rng.integers(0,40,80):
+      i=I[j];on=rng.random()<sh
+      s.append(draw(i,'source'));f.append(draw(i,'source'));m.append(draw(i,'map' if on else 'source'));z.append(draw(i,'selfmap'))
+    m,s,f,z=map(np.array,(m,s,f,z));a,b,c=ok(m-s),ok(m-f),ok(m-z,0);h+=[a,b,a and b,c]
+  print(sh,'map-src',h[0]/R,'map-shuf',h[1]/R,'joint',h[2]/R,'map-selfmap',h[3]/R,flush=True)

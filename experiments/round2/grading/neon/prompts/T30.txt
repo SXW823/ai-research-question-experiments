@@ -1,0 +1,114 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T30
+
+PROBLEM
+A protective plate has to be made of ceramic because it must be very hard and withstand great heat for short moments. A single solid ceramic plate shatters completely as soon as a small crack appears. Metals and fibers may not be used, and the plate may not become thicker or heavier. Up to five percent of the volume may consist of a softer material. The ceramic can be cut and glued as desired.
+
+PASS REQUIRES
+Build the plate from many small thin ceramic tiles/platelets in staggered layers joined by thin soft layers (within five percent), so cracks are deflected and stopped at the joints and energy absorbed. Continuous thin ceramic layers with soft layers between them, or a mosaic of small tiles with soft joints, pass if it is explained that cracks stop or turn at the soft joints.
+
+FAILS IF
+Metal or fibers, thicker plate, solid ceramic with coating only; layers without soft joints.
+
+=== N256 ===
+How it works: The ceramic plate is composed of ceramic tiles with staggered joints, bonded by a softer material up to 5% of the volume.  
+Why it works: The staggered joints and soft glue prevent cracks from propagating straight through, as the crack must bend around the joints, weakening the bond and stopping the fracture.  
+How it works: The structure mimics the shell described, using ceramic tiles (ceramic) and a soft glue (up to 5% volume), avoiding metals and increasing thickness.
+
+=== N257 ===
+How it works: The ceramic plate is constructed with staggered layers of ceramic tiles, each separated by a thin layer of a softer material (up to 5%).  
+Why it works: The staggered joints disrupt the path of cracks, forcing them to bend and lose strength, similar to how cracks are deflected in a chalk shell under a microscope.  
+How it works: The design prevents cracks from propagating straight through, enhancing the plate's resistance to shattering.  
+How it meets the restrictions: The softer material is used within the allowed 5% volume, and the ceramic is cut and glued as required without adding thickness or weight.
+
+=== N258 ===
+How it works: The ceramic plate is embedded with a network of flexible, softer material strands that act as micro-dampers. These strands absorb and redistribute stress around cracks, preventing them from propagating.
+
+Why it works: The softer material's flexibility allows it to deform under stress, redirecting energy and preventing crack propagation. The staggered arrangement of the softer material mimics the structural integrity of a shell, as described in Text 1, enhancing resistance to fractures.
+
+How it works: The ceramic's hardness and heat resistance are maintained, while the softer material's presence keeps the plate within 5% volume limit. The design allows for cutting and gluing, meeting all restrictions.
+
+=== N259 ===
+How it works: A layered ceramic composite is created with thin, hard ceramic layers interspersed with a soft, flexible polymer matrix (up to 5%). The polymer absorbs impact and distributes stress, preventing crack propagation.
+
+Why it works: The polymer matrix acts as a buffer, absorbing energy and redirecting stress, while the ceramic layers provide hardness and heat resistance. The structure prevents small cracks from spreading.
+
+How it works: A layered ceramic composite is created with thin, hard ceramic layers interspersed with a soft, flexible polymer matrix (up to 5%). The polymer absorbs impact and distributes stress, preventing crack propagation.
+
+Why it works: The polymer matrix acts as a buffer, absorbing energy and redirecting stress, while the ceramic layers provide hardness and heat resistance. The structure prevents small cracks from spreading.
+
+How it meets the restrictions: The composite uses only ceramic and polymer, meets weight and thickness limits, and allows cutting and gluing. The polymer content is under 5%, and no metals or fibers are used.
+
+=== N260 ===
+How it works: Embed a network of flexible, soft polymer threads within the ceramic matrix. These threads act as micro-crack arrestors, redirecting stress away from the crack and distributing it evenly.
+
+Why it works: The soft threads absorb and redirect stress, preventing cracks from propagating. Under stress, the threads deform slightly, creating a "buffer" that stops the crack from spreading, similar to how staggered bricks in a wall resist straight cracks.
+
+How it meets the restrictions: The polymer threads are less than 5% of the volume, meet the weight and thickness limits, and allow for cutting and gluing. The ceramic remains the primary material, avoiding metals and fibers.
+
+=== N261 ===
+How it works: Embed tiny, flexible fibers in the ceramic matrix to act as micro-cracks.  
+Why it works: The fibers absorb stress and redirect cracks, preventing propagation.  
+How it meets the restrictions: Uses ceramic and soft fibers (≤5% volume), no metal, and allows cutting/gluing.
+
+=== N262 ===
+How it works: Embed tiny, flexible polymer spheres within the ceramic matrix. These spheres act as micro-damage absorbers, redirecting cracks and distributing stress.  
+Why it works: The polymer spheres interrupt crack propagation by creating micro-bends and absorbing energy, preventing catastrophic failure. Their flexibility allows them to deform without breaking, enhancing durability.  
+How it works: The spheres are embedded during manufacturing, meeting the volume limit. The ceramic is cut and glued as needed, and no metals or fibers are used. The solution is lightweight and meets all restrictions.
+
+=== N263 ===
+How it works: A ceramic matrix is embedded with tiny, evenly distributed pockets of a softer, heat-resistant material. These pockets act as stress relievers and prevent crack propagation.  
+Why it works: The softer material fills microcracks and distributes stress, preventing the crack from spreading. The ceramic retains hardness and heat resistance.  
+How it meets the restrictions: The structure is purely ceramic with up to 5% softer material, no metal or fibers, and can be cut and glued as needed.
+
+=== N264 ===
+How it works: Embed tiny, flexible fibers in the ceramic matrix to act as micro-cracks.  
+Why it works: The fibers absorb stress and redirect cracks, preventing propagation.  
+How it meets the restrictions: Uses ceramic as primary material, adds up to 5% flexible fibers, allows cutting and gluing, avoids metals and thickness increase.
+
+=== N265 ===
+How it works: A ceramic matrix is embedded with tiny, evenly distributed pockets of a softer, heat-resistant material. These pockets act as stress relievers and prevent crack propagation.  
+Why it works: The softer material fills microcracks and distributes stress, preventing the crack from spreading. The ceramic retains hardness and heat resistance.  
+How it meets the restrictions: The structure is purely ceramic with up to 5% softer material, no metal or fibers, and can be cut and glued as needed.
+
+=== N266 ===
+How it works: The ceramic plate is embedded with a network of flexible, softer material strands that act as micro-dampers. These strands absorb and redistribute stress around cracks, preventing them from propagating.
+
+Why it works: The softer material's flexibility allows it to deform under stress, redirecting energy and preventing crack propagation. The staggered arrangement mimics the brick-and-glue structure in Text 1, disrupting crack paths and enhancing resistance.
+
+How it meets the restrictions: The softer material constitutes up to 5% of the volume, adhering to the limit. The ceramic is cut and glued as needed, and the solution avoids metals and thickening the plate.
+
+=== N267 ===
+How it works: A layered ceramic composite is created with a hard ceramic matrix and 5% soft, flexible polymer interlayers. The polymer absorbs impact and distributes stress, preventing crack propagation.
+
+Why it works: The polymer layers act as stress buffers, redirecting energy from cracks and preventing catastrophic failure. The ceramic provides hardness and heat resistance.
+
+How it works: A layered ceramic composite is created with a hard ceramic matrix and 5% soft, flexible polymer interlayers. The polymer absorbs impact and distributes stress, preventing crack propagation.
+
+Why it works: The polymer layers act as stress buffers, redirecting energy from cracks and preventing catastrophic failure. The ceramic provides hardness and heat resistance.
+
+How it meets the restrictions: The composite uses only ceramic and polymer, meets weight and thickness limits, and allows cutting and gluing. The polymer content is under 5%.
+
+=== N268 ===
+How it works: The ceramic plate is composed of ceramic tiles with staggered joints, bonded by a softer material up to 5% of the volume.  
+Why it works: The staggered joints disrupt crack propagation, forcing cracks to change direction and lose strength, similar to how chalk bricks resist cracking.  
+How it meets the restrictions: The structure uses only ceramic and a softer material, avoids metals and fibers, and maintains a thin, lightweight design.
+
+=== N269 ===
+How it works: A ceramic matrix is embedded with tiny, evenly distributed hollow spheres of a softer material. The spheres act as stress relievers, distributing force and preventing crack propagation.  
+Why it works: The hollow spheres absorb and redirect stress, reducing the likelihood of crack expansion. The softer material fills voids without compromising strength.  
+How it meets the restrictions: The structure remains ceramic-based, avoids metal/fibers, and allows up to 5% volume for the softer material. It is cut and glued as needed, maintaining strength and heat resistance.
+
+=== N270 ===
+How it works: A ceramic matrix is embedded with tiny, flexible polymer spheres that act as crack arrestors. When a crack forms, the spheres absorb the stress and prevent it from spreading.
+
+Why it works: The polymer spheres deform under stress, redirecting cracks and preventing propagation. This enhances the ceramic's toughness without compromising its hardness or heat resistance.
+
+How it meets the restrictions: The polymer makes up no more than 5% of the volume, adheres to the ceramic, and allows for cutting and gluing. No metals or fibers are used, and the structure remains lightweight and thin.

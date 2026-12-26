@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T15
+
+PROBLEM
+Glass covers of measuring instruments in a dusty region become dirty within days. It drizzles about once a week, but on the smooth glass the drops spread into a film, dry up and leave the dust behind as stains. Nobody can visit the instruments. Wipers, compressed air, electricity, detergents and additional water are ruled out. The covers may be treated or shaped once before installation and are mounted at a slant.
+
+PASS REQUIRES
+Give the cover a water-repellent coating with fine micro- or nanoscale roughness, so that drops stay as balls and roll off the slanted surface, taking dust along. A coating that makes water sheet off evenly and carry dust (superhydrophilic) passes if this effect is explained.
+
+FAILS IF
+Wipers, energy, detergents; only "smooth non-stick coating" without rolling drops/roughness or cleaning effect; merely steeper mounting.
+
+=== N586 ===
+How it works: Use hydrophobic coatings on the glass covers to repel water droplets, preventing them from spreading into films.  
+Why it works: Hydrophobic surfaces reduce water adhesion, so droplets roll off instead of spreading, minimizing dust accumulation.  
+How it meets the restrictions: Coating is applied once before installation, no electricity or water is needed, and it works with natural rain patterns.
+
+=== N587 ===
+How it works: Use hydrophobic coatings on the glass covers to repel water and dust.  
+Why it works: Hydrophobic coatings reduce water adhesion, preventing droplets from spreading into films and leaving dust stains.  
+How it meets the restrictions: No electricity, water, or detergents are needed. The coating is applied once before installation and remains effective under drizzle and dust conditions.
+
+=== N588 ===
+How it works: Apply a hydrophobic, textured coating to the glass covers, creating micro-bumps with a wax-like surface.  
+Why it works: The texture repels water droplets, which sit on top rather than spreading, while dust remains on the tips and rolls off when the glass is slanted.  
+How it meets the restrictions: The coating is applied once before installation, no electricity or water is needed, and dust is removed by gravity as droplets roll off the slanted surface.
+
+=== N589 ===
+How it works: Use hydrophobic coatings on the glass covers to repel water droplets, preventing them from spreading into films.  
+Why it works: Hydrophobic surfaces cause water to bead and roll off, reducing dust adhesion and minimizing staining.  
+How it meets the restrictions: The coating is applied once before installation, meets dust and water resistance, and avoids electricity or chemicals.
+
+=== N590 ===
+How it works: Use a textured surface treatment on the glass covers, mimicking the leaf's microstructure.  
+Why it works: The texture prevents water from spreading into a film, keeping droplets as balls that roll off, taking dust with them.  
+How it meets the restrictions: The treatment is applied once before installation, uses no electricity or chemicals, and allows the covers to be mounted at a slant.
+
+=== N591 ===
+How it works: Use a textured surface on the glass covers, mimicking the leaf's microstructure.  
+Why it works: The texture prevents water from spreading into a film, keeping droplets as balls that roll off, taking dust with them.  
+How it meets the restrictions: Textured surface can be treated once before installation, allows slant mounting, and avoids need for wipers, air, or electricity.
+
+=== N592 ===
+How it works: Use hydrophobic coatings on the glass covers to repel water and dust.  
+Why it works: Hydrophobic coatings reduce water adhesion, preventing droplets from spreading into films and leaving dust stains.  
+How it meets the restrictions: No electricity, water, or detergents are needed. The coating is applied once before installation and remains effective under drizzle and dust conditions.
+
+=== N593 ===
+How it works: Use hydrophobic coatings on the glass covers to repel water and dust.  
+Why it works: Hydrophobic coatings reduce water adhesion, preventing droplets from spreading into films and leaving dust stains.  
+How it meets the restrictions: No electricity, water, or detergents are needed. The coating is applied once before installation and remains effective under drizzle and dust conditions.
+
+=== N594 ===
+How it works: Use microtextured surfaces with hydrophobic coatings on the glass covers.  
+Why it works: The texture traps dust, while the hydrophobic coating repels water and dirt, preventing them from adhering.  
+How it meets the restrictions: The treatment is applied once before installation, no electricity or water is needed, and the slant allows water to roll off, carrying dust away.
+
+=== N595 ===
+How it works: Use hydrophobic coatings on the glass covers to repel water droplets, preventing them from spreading into films.  
+Why it works: Hydrophobic surfaces reduce water adhesion, so droplets roll off instead of spreading, minimizing dust deposition.  
+How it meets the restrictions: Coating is applied once before installation, avoids electricity or water use, and allows natural rainwater to drain without leaving stains.
+
+=== N596 ===
+How it works: Use a hydrophobic coating on the glass covers to repel water and dust.  
+Why it works: The coating creates a surface that minimizes contact with dust particles and prevents water from spreading into a film.  
+How it meets the restrictions: The coating is applied once before installation, does not require electricity or water, and allows the glass to remain at a slant.
+
+=== N597 ===
+How it works: Apply a rough water-repellent coating to the glass covers, creating tiny bumps covered in wax.  
+Why it works: The coating prevents water drops from spreading into films, allowing them to roll off the slanted surface, taking dust with them.  
+How it meets the restrictions: The treatment is applied once before installation, no electricity or detergents are needed, and the solution works with natural rainfall and drizzle.
+
+=== N598 ===
+How it works: Apply a microstructured, hydrophobic coating with tiny bumps and wax-like layers to the glass covers.  
+Why it works: The bumps and wax prevent water drops from spreading, allowing them to roll off the slanted surface, taking dust with them.  
+How it meets the restrictions: The coating is applied once before installation, no electricity or water is needed, and it withstands dust and occasional drizzle.
+
+=== N599 ===
+How it works: Use a textured surface treatment on the glass covers, mimicking the leaf's microstructure.  
+Why it works: The texture prevents water from spreading into a film, keeping droplets on tips and carrying dust away.  
+How it meets the restrictions: Textured surface allows natural rain to clean without water, electricity, or wipers.
+
+=== N600 ===
+How it works: Use a hydrophobic coating on the glass covers to repel water and dust.  
+Why it works: The coating creates a surface that water beads up and rolls off, carrying dust with it.  
+How it meets the restrictions: The coating is applied once before installation, doesn’t require electricity or water, and allows the covers to remain at a slant.

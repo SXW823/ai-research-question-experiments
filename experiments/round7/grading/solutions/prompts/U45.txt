@@ -1,0 +1,84 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U45
+
+PROBLEM
+An open pond, three meters deep, is to store heat from the sun and supply hot water of 70 degrees from its bottom, day and night. In a normal pond this fails: water warmed at the bottom becomes lighter, rises, and gives off its heat to the air at the surface. Covers, floating sheets, glass and walls inside the pond are ruled out. The sun must shine in freely. The water does not have to be drinkable, and cheap substances may be added.
+
+PASS CRITERIA
+Required: dissolve salt so that concentration increases with depth (strong brine at the bottom, fresh water on top, gradient between); the heavy brine stays at the bottom even when hot, so no rising; the still layers above insulate; sun heats the (dark) bottom; heat is taken from the bottom layer.
+
+FAILS IF
+Covers, glass, walls; the same salt content everywhere; pumps that mix the water; insulation of the floor alone.
+
+=== Q0097 ===
+How it works: Add a dense substance to keep warm water at the bottom and insulate the pond bottom with a heat-retaining material.  
+Why it works: The dense substance prevents warm water from rising, while insulation retains heat. The non-stirring mechanism avoids mixing, so warm water stays at the bottom.  
+How it meets the restrictions: No covers or floating layers, sun can shine in, and cheap materials are used.
+
+=== Q0098 ===
+How it works: Add salt to the bottom 3 meters of the pond to create a dense brine. The hot water from the sun warms the brine, which remains dense and sinks. The less dense, cooler water stays on top, insulating the hot brine.  
+Why it works: Salt increases density, preventing the hot brine from rising. The upper layer acts as insulation, retaining heat.  
+How it meets the restrictions: Salt is cheap and non-drinkable. No covers or barriers are needed; sunlight enters freely. The system works day and night.
+
+=== Q0099 ===
+How it works: Use a heavy material at the bottom to prevent warm water from rising, ensuring heat stays near the bottom.  
+Why it works: The heavy material acts as a barrier, keeping warm water in place and preventing it from mixing with cooler water above.  
+How it meets the restrictions: No covers or glass, allows sunlight, and uses cheap substances.
+
+=== Q0100 ===
+How it works: Add dense brine at the bottom to create a heavy layer, preventing it from rising. The upper layer remains still to trap heat.  
+Why it works: The dense brine stays at the bottom, retaining heat. The still upper layer insulates, preventing heat loss.  
+How it meets the restrictions: Brine is cheap, non-drinkable, and allows sunlight. No covers or barriers, meeting all constraints.
+
+=== Q0101 ===
+How it works: Add a dense substance to the bottom to prevent warm water from rising.  
+Why it works: The dense substance acts as a barrier, preventing warm water from rising and maintaining a thermal gradient.  
+How it meets the restrictions: It uses a cheap, non-transparent cover to trap heat, avoids floating sheets, and allows sunlight to enter freely.
+
+=== Q0102 ===
+How it works: Add dense brine at the bottom to create a heavy layer, preventing it from rising. The upper layer remains still to trap heat.  
+Why it works: The dense brine stays at the bottom, retaining heat. The still upper layer insulates, preventing heat loss.  
+How it meets the restrictions: Brine is cheap, non-drinkable, and allows sunlight. No covers or walls are needed.
+
+=== Q0103 ===
+How it works: Add a heavy, non-soluble substance to the water to increase density.  
+Why it works: The dense substance sinks to the bottom, preventing warm water from rising. The substance acts as a "blanket," trapping heat near the bottom.  
+How it meets the restrictions: Uses cheap, non-porous materials; allows sunlight to pass through; does not require covers or insulation.
+
+=== Q0104 ===
+How it works: Add a dense substance to prevent warm water from rising.  
+Why it works: The dense substance sinks to the bottom, preventing warm water from rising and retaining heat at the bottom.  
+How it meets the restrictions: Uses cheap, non-porous substances; allows sunlight in; does not require covers or walls.
+
+=== Q0105 ===
+How it works: Install a series of weighted, porous ceramic tiles at the bottom of the pond. These tiles absorb solar heat and release it slowly into the water. The tiles' density ensures they remain at the bottom, preventing water from rising.
+
+Why it works: The tiles act as a heat reservoir, maintaining bottom warmth. Their weight and porosity prevent water from rising, allowing heat to stay at the bottom and be drawn up as hot water.
+
+How it meets the restrictions: No covers or barriers, allows sunlight, uses cheap materials, and doesn't require drinkable water.
+
+=== Q0106 ===
+How it works: Install a porous, heat-absorbing layer at the bottom of the pond to trap and retain solar heat. This layer slowly releases heat into the water below, maintaining a steady 70°C at the bottom.
+
+Why it works: The porous layer increases thermal mass and slows heat loss. It prevents warm water from rising by maintaining a stable temperature gradient, allowing heat to be stored and released gradually.
+
+How it meets the restrictions: Uses natural materials, no covers or additives, allows sunlight in, and doesn’t require drinkable water.
+
+=== Q0107 ===
+How it works: Install a continuous, deep aeration system to mix water gently.  
+Why it works: Gentle mixing prevents warm water from rising, maintaining heat at the bottom.  
+How it meets the restrictions: Aeration allows sunlight in, uses no covers, and is cost-effective.
+
+=== Q0108 ===
+How it works: Use a layered system with a dense, heavy material at the bottom to sink and trap heat, preventing warm water from rising.  
+Why it works: The dense material acts as a thermal sink, keeping warm water at the bottom and preventing convection.  
+How it meets the restrictions: No covers or walls, allows sunlight, uses cheap materials, and doesn’t require drinkable water.

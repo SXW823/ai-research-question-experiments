@@ -1,0 +1,254 @@
+{
+ "A01": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "要点写“shift its phase a little”，若答案是“看到闪光就立即闪并重置计时器”（加不应期），也能趋于一致，评分者可能误判。",
+  "fix": "Rubric: add 'A full reset on seeing a flash, with a short refractory time, also passes.'"
+ },
+ "A02": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "【必须改】堵塞走廊有漏洞：机器人进去后碰壁折返，会在入口处很快再次喷墨，反而强化堵塞走廊；来源里的蚂蚁没有这个情况。照要点作答也未必有效。",
+  "fix": "Problem: add 'A robot that meets a blockage turns back and can switch off its spray.' Or: 'A blocked corridor sends the robot back; on the way back it need not spray.'"
+ },
+ "A03": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "（1）没说停用的机器不再取水；若停用机器仍有流量，流量就不能反映需求。（2）来源说弱流血管“finally closes”，照抄会把节流阀关死，需求变化后无法重开；要点里却用 should … OR otherwise plausibly，是否必需不清楚。",
+  "fix": "Problem: add 'Machines that are switched off take no coolant.' Rubric: 'Must include a way to reopen closed channels (minimum opening or periodic trial opening).' If this is not meant to be required, delete the clause."
+ },
+ "A04": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "没有说明浓度向泄漏点平滑升高；这是解法成立的前提。小问题。",
+  "fix": "Problem: add 'The concentration rises smoothly toward the leak.'"
+ },
+ "A05": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "没有说明水混合均匀；若不均匀，局部浓度不代表总数。小问题。",
+  "fix": "Problem: add 'The water in the tank mixes well.'"
+ },
+ "A06": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "题面已给出“同一命令噪声几乎相同”“控制信号可用”，几乎点明解法；是教科书式自适应噪声抵消，来源增益空间小。",
+  "fix": ""
+ },
+ "A07": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "要点允许“known bias/dither”，但振动器给不出恒定偏置；已知频率的正弦振动也可由差拍求频率，应明确算对。",
+  "fix": "Rubric: replace 'known bias/dither' with 'a known sinusoidal vibration whose beat pattern with the sway is evaluated'."
+ },
+ "A08": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "“spread … much longer”没有量级；只写“随机延迟几秒”是否达标不清楚。无关来源（萤火虫同步）方向正相反，属于误导而不只是无关，可能使这一条件偏低。",
+  "fix": "Problem: add 'A brief return lasts seconds to a few minutes.' Rubric: 'The spread must exceed the length of a brief return.' Swap the irrelevant source for a neutral one."
+ },
+ "A09": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "【必须改】目标函数有错：各系统起始相位未知。对相位取平均时，20 到 24 秒的期望重合率完全相同（均为 1/p），我已逐一枚举核对；23 秒只在最坏相位下最优。例如间隔 22 秒遇周期 2 秒，相位错开时永不重合。另有只有 5 个选项、“质数”容易猜中的问题；来源已近乎给出选数规则，但没有给出 23。",
+  "fix": "Problem: replace the last sentence with 'The start times of the other systems are unknown. The worst case over all start times, whichever systems are active, should have as few coincidences as possible.'"
+ },
+ "A10": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "要点里的“parts replaced later”看似必需，但题目没有要求。小问题。",
+  "fix": "Rubric: mark 'parts replaced later' as optional."
+ },
+ "A11": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": false,
+  "problems": "无关来源（细菌趋化：变差就换方向，变好就继续）可直接改成“冷了就移动，暖了就停”，能带来部分轮换，不是完全无关。",
+  "fix": "Swap the irrelevant source for e.g. the cicada or lizard text."
+ },
+ "A12": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "problems": "题面“can hear whether the other tone is higher or lower”几乎点明答案，来源增益空间小；“were not agreed on in advance”语法不通。",
+  "fix": "Problem: 'They cannot exchange messages, nothing was agreed on in advance, and neither may stop transmitting.'"
+ },
+ "C01": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "双示踪物比值法（ratiometric measurement，类似双同位素定年）",
+  "renamed": true,
+  "renamed_reason": "用快慢两种衰减信号的比值消去用量，与比值测年结构相同。",
+  "problems": "【必须改】多次经过会叠墨：旧的慢褪色墨不断积累，使常走的砖看起来更“旧”。我用简单模拟（每砖 1 到 30 次经过）检验，两砖比较约 15% 判反；先擦掉旧墨则全部判对。另外从未走过的砖没有墨，要点没有说明如何处理。",
+  "fix": "Problem: add 'Before marking a tile, a robot wipes off all older ink. All tiles have been marked at least once.'"
+ },
+ "C02": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "known_mechanism": "令牌传递（token passing）/ 一位状态的轮流仲裁",
+  "renamed": true,
+  "renamed_reason": "唯一令牌决定优先权并在使用后移交，就是令牌轮转。",
+  "problems": "【必须改】随机决定（例如夹爪接触后抽签）在几周内也会使双方倒车次数大致相等，按题面可行，要点却判不达标。",
+  "fix": "Problem: replace 'Over the weeks both should have to reverse equally often' with 'They should take strict turns: whoever reversed last time must not reverse this time.'"
+ },
+ "C03": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "疲劳保险丝 / 分级疲劳寿命计（fatigue fuse）",
+  "renamed": true,
+  "renamed_reason": "分级牺牲片依次断裂以显示已耗寿命，是现成的工程做法。",
+  "problems": "没有说明小零件可事先在实验室标定，“No test equipment”会被读成禁止标定。来源讲粗细不同的线，目标要按疲劳寿命分级，仍需一步转换，这是合理的难度。",
+  "fix": "Problem: 'No … test equipment are available at the mine. Attached parts may be tested in a laboratory beforehand.'"
+ },
+ "C04": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "known_mechanism": "ABBA 平衡顺序 / 计量中的漂移消除称量",
+  "renamed": true,
+  "renamed_reason": "与计量学消除线性漂移的称量顺序完全相同。",
+  "problems": "【必须改】要点漏掉有效方案：A、A、B，先由两次 A 求出漂移率再扣除；A、B、A、B 加线性拟合也行。“equivalent symmetric designs”会把前者判错。",
+  "fix": "Rubric: 'Any order passes if the answer states how the linear creep is estimated or cancelled (e.g. A,A,B with the rate taken from the two A readings).'"
+ },
+ "C05": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "带 TTL（老化计数）的 gossip 传播",
+  "renamed": true,
+  "renamed_reason": "珠子数就是 TTL，大者胜、归零丢弃。",
+  "problems": "【必须改】（1）要点的“falls at each passing on and/or steadily while carried”放过了无效方案：若只在转述时给对方减一、自己不减，源头失效后旧值永不消失（我模拟 20 万次相遇，80 台仍全部持有旧值；双方都减则约 1,900 次后清空）。（2）来源靠“每天早晨”减珠，题面却说没有时钟，两者冲突；本地计时器能否使用不清楚。",
+  "fix": "Rubric: 'The holder's own number must also fall (at every meeting, per distance driven, or per program cycle).' Problem: 'Robots have no common clock and do not know the time of day; each can only count its own program cycles.'"
+ },
+ "C06": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "级联移位补位（传感器网络的 cascaded movement，类似空穴传导）",
+  "renamed": false,
+  "renamed_reason": "机制在文献中已有，但不算常见教科书式算法，是 C 类里最不像换名的一题。",
+  "problems": "【必须改】（1）没说机器人知道备用机在哪一侧。（2）最西端机器人的西侧永远是空的，按“西侧空就西移”会一直离开；题面没有说明岸边如何感知。",
+  "fix": "Problem: add 'All robots know that the spares wait in the east. At the western end the sensor detects the shore like a neighbor.'"
+ },
+ "C07": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "known_mechanism": "颗粒阻塞夹爪（granular jamming gripper）",
+  "renamed": true,
+  "renamed_reason": "就是已知的颗粒阻塞夹爪，只把空气换成水。",
+  "problems": "来源的装置几乎就是最终装置，只需把水换成空气。",
+  "fix": ""
+ },
+ "C08": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "令牌桶 / 信用额度限流（token bucket）",
+  "renamed": true,
+  "renamed_reason": "戒指是额度，新月是补充周期。",
+  "problems": "【必须改】（1）“cannot be reprogrammed to be honest by order”含糊，看不出各团队会不会对新规则作出反应；若不会，预算制只会让所有模块很快耗尽。（2）按模块自身历史把优先级归一化（总报 10 就等于没报）也有效，要点没有覆盖。（3）“higher priority costs more”是否必需不清楚，来源里并无分级收费。",
+  "fix": "Problem: 'The teams cannot be ordered to be honest, but they will adapt to whatever rules the chip applies.' Rubric: make graded cost optional; accept priorities rescaled by each module's own past use."
+ },
+ "C09": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "双端预测 / 事件触发发送（dual prediction, send-on-delta）",
+  "renamed": true,
+  "renamed_reason": "两端同一模型、超差才发送，就是双端预测。",
+  "problems": "要点对“变化超过一度才发送”写 MAY pass，评分者会不一致；题面没有给日变化幅度，无法判断它是否超出每周十条。",
+  "fix": "Problem: add 'The daily and tidal swing is several degrees.' Rubric: 'Sending on change without a shared prediction fails.'"
+ },
+ "C10": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "known_mechanism": "出口前障碍物防拱（颗粒流与人群疏散中的已知做法）",
+  "renamed": true,
+  "renamed_reason": "柱子承担压力以减少成拱，是该领域的标准例子。",
+  "problems": "来源与目标几乎同域（出口前放柱子），直接照搬物件即可，测不出远迁移。固定的分流顶板或楔块是否算障碍物，要点没有写明。",
+  "fix": "Rubric: 'A fixed roof, wedge or insert just upstream that carries the load also passes.' Prefer a more distant source."
+ },
+ "C11": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "known_mechanism": "错误植入法（error seeding）/ 标记重捕估计",
+  "renamed": true,
+  "renamed_reason": "植入已知数量的缺陷来估计漏检率，结构相同。",
+  "problems": "没说程序会报告裂纹位置；否则无法把人工裂纹的检出与真裂纹分开。小问题。",
+  "fix": "Problem: 'reports the position of each crack'."
+ },
+ "C12": {
+  "solvable": true,
+  "step1_pass": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "known_mechanism": "时间温度指示器（TTI）",
+  "renamed": true,
+  "renamed_reason": "来源描述的就是一个扩散或蠕动型 TTI。",
+  "problems": "来源本身就是一件几分钱的指示器，照搬到箱子上即达标，几乎没有迁移。无关来源（每天减珠）也有“逐日累积到期”的意味，但不涉及温度，影响很小。",
+  "fix": "Rewrite the source so that the accumulation happens in something that is not an indicator on a package."
+ }
+}

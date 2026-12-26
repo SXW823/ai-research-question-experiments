@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T18
+
+PROBLEM
+Thirty small water gates in a row along a wall, spaced three meters apart, must open at exactly the same moment. The trigger is a pressure pulse that comes from one end and travels slowly along a thin hose, so that the near gates open long before the far ones. The speed of the pulse cannot be changed. Electronics, clocks and radio are forbidden. Hose is cheap and can be laid in any form.
+
+PASS CRITERIA
+Give each gate its own hose from the starting point with the same total length (surplus hose for near gates laid in loops), or a symmetric branching with equal path lengths, so all pulses arrive simultaneously.
+
+FAILS IF
+Electronics, timers, radio, faster pulse; only triggering from the middle or both ends; a single serial hose.
+
+=== Q406 ===
+How it works: Bend the hose into a series of loops that match the spacing between the gates. Each loop delays the pulse by a fixed time, ensuring all gates receive the pulse simultaneously.  
+Why it works: The loops create equal delays, compensating for the hose's slow speed and ensuring all gates open at the same time.  
+How it meets the restrictions: Uses only hose, no electronics or clocks, and follows the slow pulse speed.
+
+=== Q407 ===
+How it works: Arrange the hose in a serpentine pattern so that each gate's hose has the same length.  
+Why it works: Equal hose lengths ensure the pressure pulse reaches each gate at the same time.  
+How it meets the restrictions: No electronics, clocks, or radio are used; hose is used as specified.
+
+=== Q408 ===
+How it works: Arrange the hose in a series of parallel loops, each loop connecting a gate to the trigger. Each loop is designed to have the same length, ensuring the pulse arrives at each gate simultaneously.  
+Why it works: By equalizing the path lengths through parallel loops, the pulse travels the same distance to each gate, ensuring they open at the same time.  
+How it meets the restrictions: Uses only hose and no electronics, clocks, or radio, adhering to all constraints.
+
+=== Q409 ===
+How it works: Lay the hose in a serpentine pattern for the near gates and a straight path for the far gates.  
+Why it works: The serpentine path delays the pulse for near gates, while the straight path ensures the pulse reaches the far gates at the same time.  
+How it meets the restrictions: Uses only hose, no electronics or clocks, and ensures all gates open simultaneously.
+
+=== Q410 ===
+How it works: Use a series of parallel hoses connected in a loop, with each hose leading to a gate. The pressure pulse travels through all hoses simultaneously due to the loop configuration.  
+Why it works: The loop ensures the pulse reaches each gate at the same time, despite the distance, by equalizing the path length.  
+How it meets the restrictions: No electronics, clocks, or radio are used; hoses are used as required, and the pulse speed is constant.
+
+=== Q411 ===
+How it works: Arrange the hose in a serpentine pattern from the trigger to each gate, ensuring each gate receives the pulse at the same time.  
+Why it works: The serpentine path introduces equal delays for all gates, compensating for the pulse's constant speed.  
+How it meets the restrictions: Uses only hose, no electronics or clocks, and ensures all gates open simultaneously.
+
+=== Q412 ===
+How it works: Loop the hose into a series of equal-length coils along the wall. The pressure pulse travels through the straight sections, but is slowed by the coils. Each gate is connected to a coil, so the pulse reaches each gate in sequence.  
+Why it works: The coils introduce controlled delays, ensuring each gate opens at the same moment despite the pulse's constant speed.  
+How it meets the restrictions: No electronics, clocks, or radio; only hoses and physical arrangements are used.
+
+=== Q413 ===
+How it works: Arrange the hose in a serpentine pattern from the trigger to each gate, ensuring all paths have the same length.  
+Why it works: Equal path lengths ensure the pressure pulse reaches each gate simultaneously, triggering them to open at the same time.  
+How it meets the restrictions: Uses only a hose (no electronics, clocks, or radio), and allows for any hose layout to achieve equal travel time.
+
+=== Q414 ===
+How it works: Loop the hoses leading to the near gates into long detours, while keeping the hoses to the far gates straight.  
+Why it works: The pressure pulse travels the same distance through each hose, ensuring all gates open simultaneously.  
+How it meets the restrictions: Uses only hoses (no electronics, clocks, or radio), and allows for detours to balance travel time.
+
+=== Q415 ===
+How it works: Bend the hose into a series of loops, each loop connected to a gate. The pressure pulse travels through the hose, and each loop delays the pulse slightly, ensuring all gates open at the same time.  
+Why it works: The loops create equal delays for the pulse, compensating for the hose's length and ensuring synchronization.  
+How it meets the restrictions: Uses only hose, no electronics or clocks, and allows for custom hose layout.
+
+=== Q416 ===
+How it works: Loop the hose into a series of parallel paths, each connected to a gate. The pressure pulse travels through all paths simultaneously due to the loops, ensuring all gates open at the same time.  
+Why it works: The loops create equal path lengths for the pulse, canceling out the delay caused by the gate's position.  
+How it meets the restrictions: No electronics, clocks, or radio; hose is used as required, and the pulse speed is unchanged.
+
+=== Q417 ===
+How it works: Use a series of interconnected loops in the hose to create equal path lengths for the pressure pulse to travel to each gate.  
+Why it works: By equalizing the distance the pulse travels to each gate, all gates open simultaneously despite the pulse starting at one end.  
+How it meets the restrictions: No electronics, clocks, or radio are used; hoses are used as specified, and the pulse speed is constant.
+
+=== Q418 ===
+How it works: Loop the hose into a series of equal-length coils along the wall. The pressure pulse travels through the straight sections, but is slowed by the coils. Each gate is connected to a coil, so the pulse reaches each gate in sequence.  
+Why it works: The coils create consistent delays, ensuring gates open in order. The pulse speed is uniform, so equal coil lengths ensure equal delays.  
+How it meets the restrictions: No electronics, clocks, or radio. Coils are made from cheap hose, and the setup is physically feasible.
+
+=== Q419 ===
+How it works: Loop the hoses leading to the near gates into long detours, while keeping the hoses to the far gates straight.  
+Why it works: The pressure pulse travels the same distance through each hose, ensuring all gates open simultaneously.  
+How it meets the restrictions: Uses only hoses (no electronics, clocks, or radio), and allows for flexible hose layout.
+
+=== Q420 ===
+How it works: Run hoses in loops around the near gates, while straight hoses lead to the far gates.  
+Why it works: Loops add extra distance for near gates, making the pulse reach them at the same time as the straight hoses for far gates.  
+How it meets the restrictions: Uses only hoses, no electronics or clocks, and ensures all gates open simultaneously.

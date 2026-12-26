@@ -1,0 +1,86 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U65
+
+PROBLEM
+A cart drives at constant speed along shelves and is to photograph the labels. The light is weak, so the camera must expose for half a second, and in this time the picture blurs because of the travel. The cart may neither stop nor go slower. Additional light, a more sensitive camera and subsequent calculation are ruled out. The camera sits on a rail on the cart, twenty centimeters long, on which a motor can push it quickly forward and backward.
+
+PASS CRITERIA
+Required: during the exposure the camera moves backward on the rail at the speed of the cart, so it stands still relative to the shelf; then it is quickly moved forward to the front end; repeat with next photo.
+
+FAILS IF
+Stopping or slowing, light, sensitive camera, calculation; camera fixed on the cart; moving the camera forward during exposure.
+
+=== Q0865 ===
+How it works: The camera moves backward on the rail at the same speed as the cart, making it stationary relative to the shelf. Quick return to the front end between photos ensures the camera is in position for the next shot.  
+Why it works: This setup compensates for the cart's movement, keeping the camera still relative to the shelf during exposure. The quick return allows for rapid repositioning without stopping the cart.  
+How it meets the restrictions: The solution does not stop or slow the cart, avoids additional light or camera upgrades, and uses the rail motor effectively.
+
+=== Q0866 ===
+How it works: The camera moves backward on the rail at the same speed as the cart, making it stationary relative to the shelf. Quick return to the front end between photos ensures the camera is in position for the next shot.  
+Why it works: This setup keeps the camera still relative to the shelf during exposure, preventing blur. The quick return allows for rapid repositioning without stopping the cart.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing is required, and no additional light or equipment is used.
+
+=== Q0867 ===
+How it works: The rail is aligned with the cart's path, and the camera is moved back and forth on the rail at a frequency that matches the camera's exposure time. This creates a "shutter motion" that captures the labels in motion.  
+Why it works: The rapid movement of the camera on the rail compensates for the blur caused by the cart's movement, effectively simulating a longer exposure without additional light or slowing the cart.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing is required, and no additional equipment is used.
+
+=== Q0868 ===
+How it works: The rail is aligned with the cart's path, and the camera is moved back and forth on the rail at a frequency that matches the camera's exposure time.  
+Why it works: This motion compensates for the cart's movement, keeping the camera's focus on the labels during the half-second exposure.  
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing, and no additional light or equipment is used.
+
+=== Q0869 ===
+How it works: Motor-driven rail moves the camera rapidly back and forth, synchronized with rail movement to capture sharp images.  
+Why it works: Synchronized shutter release with rail movement ensures sharp images despite the cart's speed, while pre-programmed timing aligns exposure with rail position changes.  
+How it meets the restrictions: The camera remains on the cart, cannot stop or slow down, and uses no additional light or equipment.
+
+=== Q0870 ===
+How it works: The rail motor moves the camera rapidly back and forth, matching the camera exposure time.  
+Why it works: Rapid movement cancels blur by aligning the camera's motion with the cart's speed, effectively freezing the scene.  
+How it meets the restrictions: The camera remains on the cart, no stopping or slowing is needed, and it uses existing infrastructure without adding light or sensors.
+
+=== Q0871 ===
+How it works: A motor-driven rail moves the camera rapidly back and forth along the 20 cm rail, synchronized with the cart's movement. The camera's shutter is timed to release during the brief moment when the cart is stationary relative to the labels.  
+Why it works: Synchronized shutter release matches the rail's motion pattern, capturing sharp images during the camera's rapid movement, which cancels out the cart's motion.  
+How it meets the restrictions: The cart cannot stop or slow, but the camera's rapid back-and-forth motion and precise timing ensure sharp images without violating speed constraints.
+
+=== Q0872 ===
+How it works: The camera is mounted on a rail attached to the cart, which is moved rapidly back and forth by a rail motor. The camera exposure time matches the cart's speed, ensuring that the movement of the cart is synchronized with the rapid movement of the camera rail.
+
+Why it works: The rapid movement of the camera rail synchronizes with the cart's motion, effectively "freezing" the motion of the labels during the exposure. This reduces blur caused by the cart's movement.
+
+How it meets the restrictions: The cart cannot stop or slow down, but the camera's rapid movement and synchronized exposure time allow for clear images without violating the speed constraint.
+
+=== Q0873 ===
+How it works: The rail motor moves the camera rapidly back and forth, matching the camera exposure time with the blur correction cycle.  
+Why it works: Rapid movement cancels out motion blur during exposure, keeping the image sharp despite the half-second exposure.  
+How it meets the restrictions: The cart cannot stop or slow, but the camera's rail movement compensates for motion, avoiding the need for additional light or changes to the cart's speed.
+
+=== Q0874 ===
+How it works: A motorized rail moves the camera rapidly back and forth along the 20 cm rail, synchronized with the cart's movement. Synchronized exposure timing ensures the camera captures the labels during the brief moment when the cart's motion is balanced by the rail's movement.  
+
+Why it works: The rail's motion counteracts the blur caused by the cart's speed, allowing the camera to capture sharp images despite the half-second exposure.  
+
+How it meets the restrictions: The solution does not stop or slow the cart, uses no additional light or camera, and fits within the rail's physical constraints.
+
+=== Q0875 ===
+How it works: The rail is attached to the cart, and the camera is mounted on it. The motor moves the rail rapidly back and forth, synchronizing with the cart's movement. This creates a relative motion that cancels out the cart's forward motion during the exposure.
+
+Why it works: The rapid back-and-forth movement of the rail counteracts the cart's forward motion, effectively keeping the camera stationary relative to the labels during exposure.
+
+How it meets the restrictions: The cart continues at constant speed, no stopping or slowing is required, and no additional light or camera upgrades are needed.
+
+=== Q0876 ===
+How it works: The camera rail is moved backward at the same speed as the cart, so the camera remains still relative to the shelf. Quick return motion is used to capture images before the blur occurs.  
+Why it works: By matching the rail's movement to the cart's speed, the camera stays steady relative to the shelf, preventing blur during the half-second exposure.  
+How it meets the restrictions: The cart cannot stop or slow, so the rail's movement compensates for motion. No additional light or hardware is needed, adhering to constraints.

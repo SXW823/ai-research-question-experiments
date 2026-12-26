@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T35
+
+PROBLEM
+Many machines, whose number changes daily, fill a common tank. The tank's lid may be closed only when every single machine has pulled back its filling arm. The lid controller cannot count the machines or address them, and it does not know how many are present today. All it has is one common wire on which it can hear whether somebody is sending a tone or whether nobody is. Every machine can send this tone. Closing too early even once is dangerous.
+
+PASS CRITERIA
+Every machine whose arm is NOT yet withdrawn continuously sends the tone (= wait) and stops when the arm is withdrawn; the lid closes only when the wire is silent (perhaps for a certain time).
+
+FAILS IF
+Machines send a "ready" tone when done and lid closes on hearing it; counting, addressing, fixed waiting time.
+
+=== Q211 ===
+How it works: A signal is sent through the wire when a machine finishes filling. The lid controller listens for the signal. Once all machines have sent the signal, the lid closes.  
+Why it works: Each machine sends a signal upon completion, ensuring all have finished. The controller closes the lid only when all signals are received.  
+How it meets the restrictions: No counting or addressing is needed. The controller uses a common wire to listen, meeting the requirement of no counting or addressing.
+
+=== Q212 ===
+How it works: A central controller listens on a common wire for tones from all machines. When a tone is heard, it triggers a counter. If the counter resets to zero, all machines have withdrawn their arms, and the lid closes.  
+Why it works: The controller uses the absence of tones to determine if all machines have finished. Once no tones are heard for a set period, it assumes all are done.  
+How it meets the restrictions: It doesn’t count machines, doesn’t address them, and uses only a single wire to check for tones.
+
+=== Q213 ===
+How it works: A central controller listens on a common wire for tones from machines. When a tone is heard, it triggers a counter. If the counter resets to zero, all machines have withdrawn their arms, and the lid closes.  
+Why it works: The controller uses the presence of tones to infer that all machines have completed their task. Once no tones are detected for a full cycle, it assumes all are ready.  
+How it meets the restrictions: It does not count machines, address them, or track numbers. It relies solely on tone detection and assumes all machines are present and functional.
+
+=== Q214 ===
+How it works: Machines send a tone on the common wire when ready. The lid controller listens until no tones are heard, indicating all machines are ready.  
+Why it works: The system uses collective signaling to ensure synchronization without individual counting or addressing.  
+How it meets the restrictions: It does not count machines, does not address them, and uses a single wire for communication, adhering to the problem's constraints.
+
+=== Q215 ===
+How it works: A centralized signal system uses a common wire to detect when all machines have sent a tone. Each machine sends a tone when it finishes filling. The system waits for a continuous signal from all machines before closing the lid.
+
+Why it works: The system ensures all machines have completed their task by listening for a continuous signal, indicating no machines are still active. This confirms all have pulled back their arms.
+
+How it meets the restrictions: It does not count machines or address them individually, uses only a common wire, and avoids premature closure by waiting for continuous signals.
+
+=== Q216 ===
+How it works: A shared wire sends a signal when a machine is filling. Each machine sends a tone when it is ready. The lid controller waits until all machines have sent a tone, indicated by the wire being silent.  
+Why it works: The system uses collective signaling to ensure all machines are ready, avoiding the need for individual counting or addressing.  
+How it meets the restrictions: It does not count machines, does not address them, and uses a single wire to check for silence, ensuring safety by not closing the lid until all are ready.
+
+=== Q217 ===
+How it works: Machines send a tone on the common wire when ready. The lid controller listens until no tones are heard, indicating all machines are ready.  
+Why it works: The system uses collective signaling to ensure synchronization without individual counting or addressing.  
+How it meets the restrictions: The controller does not count or address machines, relying only on a shared wire to detect readiness.
+
+=== Q218 ===
+How it works: Machines use a shared counter and a timer. Each machine increments the counter when it extends its arm and decrements when it retracts. The lid controller waits until the counter reaches zero and a timer confirms all machines have sent a tone.  
+Why it works: The counter ensures all machines have retracted, and the timer prevents premature closure.  
+How it meets the restrictions: No counting or addressing of individual machines, uses only a common wire for tone detection, and avoids early closure.
+
+=== Q219 ===
+How it works: A sensor network detects when each machine has pulled back its arm. A central controller listens on the common wire to confirm all machines have sent a tone before closing the lid.  
+Why it works: The system ensures all machines complete their task before proceeding, using a shared communication line to check completion without individual addressing.  
+How it meets the restrictions: It does not count machines or address them individually, relying on a common wire to detect completion, ensuring safety by avoiding premature lid closure.
+
+=== Q220 ===
+How it works: A central controller listens for tones on a common wire. When a tone is heard, it signals a machine to send a confirmation tone. The controller only closes the lid when it receives a tone from every machine, ensuring all have pulled back their arms.  
+Why it works: The system uses a consensus mechanism where each machine confirms its completion. The controller waits for all confirmations, ensuring no machine is left unaccounted for.  
+How it meets the restrictions: It does not count machines, address them, or track numbers. It relies on collective confirmation via a common wire, adhering to the problem's constraints.
+
+=== Q221 ===
+How it works: Machines use a shared counter and a timer. Each machine increments the counter when it extends its arm and decrements when it retracts. The lid controller waits until the counter reaches zero and a timer confirms all machines have sent a tone.  
+Why it works: The counter ensures all machines have retracted, and the timer prevents premature closure.  
+How it meets the restrictions: No counting or addressing of individual machines, uses only a common wire for tone detection, and avoids early closure.
+
+=== Q222 ===
+How it works: Machines use a shared counter and a timer. Each machine increments the counter when it extends its arm and decrements when it retracts. The lid controller waits until the counter reaches zero and a timer confirms no machine is sending a tone.  
+Why it works: The counter ensures all machines have retracted, and the timer prevents premature closure by confirming no active tones.  
+How it meets the restrictions: No counting or addressing of individual machines, uses only a common wire for tone detection, and avoids early closure.
+
+=== Q223 ===
+How it works: A central controller listens on a common wire to detect if any machine is sending a tone. Each machine sends a tone when it is ready to pull back. The controller only opens the lid when it detects no tones, indicating all machines are ready.  
+Why it works: The system uses a simple feedback mechanism where the absence of tones confirms all machines are synchronized.  
+How it meets the restrictions: The controller does not count or address individual machines, only listens for tones, and ensures the lid opens only when all machines are ready.
+
+=== Q224 ===
+How it works: A central controller listens on a common wire for tones from all machines. When a tone is heard, it triggers a counter. If the counter resets to zero, all machines have withdrawn their arms, and the lid closes.  
+Why it works: The controller uses the absence of tones to determine if all machines have finished. Once no tones are heard for a set time, it assumes all are done.  
+How it meets the restrictions: It doesn’t count machines, doesn’t address them, and uses only a common wire to detect tones, meeting all constraints.
+
+=== Q225 ===
+How it works: A shared wire sends a signal when any machine is active. All machines wait until the wire is silent before closing the lid.  
+Why it works: The silence on the wire confirms all machines have finished filling, ensuring no machine starts too early.  
+How it meets the restrictions: It doesn't count machines or address them, using only a common wire to check for activity.

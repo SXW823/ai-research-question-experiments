@@ -1,0 +1,94 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U23
+
+PROBLEM
+A machine picks out one type of magnetic clip from a mixture. The right clips cling to the test plate for about ten seconds on average, the wrong ones for about three seconds. A clip counts as right if it is still clinging when a gate is tested. For technical reasons a gate must be tested at most five seconds after a clip has been put on a plate, and with one single test too many wrong ones slip through. Any number of plates and gates can be built. Stronger differences between the clips cannot be produced, cameras are ruled out, and many clips are available, so the loss of right ones does not matter.
+
+PASS CRITERIA
+Required: several waiting/testing stages one after another; at each stage clips that have let go are removed and cannot return; only those that hold through all stages are accepted; the error is reduced at each stage (multiplies), while loss of right ones is accepted. Every stage must add new waiting time: the clips still clinging are put on a plate again, the same or the next one, and tested again. Several tests within the same five seconds on one plate count as a single test.
+
+FAILS IF
+One single test, even with a longer waiting time than five seconds; cameras; changing the clips; repeated tests where dropped clips get back in.
+
+=== Q685 ===
+How it works: Use a timer that starts when a clip is placed on the plate. If the clip clings for more than 5 seconds, it is considered correct. If it clings less, it is rejected.  
+Why it works: Correct clips cling longer, so they pass the 5-second test. Wrong clips fail quickly, ensuring only correct ones are accepted.  
+How it meets the restrictions: Timers ensure clips are tested within 5 seconds. Only one test per clip, preventing wrong clips from slipping through.
+
+=== Q686 ===
+How it works: Use a timer that starts when a clip is placed on the plate. If the clip still clings after 10 seconds, it's considered right; otherwise, it's wrong. A gate checks the clip every 3 seconds, and if it's wrong, it's discarded.  
+Why it works: The timer ensures clips are tested within 5 seconds, and the 3-second check allows distinguishing right from wrong clips based on clinging time.  
+How it meets the restrictions: The system adheres to the 5-second rule, avoids camera use, and ensures no more than one wrong clip is lost per test.
+
+=== Q687 ===
+How it works: Clips are placed on test plates, which are then moved to gates for testing. Test plates are checked at intervals, and clips clinging after 10 seconds are accepted. Clips that fall off after 3 seconds are removed. A clip is accepted only after all stages.  
+Why it works: The test duration (5 seconds) ensures clips are tested quickly. Clips clinging longer are correct, while those that fall off are wrong. Acceptance only after all stages ensures accuracy.  
+How it meets the restrictions: Test plates are used at each stage, clips are removed after failure, and acceptance is final. No cameras, no loss of right clips.
+
+=== Q688 ===
+How it works: Clips are placed on a test plate. After 3 seconds, a gate tests the clip. If it clings, it's correct; otherwise, it's rejected. The test plate is replaced after 10 seconds, allowing enough time for correct clips to cling.
+
+Why it works: Correct clips cling longer, so they pass the 10-second test. Wrong clips fall off after 3 seconds, ensuring only correct ones remain.
+
+How it meets the restrictions: Tests occur within 5 seconds of placement. Only one test per clip. No cameras or complex differences needed. Loss of correct clips is acceptable.
+
+=== Q689 ===
+How it works: Clips are placed on test plates, which are then moved to gates for testing. Test plates are checked at intervals, and clips clinging after 10 seconds are accepted. Clips that fall off after 3 seconds are rejected. A clip is accepted only if it remains attached through all stages.
+
+Why it works: The test duration (5 seconds) ensures clips have enough time to stick (10 seconds) but not too long. Clips that stick longer are correctly identified, while those that fall off too soon are rejected. The system ensures no more than one wrong clip slips through.
+
+How it meets the restrictions: Test plates are checked at intervals, clips are removed after rejection, and only one wrong clip is allowed. No cameras or stronger differences are needed.
+
+=== Q690 ===
+How it works: Clips are placed on a test plate. After 3 seconds, wrong clips fall off. After 10 seconds, right clips stay. A gate checks the plate at 5, 10, 15, etc., seconds. Right clips stay until the gate checks.
+
+Why it works: Right clips cling longer, so they remain on the plate during gate tests. Wrong clips fall off before the gate checks, avoiding false positives.
+
+How it meets the restrictions: Tests occur within 5 seconds of placement. Only one test per clip. No cameras or strong differences needed. Loss of right clips is acceptable.
+
+=== Q691 ===
+How it works: Clips are placed on a test plate. After 3 seconds, wrong clips fall off. At 5 seconds, the gate tests. Right clips stay. Clips that stay are accepted; others are removed.
+
+Why it works: Right clips cling longer, passing the 5-second test. Wrong ones fall off before testing, avoiding false positives.
+
+How it meets the restrictions: Test occurs within 5 seconds. Only one test per clip. No cameras or strong differences needed. Loss of right clips is negligible.
+
+=== Q692 ===
+How it works: Use a timer that triggers a gate test after 5 seconds. Clips cling longer (10s) than the test duration (5s). Right clips stay, wrong ones fall off. The test captures only clips that cling beyond 5s, ensuring only right clips are counted.
+
+Why it works: Right clips cling longer, so they remain after 5s. Wrong clips fall off before the test, preventing false positives. The test is quick and efficient.
+
+How it meets the restrictions: Tests occur within 5s, no extra tests. No need for cameras or complex differences. Works with many clips, minimal loss.
+
+=== Q693 ===
+How it works: Use a timer that opens a gate after 5 seconds. Clips cling for 10 seconds, so right clips stay. Wrong ones fall off after 3 seconds. The gate tests only once, catching wrong clips before they stay.
+
+Why it works: Right clips cling longer than the 5-second test window, ensuring they are detected. Wrong clips fall off before the test, preventing false positives.
+
+How it meets the restrictions: Timers are simple, no cameras, and multiple plates/gates can be used. Loss of right clips is negligible due to many available.
+
+=== Q694 ===
+How it works: Clips are placed on test plates, which are then moved to gates for testing. Each plate is tested once within five seconds. If a clip clings for ten seconds, it passes; otherwise, it is removed. A clip is only accepted after all stages, ensuring accuracy.
+
+Why it works: The test duration (five seconds) allows enough time for correct clips to cling, while incorrect ones slip through. The test plate ensures each clip is tested once, minimizing errors.
+
+How it meets the restrictions: Clips are removed only after testing, no cameras used, and multiple plates/gates allow for efficient processing. Loss of correct clips is acceptable.
+
+=== Q695 ===
+How it works: Use a timer that starts when a clip is placed on the plate. If the clip clings for more than 5 seconds, it is considered correct. If it clings less, it is rejected.  
+Why it works: Correct clips cling longer, so they pass the 5-second test. Wrong clips fail quickly, ensuring only correct ones are accepted.  
+How it meets the restrictions: The timer ensures clips are tested within 5 seconds. Only one test per clip, preventing wrong clips from slipping through.
+
+=== Q696 ===
+How it works: Use a timer that triggers the gate test after 5 seconds. Clips cling longer (10s) than the test duration (5s). Right clips stay, wrong ones fall off. The gate tests only once, ensuring no more than five seconds after placement.
+
+Why it works: Right clips cling longer than the test window, so they remain attached. Wrong clips fall off before the test, preventing false positives. The test is quick and efficient.
+
+How it meets the restrictions: Tests occur within 5 seconds, no extra tests. No cameras or complex differences. Many clips available, so loss of right ones is negligible.

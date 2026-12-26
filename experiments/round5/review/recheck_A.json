@@ -1,0 +1,62 @@
+{
+ "U02": {
+  "problem": "wrong：蛋的花纹对应的是奶酪的外观，不是奶酪本身。",
+  "fix": "mother bird=cheese maker; pattern of her clutch=look of the wheels, to be designed; cuckoo finch=forger; throwing out the stranger=getting rid of false wheels in the evening"
+ },
+ "U03": {
+  "problem": "leak（轻）：等于说明气泵是用来抽气的，题面只说有一个气泵，没说抽还是充。",
+  "fix": "foil=part to be designed; ground coffee=part to be designed; missing air=use of the air pump, to be worked out; hard brick=tool while it holds the object"
+ },
+ "U11": {
+  "problem": "wrong（轻）：腿对应太阳能板，不是探测器的两半；现在也和后两条（爪=板）不一致。",
+  "fix": "front and hind legs=solar panels of the front half and the rear half; paws drawn in=panels folded against the body; legs stretched wide=panels extended; reversing the roles=step to be worked out"
+ },
+ "U14": {
+  "problem": "leak：等于说明拉住一半就能提供着陆器给不了的力，这正是 G 的关键机制。",
+  "fix": "two halves of the tube=long parts of the needle; backward-pointing teeth=part to be designed; pulling one half=movement to be worked out; changing over=order of the movements to be worked out"
+ },
+ "U21": {
+  "problem": "wrong：气味一起漂移是解法的一部分，却配给了“秘密守不住”这个困难，会误导。",
+  "fix": "smell of the house=what identifies the group; licking each other=meeting of two robots at close range; drifting together=rule to be worked out; bitten at the door=stranger at the depot"
+ },
+ "U24": {
+  "problem": "leak：说出了要在磁带上“加一段”，题面只说可以对磁带做任何处理。",
+  "fix": "text=recording; babble at the ends=change to the tape before the first round, to be designed; getting shorter with each division=two centimeters lost in each round; as long as babble is left=recording still whole after fifty rounds"
+ },
+ "U25": {
+  "problem": "wrong：杆开始倾斜对应的是转动玻片，颗粒滚动是盒内随之发生的事。",
+  "fix": "heavy grains=small solid objects; cell wall=inside of the housing with its pads; rolling to the other wall=what happens inside the housing when the pole leans; cell feeling where they lie=reporting the direction"
+ },
+ "U27": {
+  "problem": "wrong：刚毛是触发件，不是门；源文里门是另一个东西。",
+  "fix": "bubble=chamber with springy walls; pumping for half an hour=weak pump working for half an hour; bristle=part to be designed; water rushing in=shrimp being caught"
+ },
+ "U30": {
+  "problem": "leak（轻）：说出了装置要有一个与湖水相接的界面，题面没有，G 要求。",
+  "fix": "bell with air=part to be designed; breathing=oxygen used by the burning fuel; skin of the bubble=another part to be designed; new oxygen coming in=oxygen dissolved in the lake"
+ },
+ "U31": {
+  "problem": "leak（轻）：说出了要改的是杆的形状，题面没有提示。",
+  "fix": "whisker=measuring rod; swelling and narrowing=change to the rod, to be designed; remaining calm=rod without trembling; humming smooth whisker=rod as it is now"
+ },
+ "U34": {
+  "problem": "wrong：源文说的是逐渐过渡，却配给了题面里造成反光的突变台阶，意思相反。",
+  "fix": "eye of the moth=surface of the glass; tiny cones=way of working the surface, to be designed; more eye than air toward the base=region where air and glass meet; no border=no glare for any color"
+ },
+ "U35": {
+  "problem": "wrong：调暗灯是一个动作，不是传感器。",
+  "fix": "belly with lamps=underside of the platform; glimmer from above=bright sky; turning the lamps down=what to do when the brightness of the sky changes, to be worked out; hungry fish waiting below=birds looking up"
+ },
+ "U37": {
+  "problem": "wrong：下一层皮是一个部件，配成“几个月后的视野”不通。",
+  "fix": "red weed=window of the camera; outermost skin=material in front of the window; guests=slime, algae and barnacles; next one ready underneath=part to be designed"
+ },
+ "U38": {
+  "problem": "leak：改题后题面已不提 strain，测受力是 G 的关键做法。",
+  "fix": "bone=bars of the bridge; being bent often=what the traffic does to a bar; builders=work of the robot; eaters=other work of the robot"
+ },
+ "U40": {
+  "problem": "leak：说出了要在管内加多个部件，题面只说施工时能接触到管内。",
+  "fix": "straw=tube that kinks; little floors=part to be designed; every hand's breadth=arrangement to be worked out; not getting flat=round cross-section"
+ }
+}

@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U31
+
+PROBLEM
+A round measuring rod, as thick as a pencil, hangs from a boat into flowing water. It is to feel tiny water movements made by fish. But when the boat moves, the rod itself begins to tremble strongly, since eddies break away from it alternately left and right in a steady beat. The direction of flow changes all the time, so quickly that a streamlined fin or cover does not work, whether it is fixed or can swivel. The rod may not be made thicker, slower travel is impossible, and the trembling should be prevented at its source, not filtered out later.
+
+PASS CRITERIA
+Required: give the rod a shape that changes regularly along its length (wavy thickness, bulges, twisted ridge or spiral strake), so that the eddies break away at different times/places along the rod and do not act together; so the regular side force and trembling is greatly reduced. Thin added ridges, wires or bulges do not count as making the rod thicker.
+
+FAILS IF
+Filter or calculation afterward; thicker or stiffer rod only; slower boat; fixed or swiveling fin or streamlined cover; smooth uniform shape.
+
+=== Q121 ===
+How it works: Attach a flexible, wave-like sleeve around the rod to mimic the seal's whiskers. The sleeve absorbs and dampens vibrations by flexing with the water flow.  
+Why it works: The sleeve's flexible, undulating shape aligns with water currents, reducing turbulence and eddies that cause trembling.  
+How it meets the restrictions: The sleeve is thin and lightweight, not thickening the rod. It directly addresses vibrations at the source without adding complexity.
+
+=== Q122 ===
+How it works: Attach flexible, wave-like filaments along the length of the measuring rod, mimicking the seal's whiskers. These filaments absorb and dampen vibrations from water eddies.  
+Why it works: The filaments' flexible, undulating shape disperses tremors evenly, preventing them from traveling up the rod. Their natural wave pattern aligns with water flow changes, reducing oscillation.  
+How it meets the restrictions: The filaments are thin and flexible, matching the rod's thickness. They do not add weight or alter the rod's speed. Vibrations are addressed at the source, not filtered later.
+
+=== Q123 ===
+How it works: Attach flexible, wave-like filaments along the length of the rod, mimicking the seal's whiskers. These filaments absorb and dampen vibrations from water eddies.  
+Why it works: The filaments' flexibility and wave-like structure dissipate tremors by converting vibrational energy into controlled movement, preventing strong oscillations.  
+How it meets the restrictions: The filaments are thin and do not increase the rod's thickness. They actively dampen vibrations at the source, avoiding the need for external filtering.
+
+=== Q124 ===
+How it works: Attach flexible, wave-like filaments to the measuring rod, mimicking seal whiskers. These filaments adjust to water flow variations, dampening tremors.  
+Why it works: The filaments absorb and distribute eddy forces, preventing strong trembles by aligning with flow changes rather than resisting them.  
+How it meets the restrictions: Filaments are thin and flexible, matching the rod’s size. They don’t add weight or thickness, and directly address tremors at the source.
+
+=== Q125 ===
+How it works: Replace the round rod with a trembling uniform rod that has thickness varying regularly along its length, mimicking the seal’s whiskers.  
+Why it works: The varying thickness creates a natural resistance to eddies, disrupting their steady beat and reducing tremble.  
+How it meets the restrictions: The rod remains thin and round, avoids thickening, and addresses tremble at the source without altering speed.
+
+=== Q126 ===
+How it works: Attach flexible, wave-like filaments to the measuring rod, mimicking seal whiskers. These filaments adjust to water flow variations, dampening tremors.  
+Why it works: The filaments absorb and distribute eddy forces, reducing tremble by adapting to changing currents rather than resisting them.  
+How it meets the restrictions: Filaments are thin and flexible, matching the rod’s size. They do not add weight or slow travel, and address tremble at the source.
+
+=== Q127 ===
+How it works: Attach a flexible, segmented tube with internal chambers to the rod, filled with a viscous fluid. As water flows, the fluid moves within the chambers, dampening vibrations.  
+Why it works: The viscous fluid absorbs and dissipates oscillations, preventing them from traveling up the rod. The segmented design allows for controlled fluid movement without obstructing water flow.  
+How it meets the restrictions: The tube is thin and flexible, matching the rod’s size. It doesn’t add weight or thickness. It directly dampens vibrations at the source, not filtering them later.
+
+=== Q128 ===
+How it works: Attach flexible, wave-like filaments along the length of the rod, mimicking the seal's whiskers. These filaments absorb and dampen vibrations from water eddies.  
+Why it works: The filaments' flexible, undulating shape disperses tremors instead of amplifying them, reducing oscillations caused by alternating eddies.  
+How it meets the restrictions: The filaments are thin and flexible, matching the rod's thickness. They do not add weight or alter the rod's speed, and directly address the trembling at its source.
+
+=== Q129 ===
+How it works: Replace the round rod with a trembling uniform rod that has thickness varying regularly along its length, mimicking the seal's whiskers.  
+Why it works: The varying thickness creates a natural flow resistance, disrupting the steady beat of eddies and reducing tremble.  
+How it meets the restrictions: It doesn’t thickening the rod, avoids adding speed constraints, and addresses the issue at the source by altering the rod’s interaction with water.
+
+=== Q130 ===
+How it works: Attach flexible, wave-like filaments to the measuring rod, mimicking the seal's whiskers. These filaments adjust to water flow variations, absorbing tremors before they reach the rod.  
+Why it works: The filaments' varying thickness and flexibility match the flow's irregularity, stabilizing the rod by dampening eddies at the source.  
+How it meets the restrictions: The filaments are thin and flexible, not thickening the rod. They do not alter the rod's speed and directly address tremors without filtering.
+
+=== Q131 ===
+How it works: Attach a flexible, wave-like strip to the measuring rod, mimicking the seal's whiskers.  
+Why it works: The strip disrupts eddies by absorbing and redirecting water flow, preventing tremors.  
+How it meets the restrictions: The strip is thin and flexible, not thickening the rod, and acts at the source, not filtering.
+
+=== Q132 ===
+How it works: Replace the round rod with a trembling uniform rod that has thickness varying regularly along its length, mimicking the seal’s whiskers.  
+Why it works: The varying thickness creates a natural resistance to eddies, disrupting their steady beat and reducing tremble.  
+How it meets the restrictions: The rod remains round and thin, avoids thickening, and addresses tremble at the source without slowing travel.

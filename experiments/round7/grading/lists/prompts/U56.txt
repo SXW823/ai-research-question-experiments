@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U56
+
+SOURCE TEXT
+Bedtime, storm. "Is it coming to us?" - "Count," said my brother. Flash. "One, two, three, four, five, six." Boom. "Two kilometers." The next one: we only got to three. We crept under the blanket. He explained it to me in the dark: both start out at the same moment, but one of them is a hare and the other a tortoise. The longer the way, the longer you have to wait for the tortoise.
+
+PROBLEM
+Falling rocks strike a long straight steel rail somewhere. A guard device sits at one end of the rail and must tell how far away the impact was. Devices at other places, cameras, and radio signals are not possible, and nobody knows when a rock will fall. How loud an impact is says nothing, since rocks have different weights. The device may contain a contact sensor on the rail and a microphone in the air. Sound travels fifteen times as fast in steel as in air.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: record the arrival of the impact through steel (first) and through the air (later); measure the time difference; it grows in proportion to distance; compute the distance from it with the known speeds.
+
+FAILS IF
+Second station; loudness; needing to know the moment of impact; only one of the two sound paths.
+
+KEY ELEMENTS
+1. vibration arriving through the steel
+2. measuring the time between the two arrivals
+3. sound arriving through the air
+
+--- LISTS ---
+
+=== Q0946 ===
+1. Place a contact sensor at the rail's end to detect the impact.  
+2. Install a microphone at the rail's end to capture the sound.  
+3. Measure the time delay between the sensor and microphone signals.  
+4. Calculate distance using the speed ratio of sound in steel and air.
+
+=== Q0947 ===
+1. Microphone detects sound wave in air.  
+2. Contact sensor detects sound wave in steel.  
+3. Time difference between signals is measured.  
+4. Speed ratio of sound in steel to air is used to calculate distance.
+
+=== Q0948 ===
+1. Sensor array detects seismic waves in steel and sound waves in air.  
+2. Time difference between signals calculates distance via speed ratio.  
+3. Microphone and contact sensor synchronized to measure delay.  
+4. Algorithm converts time delay into distance using 15:1 speed ratio.
+
+=== Q0949 ===
+1. Place a microphone at the guard device end to detect the impact sound.  
+2. Use a contact sensor on the rail to detect the impact vibration.  
+3. Measure the time difference between sound and vibration arrival.  
+4. Calculate distance using the known speed ratio of sound in steel and air.
+
+=== Q0950 ===
+1. Microphone detects sound in air.  
+2. Contact sensor detects sound in steel.  
+3. Time difference between signals is measured.  
+4. Speed ratio of sound in steel to air is used to calculate distance.
+
+=== Q0951 ===
+1. A contact sensor on the rail to detect the impact.  
+2. A microphone to capture the sound of the impact.  
+3. A timing system to measure the time between sensor and microphone signals.  
+4. A calculation to determine distance using the speed ratio of sound in steel and air.
+
+=== Q0952 ===
+1. Place a microphone and contact sensor at the rail end.  
+2. Measure the time difference between sound in steel and air.  
+3. Calculate distance using the speed ratio of sound in steel and air.  
+4. Use the time delay to determine the impact location.
+
+=== Q0953 ===
+1. Steel rail with contact sensor to detect seismic waves.  
+2. Air microphone to capture sound waves from the impact.  
+3. Timer to measure the time difference between signals.  
+4. Calculation using speed ratio to determine distance.
+
+=== Q0954 ===
+1. Install a seismic sensor on the steel rail to detect the impact.  
+2. Place a microphone nearby to capture the sound in the air.  
+3. Measure the time difference between the two signals.  
+4. Use the speed ratio of sound in steel to air to calculate distance.
+
+=== Q0955 ===
+1. Place a microphone at the guard device end of the rail.  
+2. Use a contact sensor to detect the impact on the rail.  
+3. Measure the time difference between sound arrival via air and steel.  
+4. Calculate distance using the speed ratio of sound in steel and air.
+
+=== Q0956 ===
+1. Install a seismic sensor on the steel rail to detect the impact.  
+2. Place a microphone outdoors to capture the sound of the impact.  
+3. Measure the time difference between seismic and sound signals.  
+4. Calculate distance using the known speed ratio of sound in steel and air.
+
+=== Q0957 ===
+1. Place a microphone and contact sensor at the rail's end.  
+2. Measure the time delay between the sound and the vibration.  
+3. Calculate distance using the ratio of sound speeds in steel and air.  
+4. Use the time difference to determine the impact location.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0958 ===
+A device measures the time difference between a seismic signal and a sound signal to determine distance. Since sound travels faster in steel than in air, the time delay reveals the distance. This works because the speed difference allows calculation of the distance based on the time it takes for each signal to reach the device.
+
+=== Q0959 ===
+A device measures the time difference between a sound wave traveling through steel and air. Since sound travels faster in steel, the time delay indicates the distance. This works because the speed ratio allows calculation of distance using the time difference.
+
+=== Q0960 ===
+A device measures the time difference between a sound wave traveling through steel and air. Since sound travels faster in steel, the time delay indicates the distance. This works because the speed ratio allows calculation of distance using the time difference.

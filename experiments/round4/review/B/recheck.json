@@ -1,0 +1,14 @@
+{
+ "U41": {
+  "problem": "打乱对应中仍有一条接近说得通：iron hoop=scratches kept closed by permanent compression（铁箍正是把裂纹压紧的原因）。S 和 R 无问题。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: iron hoop that wants to be small=bending load that must overcome the compression before the surface is pulled apart; wooden rim=scratches kept closed by permanent compression; cracks pressed shut=inside of the pane that cools and shrinks last; load having to beat the iron first=surfaces of the pane that are already stiff"
+ },
+ "U45": {
+  "problem": "打乱对应中仍有一条说得通：blanket on top=salt content increasing with depth（盐度梯度层正是隔热层；这是我上次给的排列没避开的）。S 和 R 无问题。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: glass of tea=salt content increasing with depth; sweeter toward the bottom=storage pond; too heavy to rise=still upper layer that keeps the heat in; blanket on top=dense bottom brine that does not rise though it is hot"
+ },
+ "U46": {
+  "problem": "打乱对应中仍有一条说得通：tennis balls=motionless lines where the bolts belong（来源最后就说坐到球所在的地方）。S 和 R 无问题。",
+  "fix": "Replace SHUFFLED CORRESPONDENCE with: heaving floor=loose grains such as sand or salt strewn on the plate; tennis balls=humming plate; flying up again and again=motionless lines where the bolts belong; rows along the seams=grains being thrown off the moving places"
+ }
+}

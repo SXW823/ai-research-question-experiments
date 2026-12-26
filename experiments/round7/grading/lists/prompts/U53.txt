@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U53
+
+SOURCE TEXT
+From grandmother's letters, 17 April 1912. We had been told to stay inside, but I had to fetch the milk. The path under the old beech was as usual covered with round spots of light. Then I stopped. They were not round any more! Hundreds of little sickles lay on the gravel, all of them curved toward the same side. Up in the leaves, the gaps were as irregular as ever. I held out my apron, and there were sickles on it too.
+
+PROBLEM
+During an eclipse, a school class wants to see the shape of the partly covered sun, and all thirty pupils at the same time. Looking at the sun is forbidden, even through filters. Lenses, mirrors, telescopes, cameras and electric devices are not available. The class has cardboard, needles, scissors, white paper and a dark room with a window on the sunny side.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: make a small hole in cardboard (or cover the window with a small opening); sunlight passing through the hole falls on white paper/wall at some distance in shade or the dark room; an image of the sun's (sickle) shape appears, visible to everybody. Larger distance makes a larger picture (optional).
+
+FAILS IF
+Looking at the sun, also through the hole; lenses, mirrors, filters, cameras; a large opening that only gives a bright patch of its own shape.
+
+KEY ELEMENTS
+1. white paper at some distance
+2. small needle hole in the cardboard
+
+--- LISTS ---
+
+=== Q0496 ===
+1. Cardboard cut into a sun shape to cast a silhouette.  
+2. White paper placed behind the cardboard to receive the shadow.  
+3. Needle punctured in the cardboard to let light pass through.  
+4. Dark room with a window to allow sunlight to illuminate the setup.
+
+=== Q0497 ===
+1. Cut a circular hole in cardboard to represent the sun.  
+2. Use a needle to pierce the cardboard where the eclipse occurs.  
+3. Place the cardboard with the hole in a dark room near the window.  
+4. Use white paper to capture the shadow of the eclipse on the wall.
+
+=== Q0498 ===
+1. Cut a small hole in a cardboard sheet to allow sunlight through.  
+2. Use a white paper to project the sun's image onto a wall or screen.  
+3. Position the cardboard with the hole to align the sun's image with the class.  
+4. Ensure all pupils face the projected image in a dark room with a window.
+
+=== Q0499 ===
+1. Cut a sun shape from white paper.  
+2. Poke holes in cardboard with needles.  
+3. Arrange cardboard over the window.  
+4. Use sunlight to project the sun’s image.
+
+=== Q0500 ===
+1. Cut a circular hole in a cardboard disk to mimic the sun's shape.  
+2. Use a needle to puncture the center of the hole to create a point source.  
+3. Place the cardboard disk in a dark room with a window facing the sun.  
+4. Position the disk so the sunlight passes through the hole and projects onto paper.
+
+=== Q0501 ===
+1. Cut slits in cardboard to form a lens-like shape.  
+2. Position cardboard with slits facing the window during eclipse.  
+3. Use white paper behind cardboard to project the sun’s image.  
+4. Ensure all students view the projected image from the same spot.
+
+=== Q0502 ===
+1. Cut a circular hole in a cardboard disk.  
+2. Pin the disk to a white paper sheet.  
+3. Place the paper on a dark surface near the window.  
+4. Use a needle to puncture the disk where the sun will be.
+
+=== Q0503 ===
+1. Cut a small hole in a cardboard sheet.  
+2. Place the cardboard with the hole in the dark room.  
+3. Position the cardboard so the hole faces the window.  
+4. Have pupils look through the hole at the sun's image.
+
+=== Q0504 ===
+1. Use cardboard to create a shape matching the sun's outline.  
+2. Arrange needles to form gaps resembling the eclipse's coverage.  
+3. Place white paper under the setup to capture the shadow pattern.  
+4. Position the dark room with a window to allow sunlight to pass through.
+
+=== Q0505 ===
+1. Cut out a circular cardboard disk to represent the sun.  
+2. Use a needle to poke holes in the disk to simulate the eclipse.  
+3. Place the disk on white paper in the dark room.  
+4. Shine light through the window onto the paper to create the shadow.
+
+=== Q0506 ===
+1. Cut a small hole in a cardboard circle to project sunlight.  
+2. Use white paper to capture the sun's image on a dark surface.  
+3. Position the cardboard with the hole facing the window and the paper on the floor.  
+4. Have students gather around the paper to see the sun's shape.
+
+=== Q0507 ===
+1. Use a small hole to project a sun-like shape onto paper.  
+2. Arrange cardboard to block part of the projected light.  
+3. Place white paper where the shadow falls on the dark room.  
+4. Ensure the hole and paper are aligned with the window's light.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0508 ===
+The key mechanism involves creating shadows that mimic the sun's shape when partially covered. By using light sources and objects to cast shadows on a surface, the eclipse's appearance can be simulated without direct viewing.
+
+=== Q0509 ===
+The key mechanism involves creating shadows that show the shape of the sun. By arranging objects to cast shadows on a surface, the eclipse's partial coverage can be visualized. The shadows reveal the sun's shape through the gaps and curves caused by the eclipse.
+
+=== Q0510 ===
+The key mechanism involves using light shadows to create a silhouette of the sun. By observing how light passes through objects, the shape of the sun can be projected and viewed safely. This works because light casts shadows that reveal the sun's outline without direct exposure.

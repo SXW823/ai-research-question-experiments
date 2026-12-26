@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U40
+
+PROBLEM
+A thin-walled light tube, ten meters long, serves as the arm of a crane. When it is bent, it always fails in the same way: long before the material tears, the round cross-section is squashed flat at one place, and there it kinks. The arm may become at most five percent heavier. A thicker wall over the entire length would be too heavy, a filling of foam too, and the outside diameter must stay the same. The inside of the tube is accessible during construction.
+
+PASS CRITERIA
+Required: put thin cross-walls, discs or stiffening rings inside the tube at regular intervals; they keep the cross-section round and thereby prevent flattening and kinking, with little additional weight.
+
+FAILS IF
+Thicker wall everywhere, complete filling, larger diameter; only lengthwise ribs with no support of the round shape; stronger material only.
+
+=== Q0253 ===
+How it works: Remove internal supports to allow full flattening without obstruction.  
+Why it works: By eliminating internal supports, the tube can bend without resistance, preventing the cross-section from squashing flat.  
+How it meets the restrictions: It avoids adding weight, maintains the outside diameter, and uses the accessible interior for modifications.
+
+=== Q0254 ===
+How it works: Insert a flexible, high-strength fiber mesh inside the tube, wrapped tightly around the inner circumference.  
+Why it works: The mesh provides structural support, preventing localized buckling by distributing stress evenly.  
+How it meets the restrictions: The mesh adds minimal weight, maintains the outside diameter, and allows access for construction.
+
+=== Q0255 ===
+How it works: Insert rigid, lightweight partitions inside the tube to prevent localized buckling.  
+Why it works: Partitions maintain structural integrity by distributing stress evenly, preventing the cross-section from squashing flat.  
+How it meets the restrictions: Partitions add minimal weight, preserve the outside diameter, and allow access to the inside for installation.
+
+=== Q0256 ===
+How it works: Install flexible joints at critical bending points.  
+Why it works: Flexible joints allow the tube to bend without flattening, distributing stress evenly and preventing kinking.  
+How it meets the restrictions: Joints do not add significant weight, maintain the outside diameter, and are accessible for installation.
+
+=== Q0257 ===
+How it works: Insert a rigid, lightweight internal frame into the tube, spaced at intervals. The frame prevents localized buckling by maintaining the tube's round cross-section.  
+Why it works: The frame distributes stress evenly, preventing the tube from squashing flat. It supports the tube's structure without adding significant weight.  
+How it meets the restrictions: The frame is lightweight, doesn't increase the outside diameter, and allows access to the inside for installation.
+
+=== Q0258 ===
+How it works: Apply a thin layer of composite material over the inner surface of the tube.  
+Why it works: The composite material strengthens the inner structure, preventing localized deformation by distributing stress more evenly and reinforcing the tube's ability to resist buckling.  
+How it meets the restrictions: It adds minimal weight, maintains the outside diameter, and is applied to the accessible inner surface.
+
+=== Q0259 ===
+How it works: Apply a flexible foam core inside the tube to prevent cross-sectional flattening.  
+Why it works: The foam core fills the hollow space, providing internal support that prevents the cross-section from squashing flat. This addresses the failure mode by maintaining the tube's round shape under bending.  
+How it meets the restrictions: The foam is lightweight, does not increase the outside diameter, and is applied internally during construction, adhering to weight and diameter constraints.
+
+=== Q0260 ===
+How it works: Thin discs are placed at regular intervals inside the tube to prevent it from squashing flat.  
+Why it works: The discs provide structural support, preventing localized deformation by distributing stress evenly.  
+How it meets the restrictions: The discs are thin and lightweight, keeping the total weight under five percent. They are installed inside the tube, maintaining the outside diameter and allowing access during construction.
+
+=== Q0261 ===
+How it works: Embed rigid, spaced ribs along the tube's length.  
+Why it works: The ribs prevent the cross-section from flattening by providing structural support, allowing controlled bending without kinking.  
+How it meets the restrictions: Ribs are lightweight and do not increase the outside diameter, adhering to the weight and size constraints.
+
+=== Q0262 ===
+How it works: Thin discs are placed at regular intervals inside the tube to prevent it from squashing flat.  
+Why it works: The discs provide structural support, preventing the cross-section from flattening by distributing stress evenly.  
+How it meets the restrictions: The discs are lightweight and fit within the tube’s diameter, avoiding weight increase and maintaining the outside diameter.
+
+=== Q0263 ===
+How it works: Insert metal ribs spaced every two meters along the tube's length and coat them with a flexible, high-strength polymer composite.  
+Why it works: The ribs prevent localized buckling by providing structural support, while the composite allows flexibility and strength.  
+How it meets the restrictions: Ribs are lightweight and spaced to avoid excessive weight; the composite ensures the outside diameter remains unchanged.
+
+=== Q0264 ===
+How it works: Thin discs are inserted at regular intervals inside the tube to prevent it from squashing flat.  
+Why it works: The discs provide structural support, preventing the tube from collapsing under bending stress by distributing the load evenly.  
+How it meets the restrictions: The discs are lightweight and fit within the existing inside diameter. They do not increase the outside diameter, and the tube remains thin-walled and light.

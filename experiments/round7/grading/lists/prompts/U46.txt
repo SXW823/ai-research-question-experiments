@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U46
+
+SOURCE TEXT
+Village fair, the bouncy castle. Twenty children were jumping, and the smallest had tipped a bucket of tennis balls in among them. Wherever the floor heaved, the balls flew up, came down somewhere, and flew up again. I sat beside it with my coffee and watched. After a quarter of an hour, no ball was flying any more. They all lay in two long rows, along the seams where the floor is tied down. Nobody had put them there. "If you want to sit in peace," said my mother, "sit down where the balls are."
+
+PROBLEM
+A thin metal plate in a machine hums loudly at one fixed frequency. Heavy bolts for holding it are to be put only at places which do not move during the humming, so that they neither rattle loose nor change the vibration. Where these places are cannot be calculated, since the plate has an irregular shape. Measuring instruments, cameras, lasers and touching with the hand are not available. The plate can be laid level and made to hum at will. Ordinary household materials are at hand.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: strew fine loose grains (sand, salt, sugar) on the level plate; let it hum at its frequency; grains bounce away from moving places and collect at places that do not move (nodal lines); put the bolts there.
+
+FAILS IF
+Calculation, measuring instruments, touching; placing the bolts where the grains have disappeared; bolts at the center or edge by guess.
+
+KEY ELEMENTS
+1. grains being thrown off the moving places
+2. loose grains such as sand or salt strewn on the plate
+
+--- LISTS ---
+
+=== Q1021 ===
+1. Attach a string to the metal plate and tie the other end to a fixed point.  
+2. Strike the plate to find its natural resonant frequency.  
+3. Place the plate on a flat surface and hum it at the determined frequency.  
+4. Identify nodes where the plate remains still and place bolts there.
+
+=== Q1022 ===
+1. Mark nodes where vibrations stop when the plate is tapped.  
+2. Use a string to trace the plate's natural resonance pattern.  
+3. Identify still points by observing where the plate doesn't move.  
+4. Secure bolts only at points where the plate remains fixed.
+
+=== Q1023 ===
+1. Place chalk dust on the plate to mark vibration points.  
+2. Hum the plate at its fixed frequency continuously.  
+3. Observe where dust remains still during humming.  
+4. Mark those spots as stable locations for bolts.
+
+=== Q1024 ===
+1. Mark nodes where vibrations stop when tapping the plate.  
+2. Use a string and ruler to find resonance points by matching hum frequency.  
+3. Secure bolts at points where the plate doesn't vibrate when struck.  
+4. Test each bolted point by humming and listening for silence.
+
+=== Q1025 ===
+1. Place the metal plate on a flat surface to ensure even vibration.  
+2. Mark the plate with dots or lines to track movement during vibration.  
+3. Use a thin, flexible material to detect areas without movement.  
+4. Identify and mark spots where the material remains still during vibration.
+
+=== Q1026 ===
+1. Tap the plate to find nodes where it doesn't vibrate.  
+2. Mark spots where the plate remains still when tapped.  
+3. Place bolts at marked spots where vibration stops.  
+4. Test by humming the plate and checking stability.
+
+=== Q1027 ===
+1. Place the plate on a flat, rigid surface to ensure stability.  
+2. Use a thin, flexible string to trace the vibration pattern.  
+3. Mark points where the string remains taut during vibration.  
+4. Install bolts only at marked points where the string does not move.
+
+=== Q1028 ===
+1. Mark the plate's nodal points by placing objects where it doesn't vibrate.  
+2. Use a thin, flexible material to detect still areas under the hum.  
+3. Lay the plate on a flat surface to ensure consistent vibration patterns.  
+4. Repeat the process to confirm stable points for bolt placement.
+
+=== Q1029 ===
+1. Place the plate on a flat surface to ensure it hums at its natural frequency.  
+2. Mark the plate with dots or lines where the vibrations are most intense.  
+3. Use a string or thread to trace the path of the vibrations across the plate.  
+4. Identify nodes where the string does not move and install bolts there.
+
+=== Q1030 ===
+1. Mark nodes where vibrations stop when tapping the plate.  
+2. Use a string and ruler to find resonance points by adjusting length.  
+3. Place bolts at spots where the plate remains still when shaken.  
+4. Test each bolted spot by humming and checking for movement.
+
+=== Q1031 ===
+1. Place the plate on a flat surface to ensure it hums at its natural frequency.  
+2. Mark the plate with chalk to identify areas for bolt placement.  
+3. Tap the plate with a metal rod to find nodes of stationary vibration.  
+4. Install bolts only at the marked nodes where vibration stops.
+
+=== Q1032 ===
+1. Place chalk powder on the plate to track vibrations.  
+2. Hum the plate at its fixed frequency continuously.  
+3. Observe where the powder remains still over time.  
+4. Mark those spots as stable, non-vibrating locations.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1033 ===
+The key mechanism involves using a vibrating object to identify stationary points. By observing where vibrations do not affect the object, one can determine stable locations. This works because stationary points do not alter the vibration, allowing bolts to be placed safely. (60 words)
+
+=== Q1034 ===
+The key mechanism involves using a resonant frequency to identify stationary points on an object. By exciting the object at its natural frequency, nodes (points of minimal vibration) are identified, where bolts can safely be placed without affecting the vibration.
+
+=== Q1035 ===
+The key mechanism involves using a vibrating object to identify stationary points. By observing where vibrations do not affect the object, one can determine stable areas. This works because stationary points do not move with the vibration, allowing bolts to be placed safely. (60 words)

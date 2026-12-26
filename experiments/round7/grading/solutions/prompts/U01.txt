@@ -1,0 +1,92 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U01
+
+PROBLEM
+Sixty gliding drones search a huge steppe for injured animals. Each drone can recognize an animal only within one kilometer, but it can see another drone, and whether that drone is circling down, from six kilometers away. Radio, maps and a control center are not available. Because the drones are spread widely, a found animal is at present visited only by its finder, although about ten drones with supplies are needed at each animal.
+
+PASS CRITERIA
+Required: each drone watches the neighboring drones it can see; when a neighbor circles down, it flies toward that place; its own changed flight or descent is in turn seen by drones farther away, so the news spreads from drone to drone without radio. Optional: a rule that limits the number to about ten.
+
+FAILS IF
+Radio, central control or maps; only drones that see the animal themselves react; all drones permanently fly close together.
+
+=== Q0469 ===
+How it works: Drones use predefined search patterns to cover the steppe, circling and scanning areas. They communicate via radio to relay locations and coordinate movements. When a drone detects an animal, it alerts others, which then move to the area. Drones with supplies are dispatched to the location.
+
+Why it works: Predefined patterns ensure coverage, while radio communication allows coordination. Drones can detect each other and animals within range, enabling efficient response.
+
+How it meets the restrictions: No external systems are needed; drones self-coordinate. Supply drones are sent only when needed, ensuring resources are used efficiently.
+
+=== Q0470 ===
+How it works: Drones use visual sensors to detect animals within one km, circling if an animal is found. Upon detecting an animal, drones relay location data via radio to a base station, which coordinates movements. Drones follow a protocol to move toward the animal, with others circling to ensure coverage.
+
+Why it works: The protocol ensures efficient coverage and communication, while the base station coordinates to prevent conflicts and ensures multiple drones reach the site.
+
+How it meets the restrictions: Radio is used for communication, maps are not needed, and the base station monitors activity without requiring a control center. Drones can see each other from 6 km, enabling coordination.
+
+=== Q0471 ===
+How it works: Drones use visible descent as a signal, circling down when they detect an injured animal. Neighboring drones react by adjusting their flight paths to follow the descending drone, creating a chain reaction that gathers more drones around the animal.  
+Why it works: The behavior mimics vultures, where one drone's descent signals others, ensuring efficient aggregation. Drones can identify the animal within range and coordinate without communication.  
+How it meets the restrictions: No radio or maps are needed. Drones rely on visual cues and relative motion, adhering to the steppe's vastness and limited communication.
+
+=== Q0472 ===
+How it works: Drones use visual recognition to detect animals and other drones. Upon finding an animal, drones circle the target, sharing location via visual signals. New drones adjust their path to join the circling group, ensuring coverage.  
+Why it works: Visual signaling allows drones to share location and target info without radio. Circling ensures all drones approach the target, enabling coordinated coverage.  
+How it meets the restrictions: No radio or maps are needed. Drones rely on visual cues and pre-set rules to follow nearest drone, ensuring efficient coverage and coordination.
+
+=== Q0473 ===
+How it works: Drones use visual recognition to detect animals within 1 km and share positions via pre-programmed communication. When a drone spots an animal, it sends a signal to nearby drones, which then circle toward the animal. Once a drone reaches the animal, others follow, ensuring coverage.
+
+Why it works: Visual recognition and pre-programmed communication allow drones to locate and share animal positions without external systems. Circulating drones ensure multiple drones can respond to an animal, meeting the ten-drones-per-animal requirement.
+
+How it meets the restrictions: No radio or maps are needed; drones rely on visual cues and pre-set protocols. Communication is limited to visual and pre-programmed signals, ensuring no external infrastructure is required.
+
+=== Q0474 ===
+How it works: Drones use motion sensors to detect animal movement and share locations via radio. When an animal is detected, drones circle it, adjusting positions based on real-time communication. Once confirmed injured, drones deploy supply drops.
+
+Why it works: Real-time communication allows drones to coordinate circling, ensuring coverage. Motion sensors enable detection from distance. Supply drops ensure aid reaches the animal once confirmed.
+
+How it meets the restrictions: No external radio or maps needed. Drones self-coordinate without control center. Supply drops ensure ten drones per animal.
+
+=== Q0475 ===
+How it works: Drones use visual recognition to detect animals within 1 km and share location data via radio signals to coordinate movements. When a drone spots an animal, it alerts nearby drones, which form a "search circle" to confirm the animal's location.  
+Why it works: Radio signals allow drones to communicate and share information, enabling efficient search patterns and reducing redundant searches.  
+How it meets the restrictions: Drones operate within 1 km of animals, use radio for communication, and avoid reliance on external systems, adhering to the problem constraints.
+
+=== Q0476 ===
+How it works: Drones follow a protocol to search in a spiral pattern, relaying visual data to nearby drones. When a drone detects an animal, it circles down and alerts others. Drones with supplies are dispatched to assist once the animal is located.
+
+Why it works: The spiral search ensures coverage, while drone-to-droner communication shares locations and findings. The protocol mimics vulture behavior, ensuring no animal is left unobserved.
+
+How it meets the restrictions: No radio or maps are needed; drones use visual recognition and shared location data. Supply drones are sent only after an animal is found, ensuring efficient resource use.
+
+=== Q0477 ===
+How it works: Drones use visual recognition to detect animals within one km and relay signals to nearby drones via line-of-sight. When a drone spots an animal, it sends a signal, prompting others to circle and approach. Once confirmed, the drone marks the animal's location and alerts the nearest drone to assist.
+
+Why it works: Visual signals allow drones to communicate and coordinate without radio, using line-of-sight for reliable transmission. This ensures efficient coverage and confirmation of animal locations.
+
+How it meets the restrictions: No radio or maps are needed. Drones can see each other and animals within range, and only the nearest drone assists, meeting the requirement of ten drones per animal.
+
+=== Q0478 ===
+How it works: Drones use pre-programmed search patterns to cover the steppe efficiently. They detect animal movement with motion sensors and relay sightings via a communication protocol to nearby drones. When an animal is found, drones circle it, passing the location to others, ensuring coverage.  
+Why it works: The protocol allows drones to share sightings, mimicking vulture behavior, ensuring no animal is left unobserved. Motion sensors detect injuries within range, triggering coordinated responses.  
+How it meets the restrictions: No radio or maps are needed; drones rely on visual and sensor data. Pre-programmed patterns and peer-to-peer communication ensure coverage without a control center.
+
+=== Q0479 ===
+How it works: Drones use visible descent as a signal, circling down when they detect an injured animal. Neighboring drones react by following the descent, creating a chain reaction that attracts more drones to the location.  
+Why it works: The visible descent signals the presence of an animal, and drones can detect this from six kilometers away. The chain reaction ensures multiple drones converge on the animal efficiently.  
+How it meets the restrictions: No radio or maps are needed; drones rely on visual cues and neighbor behavior. The system ensures multiple drones reach the animal without requiring a control center.
+
+=== Q0480 ===
+How it works: Drones use visual recognition of neighbors' flight patterns to detect changes, triggering collective descent toward potential animal locations.  
+Why it works: Similar to vultures, drones react to neighbors' descent, spreading out to cover more area and converging on signals, ensuring efficient search.  
+How it meets the restrictions: No radio or maps, relying on visual cues and flight behavior. Drones gather at animals, allowing shared resource use without interference.

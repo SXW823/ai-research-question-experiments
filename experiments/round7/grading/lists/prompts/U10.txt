@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U10
+
+SOURCE TEXT
+Treadmill experiment, student's report. We expected the kangaroo to breathe harder the faster it went. It did not. Above a certain pace the consumption of oxygen hardly rose at all. The explanation hangs at the back of its leg: a tendon as thick as a finger. When the animal comes down, the tendon is stretched. It then snaps short again and throws the animal upward. The muscle merely holds the end of it and adds a little.
+
+PROBLEM
+A two-legged robot travels across open country by hopping. In each landing, its motors brake the fall, and for each takeoff they must do the entire work again, so the battery is empty after a kilometer. The robot must continue to hop, at the same height and pace. Wheels and a larger battery are ruled out. The motors are already as efficient as possible, and using them as generators during landing has been tried and returns almost nothing, but the construction of the legs may be changed freely.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: put an elastic element (spring, elastic tendon) in the legs, which is loaded by the landing and gives back the energy in the next takeoff; motors only replace the losses or hold/tune the spring.
+
+FAILS IF
+Larger battery, wheels, lower hops; only better motors; only recovering energy electrically through the motors; cushioning that absorbs the energy and turns it into heat.
+
+KEY ELEMENTS
+1. spring in the leg
+2. landing that loads the spring
+3. return of the energy at takeoff
+
+--- LISTS ---
+
+=== Q0631 ===
+1. Elastic tendon attached to legs to store energy on landing.  
+2. Muscles act as anchors to release stored energy on takeoff.  
+3. Legs designed for efficient energy transfer during hops.  
+4. Consistent hop height and pace to maintain energy rhythm.
+
+=== Q0632 ===
+1. Elastic leg tendons to store and release energy during hops.  
+2. Counterweighted legs to reduce muscle work during landings.  
+3. Shock-absorbing joints to minimize energy loss on impact.  
+4. Precise timing of motor activation for efficient takeoff.
+
+=== Q0633 ===
+1. Use lightweight carbon fiber legs for reduced energy per hop.  
+2. Install elastic energy storage in leg joints for rebound efficiency.  
+3. Implement a regenerative braking system during landings.  
+4. Design a modular battery system for efficient energy distribution.
+
+=== Q0634 ===
+1. Tendon-like energy storage in leg structure  
+2. Stretching on landing to store kinetic energy  
+3. Snapping back to propel upward with minimal motor work  
+4. Reusing stored energy for each takeoff instead of continuous motor power
+
+=== Q0635 ===
+1. Elastic tendons in legs to store and release energy during hops.  
+2. Counterweighted leg joints to reduce motor work during landing.  
+3. Energy recovery system to capture kinetic energy on landing.  
+4. Optimized hop height and frequency to match energy output.
+
+=== Q0636 ===
+1. Elastic tendons in legs to store and release energy during hops.  
+2. Lightweight composite materials for leg construction.  
+3. Energy recovery system during landing to recharge battery.  
+4. Optimized hop height and pace to maximize energy efficiency.
+
+=== Q0637 ===
+1. Flexible tendon-like material in legs to store and release energy.  
+2. Energy recovery system during landing to capture kinetic energy.  
+3. Lightweight yet strong composite materials for leg construction.  
+4. Optimized hopping rhythm to match energy storage and release cycles.
+
+=== Q0638 ===
+1. Use lightweight carbon fiber legs for reduced energy expenditure.  
+2. Install energy recovery springs in leg joints during landing.  
+3. Implement a pendulum mechanism for efficient hopping motion.  
+4. Design a low-friction surface for minimal energy loss per hop.
+
+=== Q0639 ===
+1. Elastic tendon attached to legs to store energy on landing.  
+2. Muscle-driven mechanism to release stored energy on takeoff.  
+3. Controlled landing height to maximize energy recovery.  
+4. Reusable energy storage system to minimize battery drain.
+
+=== Q0640 ===
+1. Elastic tendons in legs to store and release energy during hops.  
+2. Counterweight system to reduce motor work during landings.  
+3. Optimized hop height to match energy expenditure with recovery.  
+4. Adjustable leg stiffness for efficient energy transfer during takeoff.
+
+=== Q0641 ===
+1. Use lightweight carbon fiber legs for reduced energy expenditure.  
+2. Install energy recovery springs in leg joints during landing.  
+3. Implement a pendulum mechanism for efficient hopping motion.  
+4. Design a low-friction surface for minimal energy loss per hop.
+
+=== Q0642 ===
+1. Elastic leg tendons to store and release energy during hops  
+2. Lightweight composite materials for reduced energy consumption  
+3. Energy recovery system during landing to recharge batteries  
+4. Optimized hop height and frequency for efficient energy use
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0643 ===
+The key mechanism is using a tendon-like structure to store and release energy during movement. It stretches on landing, storing energy, and snaps back to propel upward, reducing the work needed from motors. This makes movement more efficient by utilizing stored energy rather than continuous motor effort.
+
+=== Q0644 ===
+The key mechanism is using a tendon-like structure to store and release energy during movement. It stretches on landing, storing energy, and snaps back to propel upward, reducing the work needed from muscles. This makes movement more efficient by recycling energy.
+
+=== Q0645 ===
+The key mechanism involves using a tendon-like structure to store and release energy during movement. When landing, the tendon absorbs the impact, and when taking off, it releases stored energy, reducing the need for continuous power and improving efficiency.

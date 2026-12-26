@@ -1,0 +1,92 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U69
+
+PROBLEM
+A robot with one single flat, soft foot is to crawl up a smooth vertical wall. It can move strips of the foot slightly forward one after another, but may never lift any part of it. Suction cups, magnets, claws, and several legs are ruled out. If the foot is glued on, it does not move; if it is oiled, the robot slides down. It is allowed to spread a thin layer of any harmless substance under the foot.
+
+PASS CRITERIA
+Required: a substance (gel) that is firm under small load but flows when sheared strongly, and becomes firm again quickly at rest; only a narrow strip (wave) of the foot at a time moves quickly, liquefying the gel there; the remaining larger area rests on firm gel and holds the robot; strips move in turn.
+
+FAILS IF
+Suction, magnets, claws, lifting; permanent glue or permanent lubricant; moving the whole foot at once.
+
+=== Q829 ===
+How it works: A gel layer is spread under the robot's flat foot. When the foot moves forward, the gel liquefies, allowing the robot to slide up the wall. As the foot stops, the gel solidifies, creating a sticky surface to hold the robot in place.  
+Why it works: The gel transitions between solid and liquid states, providing both adhesion and mobility. This mimics the behavior of a slug's slime, enabling the robot to climb without lifting its foot.  
+How it meets the restrictions: The gel is harmless, no suction cups or magnets are used, and the foot never lifts. The substance is spread under the foot, allowing controlled movement up the wall.
+
+=== Q830 ===
+How it works: The robot spreads a thin layer of a substance similar to slug slime under its foot. This substance transitions between a gel-like and liquid state when pressure is applied.
+
+Why it works: The gel-like state provides adhesion, allowing the robot to crawl upward, while the liquid state reduces friction, enabling controlled sliding. The substance's phase change mimics the slug's slime, adapting to movement needs.
+
+How it meets the restrictions: The substance is harmless, non-lifting, and allows controlled movement without suction, magnets, or legs. It adheres without glue and slides when oiled, meeting all constraints.
+
+=== Q831 ===
+How it works: The robot applies a thin layer of a hydrophobic substance under its foot, creating a water-repellent surface. As the robot moves, the foot's slight forward movement causes the hydrophobic layer to interact with the wall's surface, generating a controlled adhesion effect through capillary action and surface tension.
+
+Why it works: The hydrophobic layer reduces surface wetting, allowing the foot to maintain contact with the wall through molecular forces, enabling the robot to climb without lifting its foot.
+
+How it meets the restrictions: The substance is harmless, non-slip, and does not involve suction, magnets, or claws, adhering to all given constraints.
+
+=== Q832 ===
+How it works: A gel layer is spread under the foot, creating a thin, adhesive layer that allows the robot to stick to the wall. The robot moves a narrow strip of its foot forward, liquefying the gel to create a stronger bond, then pulls the foot forward.  
+
+Why it works: The gel provides a controlled, adjustable adhesion force, allowing the robot to climb without lifting its foot. Liquefying the gel enhances adhesion temporarily, enabling movement.  
+
+How it meets the restrictions: No suction cups, magnets, or claws are used. The gel is harmless, and the foot never lifts. The solution uses only the flat foot and allowed substances.
+
+=== Q833 ===
+How it works: A gel layer is spread under the foot, creating a thin, sticky surface. The robot moves a narrow strip forward, liquefying the gel to create a temporary adhesive bond. The flat foot remains in contact with the wall, using the gel's viscosity to grip the surface.
+
+Why it works: The gel provides a controlled, adhesive force without lifting the foot. Liquefying the gel allows for controlled movement and retraction, enabling the robot to climb smoothly.
+
+How it meets the restrictions: No suction cups, magnets, or claws are used. The foot never lifts, and the gel is harmless. The solution uses only the flat foot and a controlled substance under it.
+
+=== Q834 ===
+How it works: The robot spreads a thin layer of microstatic powder under its foot, creating tiny static charges that grip the wall.  
+Why it works: The static charges generate a frictional force that holds the foot against the wall, allowing the robot to crawl upward without sliding.  
+How it meets the restrictions: The powder is harmless, non-lifting, and does not involve suction, magnets, or claws, adhering to all constraints.
+
+=== Q835 ===
+How it works: The robot spreads a thin layer of a gel-like substance under its foot, similar to slug slime. The gel transitions between a jelly-like state and a fluid state when pressure is applied.
+
+Why it works: The gel's phase change allows the foot to stick to the wall in a jelly state for traction and slide in a fluid state when moving forward, mimicking the slug's ability to adhere and move.
+
+How it meets the restrictions: The substance is harmless, no lifting, no suction or magnets, and the foot remains flat and soft.
+
+=== Q836 ===
+How it works: The robot applies a thin layer of a hydrophobic substance under its foot, creating a water-repellent surface. As the robot moves, the foot's slight forward movement causes the hydrophobic layer to interact with the wall's surface, generating a controlled adhesion effect through capillary forces.
+
+Why it works: The hydrophobic layer reduces surface tension, allowing the foot to maintain contact with the wall through molecular attraction and capillary action, which provides sufficient friction without requiring physical attachments.
+
+How it meets the restrictions: The substance is harmless, non-lifting, and allows controlled movement without sliding or sticking. It adheres to all constraints by using a passive, non-mechanical method.
+
+=== Q837 ===
+How it works: A gel layer is spread under the foot, creating a thin, adhesive layer. The robot moves a narrow strip of its foot forward, liquefying the gel to create a temporary, strong bond with the wall. Resting areas on the wall help maintain contact.
+
+Why it works: The gel provides a flexible, adjustable adhesive force that can be controlled by liquefying it. The narrow strip allows for controlled movement without lifting the foot, and the gel's properties prevent sliding.
+
+How it meets the restrictions: No suction cups, magnets, or claws are used. The gel is harmless, and the foot never lifts. The solution uses only the flat foot and allowed substances.
+
+=== Q838 ===
+How it works: A gel layer is spread under the robot's flat foot. When the foot moves forward, the gel liquefies, allowing the robot to slide up the wall. Upon stopping, the gel solidifies, holding the robot in place.  
+Why it works: The gel transitions between solid and liquid states, providing both adhesion and lubrication. This allows the robot to move without lifting its foot or using suction, magnets, or claws.  
+How it meets the restrictions: The gel is harmless, the foot never lifts, and the robot moves by sliding, not by lifting or using external attachments.
+
+=== Q839 ===
+How it works: A gel layer is spread under the robot's flat foot. When the foot moves forward, the gel liquefies, allowing the robot to slide up the wall. Upon stopping, the gel solidifies, holding the robot in place.  
+Why it works: The gel transitions between solid and liquid states, providing both adhesion and mobility. This mimics the slug's slime, enabling controlled movement without lifting the foot.  
+How it meets the restrictions: The gel is harmless, no suction cups or magnets are used, and the foot remains in contact with the wall throughout movement.
+
+=== Q840 ===
+How it works: The robot spreads a thin layer of a substance similar to slug slime under its foot. This substance transitions between a gel-like and liquid state when pressure is applied.  
+Why it works: The gel-like state provides adhesion, allowing the robot to crawl upward, while the liquid state reduces friction, enabling controlled movement.  
+How it meets the restrictions: The substance is harmless, doesn't require lifting the foot, and avoids suction, magnets, or claws. It mimics the slug's ability to stick and slide.

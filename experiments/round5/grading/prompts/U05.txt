@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U05
+
+PROBLEM
+A thin trickle of water, about one liter a minute, flows steadily into a tank beside an animal stable. The gutter in the stable gets clean only when 100 liters rush through it at once. This should happen again and again, by itself, day and night. Electricity, motors, valves, floats, tipping parts and people are ruled out. Only the shape of the tank and rigid pipes may be chosen.
+
+PASS CRITERIA
+Required: a siphon, that is, an outlet pipe starting near the bottom of the tank, rising to a bend at the desired full level and then descending to below the tank's bottom or outlet; when the water passes the bend the siphon starts and empties the tank in a rush; when air enters it stops, and slow filling begins again.
+
+FAILS IF
+Valves, floats, tipping buckets, electricity; a simple overflow, which passes only a trickle; a hole in the bottom that drains continuously.
+
+=== Q889 ===
+How it works: The tank is shaped like a mountain hollow, with a bend in the outlet pipe at the full level. Water flows steadily into the tank at one liter per minute. When the water level reaches the bend, it suddenly flushes the gutter with 100 liters.  
+Why it works: The bend creates a sudden pressure change, causing the water to rush out when the level is high, mimicking the spring's behavior.  
+How it meets the restrictions: Only the tank shape and rigid pipes are used, no electricity or mechanical parts.
+
+=== Q890 ===
+How it works: A tank is shaped like a mountain hollow, with a narrow inlet for the thin trickle. A pipe rises vertically from the tank, ending in a horizontal outlet. When water accumulates, it climbs the pipe, reaching the top, then rushes out in a surge.
+
+Why it works: The water rises in the pipe until it reaches the top, then flows out suddenly, creating the 100-liter surge. The shape and pipe design mimic the mountain's hollow, triggering the flow without external control.
+
+How it meets the restrictions: Only the tank shape and rigid pipes are used. No electricity, motors, or valves. The surge happens naturally as water fills and empties the system.
+
+=== Q891 ===
+How it works: The tank is shaped like a hollow in a mountain, with a pipe outlet at the full level, forming a bend. Water flows steadily into the tank. When the water level rises to the bend, it surges through the outlet, creating a sudden flush.  
+Why it works: The bend in the pipe acts as a natural check valve. As water fills the tank, it builds pressure until it overcomes the bend, causing a sudden release.  
+How it meets the restrictions: No electricity or mechanical parts. Only the tank shape and rigid pipes are used.
+
+=== Q892 ===
+How it works: The tank is shaped like a mountain hollow, with a bend in the outlet pipe at the full level. Water flows steadily into the tank at one liter per minute. When the water level reaches the bend, it suddenly flushes the gutter, cleaning it.  
+Why it works: The shape of the tank and the bend in the outlet pipe create a natural siph effect. Once the water level rises to the bend, it overflows, creating a sudden flush.  
+How it meets the restrictions: Only the tank shape and rigid pipes are used. No electricity, motors, or valves. The cycle repeats day and night naturally.
+
+=== Q893 ===
+How it works: A tank is built with a narrow inlet and a wide outlet. Water flows steadily into the tank. As the water level rises, it eventually reaches the outlet pipe's bend, forcing a sudden rush through the gutter.  
+Why it works: The water climbs the outlet pipe's bend, creating a sudden surge when the tank is full. This mimics the mountain's hollow, where water flows steadily until it overcomes the bend.  
+How it meets the restrictions: Only the tank shape and rigid pipes are used. No electricity, motors, or valves. The cycle repeats naturally as water fills and empties.
+
+=== Q894 ===
+How it works: The tank is shaped like a mountain hollow, with a bend in the outlet pipe at the full level. Water flows steadily into the tank at one liter per minute. When the water level reaches the bend, it suddenly flushes the gutter with 100 liters.  
+Why it works: The bend forces water to rise to the elbow level, then flows rapidly, mimicking the spring's behavior.  
+How it meets the restrictions: Only the tank shape and rigid pipes are used, no electricity or mechanical parts.
+
+=== Q895 ===
+How it works: The tank is shaped like a hollow in a mountain, with a pipe outlet at the full level, forming a bend. Water flows steadily into the tank. When the water level rises to the bend, it forces a sudden rush through the gutter.
+
+Why it works: The water climbs to the bend, then flows rapidly through the gutter, mimicking the spring's behavior. Once the water level drops, the trickle resumes.
+
+How it meets the restrictions: Only the tank shape and rigid pipes are used. No electricity or mechanical parts. The cycle repeats naturally as water levels rise and fall.
+
+=== Q896 ===
+How it works: A tank is shaped like a cone, with the narrowest point at the top. Pipes feed water into the cone, and a small inlet at the bottom allows water to flow into the tank. As water fills the cone, it rises until it reaches the narrowest point, creating a sudden surge that flows through the gutter.
+
+Why it works: The cone shape causes water to rise rapidly to the narrowest point, where the pressure is highest, creating a sudden, powerful flow that clears the gutter.
+
+How it meets the restrictions: Only the tank shape and rigid pipes are used; no electricity, motors, or valves. The flow is self-regulating and repeats daily.
+
+=== Q897 ===
+How it works: A series of inverted U-shaped pipes are installed along the tank's side, connected to the water source. As water flows in, it fills the pipes, creating a pressure differential that forces water through the U-bends, creating a surge.
+
+Why it works: The U-shaped pipes act as a surge tank, storing water until a certain volume is reached. The pressure builds until it overflows, creating the 100-liter surge, then resets as water continues to flow in.
+
+How it meets the restrictions: Only the tank shape and rigid pipes are used. No electricity, motors, or valves are required. The system is self-regulating and operates day and night.
+
+=== Q898 ===
+How it works: A tank is shaped like a cone, with a narrow base and wide top. Pipes feed water into the narrow base. As water accumulates, it rises until it reaches the narrow part, then flows rapidly out the wide top.  
+Why it works: The cone shape creates a siph效应 (siphon effect) once the water level rises enough. The rapid flow cleans the gutter.  
+How it meets the restrictions: No electricity or valves. Only tank shape and pipes are used.
+
+=== Q899 ===
+How it works: The tank is shaped like a hollow in a mountain, with a narrow inlet for the thin trickle. A pipe rises vertically from the tank, ending in a horizontal outlet. As water accumulates, it climbs the pipe until it reaches the top, then rushes out through the outlet, creating a 100-liter flow.
+
+Why it works: The water level rises in the tank, forcing water up the vertical pipe. Once the water reaches the top, it overflows through the horizontal outlet, creating a sudden rush. This cycle repeats as water flows in and out.
+
+How it meets the restrictions: Only the tank shape and rigid pipes are used. No electricity, motors, or valves. The cycle is self-sustaining through gravity and water level changes.
+
+=== Q900 ===
+How it works: The tank is shaped like a hollow in a mountain, with a narrow inlet for the thin trickle. A pipe rises vertically from the tank, and a horizontal pipe extends from the top, leading to the gutter.  
+Why it works: As water accumulates in the tank, it rises in the vertical pipe until it reaches the horizontal pipe. At that point, the water flows rapidly through the horizontal pipe, creating the 100-liter rush.  
+How it meets the restrictions: No electricity or mechanical parts are used. The tank and pipes are rigid, and the flow is natural, relying on gravity and the shape of the tank.

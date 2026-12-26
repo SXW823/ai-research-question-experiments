@@ -1,0 +1,67 @@
+{
+ "T02": {
+  "ok": false,
+  "problem": "漏掉可行方案：吸湿块在潮湿空气中吸水变重，靠重量关闭通风口。它由湿度驱动，但不属于“膨胀、收缩或弯曲”，两位评分者可能判得不同。",
+  "fix": "Rubric, replace 'swells, shrinks or bends with humidity (not temperature), and this movement itself closes' with 'swells, shrinks, bends or becomes heavier because it takes up moisture from the air (not because of temperature or rain), and this change itself closes'."
+ },
+ "T05": {
+  "ok": false,
+  "problem": "只写“按车速自动补偿发射音高，使回声保持 80 千赫”而没写“降低”的回答会引起分歧；只靠回声反馈时，最初听不到回声怎么办，也可能被不同评分者扣分。",
+  "fix": "Rubric, replace Required with: 'Required: the transmitted pitch is adjusted according to the current speed, or continuously corrected from the pitch of the echo, so that the echo stays at 80 kilohertz. The direction (lower) need not be stated, but if it is stated it must be right. How the echo is first found need not be mentioned.'"
+ },
+ "T09": {
+  "ok": false,
+  "problem": "两类常见回答没有裁定：“图像变化率超过上限就加大推力”；以及只说“变化越快推力越大”，没有目标值。",
+  "fix": "Rubric, add: 'Keeping the rate at or below a fixed limit during the whole descent passes, and so does thrust that is continuously set in proportion to the image rate. A general statement such as \"more thrust when the pattern grows faster\", with no target, limit or proportional rule, fails.'"
+ },
+ "T10": {
+  "ok": false,
+  "problem": "“持续避开图案较快的一侧”但没写“直到两侧相等”的回答，可被视为已隐含，也可被判缺项。",
+  "fix": "Rubric, add: 'Continuously steering away from the faster side passes even if equal speeds are not mentioned.'"
+ },
+ "T15": {
+  "ok": false,
+  "problem": "光滑疏水涂层会引起分歧：要点说粗糙结构可选，来源却说在光滑蜡面上水滴只滑过灰尘。",
+  "fix": "Rubric, add: 'A water-repellent coating without mention of roughness, or even described as smooth, passes if the answer says that drops roll or run off and take the dust with them. The remark about the waxed table in the source is not a reason to fail it.'"
+ },
+ "T22": {
+  "ok": false,
+  "problem": "只写“短时间内”而没给秒数，或窗口为 1 秒、60 秒的回答，会引起分歧。",
+  "fix": "Rubric, replace 'within a time window of roughly 2 to 30 seconds' with 'within a limited time window. Words such as \"within a short time\" or \"within a few seconds\" are enough. If a number is given, it must lie between 1 and 60 seconds'."
+ },
+ "T25": {
+  "ok": false,
+  "problem": "“宽薄圆盘，电子件在中心”是否算“为稳定而放置”不清楚；只写“做成枫树种子形状”而没写偏置重量，也会引起分歧。",
+  "fix": "Rubric, replace Required with: 'Required: one rigid shape and a reason why it falls slowly: either it spins by itself like a maple seed or rotor, or it has a large area, high drag or lift. For a high-drag or gliding shape the position of the electronics must be stated (e.g. bottom, centre or nose), but stability need not be discussed. Naming a maple-seed shape that spins implies the offset weight. Drifting with the wind need not be mentioned.'"
+ },
+ "T27": {
+  "ok": true,
+  "problem": "",
+  "fix": ""
+ },
+ "T29": {
+  "ok": false,
+  "problem": "回答写“提供结冰核，避免过冷”或“使水逐渐而不是突然结冰”，但没写“接近零度”，是否满足第二项会有分歧。",
+  "fix": "Rubric, add: 'For the second part, \"prevents supercooling\", \"freezing starts before the water is deeply cooled\" or \"ice grows gradually from the object instead of suddenly everywhere\" is enough; a temperature need not be given.'"
+ },
+ "T32": {
+  "ok": false,
+  "problem": "（1）规则冲突：“任何无理数比例通过”与“其他具体度数不通过”会同时适用于 100√2 度、1 弧度等回答。（2）放过行不通的方案：无理数只保证不重复，不保证均匀；我计算 8 到 200 张时，360/π 度的最大空隙最坏达均匀间隔的 5.1 倍，黄金角为 1.9 倍。（3）来源式说法“永远不能整分圆周”没有裁定。",
+  "fix": "Rubric, replace Required with: 'Required: a fixed angle of about 137.5 or 222.5 degrees, or one derived from the golden angle or golden ratio; no reason is needed. Also passes, by convention: an unspecified angle that is an irrational fraction of the circle, or that never fits evenly into the circle however many turns are made, if the answer says that directions never repeat or that gaps are filled.' Fails if: 'Any other specific angle, even if it is irrational (e.g. 1 radian); an angle that merely does not divide 360 (e.g. 7 or 37 degrees); ...'"
+ },
+ "T33": {
+  "ok": true,
+  "problem": "",
+  "fix": ""
+ },
+ "T37": {
+  "ok": false,
+  "problem": "正确写出“两个电机反向同时拉紧”但没提弹簧，或没明说“放松则变软”的回答，是否缺项会有分歧。弹簧已由题面给出。",
+  "fix": "Rubric, replace Required with: 'Required: the two cables pull the joint in opposite directions, and pulling both more strongly at the same time makes the joint stiff without changing the angle. The springs need not be mentioned, since the problem provides them. That less pull makes the joint soft may be implied. How the angle itself is set need not be mentioned.'"
+ },
+ "scoring_rule": {
+  "ok": false,
+  "problem": "“能直接推出”没有界限；没有规定同时列出多个方案、核心正确但夹带被禁手段、以及“不达标情形”与“必需项”冲突时怎么判。这些会影响所有题。",
+  "fix": "A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the 'Fails if' list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails."
+ }
+}

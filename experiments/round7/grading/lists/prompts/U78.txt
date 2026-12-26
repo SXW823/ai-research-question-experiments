@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U78
+
+SOURCE TEXT
+Market women in Yunnan. Each of them has a flat bamboo pole across her shoulder, and at each end a basket of cabbage hangs. They do not walk, they trot, in small quick steps. The pole bends and swings like a bow. I followed one with my camera. In the pictures the shoulder goes up and down as with everybody. But the baskets! They seem to float along at one height as if on a rail. With my stiff broomstick I gave up after a hundred meters.
+
+PROBLEM
+A walking robot carries a load of twenty kilograms, rigidly fastened to its back. With each step the body goes up and down five centimeters, two steps per second, and the load must be lifted and caught again each time. The peaks of force damage the leg joints. The robot must keep its gait and load. Motors to move the load and energy-absorbing dampers alone are ruled out. The way the load is attached to the body may be redesigned.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: attach the load via an elastic suspension (flexible pole, soft springs, elastic straps) that is soft enough for the load to stay at nearly constant height while the body moves up and down, so that the peaks of force become small. The softness must be expressed in one of these ways: the suspension is called soft/very flexible and the load is said to stay nearly level while the body moves; or its own swinging is said to be slower than the step rhythm. Naming a frequency is optional. "Springs to absorb the shocks" with neither of these does not pass.
+
+FAILS IF
+Rigid attachment, only padding or hard springs; motors; reducing load or changing the gait; damper alone; springs tuned exactly to the step rhythm (resonance).
+
+KEY ELEMENTS
+1. load staying at nearly constant height
+2. soft elastic suspension
+
+--- LISTS ---
+
+=== Q0586 ===
+1. Shock-absorbing springs between the load and robot body  
+2. Adjustable dampers to control vertical motion amplitude  
+3. Pendulum-like load suspension with counterweights  
+4. Real-time feedback system to adjust step timing and force
+
+=== Q0587 ===
+1. Flexible suspension system made of elastic polymers to absorb vertical shocks.  
+2. Adjustable joint hinges allowing controlled leg movement and load alignment.  
+3. Counterweight mechanism balanced with the load to reduce peak forces.  
+4. Real-time feedback loop adjusting step timing to match load dynamics.
+
+=== Q0588 ===
+1. Flexible suspension system to absorb vertical motion.  
+2. Elastic connectors between body and load.  
+3. Damping mechanism to reduce force peaks.  
+4. Adjustable step frequency to match load movement.
+
+=== Q0589 ===
+1. Elastic suspension system attached to the robot's back.  
+2. Load secured with adjustable, flexible straps.  
+3. Rigid frame aligned with the robot's stepping motion.  
+4. Dynamic balance algorithm adjusting load position.
+
+=== Q0590 ===
+1. Elastic suspension system attached to the robot's back  
+2. Counterweight mechanism balanced with the load  
+3. Adjustable joint dampers to absorb vertical motion  
+4. Rigid connection point for load with compliant interface
+
+=== Q0591 ===
+1. Spring-loaded suspension system to absorb vertical motion  
+2. Adjustable shock absorbers to dampen force peaks  
+3. Modular load attachment with pivot points for flexibility  
+4. Rigid frame with dynamic balance sensors for stable gait
+
+=== Q0592 ===
+1. Rigid pole attached to the robot's back to maintain load height.  
+2. Baskets suspended at a fixed distance from the body.  
+3. Motion synchronized with the robot's stepping rhythm.  
+4. Dampers to absorb force peaks during movement.
+
+=== Q0593 ===
+1. Elastic suspension system attached to the robot's spine.  
+2. Adjustable dampers to absorb vertical motion forces.  
+3. Rigid load frame with counterweights to balance movement.  
+4. Mechanical linkage to transfer motion smoothly to the load.
+
+=== Q0594 ===
+1. Flexible, lightweight suspension system attached to the robot's back.  
+2. Elastic energy storage mechanism to absorb and release force during steps.  
+3. Adjustable damping system to control load movement with each step.  
+4. Rigid, pivot-mounted load holder aligned with the robot's motion axis.
+
+=== Q0595 ===
+1. Rigid pole attached to the robot's back to support the load.  
+2. Baskets suspended at a fixed distance from the body.  
+3. Motion synchronized with the robot's stepping rhythm.  
+4. Dampers to absorb oscillations and prevent load swing.
+
+=== Q0596 ===
+1. Rigid pole attached to the robot's back to hold the load steady.  
+2. Flexible bamboo-like structure to absorb and distribute motion.  
+3. Rhythmic stepping motion synchronized with load movement.  
+4. Dampers to reduce force peaks on the robot's joints.
+
+=== Q0597 ===
+1. Flexible suspension system attached to the robot's back  
+2. Spring-loaded joints to absorb vertical motion  
+3. Counterweight mechanism to balance the load  
+4. Adaptive gait adjustment algorithm for stability
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0598 ===
+The key mechanism involves using a rigid pole with suspended baskets that move in sync with the body's motion, allowing the load to stay at a constant height despite body movement. This synchronization prevents the load from swinging, reducing stress on the legs.
+
+=== Q0599 ===
+The key mechanism involves using a rigid pole to maintain load height during movement. The pole's motion counteracts body movement, keeping the load stable. This works by transferring motion into a controlled, consistent rhythm, preventing the load from swinging and reducing force peaks.
+
+=== Q0600 ===
+The key mechanism involves using a rigid pole to transfer motion efficiently, allowing a load to remain stable despite body movement. The pole's flexibility and the rhythmic motion prevent the load from swinging, keeping it at a consistent height. This design minimizes stress on the legs by distributing force evenly.

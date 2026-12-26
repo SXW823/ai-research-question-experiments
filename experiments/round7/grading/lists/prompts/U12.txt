@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U12
+
+SOURCE TEXT
+From a lecture in the terrarium house. Look at the toes through the pane. He sets the foot down and draws it a little toward himself, and it holds. He could hang from one toe. But now watch how he takes it off! He does not tug. He curls the tip of the toe upward, backward, like someone peeling a sticker from its edge. The hairs tip over, let go row by row, and the foot is free.
+
+PROBLEM
+A climbing robot is to walk up smooth glass facades. Each foot must hold firmly for as long as the robot hangs from it, and a moment later come off with almost no force, ten thousand times in a row, without residue. Suction cups, magnets, glue, and claws are ruled out. A dry material that is covered with millions of soft, slanted microscopic hairs and clings to glass on close contact is available. So far, the feet either slip off or cannot be pulled away.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: set the foot down and load it by pulling along the surface (downward/in the direction in which the hairs lie), which brings the hairs into contact and makes them hold; release it by peeling from one edge or changing the angle/direction so that hairs detach row by row with little force.
+
+FAILS IF
+Suction, glue, magnets, claws; pulling the whole foot straight off at once; no difference between holding and releasing motion.
+
+KEY ELEMENTS
+1. lifting the pad from one edge
+2. pulling the pad along the glass so that it holds
+
+--- LISTS ---
+
+=== Q0901 ===
+1. Microscopic hairs arranged in slanted rows for gripping and releasing.  
+2. Material with high surface area for strong adhesion to glass.  
+3. Controlled withdrawal motion to release hairs without residue.  
+4. Reusable design to withstand ten thousand cycles of attachment and detachment.
+
+=== Q0902 ===
+1. Microscopic hairs on the sole for intimate contact with glass.  
+2. Flexible material to conform to glass surface variations.  
+3. Rapid release mechanism triggered by a slight vibration.  
+4. Regular cleaning to remove debris and maintain adhesion.
+
+=== Q0903 ===
+1. Microscopic hairs arranged in slanted rows for gripping and releasing.  
+2. Material with high surface area for strong initial adhesion to glass.  
+3. Controlled tension to pull hairs slowly during detachment.  
+4. Surface treatment to ensure clean separation without residue.
+
+=== Q0904 ===
+1. Microscopic hairs on the foot surface for close contact and adhesion.  
+2. Hairs arranged in slanted angles to facilitate controlled release.  
+3. Gentle upward lifting to peel hairs away from the surface.  
+4. Mechanism to repeat the cycle rapidly without residue buildup.
+
+=== Q0905 ===
+1. Microscopic hairs on a dry, flexible material  
+2. Hairs conform to glass surface for strong initial bond  
+3. Controlled release by curling hairs upward and backward  
+4. Gradual detachment to minimize pulling force and residue
+
+=== Q0906 ===
+1. Microscopic hairs on the robot's feet for close contact adhesion.  
+2. Material that remains dry and flexible for repeated use.  
+3. Mechanism to release the grip instantly after adhesion.  
+4. System to ensure consistent pressure on the glass surface.
+
+=== Q0907 ===
+1. Microscopic hairs arranged in slanted rows on a dry material.  
+2. Hairs form a vacuum seal when pressed against the glass surface.  
+3. Gentle upward motion releases hairs one by one without tearing.  
+4. Reusable structure designed for repeated attachment and detachment.
+
+=== Q0908 ===
+1. Microscopic hairs arranged in slanted, soft tips on the foot surface.  
+2. Material designed to conform closely to the glass surface for adhesion.  
+3. Controlled peeling motion to release hairs without residual force.  
+4. Repeated cycling of adhesion and release without wear or degradation.
+
+=== Q0909 ===
+1. Microscopic hairs arranged in slanted rows on a dry material.  
+2. Hairs deform to create a vacuum seal when pressed against glass.  
+3. Hairs release by curling upward, allowing controlled detachment.  
+4. Repeated cycles of adhesion and release without residue buildup.
+
+=== Q0910 ===
+1. Microscopic hairs on the foot surface for initial contact and adhesion.  
+2. Elastic material to allow slight movement and prevent slippage.  
+3. Rapid release mechanism to detach after holding period.  
+4. Surface texture optimization to enhance grip on smooth glass.
+
+=== Q0911 ===
+1. Microscopic hairs arranged in slanted, soft tips on the foot surface  
+2. Material designed to conform to glass surface for close contact  
+3. Controlled release mechanism to peel hairs slowly and smoothly  
+4. Reusable adhesive structure that detaches without leaving residue
+
+=== Q0912 ===
+1. Microscopic hairs arranged in slanted, soft tips on the foot.  
+2. Material that adheres strongly to glass through close contact.  
+3. Controlled release mechanism to peel hairs away from surface.  
+4. Repeated cycle of adhesion and detachment without residue.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0913 ===
+The mechanism involves a surface with microscopic hairs that cling tightly to a smooth surface. When released, the hairs slowly release grip, allowing controlled detachment with minimal force. This works because the hairs conform to the surface, creating a strong initial bond that releases gradually.
+
+=== Q0914 ===
+The mechanism involves a material with soft, slanted hairs that cling tightly to a surface upon contact. The hairs slowly release when gently lifted, allowing firm grip and easy detachment with minimal force, ensuring reliable and repeated use.
+
+=== Q0915 ===
+The mechanism involves gently lifting a surface with tiny, slanted hairs to release it smoothly. The hairs allow close contact for strong adhesion and then release with minimal force by peeling away, ensuring controlled detachment without residue.

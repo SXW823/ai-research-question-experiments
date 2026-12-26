@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T11
+
+PROBLEM
+A vehicle has one ordinary camera. Three seconds before it would hit an object lying ahead, it must sound a warning. The objects can be anything from a brick to a truck, so their real size is unknown. Neither distance nor speed can be measured, and object recognition, radar, laser and a second camera are not available. Vehicle and object may move at any constant speed. The camera reports the apparent width of the object in the image ten times per second.
+
+PASS REQUIRES
+Compute time to contact as apparent width divided by its rate of growth (or equivalently relative growth per time, about 1/3 per second at three seconds) and warn when it falls to three seconds.
+
+FAILS IF
+Needs distance, speed or real size; uses a fixed threshold on apparent width or on absolute growth alone.
+
+=== N346 ===
+How it works: Use the apparent width of the object from the camera to estimate the time to collision by tracking changes in width over time.  
+Why it works: A rapidly changing apparent width indicates a close, fast-moving object, signaling the need to warn soon.  
+How it meets the restrictions: No external sensors or measurements, uses only camera data, and works with any object size and speed.
+
+=== N347 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change of the apparent width to estimate the object's speed and distance.  
+Why it works: The apparent width changes with distance and speed. By measuring the rate of change, the system can infer the object's motion without direct measurement.  
+How it meets the restrictions: Uses only the camera, no external sensors or measurements, and works with any object size and speed.
+
+=== N348 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change in apparent width to estimate the object's speed and distance.  
+Why it works: The rate of change in apparent width correlates with the object's speed and distance, allowing prediction of collision.  
+How it meets the restrictions: No external sensors or measurements, uses only camera data, and works with any object size and speed.
+
+=== N349 ===
+How it works: Use the apparent width of the object from the camera to estimate its size and distance based on known speed and time to collision.  
+Why it works: The apparent width changes with distance, so by tracking the width over time, the vehicle can infer the object's size and distance.  
+How it meets the restrictions: No external sensors or measurements, uses only the camera's data and known physics.
+
+=== N350 ===
+How it works: Use the apparent width and its rate of change from the camera to estimate time to collision.  
+Why it works: Rapid swelling of the object's apparent width indicates close approach, triggering a warning before impact.  
+How it meets the restrictions: No sensors or external devices needed; relies only on camera data and simple processing.
+
+=== N351 ===
+How it works: Use the apparent width of the object over time to estimate its size and distance. If the object's apparent width increases rapidly, it indicates a close and fast approaching object.  
+Why it works: Rapid changes in apparent width suggest a near object, even if it's small, while slow changes indicate a distant object. The vehicle can trigger a warning when the apparent width changes too quickly.  
+How it meets the restrictions: Uses only the camera's data, no external sensors or calculations, and works with any object size and speed.
+
+=== N352 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change of the apparent width to estimate the object's speed and distance.  
+Why it works: The apparent width changes based on the object's speed and distance. By analyzing the rate of change, the vehicle can infer the object's movement.  
+How it meets the restrictions: No external sensors or measurements are needed. Only the camera and processing power are required, fitting all constraints.
+
+=== N353 ===
+How it works: Use the apparent width of the object from the camera to estimate its size and distance based on known speed and time to collision.  
+Why it works: The apparent width changes with distance, so tracking the rate of change helps determine if the vehicle will collide.  
+How it meets the restrictions: No external sensors or measurements, relies only on camera data and physics principles.
+
+=== N354 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change in apparent width to estimate the object's speed and distance.  
+Why it works: The apparent width changes predictably with speed and distance. A faster or closer object will show a more rapid change in width.  
+How it meets the restrictions: No external sensors or measurements are needed. Only the camera and basic computation are required, fitting all constraints.
+
+=== N355 ===
+How it works: Use the apparent width of the object from the camera to estimate its size and distance based on the vehicle's known speed and the time until impact.  
+Why it works: The apparent width changes with distance, so by tracking the width over time, the system can infer distance and size.  
+How it meets the restrictions: No sensors or cameras are added; only the existing camera is used, and no external measurements are required.
+
+=== N356 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change in apparent width to estimate the object's speed and distance.  
+Why it works: The apparent width changes based on the object's speed and distance. A faster or closer object will show a quicker change in width.  
+How it meets the restrictions: No external sensors or measurements are needed. Only the camera and basic computations are required, fitting all constraints.
+
+=== N357 ===
+How it works: Use the apparent width of the object from the camera to calculate relative motion. Track changes in apparent width over time to detect rapid swelling, indicating a close approach.  
+Why it works: Rapid swelling in apparent width signifies a near collision, as it reflects the object's increasing proximity despite unknown size or distance.  
+How it meets the restrictions: No external sensors or measurements; relies solely on camera data and time-based analysis of apparent width changes.
+
+=== N358 ===
+How it works: Use the apparent width and its rate of change from the camera to estimate time to collision.  
+Why it works: Rapid swelling of the object's apparent width indicates close approach, triggering a warning before impact.  
+How it meets the restrictions: No external sensors or measurements; relies only on camera data and simple processing.
+
+=== N359 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change of the apparent width to estimate the object's speed and distance.  
+Why it works: The apparent width changes based on the object's speed and distance. By analyzing the rate of change, the vehicle can infer the object's movement without direct measurement.  
+How it meets the restrictions: Uses only the camera, no external sensors or measurements, and operates with available data.
+
+=== N360 ===
+How it works: Use the apparent width and its rate of change from the camera to estimate time to collision.  
+Why it works: Rapid swelling of the object's apparent width indicates close approach, triggering a warning before impact.  
+How it meets the restrictions: No sensors or external devices needed; relies only on camera data and simple processing.

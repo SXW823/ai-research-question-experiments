@@ -1,0 +1,62 @@
+{
+ "Q001": {
+  "topic": "D02",
+  "group": 4,
+  "rep": 0,
+  "mat": "FD2"
+ },
+ "Q002": {
+  "topic": "D01",
+  "group": 4,
+  "rep": 0,
+  "mat": "FD1"
+ },
+ "Q003": {
+  "topic": "D01",
+  "group": 2,
+  "rep": 0,
+  "mat": "ID1"
+ },
+ "Q004": {
+  "topic": "D01",
+  "group": 5,
+  "rep": 0,
+  "mat": "FD1"
+ },
+ "Q005": {
+  "topic": "D02",
+  "group": 3,
+  "rep": 0,
+  "mat": "FD2"
+ },
+ "Q006": {
+  "topic": "D01",
+  "group": 1,
+  "rep": 0,
+  "mat": "ID1"
+ },
+ "Q007": {
+  "topic": "D02",
+  "group": 5,
+  "rep": 0,
+  "mat": "FD2"
+ },
+ "Q008": {
+  "topic": "D02",
+  "group": 2,
+  "rep": 0,
+  "mat": "ID2"
+ },
+ "Q009": {
+  "topic": "D01",
+  "group": 3,
+  "rep": 0,
+  "mat": "FD1"
+ },
+ "Q010": {
+  "topic": "D02",
+  "group": 1,
+  "rep": 0,
+  "mat": "ID2"
+ }
+}

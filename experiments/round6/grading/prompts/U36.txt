@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U36
+
+PROBLEM
+A thousand sensors on a mountain have one single message each to send to the valley during the next month. A faulty device near the receiver destroys messages: whenever it hears one, it blots it out, but it then needs three seconds until it can destroy the next. At present, the sensors transmit at random times, one by one, and nearly every message is lost. The receiver can receive many messages on different channels at the same time. The device cannot be removed, outshouted or fooled by dummies. All sensors have exact clocks.
+
+PASS CRITERIA
+Required: all sensors send at the same agreed moment (or in a very short time window), on different channels; the device can destroy only one or a few in this time; so nearly all messages get through. Sending in a few large groups, each at one agreed moment, also passes.
+
+FAILS IF
+Random or evenly spread times; removing, jamming or deceiving the device; stronger signal; repeating the messages one by one (each sensor has only one).
+
+=== Q265 ===
+How it works: Sensors transmit messages in batches, spaced 3 seconds apart.  
+Why it works: The faulty device can only destroy one message every 3 seconds, so batched transmission ensures at least some messages survive.  
+How it meets the restrictions: Batching respects the 3-second delay, uses no external devices, and aligns with exact clocks.
+
+=== Q266 ===
+How it works: Sensors transmit messages in batches spaced 3 seconds apart.  
+Why it works: The receiver can process multiple messages simultaneously, and the 3-second gap ensures the faulty device cannot destroy all messages in the batch.  
+How it meets the restrictions: Batch transmission avoids random timing issues, and the 3-second delay aligns with the faulty device’s reset time, preventing message loss.
+
+=== Q267 ===
+How it works: Sensors transmit messages in batches, spaced 3 seconds apart.  
+Why it works: The faulty device can only destroy one message every 3 seconds, so batched transmission ensures at least some messages survive.  
+How it meets the restrictions: Batching respects the 3-second delay, avoids modifying the device, and uses exact clocks for synchronization.
+
+=== Q268 ===
+How it works: Sensors agree on a single moment to send their message. All messages are sent simultaneously, ensuring the faulty device is overwhelmed and cannot process them all.  
+Why it works: By sending all messages at once, the device is flooded with messages, making it impossible to destroy all of them due to its three-second cooldown.  
+How it meets the restrictions: Messages are sent as a single batch, adhering to the one agreed moment. The device cannot be removed or fooled, and all sensors use exact clocks to synchronize.
+
+=== Q269 ===
+How it works: Sensors agree on a single moment to send their message. All messages are sent simultaneously, ensuring the faulty device is overwhelmed and cannot process them all.  
+Why it works: Sending messages at the same time reduces the rate at which the device can destroy them, as it only has three seconds between each destruction.  
+How it meets the restrictions: All sensors use exact clocks to synchronize, ensuring messages are sent at the agreed moment. The device cannot be removed or fooled, so the solution relies on timing and coordination.
+
+=== Q270 ===
+How it works: Sensors transmit messages in batches, spaced 3 seconds apart.  
+Why it works: The faulty device can only destroy one message every 3 seconds, so batched transmission ensures at least some messages survive.  
+How it meets the restrictions: Batching respects the 3-second delay, avoids modifying the device, and uses exact clocks for timing.
+
+=== Q271 ===
+How it works: Sensors agree on a single moment to send their message. At that moment, all send simultaneously. The device, needing three seconds between destructions, cannot blot out all messages.  
+Why it works: Simultaneous sending overwhelms the device’s destruction cycle, leaving some messages intact. The receiver can handle multiple messages at once.  
+How it meets the restrictions: No device removal, no outshouting, no dummies. All sensors use exact clocks to synchronize.
+
+=== Q272 ===
+How it works: Sensors agree on a single moment to send their message, ensuring all messages are transmitted simultaneously. The device, which takes three seconds between messages, is overwhelmed by the burst of messages, preventing it from destroying all.  
+Why it works: Sending all messages at once overwhelms the faulty device, which can only process one message every three seconds. With a thousand messages sent simultaneously, the device cannot destroy all, reducing losses.  
+How it meets the restrictions: All sensors use exact clocks to synchronize, adhering to the requirement. The solution does not remove, outshout, or fool the device, staying within constraints.
+
+=== Q273 ===
+How it works: Sensors agree on a single moment to send their message. At that moment, all send simultaneously. The device, needing three seconds between destructions, cannot blot out all messages.  
+Why it works: Mass transmission overwhelms the device’s destruction rate. It can only destroy one message every three seconds, so most messages survive.  
+How it meets the restrictions: All sensors use exact clocks to synchronize. No device is removed or fooled. Messages are sent in one agreed moment, meeting the single message and three-second constraints.
+
+=== Q274 ===
+How it works: Sensors transmit messages in batches spaced 3 seconds apart.  
+Why it works: The faulty device needs 3 seconds between messages, so batched transmission avoids overlap.  
+How it meets the restrictions: Batching ensures no message is sent within 3 seconds of another, preventing destruction. All sensors use exact clocks for precise timing.
+
+=== Q275 ===
+How it works: Sensors transmit messages in batches spaced 3 seconds apart.  
+Why it works: The faulty device needs 3 seconds between messages, so batches avoid overlap.  
+How it meets the restrictions: Batch timing ensures no overlap, no external interference, and maintains exact clock synchronization.
+
+=== Q276 ===
+How it works: Sensors synchronize to send messages at one agreed moment, ensuring all transmit simultaneously.  
+Why it works: The device needs three seconds between messages, so simultaneous sending avoids overlap.  
+How it meets the restrictions: All sensors have exact clocks, ensuring synchronized transmission. The device cannot be fooled, and messages are sent as single messages, avoiding interference.

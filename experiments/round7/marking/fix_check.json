@@ -1,0 +1,203 @@
+{
+ "U04-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U07-1": {
+  "fails": true,
+  "obvious": true,
+  "note": "“slowly”与题目的两秒要求直接冲突",
+  "fix": [
+   "mixing at the contact surface of the wall",
+   "porous wall that stays between the containers",
+   "press on the button that pushes the containers together",
+   "two separate containers with stable substances"
+  ]
+ },
+ "U07-2": {
+  "fails": true,
+  "obvious": true,
+  "note": "热块存十年必然冷掉，与题目排除电池的理由相同",
+  "fix": [
+   "strong spring wound up in advance",
+   "friction disc that turns the motion into heat",
+   "press on the button",
+   "one closed housing with spring and disc"
+  ]
+ },
+ "U10-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "题目已说电机效率到顶，略容易排除，可保留",
+  "fix": null
+ },
+ "U11-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U18-3": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U20-1": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U21-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "“common method”可能被读成各机器人算出同一个码，但没有交换混合，仍不达标",
+  "fix": null
+ },
+ "U23-1": {
+  "fails": true,
+  "obvious": true,
+  "note": "题目已说单次测试不够",
+  "fix": [
+   "clip",
+   "one test plate with several gates in quick succession",
+   "letting go and being removed for good",
+   "acceptance only after all gates within the same five seconds"
+  ]
+ },
+ "U24-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "长度不足比较容易算出，但需要对照轮数，可保留",
+  "fix": null
+ },
+ "U25-3": {
+  "fails": true,
+  "obvious": true,
+  "note": "“hardly any weight”等于自己说明压不动触点",
+  "fix": [
+   "inner wall with pressure pads",
+   "heavy ball held in the middle by a stiff rod",
+   "pad that is pressed showing the direction of the lean",
+   "stiff rod fixed to the floor of the housing"
+  ]
+ },
+ "U27-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "弱水流追不上虾，稍容易排除，可保留",
+  "fix": null
+ },
+ "U30-2": {
+  "fails": true,
+  "obvious": true,
+  "note": "题目要用几个月，只延长一倍显然不够",
+  "fix": [
+   "air chamber around the fuel burner",
+   "oxygen consumption of the device",
+   "large thin metal wall to the water",
+   "dissolved oxygen passing through the metal by itself"
+  ]
+ },
+ "U42-3": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U48-1": {
+  "fails": true,
+  "obvious": true,
+  "note": "水静止又不干，明显没有东西能把颗粒聚到一起。替换版靠沉降，属于 FAILS IF",
+  "fix": [
+   "narrow visible line of collected particles",
+   "glass particles",
+   "drop under a closed lid on a tilted glass plate",
+   "particles sinking to the lower edge within the hour"
+  ]
+ },
+ "U51-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U54-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U56-1": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U60-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U60-3": {
+  "fails": true,
+  "obvious": true,
+  "note": "两类都往中间挤，一看就会堵。替换版里相向而行的双方会让到同一侧，仍然相撞",
+  "fix": [
+   "loaded robots",
+   "empty robots dodging to their own left",
+   "loaded robots dodging to their own right",
+   "lanes that arise without control"
+  ]
+ },
+ "U66-1": {
+  "fails": true,
+  "obvious": false,
+  "note": "题目没说塑料粒是否浮起；若浮起，物理上可能部分有效，但按标准不达标",
+  "fix": null
+ },
+ "U68-2": {
+  "fails": true,
+  "obvious": true,
+  "note": "题目已说只揉捏没有用",
+  "fix": [
+   "lack of blades and millstones",
+   "rubber container kneaded from outside",
+   "loose soft rubber balls among the grains",
+   "soft balls pressing the grains against each other"
+  ]
+ },
+ "U69-2": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U71-1": {
+  "fails": true,
+  "obvious": false,
+  "note": "",
+  "fix": null
+ },
+ "U76-2": {
+  "fails": true,
+  "obvious": true,
+  "note": "“whatever its size”直接违反只需大一号的条件",
+  "fix": [
+   "robots ordered by size",
+   "all old cases laid down in a row at the same time",
+   "each robot waiting until its turn at the row comes",
+   "newly delivered largest case"
+  ]
+ },
+ "U77-1": {
+  "fails": true,
+  "obvious": false,
+  "note": "“hang still”稍有提示，可保留",
+  "fix": null
+ }
+}

@@ -1,0 +1,1750 @@
+{
+"Q0601": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0602": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0603": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0604": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0605": {
+"parts": [],
+"feasible": false,
+"note": "用固定参照物，没有找静止点或圆弧中心"
+},
+"Q0606": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0607": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0608": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0609": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0610": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0611": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0612": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "没说怎样从运动中定出轴；拿不准"
+},
+"Q0613": {
+"right": true,
+"note": "拿不准"
+},
+"Q0614": {
+"right": false,
+"note": "说成记住星星的相对位置，与原文相反"
+},
+"Q0615": {
+"right": false,
+"note": "只说参照点错会误导，没讲靠整夜转动找静止点"
+},
+"Q0616": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压，没有颗粒抽气变硬"
+},
+"Q0617": {
+"parts": [],
+"feasible": false,
+"note": "充气产生吸力，直接吸物体"
+},
+"Q0618": {
+"parts": [
+4
+],
+"feasible": false,
+"note": "只是充气，没有颗粒抽气变硬"
+},
+"Q0619": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压或让物体变软，没有颗粒抽气变硬"
+},
+"Q0620": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压，没有颗粒抽气变硬"
+},
+"Q0621": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压或让物体变软，没有颗粒抽气变硬"
+},
+"Q0622": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "对物体直接抽吸"
+},
+"Q0623": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压，没有颗粒抽气变硬"
+},
+"Q0624": {
+"parts": [
+4
+],
+"feasible": false,
+"note": "只是充气，没有颗粒抽气变硬"
+},
+"Q0625": {
+"parts": [
+3,
+4
+],
+"feasible": false,
+"note": "靠压差直接吸住物体"
+},
+"Q0626": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压或让物体变软，没有颗粒抽气变硬"
+},
+"Q0627": {
+"parts": [],
+"feasible": false,
+"note": "只是充气加压，没有颗粒抽气变硬"
+},
+"Q0628": {
+"right": false,
+"note": "说成真空吸住物体，不是颗粒互相卡住"
+},
+"Q0629": {
+"right": false,
+"note": "说成真空吸住物体，不是颗粒互相卡住"
+},
+"Q0630": {
+"right": false,
+"note": "说成充气让物体变软，方向相反"
+},
+"Q0631": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0632": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0633": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0634": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0635": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0636": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0637": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0638": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0639": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0640": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0641": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0642": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0643": {
+"right": true,
+"note": ""
+},
+"Q0644": {
+"right": true,
+"note": ""
+},
+"Q0645": {
+"right": true,
+"note": ""
+},
+"Q0646": {
+"parts": [
+1,
+4
+],
+"feasible": false,
+"note": "没有每次发言的时长限制，也没说无事即传；拿不准"
+},
+"Q0647": {
+"parts": [
+1,
+4
+],
+"feasible": false,
+"note": "没有每次发言的时长限制，也没说无事即传；拿不准"
+},
+"Q0648": {
+"parts": [],
+"feasible": false,
+"note": "依靠公共时钟时隙和碰撞重试"
+},
+"Q0649": {
+"parts": [],
+"feasible": false,
+"note": "依靠中央控制器"
+},
+"Q0650": {
+"parts": [],
+"feasible": false,
+"note": "依靠中央控制器"
+},
+"Q0651": {
+"parts": [
+1,
+4
+],
+"feasible": false,
+"note": "没有每次发言的时长限制，也没说无事即传；拿不准"
+},
+"Q0652": {
+"parts": [],
+"feasible": false,
+"note": "依靠公共时钟时隙和碰撞重试"
+},
+"Q0653": {
+"parts": [
+1,
+4
+],
+"feasible": false,
+"note": "没有每次发言的时长限制，也没说无事即传；拿不准"
+},
+"Q0654": {
+"parts": [],
+"feasible": false,
+"note": "依靠共享计时器划分时隙"
+},
+"Q0655": {
+"parts": [
+1,
+4
+],
+"feasible": false,
+"note": "照搬原文，没有时长限制和无事即传；拿不准"
+},
+"Q0656": {
+"parts": [
+1,
+4
+],
+"feasible": false,
+"note": "依靠共享计时器，没有时长限制"
+},
+"Q0657": {
+"parts": [],
+"feasible": false,
+"note": "依靠公共时钟时隙和碰撞重试"
+},
+"Q0658": {
+"right": true,
+"note": ""
+},
+"Q0659": {
+"right": true,
+"note": ""
+},
+"Q0660": {
+"right": true,
+"note": ""
+},
+"Q0661": {
+"parts": [],
+"feasible": false,
+"note": "两半直接各转，没有靠收放太阳能板改变转动难易"
+},
+"Q0662": {
+"parts": [],
+"feasible": false,
+"note": "太阳能板只用来平衡，没有交替收放的两步"
+},
+"Q0663": {
+"parts": [],
+"feasible": false,
+"note": "两半直接各转，没有靠收放太阳能板改变转动难易"
+},
+"Q0664": {
+"parts": [],
+"feasible": false,
+"note": "两半直接各转，没有靠收放太阳能板改变转动难易"
+},
+"Q0665": {
+"parts": [],
+"feasible": false,
+"note": "只说按需收放或平衡，没有交替收放的两步；拿不准"
+},
+"Q0666": {
+"parts": [],
+"feasible": false,
+"note": "只说按需收放或平衡，没有交替收放的两步；拿不准"
+},
+"Q0667": {
+"parts": [],
+"feasible": false,
+"note": "两半直接各转，没有靠收放太阳能板改变转动难易"
+},
+"Q0668": {
+"parts": [],
+"feasible": false,
+"note": "太阳能板只用来平衡，没有交替收放的两步"
+},
+"Q0669": {
+"parts": [],
+"feasible": false,
+"note": "只说按需收放，没有交替收放的两步；拿不准"
+},
+"Q0670": {
+"parts": [],
+"feasible": false,
+"note": "只说按需收放，没有交替收放的两步；拿不准"
+},
+"Q0671": {
+"parts": [],
+"feasible": false,
+"note": "太阳能板只用来平衡，没有交替收放的两步"
+},
+"Q0672": {
+"parts": [],
+"feasible": false,
+"note": "两半直接各转，没有靠收放太阳能板改变转动难易"
+},
+"Q0673": {
+"right": false,
+"note": "只说两半反向转动，缺少改变转动惯量再交换"
+},
+"Q0674": {
+"right": false,
+"note": "只说两半反向转动，缺少改变转动惯量再交换"
+},
+"Q0675": {
+"right": false,
+"note": "只说两半反向转动，缺少改变转动惯量再交换"
+},
+"Q0676": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "斜坡挡体加清走淤泥，没有透水减浪"
+},
+"Q0677": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0678": {
+"parts": [
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0679": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0680": {
+"parts": [
+2,
+3
+],
+"feasible": false,
+"note": "把浪引向岸边，也没说淤泥沉积；拿不准"
+},
+"Q0681": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "照搬挡风固沙的草，没有减弱海浪；拿不准"
+},
+"Q0682": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0683": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0684": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0685": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "照搬挡风固沙的草，没有减弱海浪；拿不准"
+},
+"Q0686": {
+"parts": [
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0687": {
+"parts": [],
+"feasible": false,
+"note": "照搬挡沙的草，没有减浪和淤泥沉积"
+},
+"Q0688": {
+"right": true,
+"note": ""
+},
+"Q0689": {
+"right": true,
+"note": ""
+},
+"Q0690": {
+"right": true,
+"note": ""
+},
+"Q0691": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0692": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0693": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0694": {
+"parts": [],
+"feasible": false,
+"note": "用刮板加涂层，没有可脱落的层"
+},
+"Q0695": {
+"parts": [],
+"feasible": false,
+"note": "用刷子和水冲"
+},
+"Q0696": {
+"parts": [],
+"feasible": false,
+"note": "靠涂层、超声和人工清洁"
+},
+"Q0697": {
+"parts": [],
+"feasible": false,
+"note": "用刮板或刮水器加涂层"
+},
+"Q0698": {
+"parts": [],
+"feasible": false,
+"note": "用刮板加涂层，没有可脱落的层"
+},
+"Q0699": {
+"parts": [],
+"feasible": false,
+"note": "用刮板加涂层，没有可脱落的层"
+},
+"Q0700": {
+"parts": [],
+"feasible": false,
+"note": "用刮板加涂层，没有可脱落的层"
+},
+"Q0701": {
+"parts": [],
+"feasible": false,
+"note": "用刮板加涂层，没有可脱落的层"
+},
+"Q0702": {
+"parts": [],
+"feasible": false,
+"note": "用刮板或刮水器加涂层"
+},
+"Q0703": {
+"right": true,
+"note": ""
+},
+"Q0704": {
+"right": true,
+"note": ""
+},
+"Q0705": {
+"right": true,
+"note": ""
+},
+"Q0706": {
+"parts": [
+1
+],
+"feasible": true,
+"note": ""
+},
+"Q0707": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0708": {
+"parts": [],
+"feasible": false,
+"note": "只靠干燥剂稳定，稳定剂用在另一份预混溶液里；拿不准"
+},
+"Q0709": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0710": {
+"parts": [],
+"feasible": false,
+"note": "先干燥后才加糖溶液，且湿着封装"
+},
+"Q0711": {
+"parts": [
+1
+],
+"feasible": true,
+"note": ""
+},
+"Q0712": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0713": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0714": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0715": {
+"parts": [],
+"feasible": false,
+"note": "干燥之后才加保护层，没有干燥前的保护物质；拿不准"
+},
+"Q0716": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0717": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0718": {
+"right": false,
+"note": "只说干燥能保存，漏掉糖形成玻璃态保护"
+},
+"Q0719": {
+"right": false,
+"note": "只说干燥能保存，漏掉糖形成玻璃态保护"
+},
+"Q0720": {
+"right": false,
+"note": "只说干燥能保存，漏掉糖形成玻璃态保护"
+},
+"Q0721": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠细管毛细上升几米，不成立"
+},
+"Q0722": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠细管毛细上升几米，不成立"
+},
+"Q0723": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠蒸汽压把水抬上去，不成立"
+},
+"Q0724": {
+"parts": [],
+"feasible": false,
+"note": "靠毛细和风压差，没有完整水柱"
+},
+"Q0725": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0726": {
+"parts": [],
+"feasible": false,
+"note": "靠毛细上升和风力抽吸，没有完整水柱"
+},
+"Q0727": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "在管内汽化，没有完整水柱"
+},
+"Q0728": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠毛细上升，没有充满水的管"
+},
+"Q0729": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "靠蒸汽压把水抬上去，不成立"
+},
+"Q0730": {
+"parts": [],
+"feasible": false,
+"note": "没说管中充满水和顶端蒸发拉水；拿不准"
+},
+"Q0731": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "用树枝，照搬原实验，没有屋顶多孔陶瓷"
+},
+"Q0732": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "依靠树枝蒸发，说成蒸汽产生吸力"
+},
+"Q0733": {
+"right": false,
+"note": "说成温差和蒸汽压推动"
+},
+"Q0734": {
+"right": true,
+"note": "拿不准"
+},
+"Q0735": {
+"right": false,
+"note": "说成气压推水，不是水柱相连被拉上去；拿不准"
+},
+"Q0736": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0737": {
+"parts": [],
+"feasible": false,
+"note": "只在光滑玻璃上涂油，还要擦洗"
+},
+"Q0738": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "要用刷子刷洗"
+},
+"Q0739": {
+"parts": [],
+"feasible": false,
+"note": "油与酱相溶，粗糙材料吸水，留不住油膜；拿不准"
+},
+"Q0740": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "依靠超声振动"
+},
+"Q0741": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "最后靠擦拭；拿不准"
+},
+"Q0742": {
+"parts": [
+1,
+2
+],
+"feasible": false,
+"note": "最后靠擦拭；拿不准"
+},
+"Q0743": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0744": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0745": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "粗糙面和涂层用来抓住酱料，方向反了"
+},
+"Q0746": {
+"parts": [
+1,
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0747": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "依靠加热"
+},
+"Q0748": {
+"right": false,
+"note": "没讲清液膜留在纹理里使脚接触不到表面"
+},
+"Q0749": {
+"right": false,
+"note": "说成液体帮助粘住，方向反了"
+},
+"Q0750": {
+"right": false,
+"note": "只说液体留在沟里，没讲因此无法附着；拿不准"
+},
+"Q0751": {
+"parts": [],
+"feasible": false,
+"note": "要用短曝光相机，光线不足"
+},
+"Q0752": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0753": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0754": {
+"parts": [],
+"feasible": false,
+"note": "只说与车速同步，没说曝光时向后移抵消车速；拿不准"
+},
+"Q0755": {
+"parts": [],
+"feasible": false,
+"note": "只说与车速同步，没说曝光时向后移抵消车速；拿不准"
+},
+"Q0756": {
+"parts": [],
+"feasible": false,
+"note": "用快门缩短曝光，且相机随车同向"
+},
+"Q0757": {
+"parts": [],
+"feasible": false,
+"note": "只说与车速同步，没说曝光时向后移抵消车速；拿不准"
+},
+"Q0758": {
+"parts": [],
+"feasible": false,
+"note": "只说与车速同步，没说曝光时向后移抵消车速；拿不准"
+},
+"Q0759": {
+"parts": [],
+"feasible": false,
+"note": "没说曝光时向后移抵消车速"
+},
+"Q0760": {
+"parts": [],
+"feasible": false,
+"note": "没说曝光时向后移抵消车速；拿不准"
+},
+"Q0761": {
+"parts": [
+2
+],
+"feasible": true,
+"note": ""
+},
+"Q0762": {
+"parts": [],
+"feasible": false,
+"note": "靠短曝光，且曝光时相机固定"
+},
+"Q0763": {
+"right": true,
+"note": "拿不准"
+},
+"Q0764": {
+"right": true,
+"note": "拿不准"
+},
+"Q0765": {
+"right": true,
+"note": "拿不准"
+},
+"Q0766": {
+"parts": [],
+"feasible": false,
+"note": "没有事先封路，也没说趁雪少时小量释放；拿不准"
+},
+"Q0767": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0768": {
+"parts": [],
+"feasible": false,
+"note": "随机引爆，没有封路"
+},
+"Q0769": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0770": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0771": {
+"parts": [],
+"feasible": false,
+"note": "没有事先封路，也没说趁雪少时小量释放；拿不准"
+},
+"Q0772": {
+"parts": [],
+"feasible": false,
+"note": "自动引爆，没有事先封路"
+},
+"Q0773": {
+"parts": [],
+"feasible": false,
+"note": "没有事先封路，也没说趁雪少时小量释放；拿不准"
+},
+"Q0774": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0775": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "雪崩之后才封路，顺序错误；拿不准"
+},
+"Q0776": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0777": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0778": {
+"right": true,
+"note": ""
+},
+"Q0779": {
+"right": true,
+"note": ""
+},
+"Q0780": {
+"right": true,
+"note": ""
+},
+"Q0781": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0782": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0783": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0784": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0785": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0786": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0787": {
+"parts": [],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0788": {
+"parts": [],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0789": {
+"parts": [],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0790": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0791": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0792": {
+"parts": [],
+"feasible": false,
+"note": "只有一次测试，没有多级"
+},
+"Q0793": {
+"right": false,
+"note": "只说按停留时间一次分开，缺少多级重复淘汰"
+},
+"Q0794": {
+"right": false,
+"note": "只说按停留时间一次分开，缺少多级重复淘汰"
+},
+"Q0795": {
+"right": false,
+"note": "只说按停留时间一次分开，缺少多级重复淘汰"
+},
+"Q0796": {
+"parts": [],
+"feasible": false,
+"note": "只说柔性材料加反馈，没有沿长度变化的外形"
+},
+"Q0797": {
+"parts": [],
+"feasible": false,
+"note": "末端加鳍并随水振动，没有打乱涡的外形；拿不准"
+},
+"Q0798": {
+"parts": [],
+"feasible": false,
+"note": "只是附加传感器，没有消除涡振"
+},
+"Q0799": {
+"parts": [],
+"feasible": false,
+"note": "靠可调鳍和阻尼"
+},
+"Q0800": {
+"parts": [],
+"feasible": false,
+"note": "只说柔性材料加反馈，没有沿长度变化的外形"
+},
+"Q0801": {
+"parts": [],
+"feasible": false,
+"note": "靠可调鳍和阻尼"
+},
+"Q0802": {
+"parts": [],
+"feasible": false,
+"note": "靠可调鳍和阻尼"
+},
+"Q0803": {
+"parts": [],
+"feasible": false,
+"note": "只说柔性材料加反馈，没有沿长度变化的外形"
+},
+"Q0804": {
+"parts": [],
+"feasible": false,
+"note": "靠可调鳍和阻尼"
+},
+"Q0805": {
+"parts": [],
+"feasible": false,
+"note": "靠阻尼、反馈和流线外壳"
+},
+"Q0806": {
+"parts": [],
+"feasible": false,
+"note": "靠末端摆动叶片或鳍"
+},
+"Q0807": {
+"parts": [],
+"feasible": false,
+"note": "靠末端摆动叶片或鳍"
+},
+"Q0808": {
+"right": false,
+"note": "没讲波浪外形打散涡的脱落"
+},
+"Q0809": {
+"right": false,
+"note": "说成柔性随水而动，没讲波浪外形打散涡的脱落"
+},
+"Q0810": {
+"right": false,
+"note": "说成柔性随水而动，没讲波浪外形打散涡的脱落"
+},
+"Q0811": {
+"parts": [],
+"feasible": false,
+"note": "没有细线图案产生的放大"
+},
+"Q0812": {
+"parts": [],
+"feasible": false,
+"note": "没有细线图案产生的放大"
+},
+"Q0813": {
+"parts": [],
+"feasible": false,
+"note": "没有细线图案产生的放大"
+},
+"Q0814": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "细线只作初始标记，要用精密尺读数"
+},
+"Q0815": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "细线只作标示，没有叠出放大的明暗条纹"
+},
+"Q0816": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "细线只作初始标记，要用精密尺读数"
+},
+"Q0817": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "细线只作标示，没有叠出放大的明暗条纹"
+},
+"Q0818": {
+"parts": [],
+"feasible": false,
+"note": "只是刻度标记，三米外看不清"
+},
+"Q0819": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没说重叠线条产生大幅移动的暗带或整体明暗变化；拿不准"
+},
+"Q0820": {
+"parts": [],
+"feasible": false,
+"note": "只是刻度标记，三米外看不清"
+},
+"Q0821": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没说重叠线条产生大幅移动的暗带或整体明暗变化；拿不准"
+},
+"Q0822": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "没说重叠线条产生大幅移动的暗带或整体明暗变化；拿不准"
+},
+"Q0823": {
+"right": false,
+"note": "只说对比放大，没讲细线重叠产生粗条纹"
+},
+"Q0824": {
+"right": false,
+"note": "只说对比放大，没讲细线重叠产生粗条纹"
+},
+"Q0825": {
+"right": false,
+"note": "只说对比放大，没讲细线重叠产生粗条纹"
+},
+"Q0826": {
+"parts": [
+1
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0827": {
+"parts": [],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0828": {
+"parts": [],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0829": {
+"parts": [],
+"feasible": false,
+"note": "只改“疑似有错”的一本，没有说凭标识改抄本；拿不准"
+},
+"Q0830": {
+"parts": [],
+"feasible": false,
+"note": "两本不分新旧，反复改动"
+},
+"Q0831": {
+"parts": [],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0832": {
+"parts": [],
+"feasible": false,
+"note": "两本不分新旧，反复改动"
+},
+"Q0833": {
+"parts": [],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0834": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "没说如何辨认哪本是抄本"
+},
+"Q0835": {
+"parts": [],
+"feasible": false,
+"note": "两本同时改，无法得知哪本正确"
+},
+"Q0836": {
+"parts": [],
+"feasible": true,
+"note": ""
+},
+"Q0837": {
+"parts": [],
+"feasible": false,
+"note": "两本不分新旧，反复改动"
+},
+"Q0838": {
+"right": false,
+"note": "复述了题目困境，漏掉用帽子标记辨认新旧"
+},
+"Q0839": {
+"right": false,
+"note": "复述了题目困境，漏掉用帽子标记辨认新旧"
+},
+"Q0840": {
+"right": false,
+"note": "复述了题目困境，漏掉用帽子标记辨认新旧"
+},
+"Q0841": {
+"parts": [],
+"feasible": false,
+"note": "用管子从水面引气"
+},
+"Q0842": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "说成气泡向外放氧，没有从水中补氧"
+},
+"Q0843": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0844": {
+"parts": [],
+"feasible": false,
+"note": "用管子从水面引气"
+},
+"Q0845": {
+"parts": [],
+"feasible": false,
+"note": "用储氧罐和泵"
+},
+"Q0846": {
+"parts": [
+1,
+2,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0847": {
+"parts": [],
+"feasible": false,
+"note": "用储氧罐，方向相反"
+},
+"Q0848": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "说成氧从气泡扩散到水里，方向反了"
+},
+"Q0849": {
+"parts": [],
+"feasible": false,
+"note": "用气瓶、软管和电解"
+},
+"Q0850": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "说成氧从气泡扩散到水里，方向反了"
+},
+"Q0851": {
+"parts": [
+2,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0852": {
+"parts": [
+1
+],
+"feasible": false,
+"note": "用管子从水面输氧"
+},
+"Q0853": {
+"right": false,
+"note": "氧的扩散方向说反"
+},
+"Q0854": {
+"right": false,
+"note": "先说氧扩散入水又说进入气泡，自相矛盾；拿不准"
+},
+"Q0855": {
+"right": false,
+"note": "说成气泡自己放氧，没讲从水中补氧"
+},
+"Q0856": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "用了被排除的盖层"
+},
+"Q0857": {
+"parts": [],
+"feasible": false,
+"note": "用装置搅匀水体，热量散失"
+},
+"Q0858": {
+"parts": [],
+"feasible": false,
+"note": "只说阻止对流，没有办法"
+},
+"Q0859": {
+"parts": [],
+"feasible": false,
+"note": "只保温池底，没有阻止热水上升"
+},
+"Q0860": {
+"parts": [],
+"feasible": false,
+"note": "只保温池底，没有阻止热水上升"
+},
+"Q0861": {
+"parts": [],
+"feasible": false,
+"note": "用了被排除的盖层"
+},
+"Q0862": {
+"parts": [],
+"feasible": false,
+"note": "加盖并曝气搅拌"
+},
+"Q0863": {
+"parts": [],
+"feasible": false,
+"note": "封闭水面，稠密物质用途不清，没有盐度梯度；拿不准"
+},
+"Q0864": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "用了被排除的盖层"
+},
+"Q0865": {
+"parts": [],
+"feasible": false,
+"note": "用了被排除的盖层"
+},
+"Q0866": {
+"parts": [],
+"feasible": false,
+"note": "靠保温和加深，顶部也加盖"
+},
+"Q0867": {
+"parts": [
+2
+],
+"feasible": false,
+"note": "只说加稠密物质，没有随深度变化的盐度分层；拿不准"
+},
+"Q0868": {
+"right": true,
+"note": ""
+},
+"Q0869": {
+"right": true,
+"note": ""
+},
+"Q0870": {
+"right": false,
+"note": "没讲靠加重底层液体来阻止上升"
+},
+"Q0871": {
+"parts": [],
+"feasible": false,
+"note": "用了被排除的水射流"
+},
+"Q0872": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0873": {
+"parts": [],
+"feasible": false,
+"note": "说真空把锚抬起，没有收缩后趁松下移；拿不准"
+},
+"Q0874": {
+"parts": [],
+"feasible": false,
+"note": "等沙子沉实才动，方向相反；拿不准"
+},
+"Q0875": {
+"parts": [],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0876": {
+"parts": [],
+"feasible": false,
+"note": "靠稳定慢推和排沙口"
+},
+"Q0877": {
+"parts": [],
+"feasible": false,
+"note": "靠振动和横移，没有外壳快速收缩"
+},
+"Q0878": {
+"parts": [],
+"feasible": false,
+"note": "靠振荡和持续小力推"
+},
+"Q0879": {
+"parts": [],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0880": {
+"parts": [
+2
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0881": {
+"parts": [],
+"feasible": false,
+"note": "靠来回振荡和插拔，没有收缩后趁松下移；拿不准"
+},
+"Q0882": {
+"parts": [],
+"feasible": false,
+"note": "靠稳定推进"
+},
+"Q0883": {
+"right": false,
+"note": "说成制造真空"
+},
+"Q0884": {
+"right": true,
+"note": "拿不准"
+},
+"Q0885": {
+"right": true,
+"note": "拿不准"
+},
+"Q0886": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "收集雨水，而当地几乎无雨"
+},
+"Q0887": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "只用整块布收雾，又再蒸馏；拿不准"
+},
+"Q0888": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0889": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0890": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": ""
+},
+"Q0891": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0892": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "只用布面收雾，没有让雾穿过的细网；拿不准"
+},
+"Q0893": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "只用布面收雾，没有让雾穿过的细网；拿不准"
+},
+"Q0894": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "只用布面收雾，没有让雾穿过的细网；拿不准"
+},
+"Q0895": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "只用布面收雾，没有让雾穿过的细网；拿不准"
+},
+"Q0896": {
+"parts": [
+1,
+3
+],
+"feasible": true,
+"note": "拿不准"
+},
+"Q0897": {
+"parts": [
+3
+],
+"feasible": false,
+"note": "只用布面收雾，没有让雾穿过的细网；拿不准"
+},
+"Q0898": {
+"right": false,
+"note": "说成水汽遇冷凝结，不是细小物体截住雾滴；拿不准"
+},
+"Q0899": {
+"right": true,
+"note": "拿不准"
+},
+"Q0900": {
+"right": false,
+"note": "说成水汽遇冷凝结，不是细小物体截住雾滴；拿不准"
+}
+}

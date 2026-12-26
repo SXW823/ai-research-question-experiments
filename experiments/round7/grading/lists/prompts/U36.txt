@@ -1,0 +1,113 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U36
+
+SOURCE TEXT
+Summer of the seventeenth year. Nothing for sixteen years, and then, within a few evenings, they come out of the ground by the million. Birds, squirrels, dogs, everything eats cicadas. After two days the birds sit on the branches and do not even turn their heads. A cicada that comes too early or late is caught for certain. But in the great mass, each hardly has anything to fear, for a stomach can only take so much.
+
+PROBLEM
+A thousand sensors on a mountain have one single message each to send to the valley during the next month. A faulty device near the receiver destroys messages: whenever it hears one, it blots it out, but it then needs three seconds until it can destroy the next. At present, the sensors transmit at random times, one by one, and nearly every message is lost. The receiver can receive many messages on different channels at the same time. The device cannot be removed, outshouted or fooled by dummies. All sensors have exact clocks.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: all sensors send at the same agreed moment (or in a very short time window), on different channels; the device can destroy only one or a few in this time; so nearly all messages get through. Sending in a few large groups, each at one agreed moment, also passes.
+
+FAILS IF
+Random or evenly spread times; removing, jamming or deceiving the device; stronger signal; repeating the messages one by one (each sensor has only one).
+
+KEY ELEMENTS
+1. one agreed moment of sending
+
+--- LISTS ---
+
+=== Q0061 ===
+1. Use synchronized clocks to align sensor transmission times.  
+2. Implement redundant transmission channels for parallel sending.  
+3. Introduce delay buffers to store messages temporarily.  
+4. Schedule transmissions to avoid the faulty device's active window.
+
+=== Q0062 ===
+1. Sensors transmit messages at fixed intervals to avoid overlap.  
+2. Receiver uses multiple channels to process messages simultaneously.  
+3. Faulty device is isolated in a separate channel to limit damage.  
+4. Delayed destruction sequence is tracked to skip affected messages.
+
+=== Q0063 ===
+1. Use a buffer system to store incoming messages temporarily.  
+2. Implement time-synchronized transmission intervals for sensors.  
+3. Deploy redundant receivers to increase message capture reliability.  
+4. Schedule sensor transmissions to avoid overlapping with the faulty device's active period.
+
+=== Q0064 ===
+1. Use time-synchronized sensors to transmit messages in fixed intervals.  
+2. Implement a redundant receiver array to handle overlapping signals.  
+3. Schedule transmissions to avoid overlap with the faulty device's active period.  
+4. Apply error-correcting codes to reconstruct lost messages at the receiver.
+
+=== Q0065 ===
+1. Sensor nodes transmit messages at fixed intervals.  
+2. Receiver uses multiple parallel channels to process messages.  
+3. Faulty device is isolated and disabled after three seconds.  
+4. Messages are repeated periodically to ensure delivery.
+
+=== Q0066 ===
+1. Use synchronized clocks to align sensor transmission times.  
+2. Implement redundant transmission channels for message delivery.  
+3. Schedule sensor transmissions to avoid the faulty device's active window.  
+4. Deploy multiple receivers to distribute message handling across devices.
+
+=== Q0067 ===
+1. Use a redundant receiver array to capture multiple messages simultaneously.  
+2. Implement time-synchronized transmission intervals for sensors.  
+3. Deploy error-correcting codes to reconstruct lost messages.  
+4. Schedule sensor transmissions to avoid overlapping with the faulty device.
+
+=== Q0068 ===
+1. Use a buffer system to store incoming messages temporarily.  
+2. Implement time-synchronized transmission intervals for sensors.  
+3. Deploy redundant receivers to increase message capture chances.  
+4. Schedule messages to avoid overlapping with the faulty device's active period.
+
+=== Q0069 ===
+1. Synchronize all sensor clocks to a central time source.  
+2. Schedule transmissions in fixed intervals avoiding the 3-second window.  
+3. Use multiple receivers to distribute message handling across channels.  
+4. Implement a backup transmission system for critical messages.
+
+=== Q0070 ===
+1. Use synchronized timers to coordinate sensor transmission times.  
+2. Implement redundant receivers to increase message capture reliability.  
+3. Assign unique frequency channels to each sensor for parallel transmission.  
+4. Introduce a delay mechanism to prevent consecutive message collisions.
+
+=== Q0071 ===
+1. Use a buffer system to store incoming messages temporarily.  
+2. Implement time-synchronized transmission intervals for sensors.  
+3. Deploy redundant receivers to increase message capture chances.  
+4. Schedule messages to avoid overlapping with the faulty device's active window.
+
+=== Q0072 ===
+1. Synchronize all sensors to transmit at fixed intervals.  
+2. Use a buffer to store incoming messages temporarily.  
+3. Implement a delay mechanism between message destructions.  
+4. Distribute messages across multiple channels for parallel processing.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0073 ===
+A system where a single device destroys messages sequentially, with a delay between each destruction. This works because the device's limited processing speed ensures messages are not all destroyed at once, allowing some to reach the receiver despite the high loss rate.
+
+=== Q0074 ===
+A system where a single device destroys messages sequentially, with a delay between each destruction. This works because the device cannot process multiple messages at once, leading to message loss when transmissions occur frequently.
+
+=== Q0075 ===
+A system where a single device destroys messages sequentially, with a delay between each destruction. This works because the device's limited processing speed and fixed delay create a pattern that allows some messages to survive, even if many are lost.

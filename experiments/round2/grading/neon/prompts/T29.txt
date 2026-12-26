@@ -1,0 +1,94 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T29
+
+PROBLEM
+Water-filled glass columns stand in the open in winter. In still nights the water often cools far below zero without freezing and then turns to ice suddenly all over, and the columns burst. Heating, emptying, insulating and additives in the water are ruled out. Slow freezing that begins just below zero has turned out to be harmless. Compressible inserts have been tried without success. Small objects may be placed in the columns.
+
+PASS REQUIRES
+Place an object or surface in the column that triggers ice formation (nucleus: rough mineral, a piece coated with silver iodide, a rod reaching into the cold air on which ice forms first) so that freezing starts just below zero and proceeds slowly from there.
+
+FAILS IF
+Heating, insulation, antifreeze, emptying, compressible inserts, preventing ice formation, stirring with power.
+
+=== N571 ===
+How it works: Insert small objects into the water columns to break the water into smaller pockets.  
+Why it works: Smaller pockets freeze slower and distribute heat more evenly, preventing sudden expansion.  
+How it meets the restrictions: Small objects are allowed, and the solution does not involve heating, insulation, or additives.
+
+=== N572 ===
+How it works: Place small objects, like ice nuclei, inside the water columns.  
+Why it works: These objects provide sites for ice to form, initiating slow freezing from the top down.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only physical means to control freezing.
+
+=== N573 ===
+How it works: Install a thermal barrier made of a phase-change material (PCM) inside the glass columns. The PCM absorbs and releases heat as it changes phase, stabilizing the temperature around 0°C.  
+Why it works: The PCM prevents rapid temperature changes, avoiding sudden ice formation. It maintains a stable environment, preventing the water from freezing abruptly.  
+How it meets the restrictions: It doesn’t require heating, emptying, or additives. It’s compressible and can be placed in small objects, fitting the constraints.
+
+=== N574 ===
+How it works: Place small objects (like pebbles) at the bottom of each column.  
+Why it works: The objects create localized areas where ice forms first, slowing the freezing process and preventing sudden expansion.  
+How it meets the restrictions: It avoids heating, emptying, insulation, additives, and compressible inserts, using only small objects to control freezing.
+
+=== N575 ===
+How it works: Place ice-forming particles in the water.  
+Why it works: The particles act as nucleating objects, initiating ice formation early and slowly, allowing the water to freeze gradually rather than suddenly.  
+How it meets the restrictions: It avoids heating, emptying, insulating, and additives, and uses small objects (particles) as specified.
+
+=== N576 ===
+How it works: Install a thin, flexible polymer film inside the glass columns that expands as the water approaches freezing.  
+Why it works: The film absorbs the stress from freezing expansion, preventing cracks and bursts.  
+How it meets the restrictions: It doesn’t require heating, emptying, or additives. It’s compressible and doesn’t interfere with small objects.
+
+=== N577 ===
+How it works: Place small, compressible objects inside the water columns to create nucleation sites for ice formation.  
+Why it works: These objects provide surfaces where ice can form uniformly, preventing sudden, destructive freezing.  
+How it works: The objects allow controlled, gradual freezing from the bottom up, avoiding abrupt expansion.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only physical modification of the water environment.
+
+=== N578 ===
+How it works: Install a layer of non-toxic, heat-absorbing material (like phase-change materials) inside the glass columns.  
+Why it works: The phase-change materials absorb heat as the water cools, preventing rapid freezing by maintaining a stable temperature near zero degrees.  
+How it meets the restrictions: It does not require heating, emptying, or additives. It is non-toxic and does not alter the water's composition, ensuring safety and compliance with all given constraints.
+
+=== N579 ===
+How it works: Insert small objects into the water columns to disrupt uniform freezing.  
+Why it works: The objects create irregularities that prevent simultaneous freezing across the column, allowing gradual freezing from the top down.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, and uses small objects as allowed.
+
+=== N580 ===
+How it works: Place small, compressible objects (like foam or air pockets) inside the glass columns to disrupt ice nucleation.  
+Why it works: These objects create additional sites for ice to form, spreading the freezing process evenly and preventing sudden, catastrophic expansion.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only physical disruption to control freezing.
+
+=== N581 ===
+How it works: Place ice-forming particles in the water.  
+Why it works: The particles act as nucleating objects, initiating ice formation early and slowly, allowing the water to freeze gradually rather than suddenly.  
+How it meets the restrictions: It avoids heating, emptying, insulating, and additives, and uses small objects (particles) as permitted.
+
+=== N582 ===
+How it works: Place small objects, like ice nucleators, at the bottom of the columns.  
+Why it works: Ice nucleators promote controlled ice formation from the bottom up, preventing sudden freezing.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only small objects to manage freezing.
+
+=== N583 ===
+How it works: Place small objects (like pebbles) at the bottom of each column.  
+Why it works: The objects create localized heat through friction as water freezes around them, delaying uniform freezing.  
+How it meets the restrictions: It avoids heating, emptying, insulation, additives, and compressible inserts, using only small objects.
+
+=== N584 ===
+How it works: Place small objects (like pebbles) at the bottom of each column.  
+Why it works: The objects create localized freezing points, initiating ice formation from the bottom up. This controlled, slow freezing prevents sudden, catastrophic expansion.  
+How it meets the restrictions: It avoids heating, emptying, insulation, additives, and compressible inserts. It uses only small objects, aligning with the problem's constraints.
+
+=== N585 ===
+How it works: Place ice-forming particles in the water.  
+Why it works: The particles act as nucleating objects, initiating ice formation early and slowly, allowing the water to freeze gradually rather than suddenly.  
+How it meets the restrictions: It avoids heating, emptying, insulating, and additives, and uses small objects (particles) as specified.

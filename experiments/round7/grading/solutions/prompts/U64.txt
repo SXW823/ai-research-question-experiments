@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U64
+
+PROBLEM
+A camera on a jolting off-road vehicle is mounted on a fast motorized joint and should keep pointing steadily at a distant target. At present, a program detects in the picture that the target has slipped and then turns the camera back. This takes a tenth of a second, but the jolts last only a twentieth. So the correction always comes too late. A faster computer and mechanical damping are ruled out. Small, cheap additional sensors may be mounted on the vehicle or camera.
+
+PASS CRITERIA
+Required: a sensor for rotation/movement (gyroscope or similar) measures the jolt directly; its signal goes straight to the joint, which turns the camera in the opposite direction by the same amount, without waiting for the image; the picture may be used for slow fine correction (optional).
+
+FAILS IF
+Faster image processing, damping; correction from the image alone; digital image stabilization afterward only.
+
+=== Q0337 ===
+How it works: Sensors detect vehicle motion and jolts in real time. Feedback system adjusts camera angle instantly. Microprocessors process data and send correction signals quickly.  
+Why it works: The system reacts faster than the jolts last, using real-time data to adjust the camera before the image is affected.  
+How it meets the restrictions: It uses small, cheap additional sensors and does not require a faster computer or mechanical damping.
+
+=== Q0338 ===
+How it works: Use gyroscopes and accelerometers mounted on the camera to detect motion in real-time.  
+Why it works: These sensors react faster than the computer can process images, adjusting the camera before the vehicle jolts cause the target to shift.  
+How it meets the restrictions: They are small, cheap, and can be mounted without major modifications.
+
+=== Q0339 ===
+How it works: Use gyroscopes and accelerometers to detect motion in real-time and adjust the camera's orientation before the vehicle jolts cause the target to shift.  
+Why it works: These sensors react faster than the computer can process images, allowing the camera to correct its alignment before the jolt occurs.  
+How it meets the restrictions: Gyroscopes and accelerometers are small, cheap, and can be mounted on the vehicle or camera without major modifications.
+
+=== Q0340 ===
+How it works: Sensors detect head movement before it is felt, feedback system adjusts camera direction instantly, and camera mount allows rapid realignment.  
+Why it works: The sensors capture motion early, allowing the camera to adjust before the jolt affects the image. The fast feedback and mount ensure quick correction.  
+How it meets the restrictions: It uses small, cheap sensors, no faster computer, and avoids mechanical damping, fitting all constraints.
+
+=== Q0341 ===
+How it works: Use a rotation sensor on the camera or vehicle to detect head movement.  
+Why it works: The sensor detects movement before the image is processed, allowing the motor to adjust instantly.  
+How it meets the restrictions: It uses small, cheap sensors and direct connection from sensor to motor, avoiding delays.
+
+=== Q0342 ===
+How it works: Sensors detect motion and orientation changes, triggering real-time processing to adjust the camera direction before blur occurs.  
+Why it works: Close mounting of sensors reduces latency, allowing rapid response to jolts. The system predicts and corrects before the target moves out of view.  
+How it meets the restrictions: Uses small, cheap sensors; no need for faster computers or mechanical damping.
+
+=== Q0343 ===
+How it works: A rotation sensor is mounted on the camera, detecting head movements before the image is processed. It sends a signal directly to the motor, adjusting the camera in real-time.  
+Why it works: The sensor detects motion quickly, bypassing the need for image analysis, allowing the camera to correct before the jolt affects the image.  
+How it meets the restrictions: It uses small, cheap sensors and direct motor connection, avoiding complex systems and meeting cost and size constraints.
+
+=== Q0344 ===
+How it works: Liquid-filled chambers detect head movement in real time and send signals via short wires to eye muscles, causing eyes to adjust before motion is felt.  
+Why it works: The liquid-filled chambers respond quickly to motion, and short wires ensure rapid signal transmission, allowing the camera to adjust before the jolt is fully felt.  
+How it meets the restrictions: It uses small, cheap sensors and no faster computer or mechanical damping, fitting the constraints.
+
+=== Q0345 ===
+How it works: Sensors detect motion and orientation changes on the vehicle, sending data to a microprocessor. The microprocessor processes this data and adjusts the camera angle in real time via a feedback loop.  
+Why it works: The feedback loop allows the camera to adjust before the jolt causes the target to slip, using the shortest wire to eye muscles analogy for rapid response.  
+How it meets the restrictions: It uses small, cheap sensors and a microprocessor, avoiding the need for a faster computer or mechanical damping.
+
+=== Q0346 ===
+How it works: A rotation sensor on the camera detects head movement before the image is processed. The sensor sends a signal directly to the motor, which adjusts the camera direction instantly.  
+Why it works: The sensor detects motion early, before the image is evaluated, allowing the camera to correct before the jolt causes the target to appear shifted.  
+How it meets the restrictions: It uses small, cheap sensors and direct motor connection, avoiding complex systems and meeting the need for speed.
+
+=== Q0347 ===
+How it works: Use gyroscopes and accelerometers to detect motion in real time.  
+Why it works: These sensors react faster than the computer can process images, providing immediate feedback to adjust the camera.  
+How it meets the restrictions: They are small, cheap, and can be mounted on the vehicle or camera without major modifications.
+
+=== Q0348 ===
+How it works: Sensors detect motion and orientation changes, feeding data to microprocessors. Microprocessors calculate corrections and send signals to actuators, adjusting the camera in real time.  
+Why it works: Sensors capture rapid head/vehicle movements, allowing immediate camera adjustments before the vehicle jolts cause blur.  
+How it meets the restrictions: Uses small, cheap sensors and actuators, avoiding expensive computers and mechanical damping.

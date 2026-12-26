@@ -1,0 +1,210 @@
+@control engineering|motor and shaft
+NF: The shaft speed of a motor is read many times each second. When the shaft turns too quickly, the drive voltage is lowered, and when it turns too slowly, the voltage is raised. Speed therefore stays close to its desired value.
+PF: In this motor, a faster shaft pulls more current into the field winding, and the extra current drives the shaft faster still. A slight initial rise in speed soon grows into a runaway unless something else ends it.
+RD: Two motors are coupled to one shaft, and either of them is strong enough to turn the full load. When one burns out during operation, the other carries on and the shaft keeps its speed.
+HC: A supervisor computer decides what speed the shaft should have for each production phase. A small drive unit at the motor receives that target and works out, moment by moment, which voltages are needed to reach it.
+CI: Two motors could turn the shaft in opposite directions. Current in either motor's circuit directly cuts the current in the other's. Even a slight lead therefore grows until one motor turns the shaft and the other falls silent.
+RA: A single supply with a fixed current limit feeds the shaft motor and a pump motor. When the shaft meets a heavy load, its motor is granted more current, and the pump motor has to run on correspondingly less.
+@control engineering|furnace and heaters
+NF: A probe reports the temperature inside a furnace. If the chamber is hotter than wanted, the heaters are turned down, and if it is colder, they are turned up, so the temperature returns to its set value after each disturbance.
+PF: The lining of this furnace conducts better as it warms, so the heaters draw more power, which warms the lining further. A small rise in temperature thus feeds its own growth and the chamber heats at an ever greater pace.
+RD: The furnace has two sets of heaters, each able to keep the chamber hot alone. When the first set breaks in the middle of a firing, the second maintains the temperature and the batch is saved.
+HC: A plant computer chooses a temperature goal for each furnace zone according to the product. In every zone, a local unit adjusts its own heaters to reach that goal, and the plant computer never touches the heaters itself.
+CI: Heaters in neighboring zones are wired so that each one, when active, pushes down the output of the others. The zone that begins slightly stronger soon silences the rest, and one hot spot remains.
+RA: The furnace may draw no more than a set amount of power. When the loading door opens, the heaters near it receive a larger portion, and those at the back are given less by the same amount.
+@control engineering|drone and rotors
+NF: A drone compares its measured height with the height it should hold. When it has dropped, the rotors speed up, and when it has climbed, they slow down, so gusts cause only brief departures.
+PF: As this drone tilts, air strikes its underside and tilts it more, and the larger tilt catches even more air. Without any correction from the rotors, a tiny lean becomes a complete flip within a second.
+RD: The drone carries eight rotors although six are enough to keep it in the air. When a rotor breaks off in flight, the remaining ones provide the needed lift and the mission continues.
+HC: A flight planner gives the drone a sequence of points to visit. An onboard unit takes each point as its goal and works out the rotor speeds itself, dealing with every gust without asking the planner.
+CI: Two steering programs want to take the drone to different landing sites. Each one weakens the commands of the other as its own grow stronger, until a single program drives the rotors.
+RA: The battery can supply only a fixed current to the drone. When the camera heater needs more, the rotors must make do with less, and a rule decides how the current is split in each flight phase.
+@control engineering|valves and tank
+NF: A float follows the water level in a tank. As the level climbs above the mark, the inlet valve closes a little, and as it sinks below, the valve opens. The level thus settles near the mark.
+PF: Water leaving this tank wears its outlet wider, and the wider outlet lets more water through, which wears it still faster. What began as a slow leak becomes a torrent that empties the tank.
+RD: The tank can be filled through either of two valves, and each can pass the entire required flow. When one valve sticks shut, the other supplies the tank and the level does not fall.
+HC: The water office sets the level that each tank should have by evening. Valve units at the tanks receive these levels and choose their own openings through the day in order to reach them.
+CI: The valves of two tanks are linked by pressure lines so that opening one presses the other toward closing. Whichever opens a little further soon forces the other shut, and only one tank is served.
+RA: One pipe brings a constant amount of water per hour to three tanks. When the valve of the first is opened wider, the other tanks get less, so a schedule sets how much each may take.
+@control engineering|robot arm and joints
+NF: Cameras report where the robot arm's tip really is. If the tip lies left of the target, the joints move it right, and if it lies right, they move it left, until no gap remains.
+PF: When this robot arm bends under a load, the load gains leverage on the joints and bends them more. More bending means still more leverage, so a small sag speeds up until the arm collapses.
+RD: The robot arm has seven joints, one more than it needs to reach any point. When a joint locks, the others can still bring the tip to every target, and work continues.
+HC: A task planner tells the robot arm which part to pick and where to put it. Units at the joints turn these goals into motor currents and handle friction and vibration without informing the planner.
+CI: Two joint motors pull the robot arm in opposite directions. Each one's activity directly shuts down the drive of the other, so the arm moves clearly one way and the motors do not both stay active.
+RA: The joints of the robot arm share a hydraulic pump with constant flow. When the shoulder must move fast, it receives more oil and the elbow gets less, according to the needs of the present movement.
+@control engineering|power grid and generators
+NF: The frequency of a power grid is watched constantly. When it falls below its proper value, generators deliver more power, and when it rises above, they deliver less, so frequency returns after each change in demand.
+PF: One overloaded line in the grid trips, and its load moves to other lines. Those lines become overloaded and trip too, which loads the remaining ones even more, so the outage spreads faster and faster.
+RD: Two generators stand ready for the hospital, and each could supply the whole building. When one fails to start in a blackout, the other takes on all the load and the lights stay on.
+HC: A control center decides each morning how much power every generator should provide on average. The generators receive these targets and make their own second-by-second adjustments of fuel and valves.
+CI: Two generators are linked so that a rise in the output of either one directly lowers the output of the other. A small difference grows until one supplies the grid while the other idles.
+RA: Fuel for the day is limited to a fixed amount and is divided among the generators. If the northern unit is to run longer, the southern unit must be given less fuel.
+@neuroscience|muscle and stretch
+NF: Sensors in a muscle report its length to the spinal cord. When the muscle is stretched beyond its intended length, nerve cells make it contract, and when it is too short they let it relax, so posture is kept.
+PF: In this spinal circuit, a muscle twitch excites sensory fibers, which excite the muscle's nerve cells more strongly. Each contraction calls forth a larger one, and a small twitch grows into a violent cramp.
+RD: The muscle is supplied by nerve branches from several spinal segments, any of which can produce the movement. When one branch is cut by an injury, the others still make the muscle contract well enough.
+HC: The motor cortex decides that a cup should be lifted and how fast. Spinal circuits receive this aim and settle by themselves how strongly each muscle fiber must contract while the arm moves.
+CI: Nerve cells for bending and for straightening the leg send blocking signals to each other. When the bending cells are slightly more active, they silence the straightening cells, and only one muscle group contracts.
+RA: Blood flow to the working muscles has a fixed upper limit. When the leg muscles require more during a sprint, the arm muscles must receive less, and the body settles the split by momentary need.
+@neuroscience|cortical neurons and firing
+NF: Neurons in this cortical area track their own average firing rate. After weeks of excess firing, they weaken their synapses, and after weeks of silence they strengthen them, so that the rate returns to its usual range.
+PF: Neurons in this cortical area excite one another. When a few fire, they cause more to fire, and these in turn drive the first ones harder, until activity sweeps through the area as in a seizure.
+RD: Many neurons in this cortical area encode the same movement direction, and a fraction of them is sufficient to convey it. When some of the neurons die, the direction can still be read from those left.
+HC: Prefrontal neurons hold the current rule, such as attending to color. Neurons in sensory cortex receive this rule as their goal and adjust their own firing to pick out the relevant details.
+CI: Groups of cortical neurons for different objects send blocking signals to one another. The group that fires a little more strongly quiets the rest, and in the end just one group stays active.
+RA: The energy available to cortical neurons per minute is nearly constant. If one area fires more, less energy remains for other areas, and attention determines which area gets the greater part.
+@neuroscience|breathing and brainstem
+NF: Cells in the brainstem sense carbon dioxide in the blood. When it is too high, breathing deepens and carries the excess away, and when it is too low, breathing slows until the level is normal again.
+PF: As a breath begins, active brainstem cells excite their neighbors, which excite the first ones further. The activity thus builds by itself from a few scattered spikes to a full burst that fills the lungs.
+RD: Several groups of brainstem cells can each generate a breathing rhythm. When one group is damaged, another keeps the breaths coming at a sufficient rate and the animal survives.
+HC: The cortex sets the breathing pattern needed for singing a phrase. Brainstem circuits accept this pattern as their aim and manage the timing and strength of each chest muscle on their own.
+CI: Brainstem cells for breathing in and for breathing out block each other. As soon as one group is the stronger, it silences the other, so the chest never receives both orders together.
+RA: The diaphragm and the leg muscles draw on a limited supply of oxygenated blood. During hard exercise the diaphragm obtains more, which leaves the legs with less than before.
+@neuroscience|eye and light
+NF: The brain estimates the light reaching the retina from the optic nerve's signals. In strong light the pupil is narrowed and in weak light it is widened, so the retina receives a fairly steady amount.
+PF: In this retinal cell, light opens a few channels, and the ions that enter open more channels. The more that open, the more follow, so a faint flash becomes a full-sized electrical response.
+RD: Several retinal cells view every point of the scene, and any one of them can report a flash there. When a few are lost with age, the flash is still seen through the others.
+HC: A frontal area decides where the eyes should look next. Circuits in the midbrain receive that location and work out by themselves the bursts of muscle activity that bring the eye there.
+CI: Each retinal cell, when lit, reduces the signals of the cells around it, and they reduce its own. At a border, the more strongly lit cells win, and the edge stands out sharply.
+RA: The optic nerve can carry only a limited amount of information per second. Because the center of gaze is given a large part of it, the outer visual field has to manage with little.
+@neuroscience|hormones and stress
+NF: Cells in the hypothalamus sense the stress hormone cortisol in the blood. When there is a lot of it, they release less of the signal that causes its production, so the level comes down again.
+PF: In this condition, stress hormones make the amygdala more excitable, and a more excitable amygdala causes the release of more stress hormones. Mild worry can therefore climb step by step into panic.
+RD: Two separate pathways can each raise blood sugar during stress, one through nerves and one through hormones. When the hormonal pathway is blocked, the nervous one still raises the sugar sufficiently.
+HC: The hypothalamus sets how ready for stress the body should be at each time of day. The adrenal gland takes that as its target and governs its own hormone production in detail.
+CI: Circuits for fleeing and for freezing send blocking signals to each other. The one that threat excites slightly more shuts the other down, so the animal does one of the two and never a mixture.
+RA: Under stress, a fixed supply of blood sugar must serve muscles, gut and brain. Muscles are granted a greater part, and digestion gets less until the danger has passed.
+@neuroscience|memory and synapses
+NF: Each neuron in the memory network senses its total synaptic input. When learning has made the total too large, all of its synapses are scaled down, and when it is too small, they are scaled up.
+PF: A synapse that has been strengthened makes its two neurons fire together more often, and firing together strengthens the synapse again. A small initial advantage therefore grows with every repetition.
+RD: Copies of the same memory trace are laid down in several groups of synapses. When one group is erased, the memory can be recalled from any of the remaining ones.
+HC: The prefrontal cortex selects which kind of memory is to be found. The hippocampus receives this request and carries out the search among its synapses by its own local steps.
+CI: Two memories triggered by the same cue block each other's neurons. The one with slightly stronger synapses suppresses its rival, and only this memory comes to mind.
+RA: A neuron makes a limited quantity of synaptic proteins per hour. If one synapse is enlarged during learning, neighboring synapses obtain fewer proteins and shrink by a matching amount.
+@immunology|T cells and activation
+NF: Regulatory T cells respond to the signals released by active T cells. The more intense the attack grows, the more strongly they calm it, and as it fades they step back, so the response stays moderate.
+PF: An activated T cell releases a growth signal that acts on the cell itself. The signal makes the cell more active and causes it to release still more, so a weak start becomes a full response.
+RD: Several T cell clones recognize different pieces of the same virus, and each could clear it. When the virus alters one piece and escapes one clone, the others continue to destroy infected cells.
+HC: Dendritic cells determine which type of response the body needs and instruct T cells accordingly. The T cells take that instruction as their goal and decide locally when to divide, move and kill.
+CI: Two types of helper T cells release substances that block each other's growth. When one type gains a small lead, it holds down the other, and the response takes on a single character.
+RA: The lymph node contains a limited amount of survival factor. If one group of T cells expands and takes more, the remaining groups have less to live on and become smaller.
+@immunology|inflammation and tissue
+NF: Cells in the tissue sense the substances that drive inflammation. When these are plentiful, the cells release calming molecules, and when they are scarce, the calming stops, so swelling stays within bounds.
+PF: Inflamed tissue releases substances that attract immune cells, and the arriving cells cause more tissue damage, which releases more of these substances. A small wound can thereby flare into severe swelling.
+RD: Two kinds of immune cells in the tissue can each swallow all the invading bacteria. When a patient lacks one kind, the other clears the wound and inflammation ends as usual.
+HC: The brain sets a raised body temperature as the aim during inflammation. Blood vessels and muscles in the tissue receive this aim and arrange heat loss and shivering themselves.
+CI: Cells that promote inflammation and cells that promote healing suppress each other in the tissue. The side with a slight advantage pushes the other back until just one of the programs is running.
+RA: The number of white blood cells available on a given day is limited. When a wound in the leg draws many of them, fewer are left to guard the tissue of the lungs.
+@immunology|antibodies and B cells
+NF: B cells carry receptors that sense how much antibody is already bound to a germ. When there is much of it, they slow production, and when there is little, they resume, so the level stays suitable.
+PF: B cells that bind a germ present its parts to helper cells, and these stimulate the B cells to divide. More B cells present more parts, and so gain more help, and their number explodes.
+RD: The blood holds antibodies from many B cell families against the same toxin, and any one family is enough to neutralize it. When one family disappears, protection is maintained.
+HC: Helper cells decide which class of antibody is required for the present germ. B cells accept this order and look after the gene changes and the rate of secretion on their own.
+CI: B cell clones in a follicle hinder one another directly through the molecules they release. The clone with slightly better binding holds back the rest, and finally one clone fills the follicle.
+RA: Bone marrow offers a fixed number of places for antibody-producing cells. When cells against a new germ move in, cells against older germs lose places, so the total stays the same.
+@immunology|gut and bacteria
+NF: The gut wall senses the number of bacteria near it. As they become numerous, it releases more antibacterial proteins, and as they become few, it releases less, so their number remains steady.
+PF: Bacteria in this gut cause a mild irritation that releases nutrients they live on. As they multiply, irritation increases and yields still more nutrients, so they multiply at a growing pace.
+RD: Several species of gut bacteria can each break down the same fiber completely. When antibiotics wipe out one of them, another does the job and the gut goes on receiving its fuel.
+HC: Immune tissue near the gut determines which level of tolerance is appropriate for each region. Cells in the wall adopt that level as their target and regulate mucus and proteins locally.
+CI: Two bacterial strains in the gut release toxins against each other. When one becomes slightly more abundant, its toxins hold the other down, until a single strain occupies the gut.
+RA: The gut receives a fixed quantity of iron each day. If immune cells bind more of it, less is left for bacteria, and the division changes with the threat at hand.
+@immunology|virus and interferon
+NF: Infected cells produce interferon, and interferon also switches on proteins that block its own production. When there is a lot of it, production drops, and when there is little, the block is lifted.
+PF: A cell that detects a virus releases interferon, which causes neighboring cells and the cell itself to make more virus sensors. With more sensors, even more interferon is released, and the alarm swells.
+RD: A cell has two different sensors for viruses, and either can start the interferon response alone. When a virus disables one of them, the other raises the alarm and the infection is contained.
+HC: Specialized immune cells set the body's state of alert against a virus through interferon. Every tissue cell takes that state as its goal and picks its own defensive steps inside.
+CI: Two viruses infect the same tissue, and each makes cells produce substances that stop the other. The virus with a small head start blocks its rival, and only one spreads.
+RA: An infected cell has a limited number of ribosomes for making proteins. When more of them make virus-fighting proteins, fewer are available for the everyday proteins of the cell.
+@immunology|clotting and complement
+NF: As clotting proceeds, the enzyme it produces switches on a protein that shuts clotting down. A rise in the enzyme thus leads to its own reduction, and the clot stays limited to the wound.
+PF: A trace of clotting enzyme activates helper proteins, and these produce much more of the same enzyme. Each round enlarges the next, so that a clot forms suddenly once it has begun.
+RD: The complement proteins can be switched on through three separate routes, each leading to the destruction of bacteria. When a person is born without one route, the others still kill the bacteria.
+HC: Signals from the liver set the general readiness of clotting for the entire body. Platelets at a wound work toward this readiness and decide on the spot when to stick and spread.
+CI: Proteins that build clots and proteins that dissolve them block each other on the vessel wall. The slightly stronger group shuts off the other, so the wall is either sealed or open.
+RA: The blood contains a limited stock of platelets. When a large wound uses up many of them, small leaks elsewhere get fewer, and bleeding appears in places that were safe before.
+@ecology|hares and lynx
+NF: When hares become numerous, lynx find more food and raise more young, and these eat more hares. When hares become rare, lynx decline and hares recover, so the hare population returns toward its usual size.
+PF: In this valley, more hares keep the shrubs short, and short shrubs let hares see the lynx sooner, so more hares survive. Their growing number shortens the shrubs even more, and growth speeds up.
+RD: The lynx in this valley can live on hares alone or on grouse alone. When disease removes nearly all the hares, grouse feed the lynx sufficiently and their number remains the same.
+HC: The length of the days sets the season in which hares and lynx should breed. Each animal takes that season as its aim and picks for itself the exact day, place and partner.
+CI: Two lynx families attack each other wherever they meet. The slightly larger family drives the other from the hare grounds, which weakens it further, until only one family is left in the valley.
+RA: The valley offers a fixed quantity of winter bark. If the hares eat more of it, less is left for the voles, and the two divide it according to snow depth.
+@ecology|grassland and grazers
+NF: As the grass in this savanna grows tall, more grazers arrive and eat it down. As it becomes short, they move on and the grass recovers, so its height stays about the same over the years.
+PF: Grazers in this savanna leave dung that makes the grass grow richer, and richer grass attracts more grazers, which leave more dung. A small patch thus becomes a lush and crowded lawn.
+RD: Five grass species in the savanna can each feed the grazers and hold the soil. When drought kills two of them, the rest cover the ground and the herds find enough to eat.
+HC: The rains determine in which region the herd should spend each month. Within it, every small group of grazers works toward staying there and picks its own paths, meals and resting places.
+CI: Two grass species in the savanna release root poisons against each other. Where one is slightly denser, it stunts the other, and each patch ends up covered by only one species.
+RA: A savanna spring gives the same amount of water every day. When zebras drink more, less remains for the antelopes, and rank at the waterhole decides how it is divided.
+@ecology|lake and algae
+NF: When algae in the lake multiply, water fleas have more food, become numerous and graze the algae down. When algae are scarce, the fleas starve and algae return, so the water stays moderately clear.
+PF: Algae in the lake shade the bottom plants, which die and release nutrients. The nutrients feed more algae, which cast more shade, and within one summer the clear water becomes green soup.
+RD: Three kinds of water fleas graze the algae in the lake, and each alone can keep the water clear. When one kind dies in a warm year, the others keep it clear.
+HC: The spring temperature sets which kind of community the lake should develop. Within that frame, each algal colony adjusts its own depth and growth from hour to hour to reach the light it aims for.
+CI: Two algae in the lake each release a substance that harms the other. The one that is a little more abundant after winter represses its opponent, and in summer it is the only one.
+RA: The lake holds a limited stock of phosphorus. When green algae bind more of it in spring, the diatoms have to live on less, since hardly any new phosphorus flows in.
+@ecology|ants and colony
+NF: Ants returning to the nest sense how much food is stored. When stores are low, more ants go out to search, and when stores are full, fewer leave, so the reserve stays at a steady level.
+PF: An ant that finds food lays a scent trail, and the trail leads more ants to the food. These add their own scent, so the trail draws still more, and a crowd quickly forms.
+RD: Every task in the ant colony can be done by several groups of workers. When the group that feeds the larvae is lost to a predator, another group feeds them and all of them survive.
+HC: The size of the brood sets how much food the ant colony needs that week. Scouts and carriers take that need as their goal and choose their routes, loads and timing without central orders.
+CI: Ants advertising two different nest sites hinder each other with butting signals. Supporters of the site with slightly more ants stop their opponents, and at last the colony moves to one site.
+RA: The colony has a fixed number of worker ants. When more are sent to defend the entrance, fewer can gather seeds, and the split depends on how dangerous the day is.
+@ecology|forest and trees
+NF: When trees in the forest stand densely, pests spread easily and thin them out. When they stand far apart, pests hardly spread and seedlings survive, so the density of the forest remains nearly constant.
+PF: Trees in this dry forest give off moisture that turns into rain, and more rain allows more trees. As the forest grows, it waters itself better, and it spreads faster into the plain.
+RD: Bees, bats and birds each visit the trees of this forest, and any one of them can pollinate all the blossoms. When the bats disappear, fruit still forms on the trees as before.
+HC: The climate sets the season in which the forest should bear leaves. Every tree takes this as its aim and controls the opening of its own buds and pores by the local light and water.
+CI: Two young trees in a gap of the forest shade each other's leaves. The slightly taller one takes light from the other and slows it, so its lead grows until it stands there alone.
+RA: A tree in the forest makes a fixed amount of sugar each year. If it puts more into seeds, less is available for wood, and a year of many seeds leaves a thin ring.
+@ecology|reef and fish
+NF: When seaweed covers more of the reef, grazing fish gather there and crop it. When little seaweed is left, the fish scatter and it regrows, so its cover changes little from year to year.
+PF: Healthy coral shelters fish, and the fish clean the coral so that it grows better. More coral shelters more fish, which clean more, and the reef expands at an increasing rate.
+RD: Four fish species on the reef feed on seaweed, and each could keep the coral free by itself. When fishing removes one species, the others keep the seaweed short and the coral lives.
+HC: The moon sets the night on which the reef should spawn. Each coral colony takes this night as its goal and ripens its eggs at a pace it adjusts by itself to food and warmth.
+CI: Two damselfish on the reef chase each other from a crevice. The one that is a little bolder tires and frightens its rival, which chases less and less, and it finally holds the crevice alone.
+RA: The reef has a limited number of hiding holes. When large groupers occupy more of them, small fish find fewer, and body size decides who gets how many.
+@economics|bakery and prices
+NF: A bakery counts the bread left over each evening. When much is left, it lowers the next day's output, and when shelves are empty early, it raises it, so leftovers stay near the planned amount.
+PF: A popular bakery attracts customers, and the queue at its door makes others curious. More customers make a longer queue, which brings still more people, so sales climb faster each week.
+RD: The bakery buys flour from two mills, and each can deliver the full quantity. When one mill burns down, the other fills all the orders and customers notice nothing.
+HC: The owner of the bakery chain sets a profit goal for each shop. The shop managers receive the goal and decide for themselves about recipes, prices and working hours in order to reach it.
+CI: Two bakeries on the same street run campaigns that directly take customers from one another. The one with a small lead weakens the other, which can advertise less, until a single bakery is left.
+RA: The bakery has one oven with a fixed number of trays per morning. If more trays are used for cakes, fewer remain for bread, and the baker decides the split by the day of the week.
+@economics|bank and loans
+NF: A central bank watches the inflation rate. When prices rise too quickly, it makes loans dearer, which cools spending, and when they rise too slowly, it makes loans cheaper, so inflation stays near its target.
+PF: Rumors make some customers withdraw their money, and the bank's shrinking reserves make other customers nervous. They withdraw too, which shrinks reserves further, and in a few days the whole bank is drained.
+RD: The bank keeps its records in two data centers, and either can run all operations. When a flood stops the first, the second handles every payment and customers see no interruption.
+HC: The head office of the bank decides how much risk each branch may carry. The branches take this as their frame and decide themselves which loans to grant and on which terms.
+CI: Two banks run lawsuits and price attacks that directly reduce each other's lending. The slightly stronger one hurts its opponent more, and in the end only one is active in the region.
+RA: The bank has a fixed amount of money to lend each year. When more goes to house buyers, less is available to firms, and a committee sets the proportions.
+@economics|factory and stock
+NF: A factory tracks how many finished parts lie in stock. When the stock is above plan, the line is slowed, and when it is below plan, the line is sped up, so stock varies little.
+PF: Each product the factory sells lowers its cost per piece, and lower cost permits a lower price, which sells more products. Every gain in volume brings the next one, and the factory grows rapidly.
+RD: Two lines in the factory can make the same part, and each has the capacity for all orders. When a machine breaks on one line, the other makes the parts and delivery is on time.
+HC: Management sets a weekly number of parts for each team in the factory. The teams accept this goal and arrange shifts, breaks and machine settings on their own to meet it.
+CI: Two departments of the factory block each other's projects in committee. The one with slightly more votes weakens the other each time, until its project is the only one that goes on.
+RA: The factory has a fixed number of workers per shift. When more are assigned to assembly, packing has to manage with fewer, and the foreman divides them according to the orders.
+@economics|taxi firm and drivers
+NF: A taxi firm watches how long customers wait. When waiting times grow, it offers drivers a bonus to start work, and when they shrink, the bonus is cut, so waiting stays about five minutes.
+PF: More drivers in the taxi firm mean shorter waits, and shorter waits bring more customers. More customers make driving pay better, which draws in more drivers, so the firm expands ever faster.
+RD: The taxi firm takes calls by telephone and by app, and either channel can handle every order. When the app crashes on New Year's Eve, the telephone takes all of them and the taxis keep running.
+HC: The office of the taxi firm tells drivers which district to cover and how many trips to aim for. Drivers pick their own streets, breaks and waiting places to fulfil this.
+CI: Two taxi firms sabotage each other's bookings. The one that is a bit larger does more harm to the other, which can then do less in return, until one firm serves the city.
+RA: The taxi firm owns a fixed number of cars. When more are sent to the airport, fewer are left downtown, and the office sets the numbers for each hour of the day.
+@economics|hospital and staff
+NF: A hospital measures how full its wards are. When they are too full, it postpones planned operations, and when beds stand empty, it calls in more patients, so occupancy stays near the planned level.
+PF: When nurses leave this hospital, the remaining staff must work harder, and the strain makes more of them leave. Each departure increases the load on the others, and staff numbers fall faster and faster.
+RD: Two surgeons at the hospital each master the rare heart operation and could do all of them. When one falls ill, the other operates on every patient and no operation is cancelled.
+HC: The board of the hospital sets goals for waiting time and safety. Ward teams receive these goals and organize their own rounds, rosters and handovers so as to achieve them.
+CI: Two clinics in the hospital obstruct each other's requests for the new building. The one with a slight advantage in the council weakens its opponent's position, and at last one clinic occupies the building.
+RA: The hospital has a fixed yearly budget. If the emergency department is given more, other departments must get less by the same sum, and the split is negotiated by patient numbers.
+@economics|software company and teams
+NF: A software company counts the errors reported each week. When the number climbs above a limit, teams stop new work and repair, and when it falls well below, they build new features again, so errors stay few.
+PF: Each user of the company's software makes it more useful for other people, since they can share files. So new users attract further users, and the number of users rises at an accelerating pace.
+RD: At least two people in the software company know every part of the code and could maintain it alone. When a developer resigns, a colleague continues the work and no release is delayed.
+HC: The directors of the software company choose what the product should achieve this quarter. The teams take this as their aim and settle design, tasks and daily order of work by themselves.
+CI: Two teams in the software company argue against each other's designs. Every argument that succeeds lowers the standing of the other side, and the team that was slightly ahead finally sets the design alone.
+RA: The software company has a fixed number of developer hours per month. When more hours go into security, fewer remain for new features, and a monthly meeting decides the division.

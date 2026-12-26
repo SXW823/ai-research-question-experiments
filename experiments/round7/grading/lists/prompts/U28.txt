@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U28
+
+SOURCE TEXT
+Harvest superstition. Never put an ear of wild wheat in your sleeve, my aunt warned us, for it will crawl. She was right. Each grain carries two long bristles. In the damp night they stand close together, in the dry day they spread apart, and at night again together, like legs that swim. And if you stroke them, they are smooth in one direction and rough as a cat's tongue in the other. So a grain on the field can only go one way: into the ground.
+
+PROBLEM
+Thin measuring sticks are dropped on dry, loose soil and lie on it or stand in small cracks. In the course of weeks, each should work its way a few centimeters down into the ground. It may contain no motor, battery, or electronics, and nobody can press it in. The only thing that changes at the site is the air: the nights are damp, the days are dry. The sticks can be made of any material with any surface.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: parts that change shape (bend, spread, lengthen) as humidity changes, driven by day and night; barbs or slanted hairs which let the stick slide downward but not back; so each daily cycle pushes it a little deeper.
+
+FAILS IF
+Motor, battery, pressing from outside, weight alone; movement to and fro with no one-way grip; barbs with no source of movement.
+
+KEY ELEMENTS
+1. barbs that allow sliding only downward
+2. parts that bend when humidity changes
+
+--- LISTS ---
+
+=== Q0016 ===
+1. Moisture-sensitive material for the sticks' base.  
+2. Embedded bristles to mimic wild wheat's movement.  
+3. Daily drying and nightly wetting cycle setup.  
+4. Rule to avoid touching the sticks' surfaces.
+
+=== Q0017 ===
+1. Sticks made of moisture-sensitive material  
+2. Material expands in dry conditions, contracts at night  
+3. Sticks are placed in soil with consistent moisture cycles  
+4. Natural humidity changes drive gradual downward movement
+
+=== Q0018 ===
+1. Sticks made of moisture-sensitive material  
+2. Soil with consistent dry and damp cycles  
+3. Sticks placed in small cracks in the soil  
+4. Natural temperature changes drive downward movement
+
+=== Q0019 ===
+1. Use hydrophilic material that absorbs moisture at night.  
+2. Design sticks with a tapered shape to facilitate sinking.  
+3. Place sticks in areas with consistent damp and dry cycles.  
+4. Ensure sticks are lightweight and flexible for easy insertion.
+
+=== Q0020 ===
+1. Use hydrophilic material that absorbs moisture at night.  
+2. Embed sticks in shallow trenches to start sinking.  
+3. Apply a dry layer during day to trigger bristle movement.  
+4. Repeat moisture and dryness cycles over weeks.
+
+=== Q0021 ===
+1. Sticks with bristle-like surface patterns  
+2. Material that absorbs moisture at night  
+3. Design to release moisture during the day  
+4. Rule to avoid disturbing the sticks during dry periods
+
+=== Q0022 ===
+1. Bristled surface on measuring sticks to enable movement through soil.  
+2. Moisture-absorbing material to create damp nights for movement.  
+3. Dry periods to allow bristles to spread and push sticks downward.  
+4. Placement in loose soil to ensure sticks can move freely into cracks.
+
+=== Q0023 ===
+1. Sticks with bristle-like surface patterns  
+2. Material that absorbs moisture at night  
+3. Mechanism to release stored energy during dry days  
+4. Rule to avoid disturbing the sticks during wet periods
+
+=== Q0024 ===
+1. Measuring sticks embedded in soil with pointed bases to anchor them deeply.  
+2. Daily watering to maintain soil moisture for stick penetration.  
+3. Soil loosening before insertion to facilitate stick movement.  
+4. Regular monitoring to track depth progression over time.
+
+=== Q0025 ===
+1. Use hydrophilic material that absorbs moisture at night.  
+2. Design surface texture to enhance water retention in damp nights.  
+3. Create dry surface to allow bristles to spread apart during day.  
+4. Ensure consistent moisture cycle through natural temperature changes.
+
+=== Q0026 ===
+1. Sticks made of lightweight, durable material with porous surface  
+2. Arrangement in straight lines spaced evenly across the soil area  
+3. Daily exposure to dry air during day and damp air at night  
+4. Natural soil expansion and contraction driven by moisture cycles
+
+=== Q0027 ===
+1. Measuring sticks with grooves to grip loose soil.  
+2. Daily watering to keep soil moist and loose.  
+3. Sticks planted at regular intervals along a path.  
+4. Monitoring soil moisture to adjust watering schedule.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0028 ===
+The key mechanism involves a material that moves in response to moisture and dryness. When damp, it contracts; when dry, it expands. This cycle causes the material to shift downward over time, driven by environmental changes.
+
+=== Q0029 ===
+The key mechanism involves a material that moves in response to moisture and dryness. When damp, it contracts; when dry, it expands. This cycle causes the material to shift downward over time, driven by environmental changes in humidity.
+
+=== Q0030 ===
+The key mechanism involves a natural movement driven by environmental changes. Objects with bristly surfaces move downward in response to moisture and dryness cycles, using their own structure to navigate through soil over time.

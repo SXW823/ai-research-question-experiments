@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U22
+
+SOURCE TEXT
+Riddle from the cell. Two threads, each the mirror of the other. When they are copied, a new thread grows along each old one. If a wrong bead has slipped in, a repairer comes by and sees: here is a bump. But which bead should go? It looks for little caps. Old threads wear them everywhere. On fresh threads they are put on as well, but only after some minutes. So for a short while the newcomer is bareheaded, and the repairer trusts the one with caps.
+
+PROBLEM
+In an archive, robots copy old books letter by letter. A checking robot arrives a few minutes after copying. It lays the original and the copy side by side and finds places where they differ. But both look exactly alike, the same paper and ink, and are often swapped, so it does not know which of the two is wrong, and half of its corrections spoil the original. A third version does not exist. The working steps of both robots may be changed. In the end, all books in the archive, old and new, should contain the same correct text, and every copy may itself be copied later.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: at the time of checking, a visible sign shows reliably which book of the pair is the original and which is the fresh copy; the checking robot corrects the fresh copy to match the original. The sign must also work when a copy is copied later. Typical solution: finished books carry a stamp, a fresh copy has none at first, and it is stamped only after the check or with delay. Also passes: a temporary mark on the fresh copy that is removed after the check, or marks such as a date or generation number that show the order of every pair.
+
+FAILS IF
+Third version or majority vote; guessing by language or meaning; telling the books apart only by their place on the table; marking the copy so that both look the same during checking; a mark that no longer shows the order when a copy is copied.
+
+KEY ELEMENTS
+1. fresh copy that is not stamped yet
+2. stamp on already checked books
+3. correcting the unstamped book from the stamped one
+
+--- LISTS ---
+
+=== Q0826 ===
+1. Use optical sensors to compare original and copied text for differences.  
+2. Apply time delays before correction to distinguish original from copy.  
+3. Implement a verification protocol with caps to identify recent copies.  
+4. Enforce a dual-check system where corrections are validated by two robots.
+
+=== Q0827 ===
+1. Use unique identifiers to track original and copied books.  
+2. Implement a reconciliation process after each copy.  
+3. Assign copy editors to review and correct discrepancies.  
+4. Maintain a version history to resolve conflicts.
+
+=== Q0828 ===
+1. Use unique identifiers to track original and copy origins.  
+2. Implement a verification process before accepting corrections.  
+3. Maintain a history of all versions for reference and validation.  
+4. Enforce a strict policy against altering the original without confirmation.
+
+=== Q0829 ===
+1. Use unique identifiers to track original and copied books.  
+2. Delay checking until after a set period to allow for natural differences.  
+3. Implement a verification process that compares both versions side by side.  
+4. Ensure corrections are applied only to the suspected incorrect version.
+
+=== Q0830 ===
+1. Two identical copies of the text are created simultaneously.  
+2. A checking robot compares the copies to find discrepancies.  
+3. Corrections are made to one copy but risk altering the other.  
+4. The process repeats until both copies match the correct text.
+
+=== Q0831 ===
+1. Use checksums to verify text accuracy between original and copy.  
+2. Implement a delay before checking to allow for natural text stabilization.  
+3. Assign unique identifiers to each book version to track origins.  
+4. Require dual verification by two robots before accepting corrections.
+
+=== Q0832 ===
+1. Two identical copies of the text are created simultaneously.  
+2. A checking robot compares the copies to find discrepancies.  
+3. Corrections are made to one copy but risk altering the original.  
+4. The process repeats until both copies match the correct text.
+
+=== Q0833 ===
+1. Use unique identifiers to track original and copy origins.  
+2. Implement a dual-storage system for original and copy books.  
+3. Enforce strict labeling to prevent swapping of originals and copies.  
+4. Apply verification protocols before allowing corrections to originals.
+
+=== Q0834 ===
+1. Use dual-copying robots to create identical book copies.  
+2. Deploy checkers after a delay to compare original and copy.  
+3. Apply corrections only to the copy, not the original.  
+4. Ensure all versions are updated to match the corrected text.
+
+=== Q0835 ===
+1. Use two identical copies of each book for simultaneous copying and comparison.  
+2. Delay the comparison until a few minutes after copying is complete.  
+3. Mark differences with temporary identifiers before making any corrections.  
+4. Apply corrections to both copies simultaneously to prevent data loss.
+
+=== Q0836 ===
+1. Use optical sensors to compare original and copied text visually.  
+2. Apply timestamp markers to distinguish between original and copy.  
+3. Implement a delay before checking to allow for natural alignment.  
+4. Enforce a double-check protocol to prevent accidental overwriting.
+
+=== Q0837 ===
+1. Two identical copies of the text are created simultaneously.  
+2. A checking robot compares the copies to find differences.  
+3. Corrections are made to one copy, risking changes to the other.  
+4. The process repeats until both copies match the correct text.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0838 ===
+A system uses two copies to ensure accuracy. Differences are detected, but both may be wrong. A third version doesn't exist. Corrections risk altering originals. Thus, the process relies on iterative copying and verification to eventually align both copies with the correct text through repeated checks.
+
+=== Q0839 ===
+A system uses two copies to ensure accuracy. Differences are detected, but since both may be wrong, corrections risk errors. A third version doesn’t exist, so the process relies on iterative copying and verification to eventually align both copies with the correct text.
+
+=== Q0840 ===
+A system uses two copies to ensure accuracy. Differences are detected, but both may be wrong. A third version doesn't exist. Corrections risk altering originals. Thus, the process relies on iterative copying and verification to eventually align both copies with the correct text through repeated checks.

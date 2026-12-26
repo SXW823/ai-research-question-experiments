@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U08
+
+PROBLEM
+In a cave, a block of rock weighing twenty tons must be split along a straight line. Explosives, hydraulic presses, fire and heavy hammering are forbidden, since vibration could bring down the ceiling. A row of holes, each as wide as a thumb and as deep as an arm, may be drilled gently. Water, wood, and ordinary building materials are available, and the work may take several days.
+
+PASS CRITERIA
+Required: fill the row of holes along the line tightly with a material that swells slowly (dry wood that is wetted, expanding mortar, or similar; freezing water if cold is available); its expansion presses on the walls of all holes together and cracks the rock along the row, without blows.
+
+FAILS IF
+Explosives, hydraulic presses, hammering, fire; only drilling or sawing through the whole block; filling that does not expand or is loose.
+
+=== Q001 ===
+How it works: Fill the drilled holes with tightly packed wood shavings and water. As the water is absorbed, the wood swells, exerting pressure on the rock. Over time, the swelling causes the rock to split along the planned line.
+
+Why it works: The swelling of the wood creates uniform pressure, which gradually separates the rock along the seam. The controlled expansion mimics the pea and water process, leading to a clean split without vibration.
+
+How it meets the restrictions: Uses water, wood, and available materials; no explosives, fire, or heavy tools, avoiding ceiling damage.
+
+=== Q002 ===
+How it works: Fill the rock with tightly fitted material that can swell, like dried peas. Pour water to cause slow expansion.  
+Why it works: The material swells uniformly, creating pressure that splits the rock along the drilled line.  
+How it meets the restrictions: No vibration from explosives or heavy tools; water and wood are available; process is safe for the ceiling.
+
+=== Q003 ===
+How it works: Fill the rock with tightly fitted material that can swell, like dried peas. Pour water to cause slow expansion.  
+Why it works: The material swells uniformly, creating pressure that splits the rock along the drilled line.  
+How it meets the restrictions: No vibration from explosives or heavy tools; water and wood are available; process is safe for the ceiling.
+
+=== Q004 ===
+How it works: Fill the rock with water-soluble material, like expanded clay or sand, packed tightly to prevent movement. Cover the rock with a sealed container and pour water over it. The water causes the material to expand, exerting even pressure along the seam, splitting the rock cleanly.
+
+Why it works: The pressure from the expanding material forces the rock to split along the desired line without vibration, mimicking the peas in the story that swell uniformly and split the skull.
+
+How it meets the restrictions: Uses water and available materials, no vibration, and takes days as needed, complying with all safety and method constraints.
+
+=== Q005 ===
+How it works: Fill the rock with dried peas and water, then let the peas absorb the water and expand.  
+Why it works: The peas swell uniformly, exerting even pressure that splits the rock along the desired line.  
+How it meets the restrictions: No explosives, fire, or heavy tools are used; only water and available materials are required.
+
+=== Q006 ===
+How it works: Fill the drilled holes with tightly packed wood shavings and water. As the water is absorbed, the wood swells, exerting pressure on the rock. Over time, the swelling causes the rock to split along the desired line.
+
+Why it works: The swelling of the wood creates uniform pressure, which gradually splits the rock without causing vibrations. The natural expansion of the wood mimics the process described in the memoir, where peas swell and split the skull.
+
+How it meets the restrictions: No explosives, fire, or heavy tools are used. The method is slow, allowing several days for the wood to swell safely without risking the ceiling.
+
+=== Q007 ===
+How it works: Fill the rock with water and wood to create a tight packing, similar to the peas in the story. Water expands as it freezes, exerting pressure on the packed wood, which in turn applies force along the seam.  
+Why it works: The expansion of water when frozen creates enough pressure to split the rock along the desired straight line without vibration.  
+How it meets the restrictions: Uses water, wood, and ordinary materials; no explosives, fire, or heavy tools, and allows for a slow, controlled process over days.
+
+=== Q008 ===
+How it works: Fill the rock with fine gravel and water, then cover it with a tight-fitting container. Allow the water to seep in, swelling the gravel and exerting even pressure on the rock along the desired seam.
+
+Why it works: The water causes the gravel to expand uniformly, creating consistent pressure that splits the rock along the seam without vibration.
+
+How it meets the restrictions: Uses water and available materials, no vibration, and takes days as needed.
+
+=== Q009 ===
+How it works: Fill the rock block with tightly fitted material that can swell, like dried peas. Pour water to cause slow expansion.  
+Why it works: The material swells uniformly, creating pressure that splits the rock along the drilled line.  
+How it meets the restrictions: No vibration from explosives or heavy tools, uses water and available materials, and allows gradual splitting over days.
+
+=== Q010 ===
+How it works: Fill the drilled holes with tightly packed wood shavings and water. As the water is absorbed, the wood swells, exerting pressure on the rock. Over time, the swelling causes the rock to split along the desired line.
+
+Why it works: The wood swells when wet, creating consistent pressure that gradually splits the rock without vibration. The swelling is uniform, ensuring a clean split along the drilled line.
+
+How it meets the restrictions: No explosives, fire, or heavy tools are used. The method is slow but safe, avoiding vibrations that could damage the ceiling.
+
+=== Q011 ===
+How it works: Fill the rock with dried peas and water, then let the peas absorb the water and expand.  
+Why it works: The peas swell uniformly, exerting even pressure that splits the rock along the desired line.  
+How it meets the restrictions: No explosives, fire, or heavy tools are used; only water, wood, and available materials are required.
+
+=== Q012 ===
+How it works: Fill the rock with dried peas and water, then let the peas absorb the water and expand.  
+Why it works: The peas swell uniformly, exerting even pressure that splits the rock along the desired line.  
+How it meets the restrictions: No explosives, fire, or heavy tools are used; only water, wood, and building materials are required.

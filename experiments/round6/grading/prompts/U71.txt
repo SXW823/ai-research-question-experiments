@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U71
+
+PROBLEM
+Thick sauce sticks to the inside of glass jars, and a tenth of it is thrown away. The glass can be structured with any fine roughness, and harmless edible liquids may be used. A smooth, water-repellent coating does not help, since the sauce contains fat as well as water and sticks to it. Scraping, shaking, heating, and squeezing are ruled out. If the glass is wetted with a little oil, it runs down to the bottom in a short time, and the sauce sticks again.
+
+PASS CRITERIA
+Required: make the inside of the glass finely rough/porous and fill this texture with a harmless edible liquid; the texture holds the liquid in place, so the sauce lies on a film of liquid instead of glass and slides off. The liquid must be one that stays in the texture; naming an edible oil is enough. It is optional to state that the liquid wets the glass better than the sauce does and does not mix with it. An answer that chooses a liquid which the sauce would clearly dissolve or wash away (e.g. plain water or sugar syrup) does not pass.
+
+FAILS IF
+Only smooth coating, only oil on smooth glass; heating, shaking, scraping; roughness alone with air pockets given as the solution against fatty sauce without liquid.
+
+=== Q781 ===
+How it works: Use a finely rough inner surface on the glass jar and apply an edible liquid with a texture that holds onto the roughness.  
+Why it works: The fine roughness creates tiny grooves that trap the edible liquid, preventing sauce from sliding off. The sauce adheres to the liquid film rather than the glass.  
+How it meets the restrictions: The glass is structured with fine roughness, edible liquids are used, and no scraping, heating, or oil is required.
+
+=== Q782 ===
+How it works: Apply a hydrophobic, oleophobic coating with micro-patterned texture.  
+Why it works: The micro-patterned surface enhances oil and water repellence, while the coating prevents fat and water from adhering.  
+How it meets the restrictions: The coating is edible-safe, allows sauce to run down, and avoids scraping, heating, or squeezing.
+
+=== Q783 ===
+How it works: A glass jar is coated with a finely rough inner surface that traps an edible liquid film. Sauce slides on the film instead of the glass.  
+Why it works: The fine roughness creates a texture that holds the edible liquid, reducing sauce adhesion. The liquid film allows sauce to slide off easily.  
+How it meets the restrictions: The coating is harmless, no smooth coatings are used, and the solution avoids scraping, heating, or squeezing. Oil wetting helps but isn’t required for effectiveness.
+
+=== Q784 ===
+How it works: Use a hydrophobic, oleophobic coating with microstructured texture.  
+Why it works: The microstructure traps air, reducing adhesion, while the coating repels both water and oil.  
+How it meets the restrictions: The coating is safe, allows sauce to run down, and avoids heating or scraping.
+
+=== Q785 ===
+How it works: Use a hydrophobic, oleophobic coating with microstructured surfaces to reduce adhesion.  
+Why it works: The microstructure creates sites for liquid to spread, while the coating repels both water and oil, preventing sauce from sticking.  
+How it meets the restrictions: The coating is harmless, allows for easy cleaning, and does not require scraping, heating, or squeezing. It works with fatty sauces and does not interfere with the sauce's ability to run down the jar when wetted with oil.
+
+=== Q786 ===
+How it works: A glass jar is coated with a finely rough inner surface that holds an edible liquid film. When sauce is poured in, it slides on the liquid film rather than the glass.  
+Why it works: The edible liquid creates a thin, adherent layer that reduces sauce adhesion to the glass. The fine roughness enhances liquid retention and facilitates sauce sliding.  
+How it meets the restrictions: The solution uses harmless edible liquids, avoids coatings, and does not require scraping, heating, or external force. Oil wetting allows sauce to run down, preventing re-adhesion.
+
+=== Q787 ===
+How it works: Use a finely rough inner surface on the glass jar, and apply an edible liquid with a texture that holds onto the roughness.  
+Why it works: The fine roughness creates tiny grooves that trap the edible liquid, preventing sauce from sliding off. The sauce adheres to the liquid film rather than the glass.  
+How it meets the restrictions: The glass is structured with fine roughness, edible liquids are used, and no scraping, heating, or oil is needed.
+
+=== Q788 ===
+How it works: Use a finely rough inner surface on the glass jar, and apply an edible liquid with a texture that holds onto the roughness.  
+Why it works: The fine roughness creates tiny grooves that trap the edible liquid, preventing the sauce from sliding off. The sauce adheres to the liquid film rather than the glass.  
+How it meets the restrictions: The glass is structured with fine roughness, edible liquids are used, and no scraping, heating, or oil is needed. The solution is harmless and effective.
+
+=== Q789 ===
+How it works: Use a microtextured surface with controlled grooves that trap air bubbles and create a physical barrier.  
+Why it works: The texture wets the sauce slightly, allowing it to adhere to the grooves without running off, while the air bubbles prevent complete wetting.  
+How it meets the restrictions: The surface is rough enough to hold the sauce but not so rough as to cause slipping. It uses harmless edible liquids and avoids heating or scraping. Oil wetting is optional but not required, and the solution is non-invasive.
+
+=== Q790 ===
+How it works: Use a microstructured surface with tiny grooves similar to the pitcher's rim, designed to trap and retain the sauce.  
+Why it works: The grooves create capillary action, holding the sauce in place where it can be easily removed without scraping or heating.  
+How it meets the restrictions: The surface is rough but safe, allows edible liquids, and the sauce can be removed by wiping, not by scraping, shaking, or heating. Oil wetting helps the sauce run down, but the structured surface ensures it sticks only where needed.
+
+=== Q791 ===
+How it works: A glass jar is coated with a finely rough inner surface that holds an edible liquid film. When sauce is poured in, it slides on the liquid film rather than the glass.  
+Why it works: The edible liquid creates a thin, adherent layer that reduces sauce adhesion to the glass. The fine roughness enhances liquid retention and facilitates sauce sliding.  
+How it meets the restrictions: The solution uses harmless edible liquids, avoids coatings, and doesn’t require scraping, heating, or external force. Oil-wetting allows sauce to run down, preventing re-adhesion.
+
+=== Q792 ===
+How it works: Use a microtextured silicone coating with hydrophilic and oleophobic properties.  
+Why it works: The texture traps air bubbles, reducing contact between sauce and glass, while the hydrophilic part wets the surface to guide the sauce downward, and the oleophobic part repels fat.  
+How it meets the restrictions: It avoids scraping, heating, or oil wetting. The texture is fine and safe, allowing sauce to run down without sticking.

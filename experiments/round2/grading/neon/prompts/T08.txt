@@ -1,0 +1,107 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T08
+
+PROBLEM
+A small robot searches a wide, flat salt desert for samples, driving in a long winding path with many turns. As soon as it finds something, it must return to its tiny base by the shortest way. The base is invisible from more than five meters away. There is no satellite signal, no radio, no landmark, and the wind covers its tracks at once. The robot can sense the direction of the sun, and it knows how often its wheels have turned.
+
+PASS REQUIRES
+Continuously add up each piece of driven distance (wheel turns) with its direction (from the sun) to keep a running vector to the base; when a sample is found, drive straight along the reverse of this vector. (Correction for the sun's motion or a final search is optional.)
+
+FAILS IF
+Retracing the winding path; satellite, radio, landmarks, tracks; distance or direction alone.
+
+=== N046 ===
+How it works: The robot uses a pre-recorded map based on wheel rotations to estimate its position. It combines this with solar direction sensing to determine compass orientation.  
+Why it works: The map and compass data together allow the robot to calculate its position relative to the base, even without visual landmarks.  
+How it meets the restrictions: It avoids needing satellite signals, radio, or visible landmarks, and the wind does not affect the stored map or sensor data.
+
+=== N047 ===
+How it works: The robot uses a solar compass to determine direction and a odometer to track distance. It records the direction and distance of each sample it finds. When returning, it calculates the shortest path using the recorded data and the sun's position.
+
+Why it works: The solar compass provides a reliable direction reference, and the odometer tracks distance accurately. The robot can retrace its path by matching recorded data with the current sun direction.
+
+How it meets the restrictions: It doesn't rely on external signals or landmarks. The wind doesn't affect the recorded data, and the robot can return by following its own recorded path.
+
+=== N048 ===
+How it works: The robot uses a dead reckoning system, tracking wheel rotations to estimate position and direction. It also uses solar compass navigation to maintain orientation.  
+Why it works: Dead reckoning and solar compass provide reliable navigation without external signals, allowing the robot to return to base using pre-recorded path data.  
+How it meets the restrictions: No external signals or landmarks are needed. Wind covers tracks, but the robot's internal sensors and pre-recorded path ensure it returns to base accurately.
+
+=== N049 ===
+How it works: The robot uses a dead reckoning system, tracking wheel rotations to estimate position and direction. It also uses the sun's position for compass orientation.  
+Why it works: Dead reckoning and solar navigation provide continuous direction and movement data, allowing the robot to retrace its path.  
+How it meets the restrictions: No external signals or landmarks are needed. The robot avoids relying on visible markers, and wind does not affect its internal sensors.
+
+=== N050 ===
+How it works: The robot uses solar direction for orientation and wheel rotation count to calculate position. It records all movements and uses dead reckoning to estimate its location. When it finds a sample, it computes the straight-line path back to the base using recorded data.
+
+Why it works: Dead reckoning and solar direction allow the robot to navigate without external signals. The recorded movement data helps estimate the base's location despite the wind erasing tracks.
+
+How it meets the restrictions: No satellite or radio is needed. The robot uses internal sensors and recorded data, avoiding reliance on visible landmarks or wind. Solar direction provides consistent orientation, and wheel counts track movement accurately.
+
+=== N051 ===
+How it works: The robot uses a solar compass to determine direction and a wheel counter to track distance. It records the direction and distance of each sample found. When returning, it calculates the shortest path using the recorded data and the sun's position.  
+Why it works: The solar compass provides a reliable direction, and the wheel counter ensures accurate distance tracking. The robot can retrace its path by matching recorded data with the current sun direction.  
+How it meets the restrictions: It avoids needing landmarks or signals. The wind covers tracks, but the robot's recorded data allows it to navigate back. The sun's direction is sufficient for navigation without external signals.
+
+=== N052 ===
+How it works: The robot uses solar direction for orientation and wheel rotation count to estimate position. It records all movements and uses dead reckoning to track its path. When it finds a sample, it calculates the straight-line distance to the base using recorded data and follows the shortest path back.
+
+Why it works: Dead reckoning and solar direction provide navigation without external signals. The robot's recorded movement data allows it to estimate its position and return directly to the base.
+
+How it meets the restrictions: No satellite or radio is needed. The wind doesn't affect recorded movement data. The robot can navigate without landmarks by using internal sensors and calculated paths.
+
+=== N053 ===
+How it works: The robot uses a differential drive system with wheel encoders to track distance and direction. It records all movements and uses dead reckoning to estimate its position. When it finds a sample, it calculates the straight-line path back to the base using recorded data.
+
+Why it works: Dead reckoning allows the robot to navigate using stored movement data, compensating for the lack of external signals. The sun's direction provides initial orientation, and wheel counts maintain accuracy.
+
+How it meets the restrictions: No external signals or landmarks are needed. The wind's effect is minimized by the robot's small size and the desert's flatness. The robot's internal tracking system works within the five-meter visibility limit.
+
+=== N054 ===
+How it works: The robot uses a dead-reckoning system, tracking wheel rotations to estimate position and direction. It records cumulative steps and direction changes, creating a map of its path. When it finds a sample, it calculates the straight-line return path using stored data.
+
+Why it works: Dead-reckoning allows the robot to estimate its position based on movement, compensating for the lack of visible landmarks. The stored path data helps it return directly to the base, even if the wind obscures tracks.
+
+How it meets the restrictions: It uses only internal sensors (wheel rotations and sun direction) and no external signals or landmarks, complying with the desert's conditions and invisibility of the base.
+
+=== N055 ===
+How it works: The robot uses a solar compass to determine direction and a odometer to track distance. It records the direction and distance of each sample it finds. When it needs to return, it calculates the shortest path using the recorded data and follows it.  
+Why it works: The solar compass provides a reliable direction, and the odometer tracks distance accurately. The robot can return using pre-recorded data, avoiding reliance on external signals.  
+How it meets the restrictions: It doesn't need satellite or radio signals. The wind doesn't affect recorded data, and it can navigate without visible landmarks.
+
+=== N056 ===
+How it works: The robot uses a differential drive system with encoders to track wheel rotations, calculating distance and direction. It stores a cumulative path vector from the base. When it finds a sample, it computes the shortest return path using stored data and solar compass for direction.
+
+Why it works: The robot's encoded wheel rotations allow it to track its position relative to the base. The solar compass provides directional reference, enabling it to calculate the straight-line return path despite environmental obfuscation.
+
+How it meets the restrictions: No external signals or landmarks are needed. The wind covers tracks, but the robot's internal navigation system ensures it returns via the shortest path based on stored movement data and solar direction.
+
+=== N057 ===
+How it works: The robot uses solar compass navigation to determine direction and integrates wheel turn counts to calculate distance. It maintains a map of its path using these data points.  
+Why it works: By combining solar direction with wheel rotation data, the robot can estimate its position relative to the base. Even if the base is invisible, the robot can use its recorded path to calculate the shortest return route.  
+How it meets the restrictions: The solution relies only on the sun and wheel counts, avoiding satellite, radio, or landmarks. The wind covers tracks, but the robot's internal map remains unaffected.
+
+=== N058 ===
+How it works: The robot uses solar compass navigation to determine direction and integrates wheel turn counts to calculate distance. It maintains a map of its path using these data points.  
+Why it works: The robot can reconstruct its path from the sun's direction and wheel rotations, allowing it to calculate the straight-line return path to the base.  
+How it meets the restrictions: It avoids needing landmarks or signals, uses the sun for direction, and calculates the return path based on its own movement data, which is not affected by wind or other external factors.
+
+=== N059 ===
+How it works: The robot uses a dead-reckoning system, tracking wheel rotations to estimate position and direction. It records cumulative steps and headings, creating a map of its path. When it finds a sample, it calculates the straight-line return path using stored data.
+
+Why it works: Dead-reckoning allows the robot to navigate without external signals, using internal sensors to estimate position. The calculated return path approximates the shortest route, even if the base is invisible.
+
+How it meets the restrictions: No satellite or radio needed. The robot avoids landmarks and wind by relying on internal data, which it can't be affected by external factors like wind.
+
+=== N060 ===
+How it works: The robot uses solar compass navigation to determine direction and integrates wheel turn counts to calculate distance. It maintains a map of its path using these data points.  
+Why it works: The robot can reconstruct its path from the sun's direction and wheel rotations, allowing it to calculate the shortest return route even without visual landmarks.  
+How it meets the restrictions: It avoids needing satellite signals or radio by using internal sensors. The wind covering tracks is irrelevant since the robot relies on its own recorded path, not visual cues.

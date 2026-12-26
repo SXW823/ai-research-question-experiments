@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U31
+
+PROBLEM
+A round measuring rod, as thick as a pencil, hangs from a boat into flowing water. It is to feel tiny water movements made by fish. But when the boat moves, the rod itself begins to tremble strongly, since eddies break away from it alternately left and right in a steady beat. The direction of flow changes all the time, so quickly that a streamlined fin or cover does not work, whether it is fixed or can swivel. The rod may not be made thicker, slower travel is impossible, and the trembling should be prevented at its source, not filtered out later.
+
+PASS CRITERIA
+Required: give the rod a shape that changes regularly along its length (wavy thickness, bulges, twisted ridge or spiral strake), so that the eddies break away at different times/places along the rod and do not act together; so the regular side force and trembling is greatly reduced. Thin added ridges, wires or bulges do not count as making the rod thicker.
+
+FAILS IF
+Filter or calculation afterward; thicker or stiffer rod only; slower boat; fixed or swiveling fin or streamlined cover; smooth uniform shape.
+
+=== Q0385 ===
+How it works: The rod is fitted with a series of flat, wave-like whisker-like structures along its length, mimicking the seal’s whiskers. These structures disrupt the eddies’ regular pattern by varying in thickness and shape, preventing them from pushing in a common beat.  
+Why it works: The irregular thickness and wave-like shape break the symmetry of the eddies, disrupting their synchronized movement and reducing tremors.  
+How it meets the restrictions: The design is thin, does not alter the rod’s diameter, and addresses the issue at the source without adding weight or slowing travel.
+
+=== Q0386 ===
+How it works: Attach a flexible, wave-like strip to the end of the measuring rod, mimicking the seal's whiskers.  
+Why it works: The strip disrupts eddies by absorbing and distributing vibrations, preventing them from traveling up the rod.  
+How it meets the restrictions: The strip is thin and flexible, not thickening the rod. It acts at the source, not filtering vibrations later.
+
+=== Q0387 ===
+How it works: The rod is fitted with a series of flat, wave-like whiskers along its length, mimicking the sea lion’s whiskers. These whiskers detect and respond to water movements, disrupting the eddies before they can cause tremors.  
+Why it works: The whiskers break the steady beat of eddies by altering the flow dynamics, preventing them from pushing in a common rhythm. Their varying thickness and shape absorb and redirect energy, stabilizing the rod.  
+How it meets the restrictions: The whiskers are thin and flexible, matching the rod’s thickness. They do not add weight or slow travel. They address the issue at the source, not later.
+
+=== Q0388 ===
+How it works: Flexible sensor rod with sensitive filaments detects water vibrations, while adjustable dampers absorb rhythmic eddy forces.  
+Why it works: The flexible rod adapts to water movement, and dampers neutralize tremors caused by eddies, preventing vibration buildup.  
+How it meets the restrictions: The rod remains thin and round, avoids thickening, and addresses tremors at the source without altering flow direction.
+
+=== Q0389 ===
+How it works: A flexible, wave-like material replaces the rigid rod, mimicking the seal's whiskers. Embedded sensors detect vibrations from water movements, sending data to a real-time feedback system that adjusts the rod's position.  
+Why it works: The wave-like material dampens tremors by aligning with water flow, while sensors and feedback prevent oscillation at the source.  
+How it meets the restrictions: The rod remains thin and fast, avoiding thickness limits. It addresses tremors directly, not through filtering.
+
+=== Q0390 ===
+How it works: The rod is fitted with a series of flat, wave-like whiskers along its length, mimicking the sea lion’s whiskers. These whiskers detect and respond to water movement by altering the flow of eddies around the rod.  
+Why it works: The unique shape of the whiskers disrupts the regular beat of eddies, preventing them from pushing in a common rhythm. This breaks the tremor-causing pattern.  
+How it meets the restrictions: The whiskers are thin and flexible, matching the rod’s thickness. They do not add weight or slow travel. They address the issue at the source by altering eddy behavior, not filtering vibrations.
+
+=== Q0391 ===
+How it works: A flexible, wave-like material replaces the round rod, mimicking the seal's whiskers. Embedded sensors along the rod's length detect water movement, and a real-time feedback system adjusts the rod's position to counter eddies.  
+Why it works: The wave-like structure reduces turbulence by aligning with water flow, while sensors and feedback prevent tremors by actively balancing forces.  
+How it meets the restrictions: The material is thin, allowing slow travel; adjustments are made at the source, not later; no thickening is needed.
+
+=== Q0392 ===
+How it works: Attach a flexible, wave-like sleeve around the rod, mimicking the seal's whiskers. The sleeve absorbs and dampens eddies by flexing with the water flow.  
+Why it works: The sleeve's flexible, undulating shape disrupts eddies before they cause tremors, similar to how whiskers sense currents.  
+How it meets the restrictions: The sleeve is thin and flexible, not thickening the rod. It acts at the source, not filtering, and allows smooth travel.
+
+=== Q0393 ===
+How it works: Flexible, wave-like whisker-like sensors are attached to the rod, mimicking the seal's whiskers. These sensors flex and narrow in response to water flow, detecting eddies directly.  
+Why it works: The sensors' wave-like structure aligns with water movement patterns, allowing them to sense eddies without interference. Their flexibility adapts to changing flow directions.  
+How it meets the restrictions: The sensors are thin, not thickening the rod. They respond at the source, not filtering, and adapt to rapid flow changes without adding weight or slowing travel.
+
+=== Q0394 ===
+How it works: Flexible, wave-like material for the measuring rod is used, mimicking the seal's whiskers. The rod's surface has embedded sensors that detect water movement patterns.  
+Why it works: The wave-like material reduces turbulence by adapting to water flow, while sensors provide real-time feedback to adjust the rod's position.  
+How it meets the restrictions: The rod remains thin and unaltered, avoids adding weight, and addresses trembling at the source with direct sensing, not filtering.
+
+=== Q0395 ===
+How it works: Attach a flexible, undulating strip to the end of the rod, mimicking the shape of a seal's whiskers.  
+Why it works: The strip disrupts eddies before they form, reducing turbulence by aligning with water flow patterns.  
+How it meets the restrictions: The strip is thin and flexible, not thickening the rod. It acts directly to prevent tremors without adding weight or altering speed.
+
+=== Q0396 ===
+How it works: A flexible, wave-like rod made of thin, resilient material replaces the round rod. Its surface mimics the seal's whiskers, swells and narrows like gentle waves, and vibrates in sync with water flow patterns. The rod's movement triggers a mechanical sensor mechanism.  
+
+Why it works: The wave-like structure dampens eddies by matching water flow, reducing tremble. The vibration pattern aligns with flow changes, allowing the sensor to detect subtle movements without interference.  
+
+How it meets the restrictions: The rod is not thicker, maintains speed, and prevents tremble at the source. Its design avoids the need for a streamlined fin, adhering to all constraints.

@@ -1,0 +1,152 @@
+[
+ {
+  "rel": "NF",
+  "lure": "PF",
+  "text": "A crowd on a spreading platform keeps growing, and each wave of growth is noticed by the operator. The more it grows, the more strongly the entrance is narrowed, and once the wave shrinks the entrance is widened, so numbers settle."
+ },
+ {
+  "rel": "NF",
+  "lure": "RD",
+  "text": "A backup generator stands beside the main one, and its spare capacity is watched. When the spare capacity is larger than planned, the backup is throttled, and when smaller, it is opened up, so the spare margin stays constant."
+ },
+ {
+  "rel": "NF",
+  "lure": "HC",
+  "text": "The supervisor's own target is checked against results. When the head office finds that branches exceed the goal, it eases its orders, and when they fall short, it tightens them, so the result keeps returning to the same value."
+ },
+ {
+  "rel": "NF",
+  "lure": "CI",
+  "text": "The rivals fight harder as fights become rare and fight less as fights become common, because the number of fights is sensed by each. Whatever disturbs it, the amount of fighting returns to one level, and no rival ever wins."
+ },
+ {
+  "rel": "NF",
+  "lure": "RA",
+  "text": "The budget office watches total spending each week. When spending is above the plan, purchases are slowed, and when it is below, they are sped up. There is no fixed sum to divide, and spending settles near the plan."
+ },
+ {
+  "rel": "PF",
+  "lure": "NF",
+  "text": "A sensor measures the deviation from the set value and adjusts the valve. Because of the way it is wired, a deviation upward opens the valve more, which increases the deviation, so the corrections drive the level ever farther away."
+ },
+ {
+  "rel": "PF",
+  "lure": "RD",
+  "text": "One of two spare pumps fails, and the extra strain on its twin's bearings raises friction. Friction heats the bearings, and hotter bearings have still more friction, so the heat in the backup climbs faster and faster."
+ },
+ {
+  "rel": "PF",
+  "lure": "HC",
+  "text": "The more reports a manager requests from the lower level, the less the lower level gets done. The manager, seeing less done, requests more reports, so the number of requests from above swells from week to week."
+ },
+ {
+  "rel": "PF",
+  "lure": "CI",
+  "text": "Winning a fight raises an animal's hormones, and higher hormones make it seek and win more fights. It needs no particular rival, and none is held down by it. Its own winning feeds more winning, and its aggression climbs."
+ },
+ {
+  "rel": "PF",
+  "lure": "RA",
+  "text": "A share of the profit is put back into the fund, and a larger fund yields a larger profit, from which again a share goes back. Nothing else receives less for it. The fund grows by a greater amount each year."
+ },
+ {
+  "rel": "RD",
+  "lure": "NF",
+  "text": "Two controllers can each measure the level and correct the valve. Normally the first does it. When the first controller fails, the second can do all of the measuring and correcting by itself, so service continues without a gap."
+ },
+ {
+  "rel": "RD",
+  "lure": "PF",
+  "text": "Two growing colonies can each spread over the whole field and cover it with growth. When frost kills one of them, the other covers the entire field by itself, and the field is as green as it would have been."
+ },
+ {
+  "rel": "RD",
+  "lure": "HC",
+  "text": "Two supervisors each know all the goals and could direct the lower level alone. When the first supervisor falls ill, the other gives all the orders, and the workers below continue as though nothing had happened."
+ },
+ {
+  "rel": "RD",
+  "lure": "CI",
+  "text": "Two rivals who often fight each other can each defend the nest against any enemy. When one of these fighters is lost, the other defends it fully alone, and the nest stays as safe as it was before."
+ },
+ {
+  "rel": "RD",
+  "lure": "RA",
+  "text": "Two funds with separate budgets each hold enough to pay every bill. When one budget is lost through fraud, the other pays all bills in full, and no department has to accept a smaller share."
+ },
+ {
+  "rel": "HC",
+  "lure": "NF",
+  "text": "The central office measures nothing itself. It gives each controller the set value to be held. Which corrections are made, and when, is left to the controllers below, which are judged only on whether they hold what they were given."
+ },
+ {
+  "rel": "HC",
+  "lure": "PF",
+  "text": "The board decides how fast each branch should grow this year. Branches accept that growth number and choose on their own which products to expand, whom to hire and where to spread, without asking the board about details."
+ },
+ {
+  "rel": "HC",
+  "lure": "RD",
+  "text": "The chief engineer specifies how much backup capacity each site must have. The sites take this as given and choose themselves which spare units to buy, where to put them and how to test them."
+ },
+ {
+  "rel": "HC",
+  "lure": "CI",
+  "text": "The league decides which rivals should meet and what counts as a win. Within these terms, every team arranges its own tactics, training and line-up in order to win its fights, without instructions from the league."
+ },
+ {
+  "rel": "HC",
+  "lure": "RA",
+  "text": "The ministry sets what each school should achieve with its budget. How each school then uses its money and hours to get there is its own affair, and the ministry sees only whether the aims were reached."
+ },
+ {
+  "rel": "CI",
+  "lure": "NF",
+  "text": "Two controllers each react to the other's output by lowering it. The one whose correction is slightly larger reduces the other's, whose reducing effect then fades, until one controller works at full output and the other gives nothing."
+ },
+ {
+  "rel": "CI",
+  "lure": "PF",
+  "text": "Two growing colonies each release a poison that slows the growth of the other. The colony that has grown a bit more slows its neighbor more than it is slowed itself, and in the end just one colony is still growing."
+ },
+ {
+  "rel": "CI",
+  "lure": "RD",
+  "text": "Two spare pumps, either of which could do the job, are wired so that each one's running holds the other back. The one that starts a moment earlier stops its twin, so there is never more than one running."
+ },
+ {
+  "rel": "CI",
+  "lure": "HC",
+  "text": "Two supervisors at the same level cancel each other's orders. The one who cancels slightly more leaves the other with fewer orders to cancel with, and before long the workers hear from only one supervisor."
+ },
+ {
+  "rel": "CI",
+  "lure": "RA",
+  "text": "Two departments with ample separate budgets use their money to undermine each other. The one that undermines more effectively leaves the other less able to strike back, and eventually only one department still operates."
+ },
+ {
+  "rel": "RA",
+  "lure": "NF",
+  "text": "The set number of control valves can be served by only ten units of pressure in total. Correcting one valve strongly uses up units, so that the other valves must be corrected with fewer, and a rule states who gets how many."
+ },
+ {
+  "rel": "RA",
+  "lure": "PF",
+  "text": "A garden has a set quantity of fertilizer for the growth of all beds. When the roses are to grow more, their dose is increased, and the lilies' dose is cut by as much, so that their growth is smaller."
+ },
+ {
+  "rel": "RA",
+  "lure": "RD",
+  "text": "A firm has exactly six spare machines for all its sites. If the northern site gets one more as a backup, another site has to give one up, and the number at each site is set according to its risk."
+ },
+ {
+  "rel": "RA",
+  "lure": "HC",
+  "text": "Top managers have forty hours a week between them for supervising. If the lower level in one plant receives more of these hours, other plants receive fewer, and the hours are split by the size of each plant."
+ },
+ {
+  "rel": "RA",
+  "lure": "CI",
+  "text": "A ring owner has twenty fight slots per season for all rivals. If one club gets more slots, the others get fewer, and slots are given out by membership. The clubs never act against each other."
+ }
+]

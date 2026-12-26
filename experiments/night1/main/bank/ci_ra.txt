@@ -1,0 +1,256 @@
+#CI01|M|NF,PF
+A: A robot with two arms has a reflex for each arm: grab the nearest falling object. When one object falls between the arms, both reach for it and collide. No central planner can respond in time. Each arm's reflex circuit produces an urge signal that is larger when its hand is closer to the object.
+B: Each arm of a two-armed robot has a fast reflex that grabs falling objects, driven by an urge signal that grows as the hand is nearer. When an object falls between them, both arms reach and collide. There is no time for a central planner to decide.
+C: Let each arm's urge signal lower the other arm's urge, so that the nearer arm soon acts alone.
+M: Let each arm's urge signal lower its own urge, so that both arms soon act more gently.
+NF: Measure the distance between hand and object and drive each arm so as to shrink that distance.
+PF: Let each arm's motion raise its own urge, so that both arms reach faster once they have started.
+K: What happens if two arms reach for the same small object at once?|They collide|They finish sooner without risk
+#CI02|M|RD,HC
+A: A cleaning robot has separate modules for charging, cleaning and avoiding people. Each module sends wheel speeds, and the robot averages them. When charging and cleaning are both fairly strong, the averaged motion leads it to neither the charger nor the dirt. Modules must stay equal, without a boss module.
+B: Modules for charging, cleaning and avoiding people each send wheel speeds to a cleaning robot, which averages them. With strong demands from charging and cleaning at once, it drives somewhere between charger and dirt. The company insists that no module be placed above the others.
+C: Let every module weaken the rivals in proportion to its own demand, so that a single module steers.
+M: Let every module weaken itself in proportion to its own demand, so that all modules steer equally.
+RD: Give the robot a second set of modules that can steer it completely if the first set crashes.
+HC: Add a planner above the modules that gives each one a goal and lets it work out wheel speeds.
+K: What does averaging two different target directions give?|A direction toward neither|A direction toward both
+#CI03|M|RA,NF
+A: A camera system for sorting fruit runs detectors for apple, pear and quince side by side. On ambiguous fruit, two detectors report almost equal scores, and the sorting gate jitters between chutes. Scores may be 0.52 against 0.48. The gate needs one clear winner within 50 milliseconds, without a fixed ranking of fruits.
+B: Detectors for apple, pear and quince work in parallel in a fruit-sorting camera. When a fruit is ambiguous, two scores are nearly equal, such as 0.52 and 0.48, and the sorting gate jitters between chutes. Within 50 milliseconds one clear winner is needed, and no fruit may be ranked above others in advance.
+C: Let each score push the other scores down repeatedly, so that a slight lead grows until one is left.
+M: Let each score push the gate motor back repeatedly, so that a slight jitter shrinks until it is still.
+RA: Fix the total computing time and share it among detectors, one gaining the time that others give up.
+NF: Measure gate position and drive the gate motor so as to reduce its distance from the commanded chute.
+K: Why does a gate jitter if two detector scores are nearly equal?|Noise keeps changing which is higher|Both scores are zero
+#CI04|H|PF,RD
+A: Four swiveling thrusters on a small underwater vehicle can each cancel a sideways push. When a current hits, all four local controllers respond at once, and the total thrust overshoots badly. Any one thruster is strong enough. The best one is the one facing the current, whose flow sensor reads highest. No central unit exists.
+B: A small underwater vehicle has four swiveling thrusters, each with a local controller and flow sensor, and each strong enough to cancel a sideways push. A current triggers all of them and total thrust overshoots. The most suitable is the thruster facing the current, where the sensor reads highest. There is no central unit.
+C: Let each controller send a signal that holds the others back, stronger the higher its own flow reading.
+M: Let each controller send a signal that holds the others back, stronger the lower its own flow reading.
+PF: Let each thruster's own thrust raise its flow reading, so that its response keeps building up by itself.
+RD: Add a fifth thruster with its own battery that can cancel the push if any of the four fails.
+K: If four thrusters each fully cancel the same push, what is the total effect?|Overshoot|Exact balance
+#CI05|M|HC,RA
+A: Several wireless sensors on a rotating machine want to send alarms over the same channel. During a fault, all of them detect it and transmit together, so messages collide and none gets through. One alarm from the sensor nearest to the fault is sufficient. Sensors can hear each other's short tones.
+B: When a rotating machine develops a fault, all its wireless sensors transmit an alarm on one channel at the same moment. The messages collide and nothing gets through, although one alarm from the sensor nearest the fault would do. The sensors are able to hear short tones from each other.
+C: Let each sensor emit a tone that silences the others, sooner and louder the stronger its own detection.
+M: Let each sensor emit a tone that silences itself, sooner and louder the stronger its own detection.
+HC: Have a plant server set an alarm policy for each sensor and leave each sensor to time its messages.
+RA: Fix the total number of messages per hour and divide it among the sensors, one gaining what others lose.
+K: What happens when several radios transmit on the same channel at the same time?|Messages collide|Messages arrive faster
+#CI06|M|NF,RD
+A: A touch panel reports a finger as a blurred patch covering a dozen cells, all with raised readings, and nearby buttons are pressed by mistake. The cell under the fingertip has the highest reading, but only slightly. Pressure varies among users, so a fixed cutoff fails. Each cell can be wired to its neighbors.
+B: On a touch panel, a finger raises the readings of about a dozen cells, and wrong buttons nearby are triggered. The cell right under the fingertip reads only slightly higher than the others. A fixed cutoff does not work because users press differently. Wiring between neighboring cells is possible.
+C: Let each cell subtract a share of its reading from its neighbors, so that the central cell stands out.
+M: Let each cell add a share of its reading to its neighbors, so that the central patch evens out.
+NF: Measure average panel reading and lower the panel's supply voltage when it rises, raising it when it falls.
+RD: Place a second panel layer beneath that can read all touches if the top layer cracks.
+K: Why does a fixed cutoff fail when users press with different force?|Readings scale with pressure|Readings ignore pressure
+#CI07|H|PF,HC
+A: A legged robot's hip has a flexor motor and an extensor motor. Because of slow signal decay, both are partly active at each reversal. They fight each other, wasting energy and heating the joint. Each motor has its own drive circuit, and commands themselves alternate correctly. No spare sensors are available.
+B: At every reversal of a robot's hip, the flexor and the extensor motor are both partly active because signals decay slowly. They work against one another, waste energy and heat the joint. Their commands alternate properly, each motor has its own drive circuit, and no extra sensors are available.
+C: Let each drive circuit shut off the opposite one in proportion to its own activity during movement.
+M: Let each drive circuit shut off its own output in proportion to its own activity during movement.
+PF: Let each drive circuit boost its own output in proportion to its activity, so that motions grow stronger.
+HC: Let a gait planner set the leg's speed goal and leave each motor to choose its own current.
+K: What happens in a joint if flexor and extensor motors pull at the same time?|They oppose each other|They double the speed
+#CI08|M|RA,RD
+A: Five elevators in a tower each hear every hall call. When a call comes, all free cabins start toward it, and four trips are wasted. The nearest cabin should go. The owner rejects a central dispatcher because its failure would stop everything. Cabins can exchange signals along a common wire.
+B: Whenever someone calls an elevator in a tower, all free cabins among the five set off and most trips are wasted. The closest cabin should answer alone. A central dispatcher is rejected, as its failure would stop everything, but cabins can signal each other over a common wire.
+C: Let each cabin send a hold-back signal to the rest that is stronger the closer it is to the call.
+M: Let each cabin send a hold-back signal to the rest that is stronger the farther it is from the call.
+RA: Fix the total trips per hour and divide them among cabins, one gaining the trips that others give up.
+RD: Add a sixth cabin that can answer all calls on its own if any other cabin breaks down.
+K: If five cabins answer a call that needs one, how many trips are wasted?|Four|None
+#CI09|M|HC,NF
+A: A speech interface runs four wake-word listeners in different rooms. A loud command is heard by several, and all of them answer at once. The listener in the speaker's room hears it loudest. Rooms are equal in rank, and the maker wants no master device. The listeners share a local network.
+B: Four listeners in different rooms wait for a wake word. A loud command reaches several of them and they all answer together, though only the one in the speaker's room, which hears it loudest, should. They share a local network. No device may act as master.
+C: Let each listener broadcast its loudness and quiet the others by that amount, so that the loudest one answers.
+M: Let each listener broadcast its loudness and quiet itself by that amount, so that the faintest one answers.
+HC: Let a home server set the listening goals and leave every listener to decide its own replies.
+NF: Measure room noise and raise microphone gain when speech is faint, lowering it when speech is loud.
+K: Which microphone receives the loudest speech?|The one nearest the speaker|The one farthest away
+#CI10|H|PF,RA
+A: An optical tracker follows one drone among birds. It holds eight candidate tracks, each with a confidence that rises with new evidence. Confidence values all creep upward over time, and soon several are high together, so the camera swings among them. Evidence for the true drone is only a little better on each frame.
+B: To follow a drone among birds, an optical tracker maintains eight candidate tracks whose confidence rises with evidence. All values creep upward until several are high at once, and the camera swings among them. In each frame the evidence for the real drone is just slightly better.
+C: Let each track's confidence subtract from the other tracks at every frame, so that a small edge adds up.
+M: Let each track's confidence subtract from itself at every frame, so that all tracks level off together.
+PF: Let each track's confidence add to itself at every frame, so that all tracks soon rise to the maximum.
+RA: Fix the total camera time and split it among the tracks, one gaining viewing time that others lose.
+K: If all candidates have high confidence, can the camera tell which one to follow?|No|Yes
+#CI11|M|NF,HC
+A: A gearbox has two electric clutches, for first and second gear. If both are partly engaged, the gears bind and break. Worn springs now let the outgoing clutch linger as the other engages. Each clutch has an auxiliary contact showing its engagement. The shift logic already sends correct commands at the right time.
+B: First and second gear of a gearbox are each engaged by an electric clutch. Because of worn springs, the outgoing clutch lingers while the other one engages, and the gears bind. The shift commands are correct and well timed. An auxiliary contact on each clutch shows how far it is engaged.
+C: Use each clutch's contact to cut current to the other clutch, so that one engaging forces the other out.
+M: Use each clutch's contact to cut current to its own coil, so that one engaging forces itself out.
+NF: Measure output shaft speed and vary engine throttle so as to reduce its difference from the target.
+HC: Have a trip computer choose the gear goal and let each clutch work out its own engagement curve.
+K: What happens when two different gears are engaged on the same shafts at once?|They bind|They run smoother
+#CI12|M|RD,RA
+A: A swarm of rescue robots searches rubble. When one robot finds a survivor, its strong signal attracts all the others, but when two robots find different faint clues, the swarm splits and neither group can lift the debris. The swarm must settle on one site by itself, preferring the one with the stronger clue.
+B: Rescue robots in rubble split into two groups when two of them find different faint clues, and neither group is large enough to lift the debris. Without outside help, the swarm has to settle on a single site, preferably the one with the stronger clue.
+C: Let supporters of each site send stop signals to supporters of the other, more often the stronger their clue.
+M: Let supporters of each site send stop signals to members of their own group, more often the stronger their clue.
+RD: Add a second swarm that can search all of the rubble if the first swarm runs out of battery.
+RA: Fix the number of robots per site by quota, one site gaining exactly the robots that the other loses.
+K: If lifting debris takes the whole swarm, what happens when it splits in half?|Neither half can lift it|Both halves can lift it
+#CI13|H|NF,PF
+A: A power supply has three converters in parallel. At light load all three stay on and waste energy, although one could carry the load efficiently. The most efficient converter differs with temperature, and each can estimate its own efficiency. Voltage is regulated well. Engineers want the group to choose one unit without a supervisor.
+B: Three parallel converters all stay on at light load and waste energy, though a single one could carry it efficiently. Each can estimate its own efficiency, and the best one changes with temperature. Voltage regulation is good. The group should pick one unit without any supervisor.
+C: Let each converter throttle the other two in proportion to its own efficiency, until one remains on.
+M: Let each converter throttle the other two in proportion to its own losses, until one remains on.
+NF: Measure output voltage and trim every converter so that the difference from the set voltage shrinks.
+PF: Let each converter's output current raise its own drive, so that all three rapidly climb to full current.
+K: At light load, which arrangement usually wastes less energy?|One converter on|Three converters on
+#CI14|M|RD,HC
+A: A hearing aid splits sound into 20 bands and amplifies all of them. In a café, speech bands and noise bands are all boosted, and the wearer hears a blur. The momentary speech peaks stand slightly above their neighboring bands. Which bands hold speech changes from instant to instant, so no fixed filter works.
+B: All 20 frequency bands of a hearing aid are amplified, so in a café speech and noise merge into a blur. Speech peaks rise slightly above neighboring bands, but the bands that hold speech change every instant. For this reason a fixed filter is of no use.
+C: Let each band reduce the gain of its neighbors as its own level rises, sharpening the momentary peaks.
+M: Let each band reduce its own gain as its own level rises, flattening the momentary peaks.
+RD: Add a second amplifier chip that can process all 20 bands if the first chip stops working.
+HC: Let a phone app set a listening goal and leave each band to select its own long-term gain.
+K: What does amplifying speech and noise equally do to their contrast?|Leaves it unchanged|Increases it
+#CI15|M|RA,NF
+A: In a vending machine two solenoids can release a product into one chute. When buttons are pressed almost together, both release, and the products jam. The two buttons are equal in priority. Whichever is pressed first, even by a millisecond, should win. The solenoid circuits sit side by side and can be cross-wired.
+B: Pressing two buttons of a vending machine almost at once makes both solenoids release a product, and the shared chute jams. The first press should win, even if only by a millisecond, and neither button has priority. The solenoid circuits lie next to each other and can be cross-wired.
+C: Wire each solenoid circuit to disable the other as soon as it is active, so the first press locks out the second.
+M: Wire each solenoid circuit to disable itself as soon as it is active, so the first press gives way to the second.
+RA: Fix the total number of products per minute and share it between buttons, one gaining what the other loses.
+NF: Measure the chute's fill level and slow the release as it rises, speeding up again as it falls.
+K: What happens if two products drop into one narrow chute together?|They can jam|They fall faster
+#CI16|H|PF,RD
+A: A radio receiver array has six antennas pointed in different directions. The signal comes from one unknown direction, with weaker echoes in the others. All six outputs are summed, so echoes blur the message. Echoes are always weaker than the direct signal, but the overall level varies a thousandfold. A fixed cutoff is therefore useless.
+B: Six antennas of a receiver point in different directions, and their outputs are summed. The signal arrives directly from one unknown direction and as weaker echoes from the others, which blur the message. As the overall level varies a thousandfold, no fixed cutoff can separate them.
+C: Let each antenna channel turn down the other channels according to its strength before the outputs are summed.
+M: Let each antenna channel turn down the summed output according to its strength after the channels are added.
+PF: Let each antenna channel turn itself up according to its strength, so every channel climbs to full level.
+RD: Add a second set of six antennas that can receive the whole signal if the first set is damaged.
+K: What do weaker echoes do when added to the direct signal?|Blur it|Sharpen it
+#RA01|M|NF,PF
+A: A solar-powered weather buoy has a fixed daily energy budget. Radio, pump and camera each run on their own schedule, and by evening the battery is empty before the critical night measurements. No bigger battery or panel is possible. All three devices work well, and the day's tasks differ in importance.
+B: Every day a solar weather buoy can use only a fixed amount of energy. Its radio, pump and camera follow separate schedules, and the battery is empty before the important night measurements. The devices are healthy, their tasks differ in importance, and battery and panel cannot be enlarged.
+C: Keep one daily energy account and give night measurements more by cutting what the camera and pump receive.
+M: Keep one energy account per device and give night measurements more without changing what the others receive.
+NF: Measure battery voltage and tilt the solar panel so that its error from the best angle keeps shrinking.
+PF: Let each device's use of energy raise its own next share, so that the busiest device grows busier.
+K: If the daily energy is fixed and the camera uses more, what is left for other devices?|Less|More
+#RA02|M|RD,HC
+A: An electric car's battery can deliver 150 kilowatts at most. On a cold hill climb, drive motors, cabin heater and battery heater together request 180 kilowatts, and the battery protection cuts everything off. Every device works as designed. Drivers can tolerate a cooler cabin for a few minutes, but not a loss of drive.
+B: On a cold climb, an electric car's motors, cabin heater and battery heater ask for 180 kilowatts in total, but the battery can give only 150. Its protection then shuts everything off. All devices are fine. A cooler cabin is tolerable for minutes, a loss of drive is not.
+C: Limit the sum to 150 kilowatts and take the missing power for the motors out of the cabin heater's share.
+M: Limit the sum to 150 kilowatts and take the missing power for the cabin heater out of the motors' share.
+RD: Add a second drive motor that can move the car up the hill alone if the first motor fails.
+HC: Have the navigation system set a comfort goal for each device and let each device choose its own power.
+K: What happens if devices ask for more power than a protected battery can deliver?|The protection cuts off|The battery supplies more
+#RA03|H|CI,NF
+A: A network link carries data for 30 machines at 100 megabits per second. Camera traffic on some machines has grown, and safety messages now arrive late. The operator raised the camera limit without changing any other limit, and the link became congested. Safety messages need little, but they need it always. The link cannot be upgraded.
+B: Safety messages arrive late on a link that carries 100 megabits per second for 30 machines and cannot be upgraded. As camera traffic grew, the operator raised its limit and left every other limit as it was, which congested the link. Safety messages need a small amount, but at all times.
+C: Make all limits add up to 100, reserving a part for safety and lowering others whenever cameras get more.
+M: Make each limit follow its own demand, reserving a part for safety and raising others whenever cameras get more.
+CI: Let each data stream block the other streams in proportion to its own traffic, until one stream is left.
+NF: Measure camera picture quality and raise the compression when quality is above target, lowering it when below.
+K: What happens if the limits of all streams add up to more than the link can carry?|Congestion|Unused capacity
+#RA04|M|PF,HC
+A: A compressor supplies air to eight paint robots and always runs at full output. When several robots spray at once, all of them get weak pressure and the paint is uneven. The jobs differ: door panels are visible, while floor panels are hidden. A larger compressor is out of the question.
+B: Eight paint robots share a compressor that already runs at full output and cannot be replaced by a larger one. If several spray together, pressure sags for all and paint becomes uneven. Some panels, such as doors, are visible, whereas floor panels are hidden.
+C: Divide the available air by job importance, giving door robots enough by reducing the flow to floor robots.
+M: Divide the available air by robot number, giving each robot an eighth whether it paints doors or floors.
+PF: Let each robot's air use open its own valve further, so that a spraying robot draws more and more air.
+HC: Let a line manager set a quality goal per robot and leave each robot to set its own spray pressure.
+K: If the compressor is at full output and one robot uses more air, what remains for the others?|Less air|The same air
+#RA05|M|RD,CI
+A: A processor in a flight controller has 10 milliseconds per cycle for all tasks. A new vision task takes 4 milliseconds, and now the cycle overruns so that the attitude task is sometimes skipped. The hardware is certified and cannot be changed. Map drawing uses 3 milliseconds and may be done less often.
+B: All tasks of a flight controller must fit into a 10 millisecond cycle on certified hardware that cannot be changed. A new 4 millisecond vision task makes the cycle overrun, and attitude control is sometimes skipped. Drawing the map takes 3 milliseconds and could be done less often.
+C: Hold the cycle at 10 milliseconds and pay for vision by drawing the map in fewer cycles.
+M: Hold the cycle at 10 milliseconds and pay for vision by running attitude in fewer cycles.
+RD: Add a second processor board that can run all tasks if the first processor board fails.
+CI: Let each task shorten the others in proportion to its own run time, until a single task fills the cycle.
+K: If a cycle is fixed at 10 milliseconds and tasks need 12, what happens?|Some task is late or skipped|All tasks finish on time
+#RA06|H|NF,HC
+A: A district heating plant is at full capacity on the coldest days. Buildings near the plant open their valves wide and are overheated, while buildings at the far end stay cold. Total heat would be just enough for all. Each building's own regulator works, but it reacts only to its own rooms.
+B: On the coldest days a district heating plant runs at full capacity, and its heat would be just enough for every building. Yet buildings close to the plant open their valves wide and overheat while the far ones stay cold. Every building has a working regulator that looks only at its own rooms.
+C: Treat plant output as one sum and trim the near buildings' flow by the amount the far buildings lack.
+M: Treat each building as its own case and raise the far buildings' flow without trimming the near ones.
+NF: Measure each building's room temperature more precisely and correct its own valve more strongly for any deviation.
+HC: Have the city set a comfort goal per building and leave each building to reach it with its own valve.
+K: With plant output at its maximum, what does extra flow to near buildings do to the far ones?|Leaves them less heat|Gives them more heat
+#RA07|M|CI,PF
+A: A tugboat has one diesel generator for its winch and its bow thruster. In harbor maneuvers, both demand full power and the generator stalls. The captain needs thrust when turning and winch pull when towing, seldom both at once. The generator cannot be enlarged, and both machines must stay partly available at all times.
+B: One diesel generator feeds both the winch and the bow thruster of a tugboat, and it stalls if both demand full power. Thrust matters when turning, and winch pull matters when towing. The generator cannot be enlarged, and neither machine may ever be completely without power.
+C: Share generator power by the current maneuver, moving part of the winch's share to the thruster while turning.
+M: Share generator power by the current maneuver, moving part of the thruster's share to the winch while turning.
+CI: Let winch and thruster each cut the other in proportion to its own power, until one is fully off.
+PF: Let thruster load raise the thruster's own power demand, so that its thrust builds up faster and faster.
+K: Which machine does a tug need most when turning in harbor?|The bow thruster|The winch
+#RA08|M|RD,NF
+A: A battery pack of 16 modules is charged by one 3-kilowatt charger split equally. Some modules are nearly full, others nearly empty, and charging must end when the first module is full. The charger is at its limit, and the time window is one hour. The modules are healthy but were discharged unequally.
+B: One 3-kilowatt charger, already at its limit, splits its power equally among 16 healthy battery modules. The modules start from different charge levels, and charging has to stop as soon as the first one is full. Only one hour is available for charging.
+C: Keep the total at 3 kilowatts, giving emptier modules a larger share and fuller modules a smaller one.
+M: Keep the total at 3 kilowatts, giving fuller modules a larger share and emptier modules a smaller one.
+RD: Add a spare module that can replace the whole output of any module that stops working.
+NF: Measure charger temperature and lower its power when it runs hot, raising it again when it cools.
+K: If modules with unequal charge receive equal power, which becomes full first?|The one that started fullest|The one that started emptiest
+#RA09|H|HC,CI
+A: A machining cell has one coolant pump at maximum flow feeding five spindles. A spindle cutting titanium burned its tool. Technicians opened that spindle's nozzle wider, and soon two other spindles burned theirs. Two of the five spindles cut soft plastic, which needs hardly any coolant. The pump cannot be replaced.
+B: Five spindles are fed by one coolant pump running at maximum flow, which cannot be replaced. After a tool cutting titanium burned, its nozzle was opened wider, and then the tools of two other spindles burned. Two of the five cut soft plastic and need hardly any coolant.
+C: Widen the titanium nozzle and narrow the plastic nozzles by as much, so that the other metal spindles keep theirs.
+M: Widen the titanium nozzle and leave the plastic nozzles as they are, so that the other metal spindles widen theirs.
+HC: Let a cell manager set a tool-life goal for each spindle and leave spindles to choose their own nozzle.
+CI: Let each spindle choke the coolant of the others as its own flow grows, until one spindle gets it all.
+K: If a pump is at maximum flow and one nozzle is opened wider, what happens at the other nozzles?|Their flow drops|Their flow is unchanged
+#RA10|M|PF,NF
+A: A planetary rover can send 200 megabytes per day to Earth. It sends data in order of recording, so routine images fill the link and rare discoveries wait for days. The antenna is at its physical limit. Scientists agree on which kinds of data matter most on each day.
+B: Only 200 megabytes a day can be sent to Earth by a planetary rover, whose antenna is at its physical limit. Data go out in order of recording, so routine images use up the link and rare discoveries wait for days. The scientists agree on what matters most each day.
+C: Split the daily 200 megabytes by importance, shrinking the routine image share when discoveries need more.
+M: Split the daily 200 megabytes by recording time, shrinking the late recordings' share when images need more.
+PF: Let each type of data sent earn itself more of the link, so that frequent types become more frequent.
+NF: Measure antenna pointing error and turn the antenna so as to reduce it throughout each transmission.
+K: What happens to rare discoveries if a full link sends everything in order of recording?|They wait|They go first
+#RA11|M|RD,HC
+A: A steel furnace group has a contract limit of 80 megawatts, with heavy fines above it. Three furnaces melt, hold and preheat at varying times, and peaks coincide. Melting cannot be interrupted, while holding tolerates 15 minutes without power. All furnaces are reliable, and the contract cannot be renegotiated.
+B: Three steel furnaces melt, hold and preheat at different times, and when peaks coincide they exceed the contract limit of 80 megawatts and heavy fines follow. The contract is fixed. Melting must not be interrupted, but holding tolerates 15 minutes without power. The furnaces are reliable.
+C: Cap the group at 80 megawatts and, when a melt needs more, withdraw that amount from holding furnaces.
+M: Cap each furnace at 80 megawatts and, when a melt needs more, leave the draw of holding furnaces unchanged.
+RD: Build a fourth furnace that can take over the full output of any furnace that breaks down.
+HC: Have the sales office set a tonnage goal for each furnace and let each crew choose its own power.
+K: If three furnaces may each draw up to 80 megawatts, can the group exceed 80 in total?|Yes|No
+#RA12|H|CI,NF
+A: A humanoid robot has a limited total motor current. When it lifts a heavy box, the arm motors take current, the leg motors sag, and it falls. Limiting the arms permanently makes it too weak to lift. Head and hand motors take a notable amount but matter little during a lift. The supply cannot grow.
+B: The total motor current of a humanoid robot is limited and cannot be increased. Lifting a heavy box, its arms draw so much that the leg motors sag and it falls, but a permanent arm limit makes it too weak. During a lift, the head and hand motors matter little although they use a notable amount.
+C: During a lift, keep the legs' share and cover the arms' extra current from the head and hand motors.
+M: During a lift, keep the head and hand share and cover the arms' extra current from the leg motors.
+CI: During a lift, let each motor group cut the others by its own current until only the arms are active.
+NF: During a lift, measure the box height and raise arm current when it is low, reducing it when high.
+K: If total current is limited and leg motors get too little while lifting, what may happen?|The robot falls|The robot lifts more
+#RA13|M|PF,RD
+A: A drip system irrigates four orchard blocks from a tank refilled once a day. The first block takes what it wants, and the last receives nothing by afternoon. Young trees in the last block suffer most from thirst, while old trees in the first can manage on less. The tank cannot be made larger.
+B: Four orchard blocks draw water from a tank that is refilled once a day and cannot be enlarged. By afternoon nothing is left for the last block, because the first takes all it wants. The last block has young trees, which suffer most, while the old trees in the first cope with less.
+C: Divide each day's tank by need, reducing the old trees' portion by what the young trees must have.
+M: Divide each day's tank by position, reducing the young trees' portion by what the old trees can take.
+PF: Let each block's water use open its own valve wider, so that growing trees draw ever more water.
+RD: Dig a second pipe that can carry water to all four blocks if the first pipe breaks.
+K: If a fixed tank serves four blocks in sequence and the first takes much more, what does the last get?|Less|More
+#RA14|M|HC,CI
+A: A film-coating line cures with ten lamps on a circuit limited to 40 amperes, already fully used. Wide films cure poorly at the edges and are overcured in the middle. Someone raised the edge lamps, and the breaker tripped. The lamps can be dimmed one by one, and each is in perfect condition.
+B: Ten lamps cure film on a circuit whose 40 amperes are already fully used. On wide films the edges cure poorly and the middle is overcured. When the edge lamps were turned up, the breaker tripped. Every lamp is in perfect condition and can be dimmed individually.
+C: Raise the edge lamps and dim the middle lamps by the same current, keeping the sum at 40 amperes.
+M: Raise the middle lamps and dim the edge lamps by the same current, keeping the sum at 40 amperes.
+HC: Have the shift leader set a cure goal for each film and let each lamp find its own brightness.
+CI: Let each lamp dim its neighbors in proportion to its own brightness, until a few lamps outshine the rest.
+K: Why does the breaker trip if edge lamps are turned up on a fully used circuit?|Total current exceeds the limit|The lamps get too cold
+#RA15|M|NF,PF
+A: A test lab has six vibration tables and one amplifier rack of fixed total power. Engineers book tables one by one, and each table gets a fixed sixth of the power. Heavy specimens cannot reach the required vibration, while tables with light specimens use a small part of theirs. New amplifiers are not affordable.
+B: Six vibration tables share an amplifier rack whose total power is fixed, each receiving exactly one sixth. Tables with light specimens use little of their part, but heavy specimens never reach the required vibration. The lab cannot afford any new amplifiers.
+C: Set each table's part by specimen weight, moving unused power from light tables to heavy ones within the total.
+M: Set each table's part by booking order, moving unused power from late tables to early ones within the total.
+NF: Measure each table's vibration and turn its own amplifier up when it is weak, down when it is strong.
+PF: Let each table's vibration raise its own drive, so that shaking grows stronger from cycle to cycle.
+K: Which specimen needs more power for the same vibration?|A heavy one|A light one
+#RA16|H|RD,CI
+A: A chip has a heat budget of 15 watts, shared by a processor core block and a graphics block. Each block's limit is fixed at 7.5 watts. During video work graphics is starved while the core is nearly idle, and during compiling the reverse is true. The cooler is final, and both blocks are always needed to some degree.
+B: The processor cores and the graphics block of a chip share a heat budget of 15 watts, with a fixed limit of 7.5 watts each. Video work starves graphics while the cores are almost idle, and compiling does the opposite. The cooler cannot be changed, and each block is always needed to some extent.
+C: Let the two limits move in opposite steps with workload, always summing to 15 watts, and never reaching zero.
+M: Let the two limits move in equal steps with workload, both rising in busy times, and never reaching zero.
+RD: Add a second graphics block that can take over all video work if the first block is defective.
+CI: Let the busier block force down the other block's activity in proportion to its own, until the other is off.
+K: If two blocks share a 15 watt budget and one uses 11, how much is left for the other?|4 watts|7.5 watts

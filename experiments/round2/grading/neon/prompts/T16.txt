@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T16
+
+PROBLEM
+A long underground cable tunnel in flat country has an opening at each end and becomes stuffy. Wind blows nearly every day from changing directions, but it passes over the two openings, which are both flush with the ground, and the air inside does not move. Fans, electricity and moving parts are ruled out. Additional shafts may not be dug. Only the shape of the ground or masonry around the two openings may be changed.
+
+PASS REQUIRES
+Make the openings different: raise one (mound/chimney with sharp rim) and leave the other low, so that wind of any direction makes a pressure difference and draws air through the tunnel.
+
+FAILS IF
+Fans or moving parts; same shape for both openings; scoops that work only with one wind direction without mention; new shafts.
+
+=== N181 ===
+How it works: Install vertical slots along the tunnel walls near the openings, angled to direct wind into the tunnel.  
+Why it works: The slots create turbulence, breaking up the stagnant air and promoting continuous airflow.  
+How it meets the restrictions: Slots are made from existing masonry,无需 digging additional shafts or using electricity.
+
+=== N182 ===
+How it works: Install a series of angled reflectors around the openings to redirect wind flow.  
+Why it works: Reflectors redirect wind into the tunnel, creating airflow that circulates the air.  
+How it meets the restrictions: No digging, no electricity, no moving parts—only ground shape changes.
+
+=== N183 ===
+How it works: Create a slight slope at one opening to form a raised rim, while keeping the other opening flat.  
+Why it works: The slope causes wind to be deflected downward, creating a pressure difference that draws air through the tunnel.  
+How it meets the restrictions: Only the ground shape is altered, avoiding masonry changes and additional shafts.
+
+=== N184 ===
+How it works: Dig a shallow, narrow ramp at one opening and a wide, deep pit at the other.  
+Why it works: The narrow ramp creates a pressure difference, forcing air to rise and exit through the wide pit.  
+How it works: The ramp and pit alter the ground shape without digging additional shafts or using machinery.
+
+=== N185 ===
+How it works: Install vertical wind towers at each tunnel opening, angled to direct airflow into the tunnel.  
+Why it works: The towers create a pressure difference, drawing air through the tunnel and preventing stagnant air.  
+How it works: ...  
+Why it works: ...  
+How it meets the restrictions: ...
+
+=== N186 ===
+How it works: Raise one opening slightly above the other, creating a small height difference.  
+Why it works: Wind flows from higher to lower elevation, drawing air through the tunnel. The higher opening allows air to escape, while the lower one lets fresh air in, creating a natural airflow.  
+How it meets the restrictions: Only the shape of the ground is altered, not masonry. No new shafts or mechanical systems are added.
+
+=== N187 ===
+How it works: Install a series of angled reflectors around the openings to redirect wind flow.  
+Why it works: Reflectors redirect wind into the tunnel, creating airflow that circulates the air.  
+How it meets the restrictions: No digging, no electricity, no moving parts, only ground/masonry modifications.
+
+=== N188 ===
+How it works: Dig a slight slope on one opening and a slight incline on the other, creating a gentle gradient.  
+Why it works: The slope directs wind into the lower opening, where it is drawn into the tunnel by pressure differences, while the higher opening allows air to escape. This creates a natural airflow that circulates the air.  
+How it meets the restrictions: Only the ground shape is altered, avoiding excavation of additional shafts or moving parts.
+
+=== N189 ===
+How it works: Create a slight elevation difference at one opening, making it a raised rim while keeping the other flush.  
+Why it works: Wind will be slower near the ground, so it will be drawn into the lower opening and expelled through the higher one, creating airflow.  
+How it meets the restrictions: Only the ground shape is altered, no new shafts or structures, and no mechanical components are used.
+
+=== N190 ===
+How it works: Dig a slight slope at one opening to create a natural airflow path.  
+Why it works: The slope causes wind to flow into the lower opening and exit through the higher one, creating a continuous airflow.  
+How it meets the restrictions: Only the ground shape is altered, avoiding masonry changes and additional shafts.
+
+=== N191 ===
+How it works: Dig a shallow, sloped channel from one opening to the other, creating a natural airflow path.  
+Why it works: The slope causes wind to naturally flow from the higher opening to the lower one, replacing stale air.  
+How it meets the restrictions: No new shafts or moving parts are added; only the ground shape is altered, staying within allowed changes.
+
+=== N192 ===
+How it works: Install a series of adjustable, angled vents along the tunnel walls that redirect airflow around the openings.  
+Why it works: The vents capture and redirect wind to create a continuous airflow, preventing stagnation by utilizing natural wind patterns.  
+How it meets the restrictions: No digging, no moving parts, and no electricity—only ground shape and masonry adjustments are made.
+
+=== N193 ===
+How it works: Dig a slight slope at one opening to create a natural airflow path.  
+Why it works: The slope causes wind to push air into the lower opening and draw it out through the higher one, creating a continuous flow.  
+How it meets the restrictions: Only the ground shape is altered, avoiding masonry changes and additional shafts.
+
+=== N194 ===
+How it works: Construct a slight slope on one opening and a slight depression on the other, creating a natural air flow.  
+Why it works: The slope allows wind to naturally flow into the lower depression, drawing air out through the higher opening, creating a ventilation effect.  
+How it meets the restrictions: Only the ground shape is altered, avoiding excavation, fans, and electrical systems.
+
+=== N195 ===
+How it works: Install vertical windbreaks at both tunnel openings, sloping inward from the ground.  
+Why it works: The windbreaks redirect airflow, creating a pressure difference that draws fresh air into the tunnel and expels stale air through the other end.  
+How it meets the restrictions: No electricity, moving parts, or digging is required. The solution uses natural ground features and masonry to shape the airflow.

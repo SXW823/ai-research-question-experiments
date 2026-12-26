@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U15
+
+PROBLEM
+An instrument box in the desert contains electronics that constantly give off heat. On hot afternoons it must get rid of a lot of heat, but on icy nights it must lose as little as possible. The box is well insulated, and a liquid circulates through the electronics by means of a small pump that must always run. Fans, heaters, refrigerating machines and movable covers are not allowed. Pipes, simple mechanical fittings and sheet metal of any size are available.
+
+PASS CRITERIA
+Required: mount the bare metal sheet outside the insulation as a radiator; a thermostat valve or any other automatic temperature-controlled valve or flow control sends the liquid through it when it is hot and bypasses it or throttles flow when it is cold, so that it loses little heat.
+
+FAILS IF
+Fans, heaters, refrigeration, covers; radiator with permanently constant flow; merely more or less insulation.
+
+=== Q829 ===
+How it works: A thermostat valve controls liquid flow through a bare metal sheet inside the insulation. When hot, the valve lets more liquid circulate, cooling the electronics. When cold, it restricts flow, minimizing heat loss.  
+Why it works: The metal sheet conducts heat efficiently. Circulating liquid removes excess heat during the day, while reduced flow preserves warmth at night.  
+How it meets the restrictions: Uses only liquid circulation, pipes, and sheet metal. No fans, heaters, or movable covers.
+
+=== Q830 ===
+How it works: A sheet metal bill (like a heat sink) is attached to the electronics, with channels for a circulating liquid (blood) that absorbs and dissipates heat.  
+Why it works: The liquid circulates to remove excess heat during the day, acting like the toucan's blood vessels. At night, the sheet metal reflects heat, minimizing loss.  
+How it meets the restrictions: Uses only sheet metal and liquid, no fans, heaters, or covers.
+
+=== Q831 ===
+How it works: A bare metal sheet is attached to the outside of the insulation, with circulating liquid passing through it. When it's hot, the liquid flows through the sheet to dissipate heat. When it's cold, the flow is restricted, bypassing the sheet to minimize heat loss.
+
+Why it works: The liquid circulates through the metal sheet like blood vessels in the toucan's bill, acting as a thermostat. It releases heat when warm and minimizes heat loss when cold, similar to the bird's vascular system.
+
+How it meets the restrictions: Uses only sheet metal and circulating liquid, no fans, heaters, or movable covers. The pump is always running, and the system is fully enclosed within the insulation.
+
+=== Q832 ===
+How it works: A thermostat valve controls liquid flow through a bare metal sheet inside the insulation. When hot, the valve lets more liquid circulate, absorbing heat. When cold, it restricts flow, minimizing heat loss.  
+Why it works: The metal sheet conducts heat efficiently. Circulating liquid absorbs and transfers heat, while the thermostat adjusts flow based on temperature.  
+How it meets the restrictions: Uses only liquid circulation, pipes, and sheet metal. No fans, heaters, or movable covers. Pump always runs, and all components are allowed.
+
+=== Q833 ===
+How it works: A series of heat exchangers made of sheet metal, connected by pipes, are installed inside the box. Cold liquid circulates through the exchangers at night to absorb heat, and hot liquid circulates during the day to release heat.  
+Why it works: The heat exchangers transfer heat from the electronics to the cold liquid at night, minimizing heat loss, and to the environment at day, managing temperature efficiently.  
+How it meets the restrictions: Uses only pipes, sheet metal, and liquid, no fans, heaters, or movable covers, adhering to the allowed materials.
+
+=== Q834 ===
+How it works: A sheet metal bill (like a heat dissipation panel) is attached to the electronics, with tiny channels (blood vessels) filled with a liquid coolant. On hot afternoons, the liquid circulates rapidly to absorb and carry away heat. On icy nights, the flow is minimized to reduce heat loss.
+
+Why it works: The liquid coolant efficiently transfers heat when needed, and the controlled flow matches the temperature demands of the environment.
+
+How it meets the restrictions: Uses only sheet metal and liquid coolant, no fans, heaters, or movable covers. The pump is always running, and the system is fully insulated.
+
+=== Q835 ===
+How it works: A bare metal sheet is attached to the outside of the insulation, with circulating liquid passing through it. When it's hot, the liquid flows through the sheet to dissipate heat. When it's cold, the flow is restricted, minimizing heat loss.
+
+Why it works: The metal sheet acts as a thermostat, allowing liquid flow when hot to cool the box and restricting it when cold to retain heat, similar to blood vessels in a toucan's bill.
+
+How it meets the restrictions: Uses only sheet metal and circulating liquid, no fans, heaters, or movable covers, adhering to the allowed materials.
+
+=== Q836 ===
+How it works: A bare metal sheet is attached to the outside of the insulation, with circulating liquid passing through it. When it's hot, the sheet opens valves to let more liquid flow, dissipating heat. When it's cold, it bypasses the sheet, minimizing heat loss.
+
+Why it works: The liquid circulates through the metal sheet like blood vessels in the toucan's bill, acting as a thermostat. It efficiently transfers heat when needed and minimizes loss in cold conditions.
+
+How it meets the restrictions: Uses only sheet metal and circulating liquid, no fans, heaters, or movable covers. The pump is always running, as required.
+
+=== Q837 ===
+How it works: A heat exchanger made of sheet metal is installed inside the box, with one side in contact with the electronics and the other side exposed to the cold desert night air.  
+Why it works: The heat exchanger transfers heat from the electronics to the cold air at night, cooling the system. During the day, the warm air around the box transfers heat to the exchanger, which dissipates it into the environment.  
+How it meets the restrictions: Uses only sheet metal and simple fittings, no pumps, fans, or moving parts.
+
+=== Q838 ===
+How it works: A phase-change material (PCM) is embedded in the insulation. During the day, the PCM absorbs heat and melts, storing thermal energy. At night, it releases heat by solidifying, minimizing heat loss.
+
+Why it works: PCM efficiently stores and releases heat, regulating temperature without external devices. It maintains electronics' temperature without needing fans, heaters, or movable parts.
+
+How it meets the restrictions: PCM is a liquid, allowed. It uses no external mechanisms, adhering to the no-fans, no-heaters rule. It's simple and fits within the allowed materials.
+
+=== Q839 ===
+How it works: A thermostat valve controls liquid flow through a bare metal sheet inside the insulation. When hot, the valve lets more liquid circulate, cooling the electronics. When cold, it restricts flow, minimizing heat loss.  
+Why it works: The metal sheet conducts heat efficiently. Circulating liquid absorbs and transfers heat, while the thermostat adjusts flow based on temperature.  
+How it meets the restrictions: Uses only liquid circulation, pipes, and sheet metal. No fans, heaters, or movable covers. Pump always runs, meeting all constraints.
+
+=== Q840 ===
+How it works: A sheet metal bill (like a heat sink) is attached to the electronics, with channels for a circulating liquid (blood) that absorbs and dissipates heat.  
+Why it works: The liquid circulates to carry away heat during hot afternoons, cooling the electronics. At night, the liquid flow is reduced, minimizing heat loss.  
+How it meets the restrictions: Uses only sheet metal and liquid, no fans, heaters, or movable covers.

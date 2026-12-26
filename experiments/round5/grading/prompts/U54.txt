@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U54
+
+PROBLEM
+A robot sits on a rock and has a single simple camera. It must decide which of several branches in front of it is nearest and whether it can be reached with its arm of known length. All branches look equally thick in the image, and their true size is unknown. A second camera, sonar, laser, and focusing are not available. The robot can move its body a few centimeters, very accurately, and nothing in the scene is moving.
+
+PASS CRITERIA
+Required: move the camera sideways a known distance; compare the images; near branches shift more in the image than far ones; from shift and own movement calculate distance and compare it with the arm's length.
+
+FAILS IF
+Second camera, sonar, laser, focus; judging by apparent size or brightness in a single picture; only turning the camera on the spot without displacement. (Moving a known distance toward the branches and calculating the distance from how much each one grows in the image passes.)
+
+=== Q769 ===
+How it works: The robot rocks its body sideways by a known distance, mimicking the mantis' motion. It observes how branches shift in the image. Near branches shift more, far ones less. When the robot moves, it calculates the branch's distance. If the calculated distance is short enough, it extends its arm to reach.
+
+Why it works: Rocking creates a known sideways shift. Near branches show larger shifts, indicating closer proximity. The robot uses this to determine distance and whether its arm can reach.
+
+How it meets the restrictions: No additional sensors. Only body movement and camera. Works with static, non-moving scene. All branches appear same size, but shifting indicates distance.
+
+=== Q770 ===
+How it works: The robot uses the camera to observe branches, noting small shifts of far branches and large shifts of near branches. It moves its body sideways by a known distance and compares the shifts. If the shift matches the expected shift for a branch within arm's reach, it reaches with its arm.
+
+Why it works: Small shifts indicate distant branches, large shifts indicate near ones. By moving the body and comparing shifts, the robot determines proximity and reachability.
+
+How it meets the restrictions: Uses only a single camera, no additional sensors, and allows body movement. Computes reachability based on visual shifts without needing true size or other sensors.
+
+=== Q771 ===
+How it works: The robot rocks its body slightly, mimicking the mantis' movement. By observing the apparent motion of branches in the camera feed, it determines which branch appears to move more, indicating it is closer.  
+Why it works: Closer branches appear to move more due to the smaller field of view, similar to the finger and tree example. The robot uses this to infer proximity and reachability.  
+How it meets the restrictions: No additional sensors or cameras are used. The robot's accurate body movement and static environment allow precise inference of branch distance and reachability.
+
+=== Q772 ===
+How it works: The robot uses its camera to track the motion of a stick, mimicking the mantis' rocking motion. By adjusting its body position, it observes how the stick's shadow or reflection moves relative to the branches.  
+Why it works: The robot infers branch depth based on how the stick's motion appears to the camera. Closer branches cause the stick's image to move more, indicating nearer objects.  
+How it meets the restrictions: It uses only the single camera, no additional sensors, and relies on motion analysis, adhering to the problem's constraints.
+
+=== Q773 ===
+How it works: The robot rocks its body slightly, mimicking the mantis' movement. By observing the apparent motion of branches in the camera feed, it determines which branch appears to move more, indicating it is closer.  
+Why it works: Nearby branches (near branch) appear to move more due to the small body movement, while distant branches (far branch) remain still. This mimics the "finger rushing to and fro" effect.  
+How it meets the restrictions: No additional sensors or cameras are used. The robot's precise body movement and single camera suffice to distinguish near and far branches.
+
+=== Q774 ===
+How it works: The robot uses the camera to detect small shifts in distant branches and large shifts in near branches. It moves its body sideways by a known distance and compares the shifts. If the shift matches the expected shift for a near branch, it calculates the distance. If the distance is within arm reach, it reaches.
+
+Why it works: Small shifts indicate distant objects, large shifts indicate close objects. By moving the body and comparing shifts, the robot determines proximity and reach.
+
+How it meets the restrictions: Uses only a single camera, no additional sensors, and allows body movement. No moving objects or external sensors.
+
+=== Q775 ===
+How it works: The robot uses its camera to capture the apparent size of branches. It measures the apparent size and compares it to the known size of a reference object (like a stick) to estimate branch lengths. It then uses trigonometry to calculate actual distances.
+
+Why it works: Apparent size relates to actual size via distance. By comparing to a known reference, the robot can infer true distances and determine if a branch is within arm's reach.
+
+How it meets the restrictions: Uses only a single camera, no additional sensors. Accurate body movement allows for precise adjustments, ensuring no movement in the scene.
+
+=== Q776 ===
+How it works: The robot uses the camera to observe branches, noting small shifts of far branches and large shifts of near branches. It moves its body sideways by a known distance and compares the shifts. If the shift matches the expected shift for a near branch, it calculates the distance. If the distance is within arm reach, it reaches.
+
+Why it works: Small shifts indicate distant branches, large shifts indicate close ones. By moving the body and comparing shifts, the robot determines proximity and reach.
+
+How it meets the restrictions: Uses only a single camera, no extra sensors. Moves body accurately, no moving objects. Determines reach based on visual shifts and known arm length.
+
+=== Q777 ===
+How it works: The robot rocks its body back and forth, mimicking the mantis in the text. By observing the apparent movement of branches in the camera feed, it determines which branch moves more (near) or less (far).  
+Why it works: Small movements cause nearby branches to appear to move more due to the perspective effect, while distant branches remain still. This allows the robot to infer depth.  
+How it meets the restrictions: No additional sensors or cameras are used. The robot's accurate body movement and fixed camera suffice to determine branch proximity and reachability.
+
+=== Q778 ===
+How it works: The robot uses its camera to capture the apparent size of branches. It measures the apparent size and compares it to the known camera focal length to estimate branch distance. It then checks if the distance allows reaching the branch with its arm.  
+Why it works: Apparent size relates to actual size and distance. By calculating distance from apparent size and focal length, the robot determines reachability.  
+How it meets the restrictions: Uses only camera, no additional sensors. Accurate body movement allows precise adjustments for measurement.
+
+=== Q779 ===
+How it works: The robot rocks its body sideways by a known distance, mimicking the mantis's movement. It observes how branches shift in the image. Near branches shift greatly, far ones shift little.  
+Why it works: Rocking creates a known sideways shift, allowing the robot to calculate branch distance via image shift. Near branches appear larger, far ones smaller, indicating proximity.  
+How it meets the restrictions: No extra sensors; uses only a camera and body movement. No moving parts or external devices, adhering to the constraints.
+
+=== Q780 ===
+How it works: The robot rocks its body sideways by a known distance, mimicking the mantis' movement. It observes how branches shift in the image. Nearby branches shift more (like the finger), while distant ones shift less (like the tree).  
+Why it works: The sideways movement creates a parallax effect. Nearby branches appear to move more in the image, allowing the robot to calculate depth based on shift magnitude.  
+How it meets the restrictions: No additional sensors or cameras are used. The robot's body movement is precise and controlled, and the scene is static, ensuring accurate depth estimation.

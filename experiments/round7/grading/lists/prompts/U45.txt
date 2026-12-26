@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U45
+
+SOURCE TEXT
+Tea house, second glass. "Do not stir," said the old man, and put in four lumps of sugar. We talked for a long time. I took a sip: hardly sweet, and lukewarm. The next one was sweeter and warmer. And with the last one, thick as syrup, I burned my tongue! But does not everything hot rise to the top? "Not this," he said. "It is too heavy to rise. It lies down there, and what lies on top of it is its blanket. My grandson always stirs. His tea is cold at once, from top to bottom."
+
+PROBLEM
+An open pond, three meters deep, is to store heat from the sun and supply hot water of 70 degrees from its bottom, day and night. In a normal pond this fails: water warmed at the bottom becomes lighter, rises, and gives off its heat to the air at the surface. Covers, floating sheets, glass and walls inside the pond are ruled out. The sun must shine in freely. The water does not have to be drinkable, and cheap substances may be added.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: dissolve salt so that concentration increases with depth (strong brine at the bottom, fresh water on top, gradient between); the heavy brine stays at the bottom even when hot, so no rising; the still layers above insulate; sun heats the (dark) bottom; heat is taken from the bottom layer.
+
+FAILS IF
+Covers, glass, walls; the same salt content everywhere; pumps that mix the water; insulation of the floor alone.
+
+KEY ELEMENTS
+1. still upper layer that keeps the heat in
+2. dense bottom brine that does not rise though it is hot
+3. salt content increasing with depth
+
+--- LISTS ---
+
+=== Q0856 ===
+1. Insulate the pond bottom with a heavy material to retain heat.  
+2. Add a dense substance to the bottom to prevent warm water from rising.  
+3. Use a non-transparent cover to trap heat from the sun.  
+4. Ensure the pond is filled with a non-Newtonian fluid that resists convection.
+
+=== Q0857 ===
+1. Insulate the pond bottom with thick, heat-retaining material.  
+2. Use a non-reflective, dark-colored pond surface to absorb solar heat.  
+3. Install a submerged, heat-distributing grid to mix water evenly.  
+4. Ensure the pond has a sloped bottom to prevent warm water from rising.
+
+=== Q0858 ===
+1. Insulate the pond bottom with dense material to retain heat.  
+2. Use a non-reflective, dark-colored surface to absorb solar heat.  
+3. Install a system to prevent water movement and convection.  
+4. Ensure continuous, unobstructed sunlight exposure throughout the day.
+
+=== Q0859 ===
+1. Insulated base to retain heat from the sun at the bottom.  
+2. Heat-distributing channels to spread warmth evenly through water.  
+3. Reflective surface to maximize solar radiation absorption.  
+4. Drainage system to prevent water from cooling overnight.
+
+=== Q0860 ===
+1. Insulated base to retain heat from the sun at the bottom.  
+2. Heat-absorbing material coated on the pond floor.  
+3. Sloped sides to direct sunlight to the bottom area.  
+4. Ventilation system to release warm water vapor at the surface.
+
+=== Q0861 ===
+1. Insulated bottom layer to retain heat near the bottom.  
+2. Heavy material at the bottom to prevent warm water from rising.  
+3. Non-stirring mechanism to avoid mixing warm and cold water.  
+4. Transparent cover to allow sunlight while minimizing heat loss.
+
+=== Q0862 ===
+1. Add salt to lower the water's freezing point and increase density.  
+2. Use a heavy, non-porous material to cover the pond's surface.  
+3. Install a continuous, deep aeration system to mix water gently.  
+4. Ensure the pond's bottom is insulated to retain heat efficiently.
+
+=== Q0863 ===
+1. Install a weighted bottom layer to suppress water movement.  
+2. Use a non-reflective, dark-colored pond surface to absorb heat.  
+3. Add a dense, heat-retentive substance to the bottom of the pond.  
+4. Ensure the pond is sealed to minimize heat loss to the air.
+
+=== Q0864 ===
+1. Insulate the pond bottom with a heat-retaining material.  
+2. Use a non-stirring mechanism to prevent water movement.  
+3. Add a dense substance to keep warm water at the bottom.  
+4. Ensure the pond is covered with a non-transparent, heat-trapping layer.
+
+=== Q0865 ===
+1. Insulate the pond bottom with a dense, heat-retaining material.  
+2. Add a heavy, non-soluble substance to the water to increase density.  
+3. Install a system to prevent water movement and mixing within the pond.  
+4. Ensure the pond is covered with a non-porous, heat-trapping layer above the water.
+
+=== Q0866 ===
+1. Insulated base to retain heat from the sun at the bottom.  
+2. Heat-absorbing coating on the pond's bottom surface.  
+3. Deep water chamber to prevent mixing and maintain temperature gradient.  
+4. Thermal insulation around the pond's sides and top.
+
+=== Q0867 ===
+1. Insulate the pond bottom with a heat-retaining material.  
+2. Add a dense substance to prevent warm water from rising.  
+3. Use a non-porous, heat-conductive liner at the bottom.  
+4. Ensure the pond is filled to the brim to minimize surface exposure.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0868 ===
+The key mechanism involves preventing warm water from rising by keeping it heavy, so it remains at the bottom. This is achieved by not allowing the warm water to mix with the cooler water above, ensuring the heat stays trapped and can be used for hot water.
+
+=== Q0869 ===
+To prevent heated water from rising, it must be made dense. This is achieved by adding substances that increase density, keeping the warm water at the bottom and retaining heat.
+
+=== Q0870 ===
+To retain heat, a substance must not rise. Heat is kept at the bottom by preventing convection, so that warmth remains where it is, rather than being lost as warmer water rises and cools.

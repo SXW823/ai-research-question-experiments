@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T11
+
+PROBLEM
+A vehicle has one ordinary camera. Three seconds before it would hit an object lying ahead, it must sound a warning. The objects can be anything from a brick to a truck, so their real size is unknown. Neither distance nor speed can be measured, and object recognition, radar, laser and a second camera are not available. Vehicle and object may move at any constant speed. The camera reports the apparent width of the object in the image ten times per second.
+
+PASS CRITERIA
+Compute time to contact as apparent width divided by its rate of growth (or equivalently relative growth per time, about 1/3 per second at three seconds) and warn when it falls to three seconds.
+
+FAILS IF
+Needs distance, speed or real size; uses a fixed threshold on apparent width or on absolute growth alone.
+
+=== Q151 ===
+How it works: Use the apparent width and its rate of change from the camera to estimate time to collision.  
+Why it works: Rapid swelling of the object's apparent width indicates close approach, triggering a warning before impact.  
+How it meets the restrictions: No external sensors or measurements; relies only on camera data and simple processing.
+
+=== Q152 ===
+How it works: The system tracks the apparent width of the object in the camera feed at 10 Hz. It calculates the rate of change of the apparent width. If the rate indicates the object is approaching rapidly, it triggers a warning three seconds before collision.  
+Why it works: The rate of change of apparent width reflects the relative speed and distance. A rapid increase in width indicates a close approach, allowing timely warning.  
+How it meets the restrictions: Uses only one camera, no external sensors, and operates without measuring actual distance or speed.
+
+=== Q153 ===
+How it works: Use the apparent width of the object from the camera to estimate the time to collision by tracking changes in width over time.  
+Why it works: A rapidly changing apparent width indicates a close, fast-moving object, signaling the need to warn soon.  
+How it meets the restrictions: No external sensors or measurements, uses only camera data, and works with any object size and speed.
+
+=== Q154 ===
+How it works: Use the apparent width and its rate of change from the camera to estimate time to collision.  
+Why it works: Rapid swelling of the object's apparent width indicates close approach, triggering a warning before impact.  
+How it meets the restrictions: No sensors or external devices needed; relies only on camera data and simple processing.
+
+=== Q155 ===
+How it works: Use the apparent width of the object from the camera to calculate relative motion. Track changes in apparent width over time to detect rapid swelling, indicating a close approach.  
+Why it works: Rapid swelling in apparent width signifies a near collision, as it reflects the object's increasing proximity despite unknown size or distance.  
+How it meets the restrictions: No external sensors or measurements; relies solely on camera data and time-based analysis of apparent width changes.
+
+=== Q156 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change of the apparent width to estimate the object's growth rate, which correlates with the time to contact.  
+Why it works: The apparent width changes as the vehicle approaches, and the rate of change reflects the relative speed and distance. A faster growth rate indicates a shorter time to contact.  
+How it meets the restrictions: No external sensors or measurements are needed. Only the camera and processing of visual data are required, adhering to the constraints.
+
+=== Q157 ===
+How it works: The vehicle uses the camera to track the apparent width of the object over time. It calculates the rate of change of the apparent width, which indicates the object's approach speed. If the rate of swelling exceeds a threshold, it triggers a warning.  
+Why it works: The rate of change in apparent size correlates with the object's speed and distance, allowing the vehicle to detect imminent threats without precise measurements.  
+How it meets the restrictions: It uses only a single camera, no external sensors, and processes data in real-time, adhering to the problem constraints.
+
+=== Q158 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change of the apparent width to estimate the object's growth rate, which correlates with the time to contact.  
+Why it works: The apparent width changes as the vehicle approaches, and the rate of change reflects the relative speed and distance. A faster growth rate indicates a closer approach.  
+How it meets the restrictions: Uses only the camera, no external sensors or measurements, and operates with known physics of apparent size and motion.
+
+=== Q159 ===
+How it works: Use the apparent width of the object over time to estimate its size and distance. If the object's apparent width increases rapidly, it indicates a close and fast approaching object.  
+Why it works: Rapid changes in apparent width suggest a near object, even if it's small, while slow changes indicate a distant object. The vehicle can trigger a warning when the apparent width changes too quickly.  
+How it meets the restrictions: Uses only the camera's data, no external sensors or calculations, and works with any object size and speed.
+
+=== Q160 ===
+How it works: The vehicle uses the camera to track the apparent width of the object ahead. It calculates the rate of change of the apparent width over time. If the rate of change indicates the object is approaching rapidly, the system triggers a warning three seconds before collision.  
+Why it works: The rate of change in apparent width reflects the relative motion between the vehicle and the object, allowing detection of imminent danger without knowing actual size or distance.  
+How it meets the restrictions: It uses only a single camera, no external sensors, and processes data in real-time based on visual input, adhering to all constraints.
+
+=== Q161 ===
+How it works: The vehicle uses the apparent width of the object from the camera to calculate the rate of change of the object's size over time. If the apparent width changes rapidly, it indicates a close and fast-approaching object, triggering a warning.  
+Why it works: Rapid swelling in the apparent width suggests a near collision, as the object's size increases quickly in the camera's view, indicating a short distance and high speed.  
+How it meets the restrictions: It uses only one camera, no external sensors, and processes data from the camera's ten readings per second to determine the need for a warning.
+
+=== Q162 ===
+How it works: The vehicle uses the camera to track the apparent width of the object ahead. It calculates the rate of change of the apparent width. If the rate exceeds a threshold, it triggers a warning.  
+Why it works: Rapid changes in apparent size indicate a close and fast-approaching object, even if the object's true size or distance is unknown.  
+How it meets the restrictions: It uses only a single camera, no external sensors, and processes data in real-time without requiring object recognition or distance measurement.
+
+=== Q163 ===
+How it works: The vehicle uses the camera to track the apparent width of the object over time. If the apparent width increases rapidly, it indicates the object is close and moving fast, triggering a warning.  
+Why it works: Rapid changes in apparent width correlate with proximity and speed, allowing the vehicle to estimate collision risk without knowing actual size or distance.  
+How it meets the restrictions: It uses only one camera, no sensors or external devices, and processes data in real-time based on visual cues, adhering to all constraints.
+
+=== Q164 ===
+How it works: Use the apparent width and its rate of change from the camera to estimate time to collision.  
+Why it works: Rapid swelling of the object's apparent width indicates close approach, triggering a warning before impact.  
+How it meets the restrictions: No sensors or external devices needed; relies only on camera data and simple processing.
+
+=== Q165 ===
+How it works: Use the camera to track the apparent width of the object over time. Calculate the rate of change of the apparent width to estimate the object's growth rate. Relate this growth rate to the time to contact using the vehicle's speed and the object's real size. When the time to contact is three seconds, trigger the warning.
+
+Why it works: The apparent width change reflects the object's growth rate, which, combined with the vehicle's speed, allows estimating time to contact without needing distance or object recognition.
+
+How it meets the restrictions: Uses only the camera, no external sensors or measurements, and works with any object size and speed.

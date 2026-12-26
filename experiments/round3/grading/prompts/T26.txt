@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T26
+
+PROBLEM
+A long pipe under a field carries water with moderate pressure. Every year tiny cracks appear at unknown places. Digging, robots inside the pipe, pressure shutdowns and sensors are all impossible. A substance may be added to the water continuously, but the water must flow freely, and nothing may settle or harden inside the intact pipe. The soil around the pipe contains plenty of lime, which does not otherwise occur in the water. Small leaks should close by themselves.
+
+PASS CRITERIA
+Add a dissolved substance that is inactive in the water but hardens/precipitates/gels on contact with something found only outside the pipe (lime in the soil), so that a plug forms exactly at the leak.
+
+FAILS IF
+Agent that hardens in the pipe or by itself with time; needs detection, digging or shutdown; mere particles without explanation how they stay harmless (fibres/particles that are carried into and wedge in the crack pass if intact pipe stays free).
+
+=== Q316 ===
+How it works: Add a substance that forms temporary, self-sealing plugs at cracks when water flows through.  
+Why it works: The substance reacts with lime in the soil to form a gel that fills cracks and seals them.  
+How it meets the restrictions: The gel remains liquid in intact pipes but solidifies at cracks, sealing leaks without clogging.
+
+=== Q317 ===
+How it works: A gel-like substance made from lime is continuously added to the water. When a crack forms, the lime reacts with water to form a gel that fills the crack and seals it.  
+Why it works: Lime is abundant in the soil and reacts with water to form a gel that blocks leaks without clogging the pipe. The gel forms only where there is a leak, similar to how blood clots only at wounds.  
+How it meets the restrictions: The gel remains liquid in intact pipes but solidifies at leaks, sealing them without affecting water flow. It uses available lime, doesn’t require digging or complex systems, and self-heals minor leaks.
+
+=== Q318 ===
+How it works: Lime from the soil is continuously added to the water. When cracks form, lime reacts with the water to form a plug that seals the leak.  
+Why it works: Lime acts as a "sleeping substance" that remains inactive in liquid water but forms a solid plug when it comes into contact with the crack, similar to how blood clotting occurs when a wound is exposed.  
+How it works: The lime is added in a dissolved form, ensuring it remains in solution and does not settle or harden in the intact pipe. The reaction at the crack creates a plug without obstructing the flow of water.
+
+=== Q319 ===
+How it works: Lime particles are dissolved in the water continuously, allowing them to flow freely without settling. When small cracks form, the lime reacts with water to form a gel-like substance that fills the cracks and seals them.  
+Why it works: Lime reacts with water to create a temporary seal, similar to how blood clotting works by activating substances in the presence of a wound.  
+How it meets the restrictions: The lime remains dissolved in flowing water, preventing settling or hardening. It uses naturally available lime from the soil, and the seal forms only in cracks, not in intact pipes.
+
+=== Q320 ===
+How it works: Add a substance that forms temporary, self-sealing plugs when it encounters cracks.  
+Why it works: The substance reacts with lime in the soil to form a gel that fills cracks and seals them.  
+How it meets the restrictions: The gel remains liquid in intact pipes, flows freely, and self-seals leaks without settling or hardening.
+
+=== Q321 ===
+How it works: Lime is continuously added to the water flowing through the pipe, where it reacts with the inner surface to form a protective layer that seals small cracks.  
+Why it works: Lime reacts with water and the pipe material to create a gel-like substance that fills cracks and stops leaks without clogging the pipe.  
+How it meets the restrictions: The substance remains dissolved in flowing water, preventing settling or hardening, and uses naturally available lime from the soil.
+
+=== Q322 ===
+How it works: Inject a soluble polymer into the water that forms a gel-like plug in cracks, sealing them without clogging.  
+Why it works: The polymer dissolves in water, fills cracks, and solidifies into a flexible seal that closes leaks.  
+How it meets the restrictions: The polymer remains dissolved in flowing water, doesn’t settle, and uses available lime in the soil to trigger gelation.
+
+=== Q323 ===
+How it works: Lime is continuously added to the water flowing through the pipe, where it reacts with the inner surface to form a thin, flexible layer that seals small cracks as they appear.  
+Why it works: Lime reacts with water and the pipe's material to create a self-sealing, gel-like substance that fills cracks without clogging the pipe or altering the water flow.  
+How it meets the restrictions: The lime remains dissolved in the water, ensuring it doesn't settle or harden in intact sections, and the reaction occurs only at cracks where water is exposed to the soil's lime.
+
+=== Q324 ===
+How it works: Inject a soluble polymer into the water that forms a temporary plug in cracks, sealing them without clogging.  
+Why it works: The polymer dissolves in water, fills cracks, and solidifies to seal leaks, using lime-rich soil to aid in polymer stability.  
+How it meets the restrictions: The polymer remains dissolved and flows freely, doesn’t settle, and uses available lime for effective sealing without altering the pipe’s integrity.
+
+=== Q325 ===
+How it works: Lime from the soil is continuously added to the water. When a crack forms, lime comes into contact with the exposed area and reacts to form a plug.  
+Why it works: Lime acts as a "sleeping substance" that remains inactive in solution but forms a solid plug when it encounters the crack, sealing the leak.  
+How it works: The lime is dissolved in water and flows freely, meeting the requirement that nothing settles or hardens in intact sections. The soil provides a steady supply of lime without requiring digging or external equipment.
+
+=== Q326 ===
+How it works: Add a substance that remains inactive in water until it encounters a leak, where it activates and forms a seal.  
+Why it works: The substance mimics blood's clotting mechanism, forming a temporary plug at leaks without affecting flowing water.  
+How it meets the restrictions: The substance uses available lime from the soil, remains dissolved in flowing water, and self-seals leaks without clogging or hardening.
+
+=== Q327 ===
+How it works: Add a substance that forms temporary, self-sealing plugs when it encounters a crack.  
+Why it works: The substance reacts with lime in the soil to form a gel that fills cracks and seals them.  
+How it meets the restrictions: The substance remains liquid in intact pipes, flows freely, and self-seals leaks without settling or hardening.
+
+=== Q328 ===
+How it works: Lime from the soil is continuously added to the water. When a crack forms, lime comes into contact with the exposed area and reacts to form a plug.  
+Why it works: Lime acts as a "sleeping substance" that remains inactive in solution but forms a solid plug when exposed to the crack, similar to how blood clotting occurs when a wound is torn.  
+How it meets the restrictions: Lime remains dissolved in the water until a crack occurs, ensuring it doesn’t settle or harden in the intact pipe. The soil provides a steady supply of lime without requiring excavation or external equipment.
+
+=== Q329 ===
+How it works: Inject a soluble, inert polymer into the water that forms a gel-like plug in cracks, sealing them without clogging.  
+Why it works: The polymer dissolves in water, fills cracks, and solidifies into a flexible seal that closes leaks. Lime in the soil helps break down the polymer, preventing buildup.  
+How it meets the restrictions: The polymer remains dissolved in flowing water, doesn’t settle, and uses available lime for degradation, ensuring no hardening or blockage.
+
+=== Q330 ===
+How it works: Lime is continuously added to the water, where it remains dissolved and inert. When a crack forms, lime reacts with water and soil to form a gel-like substance that fills the crack and seals the leak.  
+Why it works: Lime's reactive properties allow it to form a seal when exposed to water and soil, mimicking the blood's clotting mechanism by activating only when a leak occurs.  
+How it meets the restrictions: The lime remains dissolved in flowing water, preventing clogging or hardening. The seal forms only at leaks, leaving the pipe intact and allowing free water flow.

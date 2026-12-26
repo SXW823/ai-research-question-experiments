@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U30
+
+PROBLEM
+A small measuring device on the bottom of a clear lake burns a little fuel and needs oxygen for this for months. A tank with compressed oxygen would be used up in one day, and a hose to the surface, chemicals that release oxygen, and electric splitting of water are ruled out. The lake water contains plenty of dissolved oxygen, but the device cannot use it as long as it is dissolved. The consumption is small and steady.
+
+PASS CRITERIA
+Required: an air space (bubble or chamber) in contact with the water, directly or through a gas-permeable membrane; when the device uses up oxygen in the air space, dissolved oxygen passes from the water into it by itself (diffusion). Optional: stating that the surface must be large enough for the consumption, replacing lost nitrogen, preventing shrinking.
+
+FAILS IF
+Compressed tank, hose, chemicals, electrolysis; closed air space with impermeable walls; feeding water directly into the burner.
+
+=== Q637 ===
+How it works: A flexible, airtight membrane is sealed underwater, filled with compressed air, and connected to the device. Air is slowly released through tiny pores, providing a steady oxygen supply.  
+Why it works: The membrane prevents water from entering, maintaining air pressure. Oxygen is released gradually, matching the device's low consumption.  
+How it meets the restrictions: It uses no hose, chemicals, or electricity. Air is stored instead of relying on dissolved oxygen, and it lasts months due to slow release.
+
+=== Q638 ===
+How it works: A thin, gas-permeable membrane encases a small air bubble above the device, allowing oxygen to diffuse from the water into the bubble. The bubble slowly shrinks as oxygen is consumed, prompting the spider-like spider to refill it by moving to a new location.  
+Why it works: The membrane allows oxygen to pass through slowly, matching the device's low consumption rate. The bubble acts as a reservoir, maintaining a steady supply of oxygen.  
+How it meets the restrictions: The device uses no external oxygen sources, avoids electrical systems, and relies on natural diffusion, complying with all constraints.
+
+=== Q639 ===
+How it works: A thin, flexible membrane is sealed over the device, creating a gas bubble filled with oxygen from the lake. The bubble floats to the surface, where it is refilled with oxygen from the air.  
+Why it works: Oxygen dissolves in water and is released into the bubble as it rises, replacing the oxygen consumed by the device. The bubble remains airtight, preventing oxygen from escaping.  
+How it meets the restrictions: The device uses no compressed oxygen, no chemicals, no electricity, and no hose. It relies on natural oxygen dissolution and bubble refilling at the surface.
+
+=== Q640 ===
+How it works: A semi-permeable membrane is used to create a gas exchange system where oxygen from the water diffuses into a bubble. The bubble is held in place by a flexible, oxygen-permeable membrane that allows oxygen to pass through but not water.  
+Why it works: Oxygen diffuses through the membrane into the bubble, maintaining a steady supply as the bubble slowly shrinks. The device uses the natural diffusion process, requiring no external power or chemicals.  
+How it meets the restrictions: It uses only dissolved oxygen from the lake, avoids compressed gas, and does not require a hose or electric components, fulfilling all constraints.
+
+=== Q641 ===
+How it works: A thin, flexible membrane is sealed underwater, filled with oxygen from the lake, and connected to the device. Oxygen diffuses through the membrane into the device at a steady rate.  
+Why it works: The membrane allows oxygen to pass through slowly, matching the device's low consumption. The lake's dissolved oxygen is used without requiring active extraction.  
+How it meets the restrictions: No compressed gas, no hose, no chemicals, and no electricity. Oxygen is naturally supplied via diffusion through a permeable membrane.
+
+=== Q642 ===
+How it works: A gas-permeable membrane encases the air chamber, allowing dissolved oxygen from the lake water to diffuse into the air chamber over time.  
+Why it works: The membrane allows oxygen to pass through slowly, compensating for the device's steady oxygen consumption without active mechanisms.  
+How it meets the restrictions: The solution uses only natural diffusion, avoids external oxygen sources, and operates without requiring surface connections or chemicals.
+
+=== Q643 ===
+How it works: A micro-oxygen generator uses a semi-permeable membrane to allow dissolved oxygen from the lake water to diffuse into a storage tank. The tank is connected to the device via a flexible hose, and a small electric current maintains the oxygen level by continuously generating oxygen through electrolysis.  
+Why it works: The membrane allows oxygen to pass through slowly, matching the device's steady consumption. Electrolysis ensures a continuous supply, even as the membrane's rate changes.  
+How it meets the restrictions: It avoids compressed gas, hoses, and chemicals, using only the lake's dissolved oxygen and electricity. The system is self-sustaining and safe for the environment.
+
+=== Q644 ===
+How it works: A gas-permeable membrane encases the air chamber, allowing dissolved oxygen from the lake water to diffuse into the air chamber over time.  
+Why it works: The membrane allows oxygen to pass through slowly, compensating for the device’s steady oxygen consumption without active systems.  
+How it meets the restrictions: The solution uses only natural diffusion, avoids external oxygen sources, and works with dissolved oxygen in the lake water.
+
+=== Q645 ===
+How it works: A thin, gas-permeable membrane surrounds the device, allowing dissolved oxygen from the lake water to diffuse into a sealed air chamber.  
+Why it works: The membrane allows oxygen to pass through slowly, matching the device’s low oxygen consumption.  
+How it meets the restrictions: The membrane prevents direct use of dissolved oxygen, avoids compressed gas, and uses natural diffusion, complying with all constraints.
+
+=== Q646 ===
+How it works: A thin, semi-permeable membrane is attached to the device, allowing oxygen from the water to diffuse through it continuously.  
+Why it works: Oxygen diffuses through the membrane into the device at the same rate it is consumed, maintaining a steady supply.  
+How it meets the restrictions: The membrane allows oxygen to pass without active mechanisms, avoids using compressed gas or electricity, and uses the lake’s natural dissolved oxygen supply.
+
+=== Q647 ===
+How it works: A gas-permeable membrane encases the air chamber, allowing dissolved oxygen from the lake water to diffuse into the air chamber over time.  
+Why it works: The membrane allows oxygen to pass through slowly, replenishing the air supply as it is consumed by the device.  
+How it meets the restrictions: The solution uses no external oxygen sources, avoids electrical systems, and relies on natural diffusion, complying with the lake's conditions and restrictions.
+
+=== Q648 ===
+How it works: A thin, gas-permeable membrane encases a small air bubble above the device, allowing oxygen from the water to diffuse into the bubble. The bubble slowly shrinks as oxygen is consumed, prompting the spider-like spider to refill it by moving to a new location.  
+
+Why it works: The membrane allows oxygen to pass through slowly, matching the device's low oxygen consumption. As the bubble shrinks, it releases oxygen into the water, maintaining a steady supply.  
+
+How it meets the restrictions: The device uses no external oxygen sources, avoids hoses or chemicals, and relies on natural diffusion through the membrane, aligning with the lake's dissolved oxygen availability and the device's low consumption.

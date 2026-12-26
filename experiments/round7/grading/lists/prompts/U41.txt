@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U41
+
+SOURCE TEXT
+The wheelwright's yard, a morning in March. The old wooden wheel had cracks in its rim, fine as hairs, and under a full cart they gaped a little more each year. He did not fill them. He laid an iron hoop in the fire until it glowed, dropped it over the rim, and poured water on it. It hissed, and the wood groaned. "Now it wants to be small again, and the wood is in its way," he said. I looked for the cracks. They were pressed shut. "Before one of them opens, the load has to beat the iron first."
+
+PROBLEM
+A glass pane for an observation window keeps breaking. Investigations show that glass can bear being pressed very well, but as soon as its surface is pulled apart, tiny scratches grow into cracks. When a load bends the pane, one surface is always being pulled. The pane may not become thicker, no film or plastic may be applied, and the chemical composition of the glass on the whole stays the same. The factory has furnaces and can treat the finished pane in any way.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: treat the pane so that its outer layers are permanently under compression (inside under tension): heat it and cool both surfaces quickly with air or liquid (tempering), or an equivalent such as ion exchange at the surface; a bending load must first overcome this compression before the surface is pulled apart, so scratches do not grow.
+
+FAILS IF
+Thicker pane, film, plastic; only slow cooling to remove stresses; only polishing out scratches.
+
+KEY ELEMENTS
+1. scratches kept closed by permanent compression
+2. bending load that must overcome the compression before the surface is pulled apart
+
+--- LISTS ---
+
+=== Q0991 ===
+1. Heat treat glass to create a compressive layer on the surface.  
+2. Apply a thin metal coating to the inner surface of the pane.  
+3. Bend the glass slightly to induce compressive stress in the outer layer.  
+4. Use a furnace to anneal the glass and relieve internal stresses.
+
+=== Q0992 ===
+1. Apply a metal band around the glass's weakest point.  
+2. Heat the metal band until it becomes pliable.  
+3. Press the heated metal band into the glass's cracks.  
+4. Allow the metal band to cool and harden in place.
+
+=== Q0993 ===
+1. Heat treat glass to create a surface layer of compressed stress.  
+2. Apply a thin layer of metal to the glass surface before cooling.  
+3. Cool the glass slowly to allow stress redistribution.  
+4. Use a tempered glass process to enhance tensile strength.
+
+=== Q0994 ===
+1. Apply a thin layer of a stronger adhesive to the surface.  
+2. Reinforce the glass with a network of metal strips inside.  
+3. Use a curved shape to distribute bending stress evenly.  
+4. Implement regular stress testing after each load cycle.
+
+=== Q0995 ===
+1. Heat the glass to a high temperature to make it more malleable.  
+2. Apply a metal strip to the glass surface to distribute stress.  
+3. Cool the glass slowly to prevent internal stress from forming.  
+4. Use a reinforced edge to prevent bending that causes pulling forces.
+
+=== Q0996 ===
+1. Apply a layer of metal foil between the glass surfaces.  
+2. Heat the glass to increase its flexibility during bending.  
+3. Use a frame that distributes bending forces evenly.  
+4. Reinforce the glass with a mesh of metal wires inside.
+
+=== Q0997 ===
+1. Heat the glass in a furnace to make it more malleable.  
+2. Apply a layer of a stronger, compatible material to the surface.  
+3. Cool the glass slowly to prevent internal stress.  
+4. Reinforce the glass with a metal band around the edges.
+
+=== Q0998 ===
+1. Heat treat glass to create a compressive surface layer.  
+2. Apply a thin metal coating to the outer surface.  
+3. Bend glass to induce compressive stress in the outer layer.  
+4. Use a tempered glass process to enhance tensile strength.
+
+=== Q0999 ===
+1. Apply a metal band around the glass's edge.  
+2. Heat the metal band until it becomes malleable.  
+3. Press the metal band into the glass's surface.  
+4. Allow the metal band to cool and harden.
+
+=== Q1000 ===
+1. Apply a metal band around the glass's edge.  
+2. Heat the metal band until it expands.  
+3. Cool the glass while the metal contracts.  
+4. Use the metal to counteract tensile stress.
+
+=== Q1001 ===
+1. Heat the glass to a high temperature to make it more malleable.  
+2. Press the glass surfaces together under pressure to bond them.  
+3. Cool the glass slowly to prevent internal stress from forming.  
+4. Apply a layer of a different material to the surface to resist pulling.
+
+=== Q1002 ===
+1. Add a layer of fiber-reinforced polymer to the glass surface.  
+2. Embed metal strips along the edges of the glass pane.  
+3. Use a curved glass shape to distribute bending stress.  
+4. Implement a thermal treatment to enhance surface strength.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1003 ===
+The key mechanism involves applying a strong material to a weak point to prevent failure. By reinforcing a vulnerable area, the structure resists further damage when stress is applied, as the strong material counteracts the pulling force that would cause cracks.
+
+=== Q1004 ===
+The key mechanism involves applying a strong material to a weak point to prevent failure. By reinforcing a vulnerable area, the structure resists further damage when stress is applied, as the strong material counteracts the force that would cause weakness to spread.
+
+=== Q1005 ===
+The key mechanism involves applying a strong material to a weak point to prevent failure. By reinforcing a vulnerable area, the structure resists further damage when stress is applied, as the strong material counteracts the weakening effect of stress.

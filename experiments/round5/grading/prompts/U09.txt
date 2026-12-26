@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U09
+
+PROBLEM
+A delicate enzyme for a medical test loses its shape within hours when it is warm and moves freely in water. The test must be kept in tropical villages for a year without refrigerators, ice or electricity. If the enzyme is simply dried, it collapses and clumps together and is useless after wetting. Harmless substances may be added to the solution before the test is packed, and it may be dissolved in clean water before use.
+
+PASS CRITERIA
+Required: add a protective sugar or similar glass-forming substance (such as trehalose) to the enzyme and dry it gently, so that the substance forms a solid glass around the molecules, which holds their shape and prevents movement and clumping; before use, water dissolves the glass and the enzyme works again. Naming a suitable protective substance added before gentle drying is enough; the word glass is not needed. Freeze-drying or other drying with machines at the factory, before the test is packed, is allowed.
+
+FAILS IF
+Cooling or electricity during transport, storage or use in the villages; drying with no protective substance; keeping it in liquid solution only.
+
+=== Q757 ===
+How it works: Dry glass holds enzyme molecules in place. Protective substance is added before drying, preventing clumping. When dissolved in water, the enzyme retains its shape.  
+Why it works: The protective substance stabilizes the enzyme, and dry glass maintains its structure. Water dissolves the glass, releasing the enzyme without damaging it.  
+How it works: The solution meets all restrictions by using dry glass and protective substance, allowing the enzyme to remain functional for a year in tropical conditions.
+
+=== Q758 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that absorbs and retains moisture.  
+Why it works: The hydrogel prevents the enzyme from denaturing by maintaining a stable, hydrated environment.  
+How it meets the restrictions: The hydrogel remains stable at high temperatures and does not clump when dried, allowing the enzyme to dissolve cleanly in water when needed.
+
+=== Q759 ===
+How it works: Dry glass holds enzyme molecules in place. Protective substance is added before drying, preventing clumping. When dissolved in water, the enzyme remains stable.  
+Why it works: The protective substance and dry glass preserve the enzyme's structure by preventing movement and collapse. The dissolved glass allows the enzyme to function without denaturation.  
+How it works: The solution meets restrictions by using dry glass and protective substance to maintain enzyme integrity. It can be stored for a year without refrigeration and reactivates in clean water.
+
+=== Q760 ===
+How it works: The enzyme is mixed with a sugar-like substance that forms a clear, stable candy-like state when dried.  
+Why it works: The sugar stabilizes the enzyme, preventing it from losing shape when warm or in water.  
+How it meets the restrictions: The candy-like substance remains stable for a year in tropical conditions, and dissolves cleanly in water without clumping.
+
+=== Q761 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that absorbs and retains the protective sugar-like substance.  
+Why it works: The hydrogel stabilizes the enzyme structure by mimicking the "clear candy" effect, preventing clumping and maintaining shape.  
+How it meets the restrictions: The hydrogel remains stable at high temperatures and dissolves in water, releasing the enzyme without refrigeration.
+
+=== Q762 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that forms a protective shell when dried.  
+Why it works: The hydrogel acts as a stable, glass-like structure, holding the enzyme in its active form until rehydration.  
+How it meets the restrictions: The hydrogel remains intact in warm, humid conditions and dissolves cleanly in water, releasing the enzyme without clumping.
+
+=== Q763 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that absorbs and retains moisture.  
+Why it works: The hydrogel prevents the enzyme from denaturing by maintaining a stable environment.  
+How it meets the restrictions: The hydrogel remains stable at high temperatures and does not clump when dried, allowing safe rehydration in clean water.
+
+=== Q764 ===
+How it works: Dry glass holds enzyme molecules in place. Protective substance is added before drying, preventing clumping. When dissolved in water, the enzyme retains its shape.  
+Why it works: The protective substance stabilizes the enzyme, and dry glass maintains its structure. Water dissolves the glass, releasing the enzyme without damaging it.  
+How it works: The solution meets all restrictions by using dry glass and protective substances, allowing the enzyme to remain functional for a year in tropical conditions.
+
+=== Q765 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that forms a protective shell when dried.  
+Why it works: The hydrogel acts as a barrier, preventing the enzyme from denaturing when warm or in water. The matrix holds the enzyme in a stable, compact form.  
+How it meets the restrictions: The hydrogel remains stable in tropical conditions, retains the enzyme's structure when dry, and dissolves cleanly in water without clumping.
+
+=== Q766 ===
+How it works: The enzyme is mixed with a sugar-like substance that forms a clear, stable candy-like structure when dried.  
+Why it works: The sugar stabilizes the enzyme, preventing it from losing shape when warm or in water, and remains stable until dissolved in clean water.  
+How it meets the restrictions: The candy-like substance remains solid for a year without refrigeration, and dissolves cleanly in water, maintaining the enzyme's function.
+
+=== Q767 ===
+How it works: The enzyme is mixed with a sugar-like substance that forms a clear, stable candy-like state when dried.  
+Why it works: The sugar stabilizes the enzyme, preventing it from losing shape when warm or in water, and remains stable until dissolved in clean water.  
+How it meets the restrictions: The candy-like substance remains solid for a year without refrigeration, and dissolves cleanly in water, restoring the enzyme's function.
+
+=== Q768 ===
+How it works: Encapsulate the enzyme in a hydrogel matrix that absorbs and retains moisture.  
+Why it works: The hydrogel prevents the enzyme from denaturing by maintaining a stable environment.  
+How it meets the restrictions: The hydrogel remains stable at high temperatures and doesn't clump when dried, allowing safe storage and rehydration in clean water.

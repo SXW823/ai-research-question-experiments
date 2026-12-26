@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U32
+
+SOURCE TEXT
+Two feathers on the table. The first is from a pigeon. Swish it through the air: you hear it. The second is from a tawny owl. Swish it: nothing. Look at the rear edge. In the pigeon it is cut clean as if with scissors. In the owl it runs out into soft threads of different lengths, like the edge of an old shawl. "The mouse hears nothing until it is too late," the falconer says, "because the air can part from the wing little by little."
+
+PROBLEM
+A large, slowly turning fan ventilates a sleeping hall. It moves the right amount of air, but it hisses, and measurements show that the noise arises at the straight, sharp rear edges of the blades, where the streams of air from the upper and lower side meet suddenly. The number of revolutions, the size and number of blades may not be changed. Silencers, casing and electronic counter-sound are ruled out.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: change the rear (trailing) edge of the blades, making it fringed, serrated, brush-like or porous and flexible; so the air streams mix gradually rather than abruptly at one straight line, which lowers the noise.
+
+FAILS IF
+Slower speed, other size/number of blades, silencer, casing, counter-sound; change only to the front edge; sharper straight edge.
+
+KEY ELEMENTS
+1. gradual meeting of the air streams that makes less noise
+2. fringed or serrated rear edge
+
+--- LISTS ---
+
+=== Q0301 ===
+1. Round the blade edges to smooth air flow.  
+2. Use a curved surface to guide air streams.  
+3. Adjust blade angle for gradual air meeting.  
+4. Apply a damping material to reduce turbulence.
+
+=== Q0302 ===
+1. Round the blade edges to reduce turbulence and noise.  
+2. Use a smooth, continuous edge material for the blades.  
+3. Align blade edges to guide air streams together gently.  
+4. Ensure consistent spacing between blades for even airflow.
+
+=== Q0303 ===
+1. Add a curved diffuser at the blade tip to smooth air flow.  
+2. Install a noise-dampening coating on the blade edges.  
+3. Modify blade angle to reduce turbulence at the rear.  
+4. Use a tapered blade design to minimize sudden air meeting.
+
+=== Q0304 ===
+1. Round the blade edges with a file to reduce sharpness and noise.  
+2. Apply a smooth, continuous coating to the blade edges.  
+3. Angle the blade edges to guide air smoothly instead of abruptly.  
+4. Install a curved, tapered barrier behind the blades to diffuse sound.
+
+=== Q0305 ===
+1. Round the sharp edges of the fan blades with a file or grinding tool.  
+2. Apply a smooth, aerodynamic coating to the blade edges.  
+3. Adjust the angle of the blade edges to reduce air turbulence.  
+4. Test the fan’s noise levels after modifications.
+
+=== Q0306 ===
+1. Round the sharp edges of the fan blades with a smooth curve.  
+2. Apply a thin layer of acoustic foam to the blade edges.  
+3. Adjust the angle of the blades to reduce air stream collision.  
+4. Install a serrated edge to break up sudden air flow meeting.
+
+=== Q0307 ===
+1. Add curved deflectors to the blade tips to smooth air flow.  
+2. Install acoustic foam on the fan housing interior.  
+3. Use damping material on blade edges to reduce vibrations.  
+4. Adjust blade angle to delay airflow meeting at the edge.
+
+=== Q0308 ===
+1. Rounded edges on fan blades to smooth air flow.  
+2. Gradual tapering of blade ends to reduce turbulence.  
+3. Angled surface treatment to guide air separation.  
+4. Material with low noise reflection properties for blade edges.
+
+=== Q0309 ===
+1. Round the sharp edges of the fan blades with a smooth curve.  
+2. Use a durable, non-reflective coating on the blade edges.  
+3. Install a serrated edge to break up air stream collisions.  
+4. Adjust the blade angle to reduce direct air stream meeting.
+
+=== Q0310 ===
+1. Add curved dampers to the blade tips to smooth air flow.  
+2. Install acoustic lining on the fan housing interior.  
+3. Modify blade angle to reduce turbulence at the edge.  
+4. Use a noise-dampening material on the blade rear edges.
+
+=== Q0311 ===
+1. Round the blade edges with a file to create a smooth, curved surface.  
+2. Apply a thin layer of acoustic foam to the rear edges of the blades.  
+3. Install a curved baffle behind the blades to redirect airflow gradually.  
+4. Adjust blade angle to reduce the sudden meeting of air streams.
+
+=== Q0312 ===
+1. Round the blade edges with a smooth, curved surface.  
+2. Add a tapered, gradual transition at the blade tip.  
+3. Install a diffuser cone at the fan's exit to soften airflow.  
+4. Use a material with high damping properties for blade edges.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0313 ===
+The key mechanism involves shaping edges to control airflow meeting, reducing noise by allowing gradual air separation rather than sudden collision. This minimizes turbulence and hissing sounds.
+
+=== Q0314 ===
+The key mechanism involves reducing noise by modifying the edge of a sharp object so that air flows smoothly, preventing sudden collisions that create sound. This works by allowing air to merge gradually, minimizing turbulence and noise.
+
+=== Q0315 ===
+The key mechanism involves shaping edges to reduce noise by allowing air to flow smoothly, preventing sudden collisions that create sound. Smooth edges let air merge gradually, minimizing turbulence and noise.

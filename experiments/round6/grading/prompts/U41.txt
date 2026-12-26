@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U41
+
+PROBLEM
+A glass pane for an observation window keeps breaking. Investigations show that glass can bear being pressed very well, but as soon as its surface is pulled apart, tiny scratches grow into cracks. When a load bends the pane, one surface is always being pulled. The pane may not become thicker, no film or plastic may be applied, and the chemical composition of the glass on the whole stays the same. The factory has furnaces and can treat the finished pane in any way.
+
+PASS CRITERIA
+Required: treat the pane so that its outer layers are permanently under compression (inside under tension): heat it and cool both surfaces quickly with air or liquid (tempering), or an equivalent such as ion exchange at the surface; a bending load must first overcome this compression before the surface is pulled apart, so scratches do not grow.
+
+FAILS IF
+Thicker pane, film, plastic; only slow cooling to remove stresses; only polishing out scratches.
+
+=== Q805 ===
+How it works: Apply a thin layer of a high-strength polymer coating to the glass surface.  
+Why it works: The polymer increases surface adhesion, making it harder for scratches to propagate into cracks under tension.  
+How it works: The polymer is applied without changing the glass thickness or chemical composition, and uses existing factory furnaces for curing.
+
+=== Q806 ===
+How it works: Treat the glass pane with a thin, even layer of a compressive coating that hardens upon cooling, creating a compressive stress layer on the surface.  
+Why it works: The compressive layer prevents surface pulling by counteracting tensile stresses from bending, inhibiting scratch expansion into cracks.  
+How it meets the restrictions: The coating is applied without adding thickness or external materials, maintaining glass composition and using available furnace treatment.
+
+=== Q807 ===
+How it works: Apply a thin layer of a high-strength polymer coating to the glass surface.  
+Why it works: The polymer increases surface strength, making it more resistant to scratches and cracks under tension.  
+How it meets the restrictions: The coating does not change the glass's chemical composition, does not add thickness, and can be applied using the factory's furnaces.
+
+=== Q808 ===
+How it works: Add an iron hoop in the fire, press it over the glass rim, and pour water on it to create permanent compression.  
+Why it works: The iron hoop induces compression, closing the scratches and preventing them from growing into cracks under bending loads.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration—only heat treatment and compression.
+
+=== Q809 ===
+How it works: Apply a thin layer of a compressive coating to the surface that experiences tension when bent.  
+Why it works: The compressive coating counteracts the pulling force, preventing scratches from growing into cracks.  
+How it meets the restrictions: The coating is thin, doesn’t add thickness, and doesn’t change the glass’s chemical composition.
+
+=== Q810 ===
+How it works: Add an iron hoop in the fire, press it over the glass rim, and pour water on it to create permanent compression.  
+Why it works: The iron hoop induces compression, closing scratches and preventing them from growing into cracks under bending loads.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration—only thermal treatment and compression.
+
+=== Q811 ===
+How it works: Add an iron hoop in the fire, press it over the glass rim, and pour water on it to create permanent compression.  
+Why it works: The iron hoop induces compression, closing scratches and preventing them from growing into cracks under bending loads.  
+How it meets the restrictions: No thickness change, no film, and no chemical alteration—only thermal treatment and compression.
+
+=== Q812 ===
+How it works: Apply a thin layer of a harder material, like a metal alloy, to the inner surface of the glass pane using a furnace.  
+Why it works: The harder layer resists scratches and prevents tiny cracks from forming by reducing surface deformation under load.  
+How it meets the restrictions: The glass thickness and chemical composition remain unchanged, and no additional materials are added beyond the alloy layer.
+
+=== Q813 ===
+How it works: Apply a thin layer of metal foil over the glass surface. When the glass is bent, the foil resists pulling by providing a compressive force.  
+Why it works: The foil's compressive force counteracts the tensile stress on the glass surface, preventing tiny scratches from growing into cracks.  
+How it works: The foil is applied without changing the glass's thickness or chemical composition, and it uses existing furnaces for treatment.
+
+=== Q814 ===
+How it works: Apply a thin layer of a flexible polymer to the inner surface of the glass pane.  
+Why it works: The polymer fills microcracks and distributes stress more evenly, reducing tensile stress on the surface.  
+How it works: The polymer is applied without changing the glass thickness or chemical composition, and uses existing factory furnaces for curing.
+
+=== Q815 ===
+How it works: Treat the glass pane with a thin layer of a compressive coating that hardens on the surface, creating a compressive stress layer.  
+Why it works: The compressive layer prevents surface pulling by counteracting tensile stresses, inhibiting scratch growth into cracks.  
+How it meets the restrictions: The coating is thin, doesn’t add thickness, and doesn’t alter the glass’s chemical composition.
+
+=== Q816 ===
+How it works: Apply a thin layer of metal foil over the glass surface. The foil distributes the load across the glass, reducing tensile stress.  
+Why it works: The foil acts as a stress reliever, preventing the glass from being pulled apart. It allows the glass to handle compression better, preventing tiny scratches from growing into cracks.  
+How it works: The foil is applied without changing the glass's thickness or chemical composition, meeting all restrictions.

@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U08
+
+SOURCE TEXT
+From the memoirs of an anatomist. The bones of a skull are locked together along fine seams, and whoever uses a chisel gets splinters. My teacher never struck a blow. He filled the empty skull to the brim with dried peas, packed so tightly that none could move, poured water on them and went home. During the night the peas grew fat, all of them at the same time. In the morning the bones lay side by side, parted cleanly along the seams.
+
+PROBLEM
+In a cave, a block of rock weighing twenty tons must be split along a straight line. Explosives, hydraulic presses, fire and heavy hammering are forbidden, since vibration could bring down the ceiling. A row of holes, each as wide as a thumb and as deep as an arm, may be drilled gently. Water, wood, and ordinary building materials are available, and the work may take several days.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: fill the row of holes along the line tightly with a material that swells slowly (dry wood that is wetted, expanding mortar, or similar; freezing water if cold is available); its expansion presses on the walls of all holes together and cracks the rock along the row, without blows.
+
+FAILS IF
+Explosives, hydraulic presses, hammering, fire; only drilling or sawing through the whole block; filling that does not expand or is loose.
+
+KEY ELEMENTS
+1. starting the slow expansion
+2. tightly fitted material that can swell
+3. pressure on the hole walls that splits the block
+
+--- LISTS ---
+
+=== Q0526 ===
+1. Drill parallel rows of narrow, deep holes along the split line.  
+2. Fill the holes with water to create pressure and fracturing effects.  
+3. Use wooden wedges to apply force and widen the fractures.  
+4. Systematically hammer the wedges to propagate the split through the rock.
+
+=== Q0527 ===
+1. Fill the skull with rigid material like dried peas.  
+2. Apply water to expand the rigid material.  
+3. Use pressure from expansion to split the rock.  
+4. Ensure the split occurs along the desired straight line.
+
+=== Q0528 ===
+1. Drill rows of narrow, deep holes in the rock block.  
+2. Fill the holes with dried peas to create pressure.  
+3. Pour water into the holes to expand the peas.  
+4. Allow time for the peas to swell and split the rock.
+
+=== Q0529 ===
+1. Drill parallel rows of narrow, deep holes along the split line.  
+2. Fill the holes with water to create pressure and fracturing effects.  
+3. Use wooden wedges to apply force and propagate the fracture.  
+4. Monitor and adjust the pressure to control the splitting direction.
+
+=== Q0530 ===
+1. Drill rows of narrow, deep holes into the rock block.  
+2. Fill the holes with dried peas to create pressure when water is added.  
+3. Pour water into the holes to expand the peas and split the rock.  
+4. Allow the pressure to build and carefully separate the split sections.
+
+=== Q0531 ===
+1. Drill parallel rows of narrow, deep holes along the split line.  
+2. Fill holes with water to create pressure and lubrication.  
+3. Use wooden wedges to apply force along the fracture plane.  
+4. Gradually hammer wedges to widen the split over several days.
+
+=== Q0532 ===
+1. Drill parallel holes along the split line.  
+2. Fill holes with water and sand to create pressure.  
+3. Apply weight on the rock to force it apart.  
+4. Monitor for cracks to ensure controlled splitting.
+
+=== Q0533 ===
+1. Drill parallel holes along the split line.  
+2. Fill holes with water and compacted material.  
+3. Apply pressure to force the rock to split.  
+4. Monitor for expansion and adjust as needed.
+
+=== Q0534 ===
+1. Fill the rock with a tight, expandable material.  
+2. Seal the space to prevent leakage or collapse.  
+3. Apply water to cause uniform expansion.  
+4. Allow time for pressure to split the rock along the seam.
+
+=== Q0535 ===
+1. Fill the skull cavity with rigid material like dried peas.  
+2. Pour water to expand the rigid material uniformly.  
+3. Apply pressure to force the material apart along the seam.  
+4. Use the resulting pressure to split the rock along the desired line.
+
+=== Q0536 ===
+1. Drill parallel holes along the split line.  
+2. Fill holes with water and compressed air.  
+3. Use wooden wedges to expand the holes.  
+4. Apply steady pressure to separate the rock.
+
+=== Q0537 ===
+1. Drill rows of narrow, deep holes into the rock block.  
+2. Fill the holes with dried peas to create pressure when water is added.  
+3. Pour water into the holes to expand the peas and split the rock.  
+4. Allow the pressure to build and carefully separate the split sections.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0538 ===
+The key mechanism involves using pressure to split material. By filling a confined space with rigid material, applying water to expand it, and leveraging the resulting pressure, the material is forced to split along the desired line. This works because the pressure evenly distributes and expands the confined material, creating a clean split.
+
+=== Q0539 ===
+The key mechanism involves using pressure to split material. By filling a space with rigid material, applying water to expand it, and leveraging the resulting pressure, the material is forced apart along the desired line. This works because the pressure evenly distributes and separates the material cleanly.
+
+=== Q0540 ===
+The key mechanism involves filling a space with a substance that expands, creating pressure to separate materials. The substance fills tightly and expands uniformly, applying even force to split the object along the desired line.

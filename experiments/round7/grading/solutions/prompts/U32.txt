@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U32
+
+PROBLEM
+A large, slowly turning fan ventilates a sleeping hall. It moves the right amount of air, but it hisses, and measurements show that the noise arises at the straight, sharp rear edges of the blades, where the streams of air from the upper and lower side meet suddenly. The number of revolutions, the size and number of blades may not be changed. Silencers, casing and electronic counter-sound are ruled out.
+
+PASS CRITERIA
+Required: change the rear (trailing) edge of the blades, making it fringed, serrated, brush-like or porous and flexible; so the air streams mix gradually rather than abruptly at one straight line, which lowers the noise.
+
+FAILS IF
+Slower speed, other size/number of blades, silencer, casing, counter-sound; change only to the front edge; sharper straight edge.
+
+=== Q0109 ===
+How it works: Add a tapered, gradual transition at the blade tip.  
+Why it works: The tapered tip softens the airflow transition, reducing sudden air meeting and hissing.  
+How it meets the restrictions: It doesn’t change the number of blades, size, or speed, and avoids silencers or electronic methods.
+
+=== Q0110 ===
+How it works: Add rounded edges to the fan blade rear edges.  
+Why it works: Rounded edges reduce turbulence and noise by allowing air streams to meet smoothly, minimizing sudden pressure changes.  
+How it meets the restrictions: No changes to revolutions, size, or number of blades. No silencers, casing, or electronics used.
+
+=== Q0111 ===
+How it works: Round the blade edges with a file to reduce sharpness and noise.  
+Why it works: Rounded edges smooth the air transition, reducing turbulence and hissing.  
+How it meets the restrictions: It doesn’t change the number of blades, size, or revolutions, and avoids silencers or electronic solutions.
+
+=== Q0112 ===
+How it works: Modify the rear edge of the fan blades to have a fringed or serrated edge, similar to the owl feather.  
+Why it works: The serrated edge allows the air streams from the upper and lower sides to meet gradually, reducing sudden noise.  
+How it meets the restrictions: The change does not alter the number of revolutions, blade size, or number of blades, and avoids adding silencers or casings.
+
+=== Q0113 ===
+How it works: Apply a damping material to reduce turbulence.  
+Why it works: The damping material absorbs the sudden turbulence caused by the sharp edges, reducing the hissing noise.  
+How it meets the restrictions: It does not alter the number of revolutions, blade size, or number of blades, and avoids using silencers or electronic counter-sound.
+
+=== Q0114 ===
+How it works: Add rounded edges to the fan blades.  
+Why it works: Rounded edges reduce sudden air meetings, minimizing hissing noise.  
+How it meets the restrictions: No changes to revolutions, size, or number of blades; no silencers or electronics.
+
+=== Q0115 ===
+How it works: Rounded edges on fan blades to smooth air flow.  
+Why it works: Rounded edges reduce turbulence where air streams meet, minimizing noise from sudden air separation.  
+How it meets the restrictions: It doesn’t change the number of revolutions, blade size, or use silencers, casings, or electronic counter-sound.
+
+=== Q0116 ===
+How it works: Modify the rear edge of the fan blades to have a fringed or serrated edge, similar to the owl feather.  
+Why it works: The serrated edge allows the air streams from the upper and lower sides to meet gradually, reducing sudden noise.  
+How it meets the restrictions: The change does not alter the number of revolutions, blade size, or number of blades, and avoids adding silencers or casings.
+
+=== Q0117 ===
+How it works: Modify the rear edge of the fan blades to be fringed or serrated, mimicking the owl feather's edge.  
+Why it works: The fringed edge gradually meets air streams, reducing sudden noise by allowing air to part slowly, as described.  
+How it meets the restrictions: No changes to the number of blades or revolutions, and no added components like silencers.
+
+=== Q0118 ===
+How it works: Add rounded edges to the fan blades.  
+Why it works: Rounded edges reduce sudden air meeting, minimizing hissing noise.  
+How it meets the restrictions: No changes to revolutions, size, or number of blades; no silencers or electronics.
+
+=== Q0119 ===
+How it works: Round the blade edges with a file to create a smooth, curved surface.  
+Why it works: Smooth edges reduce sudden air stream meeting, minimizing noise.  
+How it meets the restrictions: No changes to blade number, size, or speed; no silencers or electronics.
+
+=== Q0120 ===
+How it works: Round the blade edges to reduce turbulence and noise.  
+Why it works: Rounded edges minimize sudden air stream separation, reducing hissing by allowing air to flow smoothly around the blades.  
+How it meets the restrictions: It does not alter the number of revolutions, blade size, or use silencers, casing, or electronic counter-sound.

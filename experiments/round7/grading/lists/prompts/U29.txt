@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U29
+
+SOURCE TEXT
+After the rain, on a sheet of paper. If you hold your ear close, you can hear it scratch. The worm makes itself thin in front and pushes forward. Then the front gets fat and sits tight; tiny bristles hold on to the paper. The fat place wanders backward along the body like a wave, and what is behind it is drawn up. It has no legs, and still it moves on, and in its narrow burrow even better than on my paper.
+
+PROBLEM
+An inspection device is to move through a slippery, winding pipe the width of an arm. Wheels, tracks and propellers slip or get stuck, there is no current of water, and a cable cannot pull it. The device consists of a chain of five soft segments. Each segment can do only one thing: become short and thick or long and thin. When thick, it presses firmly against the wall of the pipe.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: thick segments anchor against the wall while other segments become long and thin and push forward (or short and are pulled up); the thick zone travels along the chain (opposite to the direction of travel, or an equivalent valid sequence), so that at any time at least one segment is anchored; repetition moves the device forward.
+
+FAILS IF
+Wheels, tracks, propellers, cable; all segments changing at the same time; changing thickness without anchoring order.
+
+KEY ELEMENTS
+1. sequence in which segments become thick one after another
+2. segment that lengthens while others hold
+
+--- LISTS ---
+
+=== Q1096 ===
+1. Segments alternate between thick and thin to create wave-like motion.  
+2. Thick segments press against the pipe wall for traction.  
+3. Thin segments allow the chain to bend around pipe curves.  
+4. Segments shift in sequence to propagate movement through the chain.
+
+=== Q1097 ===
+1. Segments alternate between thick and thin to navigate pipe curves.  
+2. Flexible joints allow segments to bend and adjust to pipe shapes.  
+3. Segments are made of compliant materials to prevent slipping.  
+4. A central actuator controls segment expansion and contraction.
+
+=== Q1098 ===
+1. Soft segments that contract and expand to navigate the pipe  
+2. Segments aligned to press against the pipe wall when thick  
+3. Sequential movement to create a wave-like motion through the pipe  
+4. Flexible connections allowing segments to adjust and move together
+
+=== Q1099 ===
+1. Segments alternate between thick and thin to grip and move through the pipe.  
+2. Soft segments are made of flexible, pressure-sensitive materials.  
+3. Segments contract and expand in sequence to create a wave-like motion.  
+4. The chain moves by transferring motion through sequential segment deformation.
+
+=== Q1100 ===
+1. Segments that alternate between thick and thin to press against the pipe wall.  
+2. Flexible connections allowing segments to change shape without breaking.  
+3. Mechanism to trigger thickening and thinning in sequence.  
+4. Surface texture on segments to prevent slipping on the pipe interior.
+
+=== Q1101 ===
+1. Soft segments that shorten and thicken to press against the pipe wall.  
+2. Alternating thick and thin states to create a wave-like motion.  
+3. Segments connected in a chain to transfer movement sequentially.  
+4. No fixed points of contact to prevent slipping in a slippery environment.
+
+=== Q1102 ===
+1. Segments alternate between thick and thin to navigate pipe bends.  
+2. Flexible joints allow segments to bend without breaking the chain.  
+3. Segments adjust length to conform to pipe width variations.  
+4. A central actuator controls segment expansion and contraction.
+
+=== Q1103 ===
+1. Segments alternate between thick and thin to navigate pipe curves.  
+2. Flexible joints allow segments to bend and adjust shape.  
+3. Segments use internal pressure to push against the pipe wall.  
+4. A central control system coordinates segment movements in real time.
+
+=== Q1104 ===
+1. Segments that alternate between thick and thin shapes.  
+2. Thick segments press against the pipe wall firmly.  
+3. Thin segments allow the chain to bend and move forward.  
+4. Segments coordinate to create a wave-like motion.
+
+=== Q1105 ===
+1. Soft segments that shorten and thicken to press against the pipe wall.  
+2. Segments that alternate between thick and thin to create a wave-like motion.  
+3. Flexible connections allowing segments to move independently.  
+4. Mechanism to coordinate segment movements in a rhythmic pattern.
+
+=== Q1106 ===
+1. Segments alternate between thick and thin to create wave-like motion.  
+2. Thick segments press against the pipe wall for grip and traction.  
+3. Thin segments allow the chain to bend around pipe curves.  
+4. Segments shift in sequence to propagate movement through the chain.
+
+=== Q1107 ===
+1. Segments alternate between thick and thin to push and pull through the pipe.  
+2. Segments are connected in a linked chain to transfer motion sequentially.  
+3. Thick segments press against the pipe wall for traction and stability.  
+4. Thin segments flex to navigate bends and maintain flexibility.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1108 ===
+The key mechanism involves using flexible segments that change shape to move through tight spaces. By alternating between thick and thin states, they press against walls and push forward, allowing movement without slipping or getting stuck. This mimics the worm's undulating motion through a narrow environment.
+
+=== Q1109 ===
+The key mechanism involves using flexible segments that change shape to move through tight spaces. By alternating between thick and thin states, they press against walls and push forward, mimicking the movement of a worm. This allows movement without slipping or getting stuck.
+
+=== Q1110 ===
+The key mechanism involves using flexible segments that change shape to move through tight spaces. By alternating between thick and thin states, they press against walls and push forward, allowing movement without slipping or getting stuck. This mimics the worm's undulating motion through a narrow environment.

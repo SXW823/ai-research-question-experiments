@@ -1,0 +1,113 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U62
+
+SOURCE TEXT
+The wasteful builder. While a chick is growing in the egg, twice as many nerve cells sprout in its back as it will ever need. All of them send threads out to the muscles. The muscle hands out a kind of food, just a little, a small muscle less, a large one more. Those that get enough stay. Those that get too little die off quietly in the second week. If you graft on an extra leg, more survive. So in the end it always fits, and nobody has counted.
+
+PROBLEM
+Charging stations of unknown and different size are distributed over a large area. A swarm of simple robots should be distributed among them so that each station has about as many robots as it can supply. Stations and robots cannot count, calculate or send messages, and there is no plan. There are many more robots than needed, and surplus robots may switch themselves off for good. Each station gives off a certain amount of energy per hour, a large one more, a small one less.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: send out a surplus of robots, which connect to stations (at random or nearest); all robots at one station share/compete for its limited energy; a robot that gets less than it needs over a time switches off (or leaves); those that get enough stay; so the number adjusts to the size of the station.
+
+FAILS IF
+Counting, central allocation, messages; the same number for each station; robots that stay regardless of supply.
+
+KEY ELEMENTS
+1. robot switching off when it gets too little
+
+--- LISTS ---
+
+=== Q0241 ===
+1. Robots equipped with motion sensors to detect charging stations.  
+2. Stations with visible markers for robot identification and navigation.  
+3. Robots programmed to move toward stronger energy signals.  
+4. Mechanism for robots to detach and shut down when assigned to a station.
+
+=== Q0242 ===
+1. Robots follow energy signals to stations.  
+2. Stations emit varying energy levels.  
+3. Robots self-destruct if they receive too little energy.  
+4. Surplus robots leave the station voluntarily.
+
+=== Q0243 ===
+1. Robots gather energy from nearby stations.  
+2. Robots share energy with others when needed.  
+3. Robots stop working when energy is insufficient.  
+4. Stations provide varying amounts of energy to robots.
+
+=== Q0244 ===
+1. Robots gather energy from nearby stations.  
+2. Robots self-destruct when energy supply is insufficient.  
+3. Stations emit varying levels of energy signals.  
+4. Robots move toward higher energy signals automatically.
+
+=== Q0245 ===
+1. Robots follow signals from stations to gather energy.  
+2. Robots adjust their activity based on station energy output.  
+3. Surplus robots self-destruct after completing their task.  
+4. Stations attract robots proportionally to their size.
+
+=== Q0246 ===
+1. Robots respond to energy signals from stations to gather near them.  
+2. Robots adjust their activity based on local energy output levels.  
+3. Surplus robots self-destruct after completing their task.  
+4. Stations attract robots through proportional energy emissions.
+
+=== Q0247 ===
+1. Robots follow magnetic fields from stations to gather.  
+2. Stations emit varying strength signals to attract robots.  
+3. Robots stop working when they reach a station.  
+4. Surplus robots disengage from the system voluntarily.
+
+=== Q0248 ===
+1. Robots follow signals from stations to gather energy.  
+2. Robots adjust their activity based on station energy output.  
+3. Surplus robots self-destruct when not needed.  
+4. Stations attract robots proportionally to their size.
+
+=== Q0249 ===
+1. Robots gather energy from nearby stations.  
+2. Robots share energy to ensure survival.  
+3. Robots leave stations when energy is insufficient.  
+4. Surplus robots self-destruct to balance numbers.
+
+=== Q0250 ===
+1. Robots are equipped with sensors to detect station energy levels.  
+2. Robots move toward stations based on detected energy signals.  
+3. Robots cluster around stations to match supply and robot numbers.  
+4. Surplus robots autonomously stop when station capacity is met.
+
+=== Q0251 ===
+1. Robots are equipped with sensors to detect station energy output.  
+2. Robots move toward stations based on detected energy signals.  
+3. Robots cluster around stations to match supply and robot numbers.  
+4. Surplus robots autonomously navigate to a safe shutdown zone.
+
+=== Q0252 ===
+1. Robots follow signals from stations to gather energy.  
+2. Stations emit varying energy levels to attract robots.  
+3. Robots move toward stronger energy signals automatically.  
+4. Surplus robots stop when they reach a station.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0253 ===
+A system where excess resources (like nerve cells) are initially present, but only those that receive enough support (like muscle food) survive. This ensures a balanced outcome without planning or communication, as surplus resources are naturally reduced.
+
+=== Q0254 ===
+A system where excess elements naturally adjust to balance supply and demand. Unneeded parts die off, while sufficient ones remain. This ensures a balanced distribution without planning or communication, as surplus elements can self-terminate.
+
+=== Q0255 ===
+A system where excess elements naturally reduce to match a need. Extra elements grow or develop more, but only those that receive enough survive. Those that get too little die off, ensuring a balance. This self-regulating process ensures the right number of elements remain, fitting the need without planning or counting.

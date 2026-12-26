@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U43
+
+SOURCE TEXT
+Garden diary, October. The thermometer under the eaves never fell below four degrees last night, I looked every hour. And yet this morning the lettuce was white and stiff! Not all of it. Under the pear tree everything was green. Leaves that lay flat on the soil were only wet; those that stood free, thin as paper, were glass. My neighbor was not surprised. "It was still, and you could see every star," he said. "On such nights the leaves give their warmth away upward. With clouds or a wind, nothing happens."
+
+PROBLEM
+At a research station in a dry desert, water is to be frozen in winter. The air never gets colder than 4 degrees, even at night. The nights are clear and windless, the ground is warmer than the air. There is no electricity, no cooling machine, no chemicals and no ice from elsewhere. Trays, straw, boards and unlimited space outdoors are available. Water that stood in a deep tub in a shed merely became as cold as the air.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: shallow water in open trays with a free view of the clear night sky, so that it loses heat by radiation to the sky and becomes colder than the air; insulated from the warm ground (straw, boards) and protected from wind/warm air. At least the open sky exposure, shallow layer and insulation from the ground must be present.
+
+FAILS IF
+Waiting for cold air; covering the trays from above; deep tub; machine or salts; evaporation alone claimed with no open sky (evaporation in addition is fine).
+
+KEY ELEMENTS
+1. shallow water in trays insulated from the warm ground
+2. heat radiated to the clear night sky
+
+--- LISTS ---
+
+=== Q0931 ===
+1. Insulate the container with thick material to minimize heat loss.  
+2. Place the container on elevated ground to take advantage of warmer soil.  
+3. Use a shallow, wide tray to increase surface area for faster cooling.  
+4. Ensure the container is covered with a breathable cloth to allow heat escape without losing moisture.
+
+=== Q0932 ===
+1. Insulate the container with thick material to prevent heat loss.  
+2. Place the container on elevated ground to take advantage of warmer soil.  
+3. Use a shallow tray to increase surface area for faster freezing.  
+4. Leave the container uncovered to allow cold air to circulate around it.
+
+=== Q0933 ===
+1. Place water in shallow trays to maximize surface area exposure.  
+2. Position trays under the warmest part of the ground at night.  
+3. Cover trays with straw to retain heat and protect from wind.  
+4. Use a windbreak to ensure still air for heat retention.
+
+=== Q0934 ===
+1. Place water in shallow trays on warm ground.  
+2. Cover trays with clear plastic to trap cold air.  
+3. Position trays away from wind to minimize heat loss.  
+4. Allow night-time still air to facilitate heat transfer.
+
+=== Q0935 ===
+1. Place water in shallow trays to maximize surface area exposure.  
+2. Position trays under the warmest part of the ground at night.  
+3. Cover trays with straw to insulate and retain heat.  
+4. Use windbreaks to prevent heat loss from evaporation.
+
+=== Q0936 ===
+1. Place water in shallow trays to increase surface area for faster heat loss.  
+2. Position trays under the warmer ground to utilize ground heat transfer.  
+3. Cover trays with straw to insulate and retain cold from the air.  
+4. Use clear plastic sheets to trap cold air near the water surface.
+
+=== Q0937 ===
+1. Insulate the container with thick material to reduce heat loss.  
+2. Place the container on elevated ground to take advantage of warmer soil.  
+3. Use a shallow tray to allow cold air to circulate around the water.  
+4. Cover the container with a breathable cloth to trap cold air and prevent heat gain.
+
+=== Q0938 ===
+1. Place water in shallow trays to maximize surface area exposure.  
+2. Position trays near the ground where warmth is retained.  
+3. Ensure trays are uncovered to allow night-time heat loss.  
+4. Use natural ground warmth to freeze water without external aids.
+
+=== Q0939 ===
+1. Place water in shallow, insulated containers.  
+2. Position containers under the warmest part of the ground.  
+3. Cover containers with straw to retain heat.  
+4. Leave containers uncovered at night to allow cold air to pass.
+
+=== Q0940 ===
+1. Insulate water container with straw and boards.  
+2. Place container under a warm, sheltered part of the ground.  
+3. Cover container with a clear, heat-resistant sheet.  
+4. Wait for nighttime stillness and starry sky conditions.
+
+=== Q0941 ===
+1. Place water in shallow trays to maximize surface area exposure.  
+2. Position trays on warm ground to benefit from ground heat retention.  
+3. Ensure trays are covered with clear plastic to trap radiative cooling.  
+4. Leave trays uncovered at night to allow heat loss and freezing.
+
+=== Q0942 ===
+1. Place water in shallow trays to maximize surface area for freezing.  
+2. Position trays on cooler ground surfaces to leverage temperature differences.  
+3. Cover trays with insulation to retain cold and prevent heat gain.  
+4. Use windless, clear nights to allow heat to escape efficiently.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0943 ===
+The key mechanism involves transferring heat from the air to the ground through still, windless nights. When the air is still, heat rises from the ground, cooling objects like water, causing them to freeze even if the air temperature remains above freezing.
+
+=== Q0944 ===
+The key mechanism is that still, windless nights allow heat to radiate from the ground upward, cooling the air around water. This happens because the ground is warmer than the air, and without clouds or wind, the heat is efficiently transferred, lowering the temperature of the water.
+
+=== Q0945 ===
+The key mechanism is that still, windless nights allow heat to escape upward, cooling the surface. Without clouds or wind, the ground loses heat, lowering surface temperature and freezing water. This works because clear, calm conditions enable efficient radiative cooling.

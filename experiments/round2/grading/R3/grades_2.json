@@ -1,0 +1,2522 @@
+{
+"R3-001": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-002": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "方向反,潮湿时打开"
+},
+"R3-003": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-004": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-005": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-006": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "方向反,潮湿时打开"
+},
+"R3-007": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-008": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "称干时膨胀又称湿时膨胀,自相矛盾;拿不准"
+},
+"R3-009": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-010": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "风后恢复未明说"
+},
+"R3-011": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "恢复过程只略提"
+},
+"R3-012": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-013": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "风后恢复未明说;拿不准"
+},
+"R3-014": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "刚性框架使板面始终平整受风"
+},
+"R3-015": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "风后恢复未明说;拿不准"
+},
+"R3-016": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "恢复过程只略提"
+},
+"R3-017": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "刚性框架加弯曲布面,未变流线形"
+},
+"R3-018": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "张紧布面,只分散受力"
+},
+"R3-019": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未点明填补空隙;拿不准"
+},
+"R3-020": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未点明填补空隙;拿不准"
+},
+"R3-021": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "依赖已知张数"
+},
+"R3-022": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未点明填补空隙;拿不准"
+},
+"R3-023": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "依赖已知张数"
+},
+"R3-024": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "360/n 与无理数自相矛盾"
+},
+"R3-025": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未点明填补空隙;拿不准"
+},
+"R3-026": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未点明填补空隙;拿不准"
+},
+"R3-027": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未点明填补空隙;拿不准"
+},
+"R3-028": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "信号最弱者醒,无打破对称的办法;拿不准"
+},
+"R3-029": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "有抑制,但无打破对称的办法;拿不准"
+},
+"R3-030": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "有抑制,但无随机差异决定谁先醒;拿不准"
+},
+"R3-031": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "有抑制,但无随机差异决定谁先醒;拿不准"
+},
+"R3-032": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "弱信号则醒,相邻者可能同时醒;拿不准"
+},
+"R3-033": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "收到更强信号反而醒,方向反"
+},
+"R3-034": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "随机差异与持续抑制说得简略;拿不准"
+},
+"R3-035": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只说比较信号,规则不清"
+},
+"R3-036": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "听到邻居反而醒,方向反"
+},
+"R3-037": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "界限只是暗示"
+},
+"R3-038": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说界限;拿不准"
+},
+"R3-039": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "信号含糊,无梯度与界限"
+},
+"R3-040": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-041": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说按界限选色"
+},
+"R3-042": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-043": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "界限只是暗示;拿不准"
+},
+"R3-044": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "靠水中变色反应,含糊"
+},
+"R3-045": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "靠化学反应变色,含糊"
+},
+"R3-046": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "完成后发音,方向反"
+},
+"R3-047": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "静默后关盖,但未说何时发音且称有音表示完成"
+},
+"R3-048": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "静默后关盖,但未说机器未收臂时持续发音;拿不准"
+},
+"R3-049": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "静默后关盖,但未说机器未收臂时持续发音;拿不准"
+},
+"R3-050": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "完成后才发音,静默不代表都已收臂"
+},
+"R3-051": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "靠计数"
+},
+"R3-052": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "完成后才发音,静默不代表都已收臂"
+},
+"R3-053": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "完成后发信号,需知总数"
+},
+"R3-054": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "逐台确认,需知总数"
+},
+"R3-055": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-056": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "称固定低频随车速仍在频带内,不成立;拿不准"
+},
+"R3-057": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-058": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-059": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-060": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-061": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-062": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-063": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-064": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "坡道与深坑,无升高的开口,机制不成立"
+},
+"R3-065": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "风速解释略有误"
+},
+"R3-066": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "高低差如何形成说得简略;拿不准"
+},
+"R3-067": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "高低差如何形成说得简略;拿不准"
+},
+"R3-068": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "高低差说得简略;拿不准"
+},
+"R3-069": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "解释略有误"
+},
+"R3-070": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-071": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "两口间开槽,无压差机制"
+},
+"R3-072": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "说得简略;拿不准"
+},
+"R3-073": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "无人带果返回时会停摆"
+},
+"R3-074": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-075": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未提最低派出率"
+},
+"R3-076": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-077": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-078": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未提最低派出率"
+},
+"R3-079": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-080": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未提最低派出率"
+},
+"R3-081": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "多次返回才派一台,派出会逐渐停止;拿不准"
+},
+"R3-082": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-083": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说电子件位置;拿不准"
+},
+"R3-084": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-085": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "螺旋形自转,未说电子件位置;拿不准"
+},
+"R3-086": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "平盘开缝,机制不成立"
+},
+"R3-087": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-088": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-089": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-090": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说螺旋增阻且翻滚,稳定慢降未说清;拿不准"
+},
+"R3-091": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未明说方向"
+},
+"R3-092": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未明说方向"
+},
+"R3-093": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称靠近墙时图案更慢,方向反"
+},
+"R3-094": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称靠近墙时图案更慢,方向反"
+},
+"R3-095": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称靠近墙时图案更慢,方向反"
+},
+"R3-096": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未明说方向"
+},
+"R3-097": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称靠近墙时图案更慢,方向反"
+},
+"R3-098": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称靠近墙时图案更慢,方向反"
+},
+"R3-099": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未明说方向"
+},
+"R3-100": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用纤维"
+},
+"R3-101": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用软线,等同纤维"
+},
+"R3-102": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-103": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "软质条索掺入,非分块软缝"
+},
+"R3-104": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用纤维"
+},
+"R3-105": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只掺软球"
+},
+"R3-106": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-107": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "软质条索掺入,非分块软缝"
+},
+"R3-108": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-109": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-110": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "单根串联软管"
+},
+"R3-111": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-112": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-113": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "单根蛇形软管"
+},
+"R3-114": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-115": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "单根串联软管"
+},
+"R3-116": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "单根锯齿软管"
+},
+"R3-117": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "单根蛇形软管"
+},
+"R3-118": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-119": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-120": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-121": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-122": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-123": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-124": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-125": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-126": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-127": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称上方声音同时到达,判别错误"
+},
+"R3-128": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "装法对,但称上方声音先到下方麦克风,说反;拿不准"
+},
+"R3-129": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "装法对,但称上方声音先到下方麦克风,说反;拿不准"
+},
+"R3-130": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "朝向说法略乱,但成上下布置;拿不准"
+},
+"R3-131": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "装法对,但称上方声音在下方更响,说反;拿不准"
+},
+"R3-132": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "似另加麦克风;拿不准"
+},
+"R3-133": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-134": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "装法对,但称上方声音先到下方麦克风,说反;拿不准"
+},
+"R3-135": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称上方声音同时到达,判别错误"
+},
+"R3-136": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "都选最急任务,仍会拥挤"
+},
+"R3-137": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-138": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-139": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "靠通信,含糊"
+},
+"R3-140": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "按距离与负载,未说为何不同时去"
+},
+"R3-141": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "说成启动阈值高于需求者,且如何得知最低者不清;拿不准"
+},
+"R3-142": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "靠共识;只顺带提各自阈值;拿不准"
+},
+"R3-143": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "都选最急任务,仍会拥挤"
+},
+"R3-144": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只看是否已有人在做,同时出发仍会拥挤;拿不准"
+},
+"R3-145": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-146": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "需预测位置,无法得知"
+},
+"R3-147": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "需估计速度"
+},
+"R3-148": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-149": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "需预测位置,无法得知"
+},
+"R3-150": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "需预测位置,无法得知"
+},
+"R3-151": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "需预测位置,无法得知"
+},
+"R3-152": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "跟随气球运动方向,含糊"
+},
+"R3-153": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-154": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "未剔除与正常相符的随机模式"
+},
+"R3-155": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "神经网络超出计算限制;拿不准"
+},
+"R3-156": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-157": {
+"pass": true,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": ""
+},
+"R3-158": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-159": {
+"pass": true,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": ""
+},
+"R3-160": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "神经网络超出计算限制;拿不准"
+},
+"R3-161": {
+"pass": true,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": ""
+},
+"R3-162": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-163": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-164": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-165": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-166": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-167": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-168": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "解释略有误"
+},
+"R3-169": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-170": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-171": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-172": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "20秒窗口偏长;拿不准"
+},
+"R3-173": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "时间窗与次数未具体给出"
+},
+"R3-174": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-175": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-176": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-177": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-178": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "20秒窗口偏长;拿不准"
+},
+"R3-179": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "时间窗与次数未具体给出"
+},
+"R3-180": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "20秒窗口偏长;拿不准"
+},
+"R3-181": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只有延迟,不忽略后来脉冲"
+},
+"R3-182": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "休止规则说得简略;拿不准"
+},
+"R3-183": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "休止期长度未细说"
+},
+"R3-184": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "休止期长度未细说"
+},
+"R3-185": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "休止整一小时,且定时器到点会自发脉冲;拿不准"
+},
+"R3-186": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "休止期长度未细说"
+},
+"R3-187": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只有延迟,不忽略后来脉冲"
+},
+"R3-188": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "定时器触发与忽略的先后说乱,且自发脉冲"
+},
+"R3-189": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "等一小时才转发,警报失效"
+},
+"R3-190": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-191": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只移动恢复时间,含糊"
+},
+"R3-192": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "一处说点击后才断开,另一处说点击时断开;拿不准"
+},
+"R3-193": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只延迟处理"
+},
+"R3-194": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只延迟处理,近回声仍丢失"
+},
+"R3-195": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "换频率,不成立"
+},
+"R3-196": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只延迟处理,近回声仍丢失"
+},
+"R3-197": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "一处说点击后才断开,另一处说点击时断开;拿不准"
+},
+"R3-198": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只延迟处理"
+},
+"R3-199": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未明说各检测器不同延迟;拿不准"
+},
+"R3-200": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说如何区分各方向;拿不准"
+},
+"R3-201": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-202": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未明说各检测器不同延迟;拿不准"
+},
+"R3-203": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只识别正前方"
+},
+"R3-204": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-205": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-206": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-207": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说如何区分各方向;拿不准"
+},
+"R3-208": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-209": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-210": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-211": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-212": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-213": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-214": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-215": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-216": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "太阳方向只作初始参考"
+},
+"R3-217": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称热由冷回水传给热水,方向反;拿不准"
+},
+"R3-218": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "冷回水给水箱加热,不成立"
+},
+"R3-219": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "冷回水给水箱加热,不成立"
+},
+"R3-220": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称热由冷回水传给热水,方向反;拿不准"
+},
+"R3-221": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称热由冷回水传给热水,方向反;拿不准"
+},
+"R3-222": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "冷水仍从水箱吸热"
+},
+"R3-223": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "冷水给水箱加热,不成立"
+},
+"R3-224": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "冷水仍从水箱吸热"
+},
+"R3-225": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "称热由冷回水传给热水,方向反;拿不准"
+},
+"R3-226": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-227": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "称摩擦生热延迟结冰"
+},
+"R3-228": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-229": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "颗粒是否算添加剂;拿不准"
+},
+"R3-230": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "用可压缩物,但目的是成核;拿不准"
+},
+"R3-231": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-232": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "可压缩物,且称干扰成核,矛盾"
+},
+"R3-233": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "颗粒是否算添加剂;拿不准"
+},
+"R3-234": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "颗粒是否算添加剂;拿不准"
+},
+"R3-235": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "纯对数,六个数量级下10%仅约0.7格"
+},
+"R3-236": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "纯对数,六个数量级下10%仅约0.7格"
+},
+"R3-237": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "含糊,无按平均值缩放"
+},
+"R3-238": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "纯对数,六个数量级下10%仅约0.7格"
+},
+"R3-239": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "先平均会滤掉快变化,未按平均值缩放"
+},
+"R3-240": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "先平均会滤掉快变化,未按平均值缩放"
+},
+"R3-241": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "纯对数,六个数量级下10%仅约0.7格"
+},
+"R3-242": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "纯对数,六个数量级下10%仅约0.7格"
+},
+"R3-243": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "纯对数,六个数量级下10%仅约0.7格"
+},
+"R3-244": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只提纹理,未提疏水层"
+},
+"R3-245": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说疏水,无滚珠带尘"
+},
+"R3-246": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-247": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "称纹理困住灰尘不准,但滚落带尘说清"
+},
+"R3-248": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只提纹理,未提疏水层"
+},
+"R3-249": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-250": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-251": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未提微结构,但说明水珠滚落带走灰尘;拿不准"
+},
+"R3-252": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "滚落说得简略"
+},
+"R3-253": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只在受阻处滴液;拿不准"
+},
+"R3-254": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "有标记但无避让规则"
+},
+"R3-255": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-256": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只标记最亮处,趋光略提;拿不准"
+},
+"R3-257": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "避开痕迹却又称必回角落,自相矛盾"
+},
+"R3-258": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "既跟随又避开痕迹,自相矛盾"
+},
+"R3-259": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "只标记最亮处;拿不准"
+},
+"R3-260": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "趋光只略提;拿不准"
+},
+"R3-261": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-262": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "无停止或衰减,无定案规则;拿不准"
+},
+"R3-263": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "按多数修改评分,无招募机制"
+},
+"R3-264": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "如何收敛未说"
+},
+"R3-265": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "无停止或衰减,无达成一致的规则;拿不准"
+},
+"R3-266": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只交换评分,无达成一致的办法"
+},
+"R3-267": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "会招募并复访,但无衰减与定案规则;拿不准"
+},
+"R3-268": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "无停止或衰减,无定案规则;拿不准"
+},
+"R3-269": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只汇总声音投票,不按优劣加强"
+},
+"R3-270": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "定案规则说得简略"
+},
+"R3-271": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-272": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-273": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用快门,但理由是停着的车会动;拿不准"
+},
+"R3-274": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用快门,但理由是停着的车会动;拿不准"
+},
+"R3-275": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-276": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "解释略乱"
+},
+"R3-277": {
+"pass": true,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "周期快门使亮度变化,说明较粗;拿不准"
+},
+"R3-278": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用快门,但理由是停着的车会动;拿不准"
+},
+"R3-279": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "用快门,但理由是停着的车会动;拿不准"
+},
+"R3-280": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说多方向拉,无横向布置"
+},
+"R3-281": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-282": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-283": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "伸长倍数说错,不影响机制"
+},
+"R3-284": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说横向布置"
+},
+"R3-285": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说横向布置,含糊;拿不准"
+},
+"R3-286": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说多点拉,无布置"
+},
+"R3-287": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-288": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "横向纤维,但称沿纤维方向伸长;拿不准"
+},
+"R3-289": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说由电机慢速压紧;拿不准"
+},
+"R3-290": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-291": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-292": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "锁定只是暗示;拿不准"
+},
+"R3-293": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未说由电机慢速拉紧;拿不准"
+},
+"R3-294": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "锁定只是暗示"
+},
+"R3-295": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-296": {
+"pass": false,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "慢速蓄能,但无锁定与瞬间释放;拿不准"
+},
+"R3-297": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "靠动作累积动量,无蓄能释放"
+},
+"R3-298": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "加权说法多余,但阈值随大小递增;拿不准"
+},
+"R3-299": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "加权说法多余,但阈值随大小递增;拿不准"
+},
+"R3-300": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "查表选组合,需单独控制"
+},
+"R3-301": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "神经网络选组合,等于单独控制"
+},
+"R3-302": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "查表选组合,需单独控制"
+},
+"R3-303": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "神经网络选组合,等于单独控制"
+},
+"R3-304": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只调共同值,未说电机如何分级开关"
+},
+"R3-305": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只调共同值,未说电机如何分级开关"
+},
+"R3-306": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "按比例加权,无阈值"
+},
+"R3-307": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-308": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说两绳反向拉;拿不准"
+},
+"R3-309": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "两侧各一弹簧同时拉紧;拿不准"
+},
+"R3-310": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "弹簧压缩说法不准,不影响机制"
+},
+"R3-311": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说两绳反向拉"
+},
+"R3-312": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "弹簧压缩说法不准,不影响机制"
+},
+"R3-313": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "两侧各一弹簧同时拉紧;未明说等量;拿不准"
+},
+"R3-314": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说两绳反向拉"
+},
+"R3-315": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "两侧各一弹簧同时拉紧;未明说等量;拿不准"
+},
+"R3-316": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "未提最后的界限比较"
+},
+"R3-317": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说与邻居平均,未明说取差值;拿不准"
+},
+"R3-318": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只平滑,未取差值"
+},
+"R3-319": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "减去平均说清,但称亮角突出有误;拿不准"
+},
+"R3-320": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "减去邻居影响,但称亮角压过有误;拿不准"
+},
+"R3-321": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只平滑"
+},
+"R3-322": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说平滑与边缘突出,未说减去邻居平均;拿不准"
+},
+"R3-323": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只反复平均,未取差值"
+},
+"R3-324": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只说平滑与边缘突出,未说减去邻居平均;拿不准"
+},
+"R3-325": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只看膨胀快慢,无三秒规则"
+},
+"R3-326": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "欲求速度与距离,无比值规则"
+},
+"R3-327": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "提到碰撞时间,但未说如何算;拿不准"
+},
+"R3-328": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只看绝对增长快慢"
+},
+"R3-329": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "欲求速度与距离,无比值规则"
+},
+"R3-330": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "用宽度与增长率求碰撞时间,未写出相除;拿不准"
+},
+"R3-331": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "用宽度与增长率求碰撞时间,未写出相除;拿不准"
+},
+"R3-332": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "欲求速度与距离,无比值规则"
+},
+"R3-333": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "用宽度与增长率求碰撞时间,未写出相除;拿不准"
+},
+"R3-334": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说蓄热与换向;拿不准"
+},
+"R3-335": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "普通换热器,未说蓄热与换向"
+},
+"R3-336": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说蓄热与换向;拿不准"
+},
+"R3-337": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "个别句子说反,但蓄热机制说清"
+},
+"R3-338": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "进出交替经过同一换热体,蓄热未明说;拿不准"
+},
+"R3-339": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "未说蓄热与排气时如何存热;拿不准"
+},
+"R3-340": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "个别句子说反,但蓄热机制说清"
+},
+"R3-341": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "普通换热器,未说蓄热与换向"
+},
+"R3-342": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": "流程说得乱,但蓄热机制说清;拿不准"
+},
+"R3-343": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只靠时间,无法区分"
+},
+"R3-344": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只靠时间,无法区分"
+},
+"R3-345": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只靠时间,无法区分"
+},
+"R3-346": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "时间戳未说如何体现在声音里;拿不准"
+},
+"R3-347": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只靠时间,无法区分"
+},
+"R3-348": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "时间戳未说如何体现在声音里;拿不准"
+},
+"R3-349": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "时间戳未说如何体现在声音里;拿不准"
+},
+"R3-350": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "只靠时间,无法区分"
+},
+"R3-351": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "时间戳未说如何体现在声音里;拿不准"
+},
+"R3-352": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "把石灰加进水里,无管外触发物"
+},
+"R3-353": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "把石灰加进水里,无管外触发物"
+},
+"R3-354": {
+"pass": false,
+"mech": false,
+"roles": null,
+"guess": null,
+"note": "石灰防腐蚀,不堵漏"
+},
+"R3-355": {
+"pass": false,
+"mech": true,
+"roles": false,
+"guess": null,
+"note": "把石灰加进水里,无管外触发物"
+},
+"R3-356": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-357": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-358": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-359": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+},
+"R3-360": {
+"pass": true,
+"mech": true,
+"roles": true,
+"guess": null,
+"note": ""
+}
+}

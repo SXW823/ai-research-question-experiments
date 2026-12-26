@@ -1,0 +1,82 @@
+lists claude agree 0.9517 disputed 58 unresolved 0
+  claude-neon agree 0.829 kappa 0.57 C+N- 200 C-N+ 5 ambiguous []
+solutions claude agree 0.9688 disputed 30 unresolved 0
+  claude-neon agree 0.829 kappa 0.62 C+N- 162 C-N+ 2 ambiguous []
+
+== claude
+statement right 50.0
+  L_none {'main': 18.3, 'allkey': 6.5, 'cov': 18.8, 'feas': 17.9}
+  L_src {'main': 34.2, 'allkey': 17.9, 'cov': 37.9, 'feas': 32.5}
+  L_abs {'main': 35.0, 'allkey': 24.2, 'cov': 43.5, 'feas': 32.5}
+  L_ana {'main': 34.2, 'allkey': 17.7, 'cov': 38.0, 'feas': 32.5}
+  source {'main': 28.3, 'other': 0.0}
+  self_src {'main': 30.8, 'other': 0.4}
+  self_abs {'main': 32.1, 'other': 0.4}
+  key {'main': 72.9, 'other': 0.0}
+  MAIN L_src-L_none: +15.8 [+6.2,+25.4] p=0.00263 holm=0.00789
+  MAIN L_abs-L_ana: +0.8 [-9.6,+11.2] p=0.93734 holm=1.00000
+  MAIN self_src-source: +2.5 [-4.6,+9.6] p=0.57717 holm=1.00000
+  L_abs-L_src: +0.8 [-9.6,+11.2] p=0.93711
+  L_ana-L_src: -0.0 [-9.6,+9.6] p=1.00000
+  self_abs-source: +3.8 [-4.6,+12.1] p=0.44068
+  self_abs-self_src: +1.2 [-6.2,+8.3] p=0.82517
+  key-self_src: +42.1 [+32.5,+51.7] p=0.00001
+  key-source: +44.6 [+35.0,+54.2] p=0.00001
+    cov L_src-L_none: +19.1 [+12.3,+26.1] p=0.00001
+    feas L_src-L_none: +14.6 [+5.0,+23.8] p=0.00482
+    cov L_abs-L_ana: +5.5 [-1.9,+12.9] p=0.15522
+    feas L_abs-L_ana: +0.0 [-10.0,+10.4] p=1.00000
+    cov L_abs-L_src: +5.6 [-2.0,+13.4] p=0.16146
+    feas L_abs-L_src: +0.0 [-9.6,+10.0] p=1.00000
+  statement right -> list valid
+     given 1 n 120 52.5
+     given 0 n 120 17.5
+  L_src valid -> self_src passes
+     given 1 n 82 67.1
+     given 0 n 158 12.0
+  L_abs valid -> self_abs passes
+     given 1 n 84 69.0
+     given 0 n 156 12.2
+
+== neon
+statement right 21.2
+  L_none {'main': 7.5, 'allkey': 4.2, 'cov': 13.8, 'feas': 6.2}
+  L_src {'main': 18.8, 'allkey': 12.5, 'cov': 29.5, 'feas': 13.3}
+  L_abs {'main': 22.9, 'allkey': 17.5, 'cov': 35.0, 'feas': 19.6}
+  L_ana {'main': 20.0, 'allkey': 12.9, 'cov': 28.0, 'feas': 17.1}
+  source {'main': 16.2, 'other': 0.0}
+  self_src {'main': 13.3, 'other': 0.0}
+  self_abs {'main': 18.3, 'other': 0.4}
+  key {'main': 49.6, 'other': 0.0}
+  MAIN L_src-L_none: +11.2 [+4.2,+18.7] p=0.00402 holm=0.01206
+  MAIN L_abs-L_ana: +2.9 [-5.4,+11.7] p=0.56848 holm=0.78119
+  MAIN self_src-source: -2.9 [-8.8,+2.5] p=0.39060 holm=0.78119
+  L_abs-L_src: +4.2 [-4.2,+12.5] p=0.38506
+  L_ana-L_src: +1.2 [-5.4,+7.9] p=0.81704
+  self_abs-source: +2.1 [-4.2,+8.3] p=0.61361
+  self_abs-self_src: +5.0 [-0.4,+10.4] p=0.11393
+  key-self_src: +36.2 [+27.1,+45.4] p=0.00001
+  key-source: +33.3 [+23.8,+42.9] p=0.00001
+    cov L_src-L_none: +15.7 [+9.4,+22.1] p=0.00001
+    feas L_src-L_none: +7.1 [+1.2,+13.3] p=0.03444
+    cov L_abs-L_ana: +7.0 [+0.3,+13.9] p=0.04802
+    feas L_abs-L_ana: +2.5 [-5.4,+10.8] p=0.61527
+    cov L_abs-L_src: +5.5 [-1.2,+12.4] p=0.12213
+    feas L_abs-L_src: +6.2 [-1.7,+14.6] p=0.16422
+  statement right -> list valid
+     given 1 n 51 62.7
+     given 0 n 189 12.2
+  L_src valid -> self_src passes
+     given 1 n 45 48.9
+     given 0 n 195 5.1
+  L_abs valid -> self_abs passes
+     given 1 n 55 58.2
+     given 0 n 185 6.5
+
+strong evidence (both raters): {'L_src-L_none': [True, True], 'L_abs-L_ana': [False, False], 'self_src-source': [False, False]}
+choice src 4way 80 67.2 [59.4,74.7]
+choice src pair 80 80.2 [75.2,85.0]
+choice prob 4way 80 44.1 [36.6,51.9]
+choice prob pair 80 65.8 [60.0,71.5]
+choice opt 4way 80 36.2 [29.7,42.8]
+choice opt pair 80 51.0 [46.9,55.2]

@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U73
+
+PROBLEM
+Every winter snow collects on a steep slope above a road. After weeks without an event, a huge avalanche comes down at an unpredictable moment and buries everything. Barriers, tunnels and moving the road are too expensive, and snow cannot be carried away. The road can be closed for an hour at any time. The slope is within sight of a safe place from which small explosive charges can be used.
+
+PASS CRITERIA
+Required: regularly/early trigger small avalanches on purpose, after each notable snowfall and before much snow has collected, with charges from the safe place; the road is closed beforehand and then opened again; thus a large amount never builds up.
+
+FAILS IF
+Barriers, tunnel, moving the road; only warning or waiting; a single blast after a huge amount has already collected as the regular procedure.
+
+=== Q0601 ===
+How it works: Explosive charges are placed on the slope near the road. They are set to detonate at random intervals, ensuring unpredictability. A safe location is used to trigger the charges, and weather and snow conditions are monitored regularly to adjust timing.  
+Why it works: Random detonation prevents predictable avalanche triggers. Safe triggering minimizes risk. Monitoring ensures charges are only used when conditions are safe.  
+How it meets the restrictions: Detonation is brief (an hour), within allowed road closure time. Explosives are used safely, and costs are low compared to other methods.
+
+=== Q0602 ===
+How it works: Explosive charges are placed on the slope near the road. A timer triggers the charges when snow accumulates to a certain level.  
+Why it works: The timer ensures charges detonate only when snow reaches a critical height, preventing large avalanches. Detonation creates a controlled explosion that destabilizes the slope, triggering a controlled slide rather than a destructive one.  
+How it meets the restrictions: The solution is cost-effective, uses available resources, and allows the road to remain open except for a brief closure during detonation.
+
+=== Q0603 ===
+How it works: Explosive charges are placed on the slope near the road. A timer triggers the charges when snow accumulates to a certain level. The charges detonate at predetermined intervals to prevent large avalanches.  
+Why it works: Controlled explosions break up the snowpack, reducing the risk of a massive avalanche. The timing ensures snow is managed before it becomes unstable.  
+How it meets the restrictions: Explosions are safe and accessible from the observation point. The road can be closed for an hour during detonation, which is allowed. Costs are minimal compared to other methods.
+
+=== Q0604 ===
+How it works: Explosive charges are placed on the slope to trigger controlled avalanches. A safe observation point allows detonation, and a scheduled timing avoids dangerous weather.  
+Why it works: Controlled avalanches remove snow before it builds up, preventing unpredictable disasters. The timed detonation ensures safety and effectiveness.  
+How it meets the restrictions: The solution uses a safe detonation point, adheres to the one-hour road closure rule, and avoids costly alternatives.
+
+=== Q0605 ===
+How it works: Small explosive charges are placed on the slope, detonated periodically to release controlled avalanches.  
+Why it works: Regular controlled explosions prevent snow from accumulating to dangerous levels, reducing the risk of a large, unpredictable avalanche.  
+How it meets the restrictions: It uses small charges and limited road closure time, avoiding high costs and major disruptions.
+
+=== Q0606 ===
+How it works: Small explosive charges are placed on the slope. They are detonated at regular intervals, creating controlled avalanches that prevent large, unpredictable ones.  
+Why it works: Regular controlled explosions reduce snow accumulation and weaken the slope, making it less likely for a massive avalanche to occur suddenly.  
+How it meets the restrictions: It uses small charges and short road closures, staying within budget and safety limits.
+
+=== Q0607 ===
+How it works: Explosive charges are placed at strategic points on the slope. When an avalanche is detected, charges are detonated to create controlled explosions that break the snowpack into smaller, manageable pieces.  
+Why it works: Explosions weaken the snow structure, reducing the size and speed of the avalanche. This prevents it from reaching the road and minimizes damage.  
+How it meets the restrictions: Explosions are controlled and occur within an hour, as allowed. They are safe from a distance and do not require moving the road or expensive barriers.
+
+=== Q0608 ===
+How it works: Explosive charges are placed on the slope to trigger controlled avalanches. A safe observation point allows detonation, and the event is scheduled to mimic natural avalanche conditions. The road is closed for one hour as needed.  
+
+Why it works: Controlled avalanches remove snow before it builds up, preventing unpredictable disasters. The schedule mimics natural conditions, ensuring safety and effectiveness.  
+
+How it meets the restrictions: The solution uses small coins for payment, avoids costly infrastructure, and adheres to the one-hour road closure rule.
+
+=== Q0609 ===
+How it works: Small explosive charges are placed at the base of the snow slope. They are detonated at predetermined times during the winter, releasing controlled avalanches that prevent a large, unpredictable one.  
+Why it works: Regular, controlled releases reduce snow accumulation and stress on the slope, making it less likely for a massive avalanche to form.  
+How it meets the restrictions: Explosive charges are used sparingly, road closures are brief (one hour), and the method is cost-effective compared to barriers or removal.
+
+=== Q0610 ===
+How it works: Explosive charges are placed at strategic points on the slope. When an avalanche is detected, the charges are detonated to create a controlled explosion that breaks the snowpack and redirects the avalanche toward the safe area.  
+Why it works: The explosion weakens the snowpack, reducing its stability and altering its path to prevent it from reaching the road. This method is effective in disrupting the avalanche before it becomes catastrophic.  
+How it meets the restrictions: The explosion lasts only a short time, allowing the road to remain open most of the time. It is cost-effective and avoids the need for expensive barriers or removal methods.
+
+=== Q0611 ===
+How it works: Explosive charges are placed on the slope to trigger controlled avalanches. A safe observation point allows detonation when snow accumulation reaches a critical level. Detonations occur based on snow patterns, with the road closed for one hour afterward.  
+Why it works: Controlled avalanches prevent unexpected, destructive ones by managing snow release predictably. The road closure ensures safety during detonation.  
+How it meets the restrictions: Explosives are used sparingly, road closure is brief, and the solution is cost-effective compared to barriers or removal.
+
+=== Q0612 ===
+How it works: Explosive charges are placed at strategic points on the slope. When an avalanche is detected, charges are detonated to create a controlled explosion that breaks the snowpack and redirects the avalanche to a safe area.  
+Why it works: The explosion weakens the snowpack, reducing its strength and triggering a controlled slide that avoids the road. The controlled release prevents a full-scale avalanche.  
+How it meets the restrictions: It uses small, manageable explosions, can be done quickly, and does not require long-term infrastructure changes or costly removal methods.

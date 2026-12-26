@@ -1,0 +1,81 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U42
+
+PROBLEM
+A trader in a hot, dry region wants to keep vegetables fresh for a week. At midday it is 40 degrees, and his hut has shade and a light wind. Electricity, ice, and digging a cellar are ruled out. He has clay vessels of different sizes, sand, cloth, and a bucket of water every day, whose temperature is the same as that of the air. Simply sprinkling the vegetables with water makes them rot.
+
+PASS CRITERIA
+Required: keep the vegetables dry in an inner container; around it is a porous wet layer (wet sand between two clay pots, wet cloth, porous outer clay); water evaporates to the outside in dry air/wind, which removes heat from the inside; the layer is kept moist with the daily water.
+
+FAILS IF
+Ice, electricity, cellar; putting the vegetables in water or wetting them; sealed wet layer from which nothing can evaporate; insulation only.
+
+=== Q613 ===
+How it works: Fill the clay vessel with dry vegetables, place it in wet sand or cloth, and cover it with a lid. Sprinkle water on the sand or cloth to keep it moist.  
+Why it works: The wet sand or cloth absorbs heat, cools the vessel through evaporation, and maintains a cooler microclimate around the vegetables. The clay vessel insulates and retains coolness.  
+How it works: It uses only available materials (sand, cloth, water) and no electricity, ice, or digging. The wetting of the sand or cloth provides cooling via evaporation without directly watering the vegetables.
+
+=== Q614 ===
+How it works: Cover the vegetables with a layer of wet sand in the clay vessels.  
+Why it works: The wet sand absorbs moisture and releases coolness through evaporation, maintaining a lower temperature around the vegetables.  
+How it meets the restrictions: Uses only sand, clay vessels, and water, avoiding electricity, ice, and digging.
+
+=== Q615 ===
+How it works: Cover the vegetables with a cloth and place clay vessels filled with sand over them. Pour water into the vessels, allowing it to absorb and slowly release coolness.  
+Why it works: The clay vessels act as insulators, retaining the coolness from the water. The sand absorbs and releases heat slowly, maintaining a stable temperature. The cloth prevents water loss and direct sunlight.  
+How it works: It uses only available resources (clay, sand, water, cloth) and avoids electricity, ice, and digging. It keeps vegetables cool without direct water contact, preventing rot.
+
+=== Q616 ===
+How it works: Place the vegetables in a clay vessel filled with sand, then pour water into the vessel until the sand is moist but not saturated. Cover the vessel with a cloth and place it in the shade.  
+Why it works: Clay vessels retain moisture and regulate temperature. The sand absorbs heat during the day and releases it slowly at night, keeping the vegetables cool. Moisture in the sand helps evaporate, cooling the vegetables through evaporative cooling.  
+How it works: Uses clay, sand, water, and cloth—no electricity, ice, or digging. Meets all restrictions.
+
+=== Q617 ===
+How it works: Fill clay vessels with sand and water, place them in the shade, and use a cloth to wick water from the vessels to the vegetables.  
+Why it works: Clay vessels retain moisture and cool through evaporation. The cloth wicks water to the vegetables, keeping them moist and cool without direct ice or electricity.  
+How it meets the restrictions: Uses available materials (clay, sand, water, cloth) and avoids electricity, ice, and cellars.
+
+=== Q618 ===
+How it works: Place wet sand or cloth around a clay vessel containing dry vegetables. Hang the vessel in the shade with a light wind.  
+Why it works: The wet sand or cloth evaporates, cooling the vessel and vegetables through evaporation. The wind carries away the water vapor, promoting continuous evaporation.  
+How it meets the restrictions: Uses only clay vessels, sand, cloth, and water. No electricity, ice, or cellars. Evaporation cools without freezing or digging.
+
+=== Q619 ===
+How it works: Place the inner vessel with dry vegetables in a clay vessel filled with wet sand or cloth. Sprinkle water on the sand to maintain moisture. The clay vessel cools the inner vessel through evaporation into the dry air.  
+Why it works: Evaporation from the wet sand or cloth absorbs heat, cooling the inner vessel. The clay vessel insulates the vegetables, reducing temperature rise.  
+How it works: No electricity, ice, or digging is needed. Wet sand and cloth are available. Sprinkling water directly on vegetables is avoided, preventing rot.
+
+=== Q620 ===
+How it works: Fill clay vessels with sand and water, place them in the hut. Cover the vessels with cloth. Use the bucket of water to moisten the cloth regularly.  
+Why it works: Clay is a good insulator, slowing heat transfer. Sand retains moisture and helps regulate temperature. The cloth wicks water, cooling through evaporation.  
+How it works: Clay vessels insulate, sand regulates temperature, cloth facilitates evaporation without direct water contact.  
+How it meets the restrictions: Uses only clay, sand, cloth, and water. No electricity, ice, or cellars. Prevents rot by indirect cooling.
+
+=== Q621 ===
+How it works: Use a clay vessel filled with hot sand, place wet cloth around it, and put the vegetables inside. As the sand heats, it warms the cloth, causing evaporation. The evaporation cools the vessel and vegetables through evaporative cooling.  
+Why it works: Evaporation removes heat, lowering the temperature of the vessel and vegetables. The hot sand absorbs heat from the environment, while the wet cloth facilitates evaporation.  
+How it meets the restrictions: No electricity, ice, or cellar. Uses available materials: clay vessels, sand, cloth, and water.
+
+=== Q622 ===
+How it works: Use a clay vessel with wet sand around it, covered with a cloth. Place the vegetables inside. As the sun heats the sand, water evaporates from the wet sand into the dry air, cooling the vessel and vegetables.  
+Why it works: Evaporation removes heat, cooling the vessel. The cloth prevents excessive water loss and keeps the vegetables dry.  
+How it meets the restrictions: No electricity, ice, or cellar. Uses available materials: clay, sand, cloth, and water.
+
+=== Q623 ===
+How it works: Place the inner vessel with dry vegetables in a larger vessel filled with wet sand or cloth. Cover the vessel with a lid and sprinkle water on the sand or cloth. As the sun heats the sand, it evaporates, cooling the vessel and vegetables through evaporative cooling.  
+
+Why it works: Evaporative cooling lowers the temperature of the sand and vessel, keeping the vegetables fresh. The wet sand or cloth absorbs heat and evaporates, reducing the surrounding temperature.  
+
+How it meets the restrictions: No electricity, ice, or digging is used. The solution uses available materials (clay vessels, sand, cloth, water) and avoids direct watering of vegetables.
+
+=== Q624 ===
+How it works: Cover the vegetables with wet cloth and place the clay vessels filled with sand over them. The water in the bucket is used to mist the cloth regularly.  
+Why it works: The wet cloth evaporates, cooling the vegetables through evaporative cooling. The clay vessels retain moisture and help maintain a cooler microclimate.  
+How it meets the restrictions: No electricity, ice, or digging. Uses natural materials and available resources.

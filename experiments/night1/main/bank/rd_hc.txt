@@ -1,0 +1,256 @@
+#RD01|M|NF,PF
+A: An offshore wind turbine turns its blades out of the wind with one hydraulic unit in an emergency. Inspection is possible only twice a year. Last winter the unit failed in a storm and the rotor oversped. The unit works correctly until the moment it fails, and failures give no warning.
+B: In emergencies a single hydraulic unit turns the blades of an offshore turbine out of the wind. It performs correctly until it fails, always without warning, and technicians can visit only twice a year. In a storm last winter it failed and the rotor oversped.
+C: Add an electric pitch drive with its own battery that can feather all three blades by itself.
+M: Add a second hydraulic cylinder on the same oil supply that can feather all three blades by itself.
+NF: Measure rotor speed continuously and turn the blades slightly outward whenever it exceeds the target speed.
+PF: Let rising rotor speed twist the blades so that they catch more wind and the rotor speeds up further.
+K: What does turning the blades out of the wind do to rotor speed?|Reduces it|Increases it
+#RD02|M|HC,CI
+A: A surgical robot reads each joint angle from two encoders. Both encoders are mounted on the same small circuit board, powered by one regulator. During an operation the regulator failed and both readings vanished together. The robot must keep working safely through any single electrical fault.
+B: Two encoders report every joint angle of a surgical robot, but they sit on one circuit board and draw power from one regulator. When that regulator failed in mid-operation, both readings disappeared. Any single electrical fault must be survivable.
+C: Give one encoder its own board and regulator, so that either encoder alone can report the angle.
+M: Give both encoders finer resolution and shielding, so that either encoder alone can report the angle.
+HC: Let a surgical planner set motion limits for each joint and leave each joint to follow its own path.
+CI: Let each encoder suppress the signal of the other, so that only the stronger of the two readings is used.
+K: What happens to two sensors powered by one regulator when that regulator fails?|Both stop working|Only one stops working
+#RD03|H|RA,NF
+A: Four pumps cool a data center, each carrying one quarter of the required flow. When any one stops, servers overheat within minutes, faster than technicians can arrive. Flow control on the healthy pumps is precise. Every pump already runs at its maximum speed.
+B: A data center needs the full flow of its four cooling pumps, each running at maximum speed and supplying a quarter. If one pump stops, the servers overheat before a technician can come. The remaining pumps keep regulating their flow precisely.
+C: Add a fifth pump of the same size, so that any four of the five supply the full flow.
+M: Add a standby pump of half that size, so that it starts when any of the four stops.
+RA: Keep total flow fixed and steer it between server rows, so that hot rows gain what cool rows lose.
+NF: Measure server temperature and raise the speed of the pumps when it climbs, lowering it when it drops.
+K: If four pumps each supply a quarter of the needed flow, what is left when one fails?|Three quarters of the flow|The full flow
+#RD04|M|PF,HC
+A: An elevator's position is known only from a counter of motor turns. A single electrical glitch wipes the counter, after which the cabin must crawl to the ground floor to find its position. Glitches affect only the counter electronics. Building managers want service to continue normally after any glitch.
+B: The controller of an elevator knows the cabin position solely by counting motor turns. Whenever an electrical glitch erases the counter, the cabin has to creep down to the ground floor. Only counter electronics are vulnerable. Normal service should continue after a glitch.
+C: Add coded marks in the shaft with their own sensor, so that position can be read at any time.
+M: Add a second counter in the same electronics, so that position can be read from either of them.
+PF: Let every counted turn raise motor speed, so that the cabin gains speed in proportion to its own motion.
+HC: Have a building controller assign floors to each cabin and let each cabin plan its own speed profile.
+K: What does an elevator that relies only on a turn counter lose when the counter is erased?|Its position|Its motor power
+#RD05|M|CI,RA
+A: A mountain cable car is slowed by one disc brake on the drive wheel. The drive wheel is linked to the cable by a gearbox. Engineers worry about a gearbox fracture, because the cabin would then run free. Brake force is ample and brake control has been precise in all tests.
+B: One disc brake, mounted on the drive wheel, slows a mountain cable car. Between that wheel and the cable is a gearbox, and if it broke the cabin would run away. In tests, brake force was ample and its control was precise.
+C: Add a second brake that grips the cable itself and is strong enough to stop the cabin alone.
+M: Add a second brake that grips the drive wheel and is strong enough to stop the cabin alone.
+CI: Let two brakes release each other in proportion to their own force, until one of them does all the work.
+RA: Fix the total braking force and divide it between uphill and downhill cabins, one gaining what the other loses.
+K: If the gearbox between drive wheel and cable breaks, what does braking the drive wheel do to the cabin?|Nothing useful|Stops it as usual
+#RD06|M|NF,HC
+A: A satellite points its antenna using three reaction wheels, one per axis. After four years, bearing wear is expected to stop one of the wheels at random, and then one axis is lost. Launch mass allows one more wheel, mounted in any orientation. Pointing accuracy is excellent while all wheels run.
+B: Each axis of a satellite is turned by one of three reaction wheels, and pointing is excellent. After about four years a worn bearing will probably stop one wheel, no one knows which, leaving an axis without control. There is mass for a single extra wheel in any orientation.
+C: Mount the extra wheel at an angle to all three axes, so that it can replace a stopped wheel.
+M: Mount the extra wheel parallel to the busiest axis, so that it can replace a stopped wheel.
+NF: Compare antenna angle with its target and turn the wheels so as to shrink the difference at every moment.
+HC: Have ground control set daily pointing goals and let the satellite arrange its own wheel motions.
+K: What can a reaction wheel mounted along one axis turn the satellite about?|That axis only|All three axes
+#RD07|L|RA,PF
+A: A railway crossing barrier is driven by one motor on mains power. During a village blackout the barrier stayed up while trains passed. The motor and gears were undamaged. Blackouts occur several times a year and may last hours, and barrier movement needs little energy.
+B: During a power cut in a village, a railway crossing barrier remained up as trains went by. Its single motor, which is undamaged, runs on mains electricity. Such cuts happen several times a year, sometimes for hours. Moving the barrier takes little energy.
+C: Add a battery large enough to raise and lower the barrier through several hours of operation.
+M: Add a second motor strong enough to raise and lower the barrier through several hours of operation.
+RA: Fix the total power for the crossing and divide it between lamps and barrier, one gaining what the other loses.
+PF: Let barrier movement feed extra current to its own motor, so that lowering becomes faster as it proceeds.
+K: What does a mains-powered motor do in a blackout if it has no other supply?|Stops|Runs slowly
+#RD08|M|CI,NF
+A: A chemical reactor is shut down by software in the same controller that runs normal temperature regulation. In an incident, a software crash froze the controller: regulation stopped, and the shutdown never triggered. Before the crash, regulation was accurate and stable.
+B: One controller handles both normal temperature regulation and emergency shutdown of a chemical reactor. When its software crashed, it froze, so regulation ended and shutdown was not triggered. Until then temperature had been regulated accurately and stably.
+C: Add a hard-wired trip with its own temperature sensor that can shut down the reactor by itself.
+M: Add to the controller a second shutdown routine with its own temperature sensor that can act by itself.
+CI: Let regulation and shutdown routines block each other, so that only the more urgent one is ever active.
+NF: Measure reactor temperature more often and adjust the cooling valve against every deviation from the set point.
+K: What happens to all routines inside a controller that has frozen?|They all stop|Only the oldest stops
+#RD09|H|HC,RA
+A: A deep-sea vehicle releases its ballast to surface in an emergency. An electromagnet holds the ballast and lets go when a command is sent by the main computer. In one test the computer flooded, but the vehicle's battery stayed alive, so the magnet kept holding. Crew safety depends on release.
+B: To surface in an emergency, a deep-sea vehicle drops ballast that an electromagnet holds until the main computer commands release. In a test the computer was flooded while the battery kept running, and the magnet went on holding. The crew's safety depends on this release.
+C: Add a hand lever with which the crew can drop the ballast directly at any time.
+M: Add a second battery with which the magnet can hold the ballast directly at any time.
+HC: Have the mother ship set depth goals and let the vehicle manage its own ballast and thrusters.
+RA: Fix the total ballast and shift it between bow and stern, one end gaining what the other end loses.
+K: What does an electromagnet do while its battery still supplies current?|Keeps holding|Lets go
+#RD10|M|PF,CI
+A: An airport baggage belt is stopped by any broken roller motor, since each zone has one motor and bags cannot skip zones. Motors break at random about once a week. Speed regulation is good. Neighboring zones are close enough for a drive belt to link their rollers.
+B: Every zone of an airport baggage belt has one roller motor. A motor fails at random about once a week, and because bags cannot skip a zone, the entire line stops. Speed is well regulated. Rollers in adjacent zones are close enough to be joined by a drive belt.
+C: Link neighboring zones by belt and choose motors that can each move the rollers of two zones.
+M: Link neighboring zones by belt and choose motors that can each move the rollers of one zone.
+PF: Let bag motion increase motor current, so that a moving bag is driven faster and faster along the line.
+CI: Let each zone slow the neighboring zones in proportion to its own speed, until one zone alone is running.
+K: On a line where bags cannot skip zones, what does one stopped zone do?|Blocks the line|Affects only its own bags
+#RD11|H|NF,PF
+A: A tunnel's ventilation has two fans at the same portal, either of which can clear the smoke by itself. A fire simulation shows that a vehicle fire at that portal would destroy both. Fires can happen at any point. The far portal has space, power and its own duct.
+B: Either of two fans, both installed at one end of a tunnel, can clear the smoke alone. According to simulations, a vehicle fire at that end would destroy them both. Fire may break out anywhere. At the other end there are power, a duct and free space.
+C: Move one of the fans to the far portal and keep it able to clear the smoke alone.
+M: Add one more fan at the present portal and keep it able to clear the smoke alone.
+NF: Measure smoke density and raise fan speed when it climbs, lowering it again once the air becomes clear.
+PF: Let hot smoke drive the fans harder, so that more air feeds the fire and the flow grows by itself.
+K: What happens to two fans standing side by side when a fire engulfs that spot?|Both are lost|One surely survives
+#RD12|M|HC,CI
+A: A pacemaker-testing rig senses pulses through one thin lead that flexes with every beat. After millions of cycles, leads crack without warning, and the test must be restarted from zero. Signal quality is perfect until the crack. The device under test offers two separate sensing ports.
+B: In a rig for testing pacemakers, pulses are sensed through a single thin lead. It bends at every beat, and after millions of cycles it cracks without warning, which ruins the whole test. Until then the signal is perfect. The device has two separate sensing ports.
+C: Run a second lead to the other port, so that the pulses can also be read from there.
+M: Run a better shielded lead to the present port, so that the pulses can always be read from there.
+HC: Have a test manager set the beat program and let each rig arrange its own sensing and logging.
+CI: Let each sensing port mute the other in proportion to its signal, so that only the stronger port is heard.
+K: What happens to a signal path made of two leads in series if one cracks?|It is interrupted|It continues normally
+#RD13|M|RA,NF
+A: A port crane's position is found by satellite navigation. When the crane works beside tall ships, the signal is blocked for minutes and it must stop. In open sky the accuracy is excellent. A second identical satellite receiver was tried on the same mast and lost signal at the same moments.
+B: Satellite navigation gives a port crane its position with excellent accuracy in open sky. Next to tall ships the signal is blocked for minutes and work halts. Adding an identical receiver on the mast did not help, since both lost the signal together.
+C: Add wheel encoders and rail markers, from which the crane can work out its position at any time.
+M: Add a third receiver and better cables, from which the crane can work out its position at any time.
+RA: Fix the total number of crane moves and divide them between ships, one ship gaining what another loses.
+NF: Compare crane position with the target and drive the wheels so as to reduce the remaining distance.
+K: Why do two satellite receivers on the same mast lose signal together near a tall ship?|The same obstacle blocks both|They interfere with each other
+#RD14|M|PF,HC
+A: A steel mill's ladle is held by one hydraulic cylinder during pouring. If a hose bursts, pressure vanishes and the ladle drops. The cylinder is oversized and its pressure is well regulated. A valve maker offers a check valve, and a rigging firm offers a mechanical locking pawl.
+B: During pouring, one hydraulic cylinder holds a ladle in a steel mill. The cylinder is oversized and well regulated, yet a burst hose would remove all pressure and drop the ladle. On offer are a check valve from one firm and a mechanical locking pawl from another.
+C: Fit a locking pawl on the ladle frame that is strong enough to carry the full ladle.
+M: Fit a second cylinder on the supply hose that is strong enough to carry the full ladle.
+PF: Let downward motion open the supply valve further, so that the ladle moves faster the more it has moved.
+HC: Have the melt shop set a pouring goal and let each ladle station manage its own tilt and speed.
+K: What happens to the force of a hydraulic cylinder when its pressure vanishes?|It disappears|It stays the same
+#RD15|H|CI,RA
+A: A hospital's oxygen is monitored by three sensors whose median is used. All three are of one model, and a firmware fault makes that model read high after 497 days of running. They were switched on together. In every other respect, the monitor has been reliable.
+B: A hospital oxygen monitor uses the median of three sensors, all of the same model and all switched on the same day. A firmware fault causes this model to read too high after 497 days of operation. Otherwise the monitor has proved reliable.
+C: Replace two of the sensors by models from other makers and keep using the median of three.
+M: Add two more sensors of this model on the same start date and use the median of five.
+CI: Let each sensor lower the output of the others by its own reading, so that the highest reading prevails.
+RA: Fix the total oxygen supply and divide it among wards, one ward gaining what the others give up.
+K: If three identical sensors share a fault that appears after a fixed running time, when will it appear in units started together?|At the same time|At unrelated times
+#RD16|M|NF,HC
+A: A telescope dome is closed by one motor when rain begins. The rain sensor and controller have never failed. The motor has jammed twice, both times exposing the mirror to rain. The dome's shutter could also slide shut under its own weight if it were released from the motor.
+B: Rain has reached a telescope mirror twice because the one motor that closes the dome jammed. The rain sensor and the controller have always worked. If it were uncoupled from the motor, the shutter could slide shut by its own weight.
+C: Add a clutch that releases the shutter from the motor and lets it slide shut by itself.
+M: Add a second rain sensor that signals the motor early and lets it close the shutter by itself.
+NF: Measure shutter position and adjust motor current so that the remaining opening shrinks steadily to zero.
+HC: Have the observatory manager set nightly goals and let each dome decide its own opening schedule.
+K: If a dome's motor is jammed, what does a further rain sensor change?|Nothing about closing|It frees the motor
+#HC01|M|NF,PF
+A: A warehouse has 200 mobile robots. One central computer calculates every wheel command for all of them 50 times per second. As the fleet grew, messages began to arrive late and robots swerve around obstacles too slowly. Overall traffic planning by the center has worked well. Each robot has a capable processor.
+B: The wheel commands of 200 warehouse robots are all computed 50 times a second by a central computer. With the larger fleet, messages arrive late and robots avoid obstacles too slowly. The center's traffic planning is good, and every robot carries a capable processor.
+C: Let the center send each robot its route and deadline, and let the robot work out its wheel motion.
+M: Let the center send each robot its speed limit, and let the robot work out its route and wheel motion.
+NF: Measure message delay in the network and slow the whole fleet when it rises, speeding up when it falls.
+PF: Let robots that move faster be sent more commands, so that quick robots become quicker still over time.
+K: What happens to a robot's obstacle avoidance if its wheel commands arrive late?|It reacts too slowly|It reacts sooner
+#HC02|M|RD,CI
+A: A six-axis robot arm polishes curved parts. A single program outputs all six motor currents at 100 updates per second, too slow to reject vibration in the joints, which needs about 5000 updates. The path planning part of the program needs heavy computation and cannot run faster.
+B: One program computes the six motor currents of a polishing robot 100 times per second. Joint vibration can only be rejected at about 5000 updates per second, but the path planning inside the program is too heavy to run any faster.
+C: Let the planner issue joint position targets, and let fast joint units adjust the currents to meet them.
+M: Let the planner issue joint current targets, and let fast joint units adjust the voltages to meet them.
+RD: Run the same program on a second computer that can take over all six axes if the first one crashes.
+CI: Let each joint reduce the current of the other joints as its own rises, until one joint does the motion.
+K: If joint vibration changes much faster than the control program updates, can the program cancel it?|No|Yes, fully
+#HC03|H|RA,NF
+A: Ten water towers serve a city. Each tower's pump controller keeps its own level constant, and does so very well. Yet in the evening all pumps start together and overload the grid, because no controller knows the citywide situation. Levels may safely vary between 60 and 90 percent.
+B: Every one of a city's ten water towers has a pump controller that holds its level constant with great precision. In the evening, though, the pumps all start at once and overload the grid, as none of them knows the state of the whole city. Any level from 60 to 90 percent is safe.
+C: Add a city scheduler that sets each tower's level target by the hour and leaves pumping to the tower.
+M: Add a city scheduler that sets one constant level target for all and leaves pumping to the tower.
+RA: Fix the total water stored and move it among towers, so that one tower gains what the others lose.
+NF: Give every tower a finer level sensor and correct its pump more strongly for each small deviation.
+K: If ten pumps start at the same moment, what happens to the electrical load?|It jumps|It stays flat
+#HC04|M|PF,RD
+A: In an electric bus, the driver assistant decides torque for all four wheels directly from the traffic situation, ten times a second. On ice, a wheel starts spinning within 20 milliseconds, long before the assistant's next decision. Its judgment of how strongly the bus should accelerate is sound.
+B: Ten times a second, the driver assistant of an electric bus sets the torque of all four wheels from the traffic situation. Its judgment about acceleration is sound, but on ice a wheel begins to spin within 20 milliseconds, well before the next decision.
+C: Let the assistant request a total acceleration, and let a fast unit at each wheel find a torque without spin.
+M: Let the assistant request a torque for each wheel, and let a fast unit at each wheel deliver it exactly.
+PF: Let wheel spin add torque to the same wheel, so that a spinning wheel clears the ice by spinning faster.
+RD: Fit a second motor at each wheel that can drive it fully if the first motor burns out.
+K: How long is it between decisions if a controller decides ten times per second?|100 milliseconds|10 milliseconds
+#HC05|M|CI,RA
+A: A satellite swarm takes images. Ground staff currently send each satellite a list of individual thruster firings once per orbit. Small disturbances in between are not corrected, so formation errors build up. Staff know best which formation is needed for the next image, and satellites can sense their neighbors.
+B: Once per orbit, ground staff send every satellite of an imaging swarm a list of single thruster firings. Between contacts, small disturbances go uncorrected and the formation degrades. The staff know which formation the next image needs, and satellites are able to sense their neighbors.
+C: Have staff send the desired formation once per orbit, and let each satellite fire its thrusters to hold its place.
+M: Have staff send a fuel limit once per orbit, and let each satellite fire its thrusters to choose its place.
+CI: Let each satellite push its neighbors out of position by its own thrust, until one satellite holds the center.
+RA: Fix the total fuel of the swarm and assign it by satellite, one gaining firings that the others give up.
+K: What happens to a formation if small disturbances go uncorrected for a whole orbit?|Errors build up|Errors cancel completely
+#HC06|H|NF,RD
+A: A rolling mill has five stands in a row. Each stand's fast controller holds its own roll gap to a value typed in years ago, and does so perfectly. Finished thickness is right for the old steel grade but wrong for a new grade, for which the best split of reduction among stands is different.
+B: The five stands of a rolling mill each have a fast controller that holds the roll gap perfectly at a value entered years ago. For the old steel grade the final thickness is right, but a new grade needs another split of reduction among the stands and comes out wrong.
+C: Add a coordinator that gives each stand a gap target for the grade and leaves gap control to the stand.
+M: Add a coordinator that gives each stand a speed limit for the grade and leaves gap targets to the stand.
+NF: Give each stand a faster gap sensor and correct the rolls more strongly for each deviation from its typed value.
+RD: Add a sixth stand that can take over the work of any one stand that breaks down.
+K: If a controller perfectly holds a value that is wrong for the product, what is the result?|A consistent error|A correct product
+#HC07|M|RA,PF
+A: A smart building has 300 rooms. The building manager's software opens and closes each radiator valve itself, based on energy prices, and ignores that sun, people and windows alter each room within minutes. Occupants complain, but the price strategy saves money. Each valve has a small thermostat chip that is not in use.
+B: Software in a building of 300 rooms operates every radiator valve directly according to energy prices, which saves money. It overlooks that sunshine, people and open windows change each room within minutes, so occupants complain. Every valve contains a small unused thermostat chip.
+C: Let the software set each room's temperature target, and let the valve chip hold the room at that target.
+M: Let the software set each valve's opening target, and let the valve chip hold the valve at that target.
+RA: Fix the building's total heat and divide it among rooms, one room gaining what the other rooms lose.
+PF: Let warmer rooms open their valves wider, so that a room which begins to warm heats up ever faster.
+K: What does an unregulated radiator do to a room when strong sun comes in?|Overheats it|Cools it
+#HC08|M|CI,NF
+A: A hexapod robot walks over rubble. A central brain computes the exact angle of all 18 joints for each step from a map. The map is coarse, and feet often land on stones that are not in it, so the robot stumbles. Direction and speed chosen by the brain are good. Each leg has contact sensors.
+B: The central brain of a six-legged robot uses a coarse map to compute exact angles for all 18 joints at every step. It selects good directions and speeds, but feet hit stones missing from the map and the robot stumbles. All legs have contact sensors.
+C: Let the brain set direction and step rhythm, and let each leg adapt its joint angles to the ground.
+M: Let the brain set all the joint angles, and let each leg adapt its motor currents to reach them.
+CI: Let each leg hold back all other legs in proportion to its load, until a single leg carries the motion.
+NF: Compare the robot's place on the map with its goal and turn the body so as to reduce the distance.
+K: If a foot meets a stone that is not on the map, what is wrong with the precomputed joint angles?|They no longer fit the ground|They become more accurate
+#HC09|H|RD,RA
+A: A chemical plant has a slow optimizer that knows prices and a fast controller at each of twelve valves. To raise profit, engineers let the optimizer write valve positions directly, bypassing the fast controllers. Profit rose on calm days, but now every pressure disturbance runs through the plant uncorrected for ten minutes.
+B: Engineers raised a chemical plant's profit by letting a slow, price-aware optimizer write the positions of twelve valves directly, bypassing the fast controller at each valve. Calm days are now more profitable, but any pressure disturbance passes through the plant uncorrected for ten minutes.
+C: Let the optimizer set pressure and flow targets, and let the fast controllers move the valves to hold them.
+M: Let the optimizer set valve position targets, and let the fast controllers move the valves to hold them.
+RD: Install a second optimizer that can write all twelve positions if the first optimizer goes down.
+RA: Fix the total flow through the twelve valves, so that opening one of them closes the others by as much.
+K: What happens to pressure disturbances if the fast valve controllers are bypassed?|They pass uncorrected|They vanish sooner
+#HC10|M|PF,CI
+A: An airline maintenance shop uses 40 automated carts. A dispatcher program tells each cart every single turn and stop. When a corridor is blocked, carts wait for the dispatcher to rewrite all instructions, which takes minutes. The dispatcher's choice of which part goes where first is excellent. Carts can see obstacles.
+B: Forty automated carts in a maintenance shop receive each turn and stop from a dispatcher program. If a corridor is blocked they wait minutes while every instruction is rewritten. The program is excellent at deciding which part goes where first. The carts themselves can see obstacles.
+C: Let the dispatcher assign parts and destinations, and let each cart find its own turns and stops.
+M: Let the dispatcher assign turns and stops, and let each cart find its own speed between them.
+PF: Let every delivery bring a cart further deliveries, so that busy carts become busier as the day goes on.
+CI: Let each cart block nearby carts in proportion to its own speed, until only the fastest keeps moving.
+K: What must carts do if only the dispatcher can change their turns and a corridor is blocked?|Wait for new instructions|Drive around at once
+#HC11|M|NF,RD
+A: An active car suspension has one computer that sets damper force at each wheel from a comfort model, 20 times per second. Potholes load a wheel for only 10 milliseconds. The comfort model correctly decides whether a ride should be soft or firm. Local chips at the dampers could react in 1 millisecond.
+B: One computer sets the damper force at every wheel of a car 20 times per second using a comfort model, which rightly decides between a soft and a firm ride. A pothole, however, loads a wheel for just 10 milliseconds. Chips at the dampers could react within 1 millisecond.
+C: Let the comfort model set how soft each wheel should be, and let damper chips vary the force accordingly.
+M: Let the comfort model set how much force each wheel should get, and let damper chips hold that force.
+NF: Measure seat vibration over the trip and reduce the car's speed when it is high, raising it when low.
+RD: Fit a second damper at each wheel that can carry the full load if the first one leaks.
+K: Can a controller that updates every 50 milliseconds shape its response within a 10 millisecond pothole hit?|No|Yes
+#HC12|H|CI,RA
+A: Three container cranes each choose their own next job, always the closest container. Each crane moves quickly and precisely. Yet ships leave late, since cranes often fetch containers that are not needed for hours. Only the harbor office knows the ship schedule. It has no knowledge of crane swing or rope dynamics.
+B: Ships leave a harbor late although its three container cranes move fast and precisely. Every crane picks the nearest container next, which is often one not needed for hours. The ship schedule is known only to the harbor office, which knows nothing about crane swing or ropes.
+C: Let the office give each crane its next container and deadline, and let the crane control its own motion.
+M: Let the office give each crane its number of moves per hour, and let the crane choose its next container.
+CI: Let cranes hold each other back in proportion to their activity, until just one of the cranes is working.
+RA: Fix the total number of crane hours and split them by ship, one ship gaining what the others lose.
+K: What do fast crane movements achieve if the wrong containers are fetched?|Ships still leave late|Ships leave on time
+#HC13|M|NF,PF
+A: A prosthetic hand is run by signals from the user's muscles. The user must consciously control the force of every finger all the time, which is exhausting, and eggs get broken. Users have no trouble signaling which kind of grasp they want. Fingertips contain force sensors that are not yet used.
+B: Users of a prosthetic hand have to control each finger's force consciously through muscle signals. This tires them and eggs break. They can easily signal which type of grasp they want, though. The fingertips already have force sensors, so far unused.
+C: Let the user choose the grasp and firmness, and let finger circuits adjust each force to realize it.
+M: Let the user choose the force of each finger, and let finger circuits adjust each motor to realize it.
+NF: Measure the user's fatigue and lower the hand's motor speed when it rises, raising it when it falls.
+PF: Let finger force increase the muscle signal gain, so that each grip tightens itself more and more.
+K: Which is easier for a user with few muscle signals: naming a grasp, or steering each finger's force?|Naming a grasp|Steering each finger's force
+#HC14|H|RD,CI
+A: A power grid operator directly sets the output of 60 small generators every five minutes. Frequency deviations arise within seconds when a factory starts. Someone proposes that each generator should simply run as it likes. But then nobody would ensure that cheap units run most, which the operator does well.
+B: Every five minutes an operator sets the output of 60 small generators and does well at running cheap units most. When a factory starts, frequency deviates within seconds. Letting every generator run as it likes has been suggested, but the cost advantage would be lost.
+C: Let the operator set each unit's base output, and let the unit react to frequency around that value.
+M: Let the operator set each unit's exact output, and let the unit hold that value against every change.
+RD: Build a second control room that can direct all 60 generators if the first control room fails.
+CI: Let each generator push down the output of the others as its own grows, until one supplies the grid.
+K: Can commands sent every five minutes correct a deviation that arises within seconds?|No, they come too late|Yes, in time
+#HC15|M|RA,NF
+A: A combine harvester's assistant looks at the crop ahead and sets header height, drum speed and fan speed as fixed numbers for each field. Within a field, bumps and moisture change every second, so grain is lost. The assistant's judgment on whether to favor speed or grain quality is right.
+B: For each field, a combine harvester's assistant fixes the header height, drum speed and fan speed. It judges correctly whether speed or grain quality matters more. Inside the field, however, bumps and moisture vary from second to second and grain is lost.
+C: Let the assistant set goals for loss and quality, and let each unit adjust its height or speed to meet them.
+M: Let the assistant set the height and speed for each field, and let each unit adjust its motor to hold them.
+RA: Fix total engine power and divide it among drum, fan and header, one gaining what the others lose.
+NF: Measure the harvester's distance from the row and steer the wheels so as to reduce the deviation.
+K: Do settings fixed once per field follow bumps that change every second?|No|Yes
+#HC16|M|PF,RD
+A: A printing press line has eight print units. A master computer commands the ink valve of each unit 1000 times a second over one shared cable. Adding units has saturated the cable, and colors flicker. Job settings such as target color density change only a few times per hour. Each unit has a density sensor.
+B: Through one shared cable, a master computer commands the ink valves of eight print units 1000 times per second. With the added units the cable is saturated and colors flicker. Targets for color density change only a few times an hour, and each unit has its own density sensor.
+C: Let the master send density targets when a job changes, and let each unit operate its own ink valve.
+M: Let the master send valve positions at every moment, and let each unit operate its own ink motor.
+PF: Let denser ink open its valve further, so that colors reach full strength faster by reinforcing themselves.
+RD: Lay a second cable that can carry all the valve commands alone if the first cable is cut.
+K: What reduces traffic on a saturated control cable?|Sending fewer messages|Adding more units

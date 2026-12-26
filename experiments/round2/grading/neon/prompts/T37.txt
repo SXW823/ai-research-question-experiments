@@ -1,0 +1,113 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T37
+
+PROBLEM
+The elbow of a robot arm has to be soft when it touches people and stiff when it drills, both at exactly the same bending angle. Electronic force control is too slow for this and not allowed. There are two motors, each of which can only pull on a cable, and springs that become harder the further they are stretched. The joint has no brake, and the angle must not change when the arm switches from soft to stiff.
+
+PASS REQUIRES
+Two cables with the stiffening springs pull the joint in opposite directions; pulling both more strongly by equal amounts raises stiffness with no change of angle; both slack makes it soft; difference sets the angle.
+
+FAILS IF
+Electronic force/impedance control, brake, changing the angle; both cables pulling in the same direction; only one motor for stiffness without saying how both act.
+
+=== N271 ===
+How it works: Use two motors with opposing cables connected to the elbow joint. Springs are attached to the motors and the joint. When the elbow is soft, the motors apply minimal force, keeping the springs relaxed. When stiff, both motors pull with equal force through the springs, increasing stiffness without changing the angle.
+
+Why it works: Opposing motor forces create balanced tension in the springs, adjusting stiffness while maintaining the same joint angle. The springs' resistance changes with stretch, allowing controlled stiffness.
+
+How it meets the restrictions: No brake is needed as the motors and springs provide the necessary force. The angle remains unchanged as both motors pull equally, ensuring the joint stays at the same bending angle during the transition.
+
+=== N272 ===
+How it works: Use two motors to pull on cables attached to a flexible hinge. When soft, the cables are relaxed, allowing the elbow to bend easily. When stiff, the cables are tensioned by springs, making the joint rigid.  
+Why it works: The springs provide the necessary stiffness when stretched, while the cables allow controlled movement. The hinge ensures the angle remains constant.  
+How it meets the restrictions: Motors only pull, no brakes, and the hinge maintains the angle. Springs adjust stiffness without electronic control.
+
+=== N273 ===
+How it works: Two motors pull on cables attached to a spring-loaded mechanism, adjusting stiffness by stretching or compressing springs.  
+Why it works: Springs provide variable stiffness based on stretch, and motors adjust force to switch between soft and stiff modes without changing the joint angle.  
+How it meets the restrictions: No electronics or brakes are used, and the angle remains constant during mode switching.
+
+=== N274 ===
+How it works: Use two motors with opposing cables connected to the elbow joint. Springs are attached between the motors and the joint. When the arm is soft, the motors pull with equal force, keeping the joint flexible. When stiff, the motors pull harder, compressing the springs and increasing joint stiffness without changing the angle.
+
+Why it works: Opposing motor forces and springs create stiffness by increasing tension, while maintaining the same angle through balanced force distribution.
+
+How it meets the restrictions: No brake is needed as stiffness is achieved through motor and spring forces. Angle remains constant as force balance is maintained. Electronic control is avoided using mechanical means.
+
+=== N275 ===
+How it works: Use two springs in parallel, one on each side of the joint. When soft, both springs are compressed, providing a soft response. When stiff, the springs are stretched, increasing stiffness. Motors pull on the cables to adjust spring compression/stretching.  
+
+Why it works: Springs' stiffness increases with stretch, allowing controlled transition from soft to stiff. The joint's angle remains constant as the springs adjust without changing the mechanical structure.  
+
+How it meets the restrictions: No electronics, no brakes, angle remains fixed. Motors adjust cable tension to change spring states, achieving the required stiffness change at the same bending angle.
+
+=== N276 ===
+How it works: Use two springs in parallel, one on each side of the elbow. When soft, both springs are compressed, making the joint flexible. When stiff, the springs are stretched, increasing stiffness. Motors adjust the cable tension to change the spring compression/stretch state.
+
+Why it works: Springs provide variable stiffness based on tension. Soft mode uses compression for flexibility, stiff mode uses stretching for rigidity. The joint's angle remains constant as the spring state changes without external forces.
+
+How it meets the restrictions: No brake is needed as springs handle stiffness change. Angle remains fixed as spring compression/stretch occurs without movement. Electronic control is avoided using mechanical springs.
+
+=== N277 ===
+How it works: Use two motors with opposing cables connected to the elbow joint. Springs are attached between the motors and the joint. When the arm is soft, the motors pull with equal force, keeping the joint flexible. When stiff, the motors pull harder, compressing the springs and increasing joint stiffness without changing the angle.
+
+Why it works: Opposing motor forces and spring tension create stiffness without motion. The springs adjust to maintain the same angle by counteracting the force changes.
+
+How it meets the restrictions: No brakes are needed. The angle remains constant as the motors and springs adjust forces. Electronic control is avoided, using mechanical adjustments instead.
+
+=== N278 ===
+How it works: Use two motors to pull on cables attached to a flexible joint, with springs in parallel. When soft, springs are unstretched, allowing motion. When stiff, motors pull to stretch springs, increasing stiffness.
+
+Why it works: Springs provide variable stiffness. Motors adjust tension to switch between soft and stiff states without changing the joint angle.
+
+How it meets the restrictions: Motors only pull, no brakes. Spring stiffness changes with stretch, meeting the angle requirement. Electronic control is avoided, using mechanical adjustments.
+
+=== N279 ===
+How it works: Two motors pull on cables attached to a flexible hinge, adjusting the tension in parallel springs. When soft, springs dominate, making the elbow flexible. When stiff, motors tighten, overriding spring force.  
+Why it works: The spring stiffness and motor force balance at the same angle, allowing smooth transition between modes without angle change.  
+How it meets the restrictions: No electronics or brakes; motors and springs provide real-time force adjustment, ensuring stiffness and softness at the same angle.
+
+=== N280 ===
+How it works: Use two motors to tension cables around the elbow joint, with springs in parallel. When soft, springs are compressed, keeping the joint flexible. When stiff, motors pull cables to harden the joint via spring tension.
+
+Why it works: Springs provide variable resistance, and motors adjust tension to switch between soft and stiff states without moving the elbow. The cables and springs work together to maintain firmness without motion.
+
+How it meets the restrictions: No brake is needed as tension changes, not motion. Angle remains constant as both soft and stiff states rely on cable and spring forces without altering the joint position.
+
+=== N281 ===
+How it works: Two motors pull on cables attached to a flexible hinge, adjusting the tension in parallel springs. When soft, springs dominate, making the elbow flexible; when stiff, motor tension overrides spring force, stiffening the joint.  
+Why it works: The springs provide compliance, while motors add stiffness. The hinge ensures angle remains constant.  
+How it meets the restrictions: Motors only pull, no brakes, angle doesn’t change, and system responds fast enough without electronics.
+
+=== N282 ===
+How it works: Use two springs in parallel, one on each side of the joint. When soft, both springs are compressed, providing a soft response. When stiff, the springs are stretched, increasing stiffness. Motors pull cables to adjust spring compression/stretching.  
+
+Why it works: Springs provide variable stiffness based on stretch. By adjusting the stretch/compression, the joint can switch between soft and stiff states without changing the angle.  
+
+How it meets the restrictions: No electronics or brakes. Spring force changes stiffness, and angle remains constant as the system adjusts spring states.
+
+=== N283 ===
+How it works: Use two springs in parallel, one on each side of the elbow. When soft, both springs are compressed, making the joint flexible. When stiff, the springs are stretched, increasing stiffness. Motors pull on the cables to adjust spring compression/stretching.  
+Why it works: Springs provide variable stiffness based on stretch/compression. Motors control the cable tension to switch between soft and stiff states without moving the joint.  
+How it meets the restrictions: No brake is needed as springs handle stiffness. Angle remains constant as spring forces balance. Electronic control is replaced by mechanical adjustment.
+
+=== N284 ===
+How it works: Use two springs in parallel, one on each side of the joint. When soft, both springs are compressed, providing a soft response. When stiff, the springs are stretched, increasing stiffness. Motors pull on cables connected to the springs.  
+
+Why it works: Springs' stiffness increases with stretch, allowing the joint to switch between soft and stiff states based on spring compression/stretch. The bending angle remains constant as the springs adjust without changing the joint's position.  
+
+How it meets the restrictions: No electronics or brakes. Springs provide the necessary stiffness change. Motors only pull, not push, and the angle remains fixed during the transition.
+
+=== N285 ===
+How it works: Use two springs in parallel, one on each side of the elbow. When soft, both springs are compressed, making the joint flexible. When stiff, the springs are stretched, increasing stiffness. Motors adjust the cable tension to change the spring compression or extension.
+
+Why it works: Springs provide variable stiffness based on stretch. By controlling cable tension, the system can switch between soft and stiff states without moving the elbow. The parallel setup ensures equal force distribution.
+
+How it meets the restrictions: No brake is needed as the spring tension changes the stiffness. The angle remains constant as the spring forces balance, and the switch happens instantly via cable tension adjustment.

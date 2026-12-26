@@ -1,0 +1,86 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U16
+
+PROBLEM
+A flat muddy coast loses several meters of land every year. The tide brings plenty of fine mud with the water twice a day, but the waves keep it in motion and carry it off again. A massive sea wall was tried: waves bounced off it and washed away the ground in front even faster. Dredging, pumps and further solid walls are ruled out. Cheap natural materials and many helpers are available.
+
+PASS CRITERIA
+Required: place permeable obstacles such as rows of stakes, brushwood fences or planted mangroves/reeds in the shallow water; water and mud pass through but waves and current are weakened; in the calm water behind or between, mud settles and stays, so that the ground gradually rises.
+
+FAILS IF
+Solid wall, dredging, pumping; obstacles that keep the muddy water out completely; only covering the ground with stones without letting mud settle.
+
+=== Q229 ===
+How it works: Use flexible, woven matting made from local vegetation to line the coast. The mats slow wave energy and trap sediment.  
+Why it works: The mats absorb wave energy, reducing erosion, and allow sediment to settle, gradually building up the land.  
+How it meets the restrictions: It uses cheap, natural materials and requires few helpers, aligning with the problem's constraints.
+
+=== Q230 ===
+How it works: Permeable rows of stakes or brushwood are planted along the coast, allowing tidal mud to pass through while slowing wave energy.  
+Why it works: The rows reduce wave strength, letting sediment settle instead of being carried away, and the permeable structure allows mud to flow through without blocking.  
+How it meets the restrictions: Uses cheap natural materials, requires many helpers for planting, and doesn’t involve costly infrastructure.
+
+=== Q231 ===
+How it works: Permeable rows of stakes or brushwood are placed along the coast. As waves approach, they weaken without blocking the water, allowing mud to settle between the stakes. Over time, the gradual growth of the land occurs as mud is deposited by the tide.
+
+Why it works: The permeable structure allows tidal mud to settle, reducing erosion while maintaining water flow. This method uses natural materials and doesn’t disrupt tidal movement.
+
+How it meets the restrictions: It uses cheap natural materials, requires many helpers for installation, and avoids the need for massive structures or dredging.
+
+=== Q232 ===
+How it works: Permeable rows of stakes or brushwood are planted along the coast, allowing tidal mud to pass through while slowing wave energy.  
+Why it works: The rows reduce wave strength, letting sediment settle instead of being carried away, and the permeable structure allows mud to flow through without blocking.  
+How it meets the restrictions: Uses cheap natural materials, requires many helpers for planting, and doesn’t involve costly infrastructure like sea walls or dredging.
+
+=== Q233 ===
+How it works: Permeable rows of stakes or brushwood are placed along the coast. As waves approach, they weaken without blocking the water, allowing mud to settle between the rows. Over time, the gradual growth of the land occurs as mud is deposited by the tide.
+
+Why it works: The permeable structure allows tidal mud to settle while reducing wave energy, preventing erosion. The natural materials and open design let water pass, minimizing resistance.
+
+How it meets the restrictions: It uses cheap natural materials, requires few helpers, and avoids costly infrastructure. It works with the tide’s natural cycle, preventing further erosion without blocking water flow.
+
+=== Q234 ===
+How it works: Use long, flexible bamboo barriers placed perpendicular to the shore, anchored in the mud. As waves hit, the bamboo bends but doesn't break, trapping mud in the gaps. Helpers periodically adjust the barriers to maintain their position.  
+Why it works: Bamboo's flexibility absorbs wave energy, reducing erosion. The gaps trap mud, allowing sediment to settle. The barriers are easily adjusted and reinforced.  
+How it works: Bamboo is cheap, renewable, and readily available. It requires minimal maintenance and can be adjusted by helpers, meeting cost and resource constraints.
+
+=== Q235 ===
+How it works: Use woven reed barriers placed perpendicular to the shore, anchored in the mud. As waves hit, the reeds flex, trapping mud in the gaps and allowing water to pass through, slowing erosion.  
+Why it works: The flexibility of reeds absorbs wave energy, reducing impact while trapping sediment. The natural material and simple structure prevent erosion and allow for gradual land buildup.  
+How it works: It uses cheap, natural materials and requires minimal labor, meeting all restrictions.
+
+=== Q236 ===
+How it works: Use flexible, natural barriers like woven reeds or mats of coastal grass to slow sand and mud movement. These materials are placed along the coast to absorb wave energy and trap sediment.  
+Why it works: The barriers reduce wave speed and redirect energy, allowing sediment to settle. Their porous structure allows water to pass through, preventing erosion.  
+How it meets the restrictions: They are cheap, natural, and require few helpers. They do not alter the tide or require heavy machinery, making them sustainable and cost-effective.
+
+=== Q237 ===
+How it works: Use a series of flexible, woven reed barriers placed perpendicular to the coast. These barriers trap mud during high tide and allow water to pass during low tide, slowing sediment loss.  
+Why it works: The reeds absorb wave energy, reducing erosion, while trapping mud during high tide. The flexible design allows for tidal movement without damaging the structure.  
+How it meets the restrictions: Reed barriers are cheap, natural, and require minimal maintenance. They can be built with available materials and deployed with many helpers.
+
+=== Q238 ===
+How it works: Permeable rows of stakes or brushwood are planted along the coast, allowing tidal mud to pass through while slowing wave energy.  
+Why it works: The rows slow waves, reducing their strength and preventing mud from being carried away. The mud deposits gradually between the rows, building up the land over time.  
+How it meets the restrictions: Uses cheap natural materials and requires many helpers for planting. It doesn’t block water or require dredging, making it cost-effective and sustainable.
+
+=== Q239 ===
+How it works: Permeable rows of stakes or brushwood are planted along the coast, allowing tidal water to flow through while slowing wave energy. This gradual growth of the land occurs as mud deposits accumulate in the spaces between the stakes.
+
+Why it works: The permeable structure weakens the waves without blocking the water, reducing erosion. The deposited mud helps build up the land, counteracting the loss from the tide and waves.
+
+How it meets the restrictions: It uses cheap natural materials and requires many helpers for installation, aligning with the problem's constraints.
+
+=== Q240 ===
+How it works: Use flexible, natural materials like woven reeds or grass mats to create a living barrier along the coast. These materials are placed in rows, anchored to the seabed, and allowed to grow. As waves hit, the mats absorb and slow the water, reducing erosion.
+
+Why it works: The natural materials dissipate wave energy and trap sediment, slowing the loss of land. The living barrier grows over time, reinforcing itself and adapting to changing conditions.
+
+How it meets the restrictions: It uses cheap, natural materials and requires few helpers. It doesn’t involve heavy machinery or concrete, making it environmentally friendly and sustainable.

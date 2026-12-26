@@ -1,0 +1,82 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U39
+
+PROBLEM
+A mooring line holds a small raft. The line must be short and stiff in daily use, so that the raft stays in place. A few times a year a violent jerk occurs which tears any stiff line, because it cannot give way. An elastic line would absorb the jerk but lets the raft drift every day, and it throws the raft back like a slingshot. A thicker line does not fit through the eye. Ropes and cords of any sort may be used and worked in any way.
+
+PASS CRITERIA
+Required: lay part of the strong line in folds or loops, fastened together with weaker threads/stitches; these are strong enough for daily loads, so the line is short and stiff; in a jerk the weak ones break one after another before the main line, releasing length and using up energy; the main line stays whole.
+
+FAILS IF
+Thicker or simply elastic line; a single weak link that breaks and frees the raft; all extra length released with no resistance.
+
+=== Q109 ===
+How it works: A composite rope made of alternating stiff and elastic segments is used. Stiff segments provide the necessary shortness and stiffness for daily use, while elastic segments absorb sudden jerks.  
+Why it works: The stiff segments maintain the line's rigidity under normal conditions, and the elastic segments allow for energy absorption during violent jerks, preventing tearing.  
+How it meets the restrictions: The composite design fits through the eye, is made from ropes and cords, and balances stiffness and elasticity as required.
+
+=== Q110 ===
+How it works: A composite rope made of stiff fibers for daily use and elastic fibers for stress absorption is used. The stiff fibers maintain the line's short, stiff length, while the elastic fibers allow for controlled stretching during jerks.
+
+Why it works: The stiff fibers provide the necessary rigidity for daily use, keeping the raft in place. The elastic fibers absorb the sudden jerk, preventing tearing and allowing the raft to drift slightly, similar to a slingshot effect.
+
+How it meets the restrictions: The composite rope is short and stiff for daily use, fits through the eye, and uses standard ropes and cords. The elastic component allows for stress absorption without compromising the line's integrity.
+
+=== Q111 ===
+How it works: A composite line made of alternating stiff and elastic sections, tied in loops with weak knots, is used.  
+Why it works: The stiff sections provide strength and stiffness for daily use, while the elastic sections absorb sudden jerks without breaking. The weak knots allow controlled failure during a jerk, releasing sections gradually.  
+How it meets the restrictions: The line is short and stiff daily, elastic for shocks, and can be tied in loops without needing thick or specialized materials.
+
+=== Q112 ===
+How it works: A series of thin, elastic threads are woven into a stiff main line, with each thread tied with a weak knot that breaks under stress.  
+Why it works: The weak knots absorb the violent jerk, preventing the main line from tearing, while the stiff main line remains rigid for daily use.  
+How it meets the restrictions: The main line is short and stiff, the knots break before the main line, and the design allows the line to fit through the eye.
+
+=== Q113 ===
+How it works: A composite rope made of stiff fibers for daily use and elastic fibers for shock absorption is woven in alternating layers.  
+Why it works: The stiff layers maintain shortness and stiffness for daily use, while the elastic layers absorb sudden jerks without breaking.  
+How it meets the restrictions: The composite rope is thin enough to fit through the eye, combines stiffness and elasticity, and uses standard ropes and cords.
+
+=== Q114 ===
+How it works: A segmented mooring line made of multiple elastic sections connected by weak knots, designed to absorb sudden jerks without breaking.  
+Why it works: The knots allow controlled failure during violent jerks, absorbing energy and preventing the line from snapping. The elastic sections provide stiffness for daily use and flexibility for sudden forces.  
+How it meets the restrictions: The line remains short and stiff under normal conditions, fits through the eye, and uses standard rope materials.
+
+=== Q115 ===
+How it works: A composite line made of a stiff core surrounded by a flexible, elastic outer layer. The core provides stiffness for daily use, while the outer layer absorbs sudden jerks.  
+Why it works: The stiff core maintains the required shortness and stiffness, while the elastic layer allows controlled energy absorption during jerks, preventing tearing.  
+How it meets the restrictions: The core ensures the line remains short and stiff daily. The elastic layer handles violent jerks without breaking, and the composite structure fits through the eye.
+
+=== Q116 ===
+How it works: A composite rope made of stiff fibers for daily use and elastic fibers for the jerk is used. The stiff fibers maintain the line's short, stiff length daily, while the elastic fibers absorb the jerk.  
+Why it works: The stiff fibers provide the necessary rigidity for daily use, keeping the raft in place. The elastic fibers allow the line to stretch during a violent jerk, preventing tearing and absorbing the force.  
+How it meets the restrictions: The composite rope is short and stiff for daily use, fits through the eye, and uses standard ropes and cords. The elastic fibers handle the jerk without compromising the line's structure.
+
+=== Q117 ===
+How it works: A series of short, stiff segments connected by weak knots, mimicking the abalone shell's structure, are used as the mooring line. Each segment acts as a loop, with knots that break under stress, allowing the line to absorb the jerk without tearing.
+
+Why it works: The weak knots break before the main line, distributing the force and preventing tearing. The stiff segments keep the line short and rigid daily, while the knots allow controlled energy absorption during jerks.
+
+How it meets the restrictions: The line remains short and stiff for daily use. The weak knots allow it to absorb violent jerks without breaking, and it can be tied and worked as required.
+
+=== Q118 ===
+How it works: A composite rope with alternating stiff segments and elastic sections, designed to mimic the abalone shell's structure. Stiff segments provide daily rigidity, while elastic sections absorb sudden jerks.  
+Why it works: The stiff segments maintain the raft's position under normal conditions, and the elastic sections allow the rope to stretch during violent jerks, preventing tearing.  
+How it meets the restrictions: The rope is thin enough to fit through the eye, combines stiffness and elasticity, and uses a controlled failure mechanism to absorb force without breaking.
+
+=== Q119 ===
+How it works: A composite line made of alternating stiff and elastic segments, tied in loops with weak knots, is used.  
+Why it works: The stiff segments provide daily rigidity, while the elastic segments absorb sudden jerks by unfolding loops and releasing stored energy.  
+How it meets the restrictions: The line remains short and stiff daily, elastic segments handle violent jerks without breaking, and the structure allows it to pass through the eye without thickening.
+
+=== Q120 ===
+How it works: A series of interconnected, elastic fibers are woven into a continuous thread with periodic, tensioned segments that act like knots.  
+Why it works: The segments provide stiffness during normal use but absorb sudden jerks by allowing controlled deformation, similar to the abalone thread's loops and knots.  
+How it meets the restrictions: The thread remains continuous and fits through the eye, combining stiffness for daily use with elasticity to withstand jerks without breaking.

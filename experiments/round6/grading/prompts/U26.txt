@@ -1,0 +1,82 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U26
+
+PROBLEM
+A long flexible robot arm hangs from a balloon and is to fasten itself to a lamp post somewhere within its reach. There is no camera and no distance sensor, and the position of the post is unknown. The only sensors are contact pads along the arm. The arm can bend toward any side at every point. Hooks, magnets and glue are ruled out, and the arm must hold on to the smooth post even in wind.
+
+PASS CRITERIA
+Required: the arm sweeps through space in circles or other systematic search movement until a pad touches the post; contact triggers bending toward the touched side; further contacts continue the bending, so that the arm winds around the post and holds. Winding or wrapping around the post is enough; the number of turns need not be stated.
+
+FAILS IF
+Camera, distance sensor, hooks, magnets, glue; grasping with no search movement; only pressing against the post.
+
+=== Q373 ===
+How it works: The arm uses a sweeping search movement to locate the post, curving around it with a firm hold in the wind. Contact pads detect touch, signaling the arm to adjust.  
+Why it works: The sweeping movement ensures the arm finds the post, while the firm hold and curvature provide stability against wind. Contact pads allow tactile feedback without sensors.  
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends freely, uses no hooks, magnets, or glue, and maintains a grip on the smooth post.
+
+=== Q374 ===
+How it works: The arm performs a sweeping search movement, using contact pads to detect the post. When a pad touches the post, the arm curves around it, creating a firm hold.  
+Why it works: The search movement ensures the arm finds the post, and the curvature provides a secure grip. The contact pads signal the touch, triggering the bend.  
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends naturally, avoiding hooks or adhesives, and the curvature ensures a firm hold in wind.
+
+=== Q375 ===
+How it works: The arm is equipped with adjustable tension springs at intervals. As the arm moves, the springs adjust to maintain contact with the post. When the arm reaches the post, the springs lock into place, securing the arm.
+
+Why it works: The springs provide the necessary force to hold the arm against the smooth post, even with wind. The adjustable tension allows the arm to adapt to the post's position and surface.
+
+How it meets the restrictions: No external sensors or cameras are needed. The springs allow bending and adjust to the post's location. The mechanical grip holds securely without using hooks, magnets, or glue.
+
+=== Q376 ===
+How it works: The robot arm uses tactile sensors to detect contact with the lamp post. Once contact is made, it adjusts its bending to wrap around the post, using the flexibility of the arm to secure itself.  
+Why it works: The arm's ability to bend and adjust allows it to find and grip the post through touch, ensuring a firm hold even in wind.  
+How it meets the restrictions: No external sensors or tools are used, and the arm's flexibility allows it to reach and secure the post without hooks, magnets, or glue.
+
+=== Q377 ===
+How it works: The arm uses tactile sensors to detect the lamp post. It moves randomly, adjusting its shape to find the post. Once contact is made, it curls around the post using its flexibility.
+
+Why it works: The arm's ability to bend and adjust allows it to navigate toward the post. Tactile feedback helps it identify the post's location, and curling around it provides a secure grip.
+
+How it meets the restrictions: No cameras or sensors beyond tactile pads. It uses natural flexibility to wrap around the post, avoiding hooks, magnets, or glue. The grip is strong enough to hold in wind.
+
+=== Q378 ===
+How it works: The arm performs a sweeping search movement, using contact pads to detect the post. Once contact is made, the arm curves around the post, using the contact signal to guide the bend.  
+Why it works: The search movement ensures the arm finds the post through tactile feedback. The curvature creates a firm hold, and the contact pad signal stops the search, directing the arm to wrap securely.  
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends naturally, avoiding hooks or glue. The wrap provides a firm hold in wind.
+
+=== Q379 ===
+How it works: The arm uses a series of weighted, spring-loaded clamps along its length. When the arm reaches the lamp post, the clamps engage by spring force, gripping the post securely.  
+Why it works: The clamps provide a firm, adjustable grip that adapts to the post's shape, ensuring stability even in wind. The spring mechanism allows for automatic engagement without external power.  
+How it meets the restrictions: No cameras or sensors are needed. Clamps are contact-based, compliant with no glue or hooks. The design is flexible and self-adjusting, allowing the arm to reach the post autonomously.
+
+=== Q380 ===
+How it works: The arm uses a sweeping search movement to locate the post, curving around it with a firm hold in the wind. Contact pads detect touch, signaling the arm to adjust its position.  
+Why it works: The sweeping movement ensures the arm finds the post, while the firm hold maintains grip despite wind. Contact pads provide feedback without needing cameras or sensors.  
+How it meets the restrictions: No hooks, magnets, or glue are used. The arm bends freely and uses only contact pads for sensing, adhering to all constraints.
+
+=== Q381 ===
+How it works: The arm uses a series of tensioned elastic segments that adjust to the post's position. As the arm moves, the elastic segments stretch and contract to maintain contact with the post.  
+Why it works: The elasticity allows the arm to conform to the post's shape and maintain grip despite wind and movement. The segments distribute force evenly, ensuring a secure hold.  
+How it meets the restrictions: No external sensors or attachments are needed. The elastic material allows for flexibility and adaptability, and the design avoids the use of hooks, magnets, or glue.
+
+=== Q382 ===
+How it works: The arm uses a sweeping search movement to locate the post, curving around it with a firm hold in the wind. Contact pads detect touch, signaling the arm to adjust.  
+Why it works: The sweeping movement ensures the arm finds the post, while the firm hold and curvature provide stability against wind. Contact pads allow tactile feedback without sensors.  
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends freely, uses no hooks or adhesives, and maintains a secure grip on the smooth post.
+
+=== Q383 ===
+How it works: The robot arm uses a series of contact sensors to detect when it touches the lamp post. Once contact is made, it adjusts its shape to wrap around the post using a series of controlled bends, similar to a vine finding a support.  
+Why it works: The sensors allow the arm to locate the post, and the flexibility enables it to wrap around it. The wrapping provides a secure grip, holding fast even in wind.  
+How it meets the restrictions: No cameras or sensors beyond the contact pads, no external attachments, and the wrapping mechanism ensures a firm hold on the smooth post.
+
+=== Q384 ===
+How it works: The arm performs a sweeping search movement, using contact pads to detect the post. Once contact is made, the arm curves around the post, using the contact signal to guide the bend.  
+Why it works: The sweeping movement ensures the arm finds the post through tactile feedback. Once contact is detected, the curvature creates a firm hold, leveraging the post's smooth surface for friction.  
+How it meets the restrictions: No cameras or sensors beyond contact pads. The arm bends naturally, avoiding hooks or adhesives, and the curvature provides a secure grip even in wind.

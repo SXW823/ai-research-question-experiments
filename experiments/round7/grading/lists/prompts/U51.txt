@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U51
+
+SOURCE TEXT
+My first lesson with the blind piano tuner. "Forget whether it is high or low," he said. "Strike both strings together. What do you hear?" I heard a tone that went wow, wow, wow, as if someone were opening and closing a door. "Now I tighten it." The wow became slower, like a tired swing, one, then a long nothing, then another. "And now?" The tone stood in the room, calm and straight. "Finished," he said. "You do not listen to the strings. You listen to the quarrel between them."
+
+PROBLEM
+Two sirens on two ships should have exactly the same pitch. They sound at about 440 vibrations per second, and the difference must be less than one vibration in five seconds. An assistant with ordinary hearing stands between them and can turn a screw on one of the sirens, which changes its pitch slightly. There are no measuring instruments, no computer, no tuning device, only a wristwatch. If the sirens sound one after the other, nobody can hear such a small difference.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: sound both sirens at the same time; the listener hears the loudness swelling and fading (beats), whose rate is equal to the difference in frequency; turn the screw until the swelling becomes slower and there are more than five seconds between beats, or it disappears.
+
+FAILS IF
+Comparison one after the other; measuring instruments; judging the pitch by feeling; beats interpreted wrongly (faster means closer).
+
+KEY ELEMENTS
+1. more than five seconds between two swells
+2. swelling and fading of the common tone
+3. both sirens sounding at the same time
+
+--- LISTS ---
+
+=== Q1111 ===
+1. Adjust one siren's pitch until beats between sirens become steady.  
+2. Use a wristwatch to time the beat interval accurately.  
+3. Listen for the rhythmic pattern of the beats between the sirens.  
+4. Turn the screw on the siren to change its pitch incrementally.
+
+=== Q1112 ===
+1. Use a wristwatch to time the interval between siren sounds.  
+2. Adjust the screw on one siren to change its pitch slightly.  
+3. Listen for the beat frequency between the two sirens.  
+4. Ensure the pitch difference is less than one vibration in five seconds.
+
+=== Q1113 ===
+1. Use a wristwatch to time five seconds between siren sounds.  
+2. Adjust the screw on one siren to match the other's pitch.  
+3. Listen for changes in the combined sound frequency.  
+4. Ensure both sirens are equidistant from the listener.
+
+=== Q1114 ===
+1. Use a wristwatch to time the siren beats precisely.  
+2. Adjust the screw on one siren to change its pitch slowly.  
+3. Listen for the beat pattern between the two sirens.  
+4. Stop adjusting when the beat interval matches the watch's timing.
+
+=== Q1115 ===
+1. Use a screw to adjust the pitch of one siren manually.  
+2. Measure time intervals with a wristwatch to check synchronization.  
+3. Listen for pitch differences by comparing sound waves.  
+4. Ensure both sirens produce the same frequency through iterative adjustments.
+
+=== Q1116 ===
+1. Use a watch to time the interval between siren sounds.  
+2. Adjust the siren's screw to change its pitch slightly.  
+3. Listen for a beat frequency between the two sirens.  
+4. Stop adjusting when the beat frequency is less than one per five seconds.
+
+=== Q1117 ===
+1. Use a wristwatch to time the interval between siren sounds.  
+2. Adjust the screw on one siren to change its pitch slightly.  
+3. Listen for the beat frequency between the two sirens.  
+4. Ensure the pitch difference is less than one vibration in five seconds.
+
+=== Q1118 ===
+1. Use a wristwatch to time the siren vibrations precisely.  
+2. Adjust the screw on one siren to change its pitch gradually.  
+3. Compare the two sirens' sounds by listening for rhythmic differences.  
+4. Repeat the adjustment until the siren tones align in rhythm.
+
+=== Q1119 ===
+1. Adjust one siren's pitch until beats between sirens become steady.  
+2. Use a wristwatch to time the beat interval accurately.  
+3. Listen for the rhythmic pattern of the combined sound.  
+4. Turn the screw on the siren to change its frequency gradually.
+
+=== Q1120 ===
+1. Use a wristwatch to time the interval between siren sounds.  
+2. Adjust the screw on one siren to change its pitch slightly.  
+3. Listen for the beat frequency between the two sirens.  
+4. Stop adjusting when the beat frequency is less than one vibration per five seconds.
+
+=== Q1121 ===
+1. Adjust siren pitch until beat frequency stabilizes.  
+2. Use wristwatch to time and measure beat intervals.  
+3. Listen for consistent, steady beat pattern.  
+4. Turn screw on siren to fine-tune pitch manually.
+
+=== Q1122 ===
+1. Use a screw to adjust the pitch of one siren manually.  
+2. Measure time intervals with a wristwatch to check synchronization.  
+3. Listen for pitch differences by comparing sound waves visually.  
+4. Ensure both sirens are equidistant from the listener for accurate hearing.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1123 ===
+The key mechanism involves listening to the interaction between two sounds. By adjusting one sound until the beats between them become steady, you align their frequencies, ensuring they match. This works because steady beats indicate synchronized frequencies.
+
+=== Q1124 ===
+The key mechanism involves listening to the interaction between two sounds. By adjusting one sound until the beats between them become steady, you align their frequencies, ensuring they match. This works because steady beats indicate equal frequencies.
+
+=== Q1125 ===
+The key mechanism involves listening to the interaction between two sounds. By adjusting one sound until the beats between them become steady, you align their pitches. This works because steady beats indicate matching frequencies.

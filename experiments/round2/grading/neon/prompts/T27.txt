@@ -1,0 +1,101 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T27
+
+PROBLEM
+A depot sends out robots to collect fallen fruit in an orchard. On some days there is plenty, on others almost nothing, and this changes from hour to hour. Every trip costs battery power, so few should go out when little is to be found. The depot has no contact with the robots outside, no camera and no weather or harvest data. It can only control when the next robot leaves, and it notices whenever a robot comes back.
+
+PASS REQUIRES
+Tie the departure rate to the rate of robots returning (loaded): many quick returns lead to more departures, few returns lead to fewer; possibly with a small minimum rate to keep testing. Whether robots return loaded need not be mentioned. Using the length of the trips (short trips: send more; long trips: send fewer) also passes.
+
+FAILS IF
+Fixed schedule, communication with robots outside, forecasts, cameras; reaction in the wrong direction (send more when few return).
+
+=== N331 ===
+How it works: The depot uses the return of robots to trigger departures. When a robot returns with fruit, it signals the next robot to leave.  
+Why it works: This ensures robots only leave when there is available fruit, as signaled by returning robots, optimizing battery use.  
+How it meets the restrictions: No external data or cameras are used. The depot only controls departure times based on robot returns, adhering to its limitations.
+
+=== N332 ===
+How it works: The depot uses a feedback loop where it waits for a robot to return with a load. If a robot returns empty, the depot delays the next robot until more fruit is likely available.  
+Why it works: This adapts to real-time conditions, ensuring robots only go out when fruit is present, minimizing battery use.  
+How it meets the restrictions: No external data or cameras are needed; the depot only controls departure times and notices returns.
+
+=== N333 ===
+How it works: Robots use light sensors to detect fruit density. When a robot returns, it shares data with the depot via a secure, low-power signal. The depot learns fruit patterns and schedules the next robot trip based on previous returns.
+
+Why it works: Robots adapt to local conditions, and the depot learns from past data to optimize trips, minimizing battery use when fruit is scarce.
+
+How it meets the restrictions: No external communication, no cameras, no external data. Robots operate autonomously, sharing only necessary return data.
+
+=== N334 ===
+How it works: Robots use onboard sensors to detect fruit density and adjust their trips based on previous data.  
+Why it works: Sensors learn patterns over time, allowing robots to optimize trips for fruit availability.  
+How it meets the restrictions: No external communication, no cameras, relies only on internal sensing and scheduling.
+
+=== N335 ===
+How it works: The depot uses the return of robots to trigger departures. When a robot returns with fruit, it signals the next robot to leave.  
+Why it works: This ensures robots only leave when there is a reason to go out, increasing efficiency by matching departures with available fruit.  
+How it meets the restrictions: No external data or communication is used, only the return event triggers departures, adhering to the depot's limitations.
+
+=== N336 ===
+How it works: The depot uses a timer-based system where robots leave at regular intervals. When a robot returns, it resets the timer. If no fruit is found, the next robot is delayed.  
+Why it works: This system adapts to real-time feedback, reducing unnecessary trips when no fruit is found. It learns from past returns to optimize future schedules.  
+How it meets the restrictions: No external data or cameras are used. The depot only controls departure times and responds to return signals, adhering to its constraints.
+
+=== N337 ===
+How it works: The depot uses the return of robots to trigger departures. When a robot returns with fruit, it signals the next robot to leave.  
+Why it works: This ensures robots only leave when there is a confirmed supply of fruit, minimizing battery use.  
+How it meets the restrictions: No external data or communication is needed. The system relies solely on robot returns to decide when to send more, adhering to the depot's limitations.
+
+=== N338 ===
+How it works: Robots use a simple counter. When a robot returns, it increments the counter. If the counter reaches a threshold, a new robot is sent out.  
+Why it works: The counter ensures robots are sent only when enough fruit has been collected, reducing unnecessary trips.  
+How it meets the restrictions: No external data or communication is needed. Robots operate independently, using only their return status to decide future trips.
+
+=== N339 ===
+How it works: The depot uses a feedback loop where robots return with collected fruit. When a robot returns with fruit, the depot immediately sends the next robot out. If no robot returns with fruit, the depot waits before sending another.
+
+Why it works: This ensures robots only go out when there is a chance of finding fruit, as the depot waits for confirmation of success before sending more. It adapts to changing conditions by responding to actual returns.
+
+How it meets the restrictions: No external data or cameras are used. The depot only controls when robots leave and notices returns, adhering to its limited capabilities.
+
+=== N340 ===
+How it works: The depot uses a timer and sensor feedback system. Robots leave at intervals, and upon return, they trigger a timer to schedule the next departure. If a robot returns early, it resets the timer.  
+Why it works: The system adapts to return times, optimizing trips based on actual return data, reducing unnecessary trips when little is found.  
+How it meets the restrictions: No external data or cameras are used. The depot only controls departure times and responds to robot returns, adhering to its constraints.
+
+=== N341 ===
+How it works: Robots use a simple light sensor to detect fruit. When a robot returns, it turns on a bright light, signaling others to follow.  
+Why it works: The light indicates a fruitful area, guiding robots to where fruit is present.  
+How it meets the restrictions: No external data, no cameras, and no battery waste since robots only leave when signaled by returning ones.
+
+=== N342 ===
+How it works: Robots use onboard sensors to detect fruit density. When returning, they share data via a secure, low-power network to a central hub. The hub analyzes this data to decide the next departure time.
+
+Why it works: Real-time data from robots optimizes scheduling, reducing unnecessary trips. This ensures robots only leave when fruit is available, saving battery and resources.
+
+How it meets the restrictions: No external cameras or data sources. Robots self-report and communicate only with the hub, adhering to the depot's control limits.
+
+=== N343 ===
+How it works: The depot uses a feedback loop where it waits for a robot to return with a load. If a robot returns empty, the depot delays the next robot until more fruit is likely available.  
+Why it works: This adapts to real-time conditions, ensuring robots only go out when fruit is present, saving battery power.  
+How it meets the restrictions: No external data or cameras are used; the depot only controls departure times and notices returns.
+
+=== N344 ===
+How it works: Robots wait until a previous one returns with fruit. If it returns with fruit, more robots leave immediately. If not, robots wait longer, conserving battery.
+
+Why it works: Like ants in Text 1, robots use feedback from returns to decide when to send more, optimizing for fruit availability.
+
+How it meets the restrictions: No external data, no cameras, only controls next robot's departure and notices returns.
+
+=== N345 ===
+How it works: Robots wait until a robot returns with fruit. If fruit is found, more robots leave immediately. If none return with fruit, robots stay inactive.  
+Why it works: This mimics ant behavior in Text 1, where ants only leave when seeds are available. It uses returned data to decide future trips, avoiding waste.  
+How it meets the restrictions: No external data, no cameras, no communication. Only controls next robot based on return signals.

@@ -1,0 +1,90 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U15
+
+PROBLEM
+An instrument box in the desert contains electronics that constantly give off heat. On hot afternoons it must get rid of a lot of heat, but on icy nights it must lose as little as possible. The box is well insulated, and a liquid circulates through the electronics by means of a small pump that must always run. Fans, heaters, refrigerating machines and movable covers are not allowed. Pipes, simple mechanical fittings and sheet metal of any size are available.
+
+PASS CRITERIA
+Required: mount the bare metal sheet outside the insulation as a radiator; a thermostat valve or any other automatic temperature-controlled valve or flow control sends the liquid through it when it is hot and bypasses it or throttles flow when it is cold, so that it loses little heat.
+
+FAILS IF
+Fans, heaters, refrigeration, covers; radiator with permanently constant flow; merely more or less insulation.
+
+=== Q0541 ===
+How it works: A variable speed pump circulates a cooling liquid through heat exchanger tubes attached to the electronics. The pump adjusts flow based on temperature, transferring excess heat to the environment. Thermally conductive sheet metal encloses the box to minimize night-time heat loss.
+
+Why it works: The heat exchanger tubes efficiently transfer heat from electronics to the liquid, which is then dissipated. The variable speed pump ensures optimal cooling during the day and minimal flow at night, reducing heat loss.
+
+How it meets the restrictions: Uses only allowed components (pump, heat exchanger, sheet metal). No fans, heaters, or movable covers. Circulates liquid without violating constraints.
+
+=== Q0542 ===
+How it works: A heat exchanger is installed inside the box, using the circulating liquid to transfer heat from the electronics to the surrounding environment.  
+Why it works: The heat exchanger efficiently transfers excess heat from the electronics to the cooler ambient air, maintaining a stable temperature.  
+How it meets the restrictions: It uses only liquid circulation and no fans, heaters, or movable covers, adhering to the allowed components.
+
+=== Q0543 ===
+How it works: A heat exchanger is installed inside the electronics, with circulating liquid coolant pumped through tubes. Valves control coolant flow based on temperature sensors, directing more coolant during heat waves and less during cold nights.  
+Why it works: The coolant absorbs heat from electronics, transferring it away via the heat exchanger. Valves adjust flow to match environmental needs, maintaining optimal temperature.  
+How it meets the restrictions: Uses liquid coolant, pipes, and valves—no fans, heaters, or movable covers. Insulated housing minimizes heat loss, and the pump always runs.
+
+=== Q0544 ===
+How it works: A heat exchanger made of sheet metal pipes is installed inside the box. The liquid circulating through the electronics passes through the heat exchanger, transferring heat to the pipes. The pipes are then exposed to the cold desert night air, allowing heat to dissipate.
+
+Why it works: The heat exchanger efficiently transfers heat from the electronics to the pipes, which radiate it into the cold environment at night. During the day, the pipes remain cool, minimizing heat loss.
+
+How it meets the restrictions: Uses only sheet metal and pipes, no fans, heaters, or movable covers. The small pump is always running, and the system operates without violating any constraints.
+
+=== Q0545 ===
+How it works: A bare metal sheet is placed outside the insulation, connected to a thermostat valve that regulates liquid flow into the sheet. When hot, the valve opens, allowing liquid to cool the sheet, which transfers heat away from the box. When cold, the valve closes, bypassing the sheet to minimize heat loss.
+
+Why it works: The metal sheet efficiently conducts heat, and the thermostat controls liquid flow to match temperature needs. The liquid circulation and sheet metal comply with allowed materials.
+
+How it meets the restrictions: Uses only allowed materials (sheet metal, liquid, thermostat valve), no fans, heaters, or movable covers.
+
+=== Q0546 ===
+How it works: A thermostat controls a pump to circulate a thermally conductive fluid through a heat exchanger, transferring heat to the environment.  
+Why it works: The heat exchanger efficiently transfers excess heat from electronics to the environment when needed, while the thermostat minimizes fluid flow during cold nights.  
+How it meets the restrictions: Uses only a pump, fluid, and heat exchanger; no fans, heaters, or movable covers. All components are allowed.
+
+=== Q0547 ===
+How it works: A heat exchanger transfers excess heat from electronics to the environment, with a thermally conductive fluid circulating through the system. A valve system controls fluid flow based on temperature, directing more flow during hot afternoons and less during cold nights.  
+Why it works: The heat exchanger efficiently dissipates heat when needed, while the valve system optimizes fluid flow to match environmental conditions, maintaining optimal temperatures.  
+How it meets the restrictions: Uses only allowed components—heat exchanger, fluid, and valve system—without fans, heaters, or movable covers.
+
+=== Q0548 ===
+How it works: A circulating liquid cooling system flows through the electronics via a pump, adjusting flow rate based on temperature sensors. The liquid absorbs heat and transfers it to a heat exchanger, where it releases heat to the environment.
+
+Why it works: The system efficiently manages heat by increasing cooling during the day and reducing flow at night, matching the heat dissipation needs of the electronics.
+
+How it meets the restrictions: Uses only a pump, liquid circulation, and heat exchanger, avoiding fans, refrigeration, and movable covers. All components are allowed under the given constraints.
+
+=== Q0549 ===
+How it works: A thermally conductive fluid circulates through the electronics, with valves controlling flow and temperature sensors triggering valve adjustments. Heat exchanger tubes transfer heat away during the day.  
+Why it works: The fluid efficiently conducts and transfers heat, allowing precise cooling during the day and minimal heat loss at night. Valves and sensors adapt to conditions without extra power.  
+How it meets the restrictions: Uses only liquid, pipes, and valves; no fans, heaters, or movable covers.
+
+=== Q0550 ===
+How it works: A heat exchanger is installed inside the box, using the circulating liquid to absorb and transfer heat away from the electronics. The liquid is cooled by a refrigerant circuit that operates during the night when temperatures are low.  
+Why it works: The heat exchanger efficiently transfers heat from the electronics to the refrigerant, which is then cooled at night, allowing the system to reject heat during the day and retain it at night.  
+How it meets the restrictions: It uses only liquid circulation and a pump, no fans, heaters, or movable covers, and fits within the box's insulation.
+
+=== Q0551 ===
+How it works: A bare metal sheet is placed outside the insulation, connected to a thermostat valve that regulates liquid flow into the sheet. When it's hot, the valve lets liquid in, cooling the sheet and transferring heat away. When it's cold, the valve bypasses the sheet, minimizing heat loss.
+
+Why it works: The metal sheet efficiently conducts heat. The thermostat controls liquid flow, adjusting cooling based on temperature. The liquid circulation system removes excess heat without using fans or refrigeration.
+
+How it meets the restrictions: Uses only sheet metal, pipes, and a thermostat valve. No fans, heaters, or movable covers. Liquid circulation is achieved without violating constraints.
+
+=== Q0552 ===
+How it works: A thermostat valve controls liquid flow through a bare metal sheet outside the insulation. On hot days, the valve opens, allowing liquid to cool the sheet and dissipate heat. On cold nights, the valve bypasses the sheet, minimizing heat loss.  
+Why it works: The metal sheet efficiently conducts heat. When cooled, it absorbs excess heat from the electronics, transferring it to the environment. In cold conditions, bypassing the sheet reduces heat loss.  
+How it meets the restrictions: Uses only a thermostat valve, liquid, and sheet metal. No fans, heaters, or movable covers. Circulates liquid continuously with a pump.

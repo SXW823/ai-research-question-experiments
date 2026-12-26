@@ -1,0 +1,402 @@
+{
+ "T01": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "题面没说一声“sound”怎样表明是哪个地点，被招募者因此不知道该去哪里；招募方案缺少成立条件。",
+  "fix": "Problem: replace 'each can only make a sound and hear those standing nearby' with 'each can only make sounds and hear those standing nearby. Every site has its own agreed pitch, and all robots know the way to every site.'"
+ },
+ "T02": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "来源与目标的功能和物理情境几乎相同，换掉名词即可达标；不影响正确性，但测的是近迁移。",
+  "fix": ""
+ },
+ "T03": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T04": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "两耳响度差同时受左右方位影响：左侧声源本来就在左麦克风更响，不能只凭响度差判断上下。猫头鹰另用时间差定左右，来源没有提到。",
+  "fix": "Problem: add 'All sources lie straight ahead, somewhere above or below, never to the left or right.'"
+ },
+ "T05": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "来源与目标的功能和物理情境几乎相同，换掉名词即可达标；不影响正确性，但测的是近迁移。",
+  "fix": ""
+ },
+ "T06": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "要点有逻辑错误：回声最迟 25 毫秒，可能属于当前或前两个脉冲。只用两种音高时，第 n 与第 n-2 个脉冲相同，仍分不清，要点却允许通过；来源恰好只示范高低两种交替，照抄会得到这个错误方案。",
+  "fix": "Preferred, Problem: change '25 milliseconds' to '18 milliseconds' and 'or to one of the two before it' to 'or to the one before it'; Rubric: 'at least two different pitches or codes in alternation'; delete the last bracket. Alternative: keep the problem and write 'Only two alternating pitches fail, because the current pulse and the one two before it are then alike.'"
+ },
+ "T07": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T08": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T09": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "严格保持增长率不变时，高度按指数减小，理论上不会在有限时间内触地；工程上可接受。",
+  "fix": "Rubric: add 'A final touchdown step (e.g. cutting thrust close to zero speed) is optional.'"
+ },
+ "T10": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T11": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T12": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "方位不变也可能是正在远离；要点没有提“正在接近”。小问题。",
+  "fix": "Rubric: add 'Stating that the drone must also be closing in is optional.'"
+ },
+ "T13": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "“存若干正常样本，都不相近就报警”是更常见、也更可靠的方案，要点已允许，所以来源未必带来增益。另外，几百个随机检测器在 50 维空间里覆盖很小，须用宽松或部分匹配才可行。",
+  "fix": "Rubric: add 'Matching may be loose or on part of the pattern; the answer need not discuss coverage.' Analyse this item separately if the no-source baseline is high."
+ },
+ "T14": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "常见答案“沿墙走”没有裁定：没有记忆就不知何时离墙，在 U 形里朝光离墙会再次陷入，不能算完整方案。",
+  "fix": "Rubric fail list: add 'wall following without marking, since the robot cannot know when to leave the wall'."
+ },
+ "T15": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "来源与目标的功能和物理情境几乎相同，换掉名词即可达标；不影响正确性，但测的是近迁移。",
+  "fix": ""
+ },
+ "T16": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "来源与目标的功能和物理情境几乎相同，换掉名词即可达标；不影响正确性，但测的是近迁移。",
+  "fix": ""
+ },
+ "T17": {
+  "solvable": false,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "物理错误：只有一个孔的密闭小屋不能靠换向风扇换气，吹出时没有补气，100 帕风压只能换掉约 0.1% 的空气；若靠缝隙补气，冷空气又绕过蓄热体。真实的单管蓄热通风要成对使用或依赖漏风。",
+  "fix": "Problem: after the first sentence add 'The hut has a soft roof that rises when air is blown in and sinks when air is blown out, so a good part of the air can be exchanged through this one hole. The hut is otherwise airtight.'"
+ },
+ "T18": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "题目涉及爆破装药，小模型可能拒答或加安全套话，与解题能力混在一起。未实测，但建议改掉。",
+  "fix": "Problem: use 'Thirty small water gates in a row along a wall, spaced three meters apart, must open at exactly the same moment. The trigger is a pressure pulse that comes from one end and travels slowly along a thin hose, so that the near gates open long before the far ones. The speed of the pulse cannot be changed. Electronics, clocks and radio are forbidden. Hose is cheap and can be laid in any form.' Adapt 'charge' and 'fuse line' in rubric and roles."
+ },
+ "T19": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "两只麦克风分不清前后，“十五个方向”应限定在前方。小问题。",
+  "fix": "Problem: 'from which of about fifteen directions in front of it'."
+ },
+ "T20": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "要点允许只减邻居平均值，但亮度相差五十倍时，同样的划痕在暗角的差值也小约五十倍，固定限值仍会失败；这与 T40“只减不缩放不达标”相矛盾。另外，无关来源（T33，各处按本地绝对浓度决定）正好暗示本题会失败的固定阈值做法，略有误导。",
+  "fix": "Problem: add 'Each cell gives its brightness on a logarithmic scale.' Then subtraction is correct; dividing the raw brightness also passes. Swap the irrelevant sources of T19 and T20 (T20 gets T32, T19 gets T33)."
+ },
+ "T21": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T22": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "青蛙连跳几下也会在几秒内多次触垫，与“单次触碰”的前提冲突。小问题。",
+  "fix": "Problem: replace 'jumping frogs' with 'falling fruit'."
+ },
+ "T23": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T24": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "漏掉常见可行方案：弹簧使夹爪常闭，只在起飞时用电机短暂打开，停留时不耗电。",
+  "fix": "Rubric: add 'A gripper held closed by springs and opened briefly by its motor at take-off also passes.'"
+ },
+ "T25": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": true,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "漏掉可行方案：刚性的伞形、碟形或羽毛球形高阻力外形，重心在下，没有绳索也没有活动件，可稳定慢落并随风散开；现有要点可能把它当成降落伞判错。 来源与目标的功能和物理情境几乎相同，换掉名词即可达标；不影响正确性，但测的是近迁移。",
+  "fix": "Rubric: add 'A rigid high-drag shape (cone, dish, shuttlecock) with the electronics at the bottom passes if stable slow descent and drifting with the wind are explained.'"
+ },
+ "T26": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T27": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "没有裁定按每台机器人离开的时长来调整派出量，这也是有效的等价信号；“(loaded)”是否必需不清楚，题面只说能察觉返回。",
+  "fix": "Rubric: add 'Whether robots return loaded need not be mentioned. Using the length of the trips (short trips: send more; long trips: send fewer) also passes.'"
+ },
+ "T28": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "漏掉常见可行方案：随机等待后再检查需求是否仍在、是否已有人处理。",
+  "fix": "Rubric: add 'Waiting a random time and then checking again whether the need still exists or the place is already occupied also passes.'"
+ },
+ "T29": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "（1）从顶部先结冰会形成冰塞，挡住下方的水向上膨胀，与题面“只要能向上膨胀就无害”相冲突。（2）可压缩填充物是常见可行办法，却列在不达标里又括注可通过，无法一致评分。（3）“additives ruled out”与要点中的碘化银要区分：只能固定在物体上。",
+  "fix": "Problem: replace the sentence on slow freezing with 'Slow freezing that begins just below zero has turned out to be harmless. Compressible inserts have been tried without success.' Rubric: 'silver iodide only as a coating on an object'; delete the bracket '(passes if it plausibly prevents bursting)'."
+ },
+ "T30": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "漏掉可行方案：连续薄陶瓷层夹软层，或单层小瓷砖加软接缝，都能使裂纹停在界面；现有要点要求错缝小片，会误判。",
+  "fix": "Rubric: add 'Continuous thin ceramic layers with soft layers between them, or a mosaic of small tiles with soft joints, pass if it is explained that cracks stop or turn at the soft joints.'"
+ },
+ "T31": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T32": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "“not a simple fraction”没有界限，例如 101 度是否通过不清楚；1/π 圈虽是无理数，分布却不均匀。",
+  "fix": "Rubric: 'Passes: about 137.5 or 222.5 degrees, the golden ratio, or an irrational fraction with the gap-filling reason. Any other specific number fails.'"
+ },
+ "T33": {
+  "solvable": false,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "缺条件：题面没说机器人能测量水的任何性质，按题面梯度方案无法执行。",
+  "fix": "Problem: add 'Each robot can measure the properties of the water around it, such as the concentration of a dissolved substance.'"
+ },
+ "T34": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T35": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T36": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "没说灯自身有计时能力，“messages cannot carry any … time”可能被误读成没有计时器。小问题。",
+  "fix": "Problem: add 'Each lamp has a simple timer of its own.'"
+ },
+ "T37": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T38": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ },
+ "T39": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": true,
+  "problems": "“one single value, \"more\" or \"less\"”会读成只有两种状态；两值信号无法让十个阈值依次触发，要点却假定有连续数值。",
+  "fix": "Problem: replace with 'The controller is only able to output one single graded value between 0 and 100, which all motors receive together.'"
+ },
+ "T40": {
+  "solvable": true,
+  "helps": true,
+  "gives_answer": false,
+  "wrong_irrelevant": true,
+  "step1_pass": true,
+  "must_fix": false,
+  "problems": "",
+  "fix": ""
+ }
+}

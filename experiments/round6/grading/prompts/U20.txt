@@ -1,0 +1,84 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U20
+
+PROBLEM
+Thousands of tiny controllers in buildings are attacked again and again by harmful programs sent over the network. Each controller has very little memory, too little to store complete harmful programs, and no connection to a security company. Sometimes a controller survives an attack and knows afterward which program did it. The same program usually returns months later, and then it should be stopped immediately, also in new controllers copied from the old one.
+
+PASS CRITERIA
+Required: after a survived attack store a short identifying feature of the harmful program (a characteristic piece, or a short fingerprint such as a hash), not the whole program, in a list; compare incoming programs with the stored entries; block when one matches; the list is copied to new controllers.
+
+FAILS IF
+Storing complete programs; external security service; merely general behavior monitoring without memory of earlier attackers; list lost when copying.
+
+=== Q049 ===
+How it works: Controllers store short virus snippets from past attacks. When a new harmful program arrives, it is cut up, and if any snippet matches a stored one, the program is blocked.  
+Why it works: The stored snippets act as a "photo album," allowing controllers to recognize and neutralize returning harmful programs by matching fragments.  
+How it meets the restrictions: Controllers use only small snippets, saving memory. No external connections or storage are needed, making it efficient and self-sufficient.
+
+=== Q050 ===
+How it works: Controllers store short viral snippets from past attacks. When a new harmful program arrives, it is cut up and checked against the stored snippets. If a snippet matches, the program is blocked.  
+Why it works: The snippets act as a "photo album" of past threats. By matching new programs to these snippets, controllers can identify and block known harmful programs instantly.  
+How it meets the restrictions: It uses only small snippets, not full programs, saving memory. No external connections are needed, and it works independently on each controller.
+
+=== Q051 ===
+How it works: Controllers use a genetic algorithm to store snippets of known harmful programs. When a new attack occurs, the controller compares the incoming data to its stored snippets. If a match is found, it triggers a countermeasure to neutralize the program.
+
+Why it works: The algorithm efficiently identifies and neutralizes known threats by matching partial data, similar to how bacteria use viral snippets for defense.
+
+How it meets the restrictions: It uses minimal memory to store snippets, avoids external connections, and can quickly respond to known threats without needing updates from a security company.
+
+=== Q052 ===
+How it works: Controllers store short viral snippets from past attacks. When a new harmful program arrives, it is cut up and checked against the stored snippets. If a snippet matches, the program is blocked.  
+Why it works: The snippets act as "immune markers," allowing controllers to recognize and neutralize familiar harmful programs by matching their genetic code.  
+How it meets the restrictions: It uses minimal memory for snippets, no external connections, and doesn’t require storing full programs.
+
+=== Q053 ===
+How it works: Controllers use a genetic algorithm to store snippets of known malicious programs. When a new attack occurs, the controller compares the incoming data to its stored snippets. If a match is found, it triggers a counterattack using a pre-programmed response specific to that threat.
+
+Why it works: The algorithm efficiently identifies and neutralizes known threats by matching snippets, similar to how bacteria use viral snippets for immunity. This allows controllers to adapt to recurring attacks without needing external updates.
+
+How it meets the restrictions: It uses minimal memory for storing snippets and pre-programmed responses, and operates independently without external connections.
+
+=== Q054 ===
+How it works: Use lightweight machine learning models deployed on each controller to detect patterns of malicious programs based on behavior, not full code.  
+Why it works: The models learn from limited data and can identify known malicious patterns, enabling quick detection without storing full programs.  
+How it meets the restrictions: Models are small, use minimal memory, and operate locally, avoiding network connections and external storage needs.
+
+=== Q055 ===
+How it works: Use lightweight machine learning models deployed on each controller to detect patterns of malicious programs based on behavior, not full code.  
+Why it works: The models learn from surviving attacks and can recognize returning threats by analyzing anomalies in network traffic or execution behavior.  
+How it meets the restrictions: Models are small, require no external connections, and use minimal memory to fit on low-resource controllers.
+
+=== Q056 ===
+How it works: Use lightweight hash-based signature detection to identify and block known malicious programs in real-time. Each controller compares incoming data with a constantly updated database of known harmful program hashes.  
+Why it works: Hashes uniquely identify programs, allowing quick comparison without storing full programs. This method is efficient and effective at detecting returning threats.  
+How it works: It uses minimal memory and no external connections, meeting the controllers' memory and connectivity constraints.
+
+=== Q057 ===
+How it works: Controllers store a small characteristic piece of each harmful program. When a new controller is initialized, it receives a list of previously identified harmful programs. If a new controller detects a stored piece, it blocks the program.  
+Why it works: The small characteristic piece allows identification without storing the full program, which is memory-efficient. The list is passed to new controllers, enabling quick detection and blocking.  
+How it meets the restrictions: Controllers use minimal memory for stored pieces, no external connections, and can block programs without needing a security company.
+
+=== Q058 ===
+How it works: Controllers use a genetic algorithm to store snippets of known malicious programs. When a new attack occurs, the controller compares incoming data to its stored snippets. If a match is found, it triggers a counterattack using a pre-programmed response.
+
+Why it works: The algorithm efficiently identifies and neutralizes known threats by matching viral snippets, similar to how bacteria use viral DNA for immunity.
+
+How it meets the restrictions: It uses minimal memory for snippets, avoids external connections, and enables quick response to recurring threats without needing external updates.
+
+=== Q059 ===
+How it works: Controllers store a small characteristic piece of each harmful program. When a new controller is initialized, it receives a list of previously identified harmful programs. If a new controller detects a stored piece, it blocks the program.  
+Why it works: The small characteristic piece allows identification without storing the full program, which is memory-efficient. Detecting and blocking based on known fragments ensures rapid response to recurring threats.  
+How it meets the restrictions: It uses minimal memory by storing only fragments, avoids external connections, and relies on local processing, fitting the controllers' limited capabilities.
+
+=== Q060 ===
+How it works: Controllers store a small characteristic piece of each harmful program. When a new controller is initialized, it receives a list of previously identified harmful programs. If a new controller detects a stored piece, it blocks the program.  
+Why it works: The small characteristic piece allows identification without storing full programs, which is memory-efficient. Detecting and blocking based on known fragments prevents the program from executing.  
+How it meets the restrictions: Controllers use minimal memory for stored fragments, no external connections, and rely on local detection, fitting the constraints.

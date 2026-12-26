@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U30
+
+SOURCE TEXT
+Naturalist's letter to his brother. You ask how a spider that breathes air can live under water for days. She spins a small bell among the weeds and fills it with air which she carries down on her hairy belly. I reckoned that this must last for a few hours. But she stayed below the whole day! While she breathes, new oxygen comes in from the water through the skin of the bubble, without her doing anything. Only because the bubble slowly shrinks must she add a little.
+
+PROBLEM
+A small measuring device on the bottom of a clear lake burns a little fuel and needs oxygen for this for months. A tank with compressed oxygen would be used up in one day, and a hose to the surface, chemicals that release oxygen, and electric splitting of water are ruled out. The lake water contains plenty of dissolved oxygen, but the device cannot use it as long as it is dissolved. The consumption is small and steady.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: an air space (bubble or chamber) in contact with the water, directly or through a gas-permeable membrane; when the device uses up oxygen in the air space, dissolved oxygen passes from the water into it by itself (diffusion). Optional: stating that the surface must be large enough for the consumption, replacing lost nitrogen, preventing shrinking.
+
+FAILS IF
+Compressed tank, hose, chemicals, electrolysis; closed air space with impermeable walls; feeding water directly into the burner.
+
+KEY ELEMENTS
+1. air chamber around the fuel burner
+2. large gas-permeable boundary to the water
+3. dissolved oxygen passing into the air by itself
+
+--- LISTS ---
+
+=== Q0841 ===
+1. Hollow plastic tube to channel air from the surface to the device.  
+2. Bubble-forming device to create and maintain an oxygen-rich air pocket.  
+3. Waterproof seal to prevent air bubble from escaping into water.  
+4. Mechanism to release oxygen from the bubble into the device gradually.
+
+=== Q0842 ===
+1. A bubble filled with oxygen is formed and anchored to the device.  
+2. The bubble slowly releases oxygen through its thin skin.  
+3. The device uses oxygen from the bubble without external fuel.  
+4. The bubble shrinks gradually, ensuring a steady oxygen supply.
+
+=== Q0843 ===
+1. Hollow fiber membrane to extract oxygen from water.  
+2. Semi-permeable membrane to allow oxygen through.  
+3. Continuous flow of water over the membrane.  
+4. Storage chamber to hold the extracted oxygen.
+
+=== Q0844 ===
+1. Hollow plastic tube to channel air from the surface to the device.  
+2. Bubble-forming mechanism to keep air trapped under water.  
+3. Oxygen-permeable membrane to allow oxygen exchange without water entry.  
+4. Regular refilling of air supply from the surface through the tube.
+
+=== Q0845 ===
+1. Oxygen storage tank with pressure regulator  
+2. Submersible pump to circulate water  
+3. Oxygen release mechanism at the device  
+4. Continuous monitoring system for oxygen levels
+
+=== Q0846 ===
+1. Hollow fiber membrane to allow oxygen diffusion from water.  
+2. Semi-permeable membrane to separate oxygen from other gases.  
+3. Continuous water flow over the membrane surface.  
+4. Enclosed chamber to maintain oxygen concentration.
+
+=== Q0847 ===
+1. Oxygen storage tank with porous walls for slow gas release.  
+2. Hollow fiber membrane to diffuse oxygen into water gradually.  
+3. Electric pump to circulate water around the device.  
+4. Timer-controlled valve to regulate oxygen flow continuously.
+
+=== Q0848 ===
+1. Oxygen-filled bubble attached to the device  
+2. Bubble slowly shrinks as oxygen is used  
+3. Oxygen diffuses through bubble skin into water  
+4. Continuous oxygen supply maintains function
+
+=== Q0849 ===
+1. Oxygen gas cylinder mounted on the lake bottom for continuous supply.  
+2. Flexible hose connected to the cylinder and the measuring device.  
+3. Electrolysis unit powered by solar energy to generate oxygen.  
+4. Regular refilling schedule to maintain oxygen levels in the cylinder.
+
+=== Q0850 ===
+1. Oxygen-filled bubble attached to the device.  
+2. Bubble allows oxygen to diffuse into water.  
+3. Oxygen replaces what is consumed over time.  
+4. Bubble shrinks, requiring periodic refilling.
+
+=== Q0851 ===
+1. Hollow fiber membrane to allow oxygen diffusion from water.  
+2. Semi-permeable membrane to separate oxygen from other gases.  
+3. Continuous water flow over the membrane surface.  
+4. Low-energy pump to maintain water movement.
+
+=== Q0852 ===
+1. Airtight chamber to hold oxygen from the lake surface.  
+2. Flexible tube to transport oxygen underwater.  
+3. Mechanism to release oxygen slowly into the chamber.  
+4. System to maintain a steady supply of oxygen from the water.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0853 ===
+A device uses a bubble to carry oxygen underwater. The bubble allows oxygen to slowly diffuse into the water, providing a steady supply over time. This works because oxygen can pass through the bubble's skin into the water, replacing what is used.
+
+=== Q0854 ===
+A device uses a bubble to carry oxygen underwater. The bubble allows oxygen to slowly diffuse into the water, providing a steady supply. This works because oxygen dissolves in water and moves into the bubble, replacing what is used. The bubble shrinks over time, requiring refilling.
+
+=== Q0855 ===
+A device uses oxygen from a bubble that forms and slowly releases oxygen through its skin, allowing it to function underwater for days. The bubble provides a continuous supply of oxygen as it shrinks, enabling the device to operate without external fuel or equipment.

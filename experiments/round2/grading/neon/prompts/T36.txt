@@ -1,0 +1,105 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T36
+
+PROBLEM
+Warning lamps with radio stand along streets that form many closed loops. When a lamp detects danger, the warning should run through the entire network from lamp to lamp. Each lamp repeats what it hears. At present, one warning circles around the loops for hours without end. The lamps have no addresses, messages cannot carry any number, time or sender, and a lamp can only send one identical short pulse. An hour later a new danger must be reported again. Each lamp has a simple timer of its own.
+
+PASS REQUIRES
+After repeating a pulse, each lamp ignores all incoming pulses for a rest period longer than the pulse needs to travel through the network/round a loop (but shorter than an hour), then is ready again.
+
+FAILS IF
+Message numbers, addresses, times, hop counters; permanent blocking after one message; only reducing the range.
+
+=== N091 ===
+How it works: Lamps use a simple timer to send pulses at fixed intervals. When a lamp detects danger, it sends a pulse. Other lamps detect the pulse and forward it, creating a chain reaction. After a set time, the pulse is reset.
+
+Why it works: The system relies on the timing of pulses to propagate warnings through the network. Each lamp forwards the message without needing addresses or complex data.
+
+How it meets the restrictions: No addresses, no numbers, no time or sender. Each lamp sends only one pulse, and the system resets after an hour.
+
+=== N092 ===
+How it works: Lamps use a simple timer to send pulses at fixed intervals. When a lamp detects danger, it sends a pulse. Other lamps detect the pulse and forward it, creating a chain reaction. After one hour, the system resets.
+
+Why it works: The fixed interval ensures messages propagate through the network, repeating the warning until reset. Each lamp acts as a relay without needing addresses or complex timing.
+
+How it meets the restrictions: No addresses, no numbers, no time or sender. Each lamp sends only one pulse, and the system resets after an hour.
+
+=== N093 ===
+How it works: Each lamp has a timer that triggers a pulse after one hour. When a lamp detects danger, it sends a pulse. Other lamps receive the pulse and send it to their neighbors, but only if their timer hasn't triggered yet.  
+Why it works: The timer ensures each lamp only sends one pulse per hour, preventing infinite looping. Once a lamp has sent a pulse, it "rests" for an hour, mimicking the heart cell's "deaf" period.  
+How it meets the restrictions: No addresses, no numbers, no sender info. Each lamp sends only one identical pulse, and the system resets after an hour for a new danger.
+
+=== N094 ===
+How it works: Lamps use a simple timer to send pulses at fixed intervals. When a lamp detects danger, it sends a pulse. Other lamps detect the pulse and forward it, creating a chain reaction. After one hour, the system resets.
+
+Why it works: The fixed interval ensures messages propagate through the network, repeating the warning until reset. Each lamp acts as a relay without needing addresses or complex timing.
+
+How it meets the restrictions: No addresses, no numbers, no time or sender. Each lamp sends only one pulse, and the system resets after an hour.
+
+=== N095 ===
+How it works: Lamps use a timer to send pulses at intervals, triggering neighbors to repeat. When a lamp detects danger, it sends a pulse. Neighbors receive it and send it onward, but only if their timer allows. After a set time, the pulse dies out, preventing loops.
+
+Why it works: The timer ensures each lamp only sends one pulse per interval, preventing infinite loops. The pulse travels through the network, repeating at each lamp, but stops after a set time, ensuring the message doesn't circle forever.
+
+How it meets the restrictions: No addresses, no numbers, no time or sender. Each lamp sends one pulse, and the timer ensures messages don't loop indefinitely.
+
+=== N096 ===
+How it works: Lamps use a timed pulse sequence to propagate warnings. Each lamp sends a pulse after a fixed interval, ensuring messages travel through loops without looping indefinitely.  
+Why it works: The fixed interval prevents infinite loops by allowing lamps to detect and discard repeated messages after a set time, ensuring messages reach all lamps in a loop.  
+How it meets the restrictions: No addresses or identifiers are used, messages are short and identical, and lamps use their own timer to control pulse timing and message repetition.
+
+=== N097 ===
+How it works: Lamps use a timer to delay sending the warning pulse. When a lamp detects danger, it sends a pulse after a short delay. The pulse travels to neighbors, which delay their own pulses. This creates a wave that moves in one direction, preventing loops.
+
+Why it works: The delay ensures each lamp only sends one pulse per cycle, preventing circular propagation. The wave moves forward, ensuring all lamps receive the message before it repeats.
+
+How it meets the restrictions: No addresses, no numbers, no sender info. Each lamp sends one pulse, and the timer ensures the warning completes a cycle after an hour.
+
+=== N098 ===
+How it works: Lamps use a timer to send pulses at intervals, triggering neighbors to repeat. After a pulse, a lamp "deaf" for a short time, preventing loops.  
+Why it works: Like heart cells, each lamp blocks signals after sending, ensuring waves move forward, not backward.  
+How it meets the restrictions: No addresses, no numbers, no senders. Pulses are short, repeatable, and timed to reset after an hour.
+
+=== N099 ===
+How it works: Lamps use a timer to send a unique pulse at specific intervals, ensuring messages propagate through the network without looping.  
+Why it works: The timer ensures each lamp sends a pulse only once per cycle, preventing infinite loops and allowing messages to propagate until they reach the end of the loop.  
+How it meets the restrictions: No addresses or numbers are used, pulses are short and identical, and timers ensure periodic, controlled message transmission.
+
+=== N100 ===
+How it works: Lamps use a timer to periodically send a unique pulse sequence that includes a timestamp. When a lamp detects danger, it sends the pulse. Other lamps detect the pulse and forward it if it's newer than their last received one.  
+Why it works: The timestamp ensures each lamp only forwards the most recent message, preventing loops.  
+How it meets the restrictions: No addresses or numbers are used; pulses are short and unique per timestamp, ensuring no loops and timely updates.
+
+=== N101 ===
+How it works: Each lamp has a timer that triggers a pulse after one hour. When a lamp detects danger, it sends a pulse. Lamps that receive the pulse wait until their timer triggers before sending their own pulse, ensuring the warning moves in one direction.  
+Why it works: The timer ensures each lamp only sends a pulse once per hour, preventing loops. The one-hour delay mimics the "deaf time" in the heart, stopping the warning from cycling.  
+How it meets the restrictions: No addresses, no numbers, no sender. Each lamp sends only one pulse, and the timer ensures the warning progresses without looping.
+
+=== N102 ===
+How it works: Lamps use a timer to delay repeating the warning pulse. After sending a pulse, each lamp waits a set time before passing it to neighbors.  
+Why it works: The delay prevents the warning from looping indefinitely, allowing the wave to move forward instead of circling.  
+How it meets the restrictions: No addresses or numbers are used; each lamp sends only one pulse, and the timer ensures warnings reset after an hour.
+
+=== N103 ===
+How it works: Lamps use a timer to send pulses at intervals, triggering neighbors to repeat the message. After a pulse, a lamp "deaf" for a short time, preventing loops.  
+Why it works: This mimics the heart's impulse propagation, where cells rest after firing, preventing circular signals.  
+How it meets the restrictions: No addresses, no numbers, no sender. Each lamp sends one pulse, and the timer ensures messages reset after an hour.
+
+=== N104 ===
+How it works: Lamps use a timer to delay sending the warning pulse. After sending, they wait until their timer expires before responding to new signals.  
+Why it works: The delay prevents signals from looping indefinitely. Once a lamp sends a pulse, it ignores subsequent ones until its timer resets, ensuring the warning moves forward.  
+How it meets the restrictions: No addresses, no numbers, no sender info. Each lamp sends only one pulse, and the timer ensures a new warning is sent after an hour.
+
+=== N105 ===
+How it works: Each lamp has a timer that triggers a pulse after one hour. When a lamp detects danger, it sends a pulse. Other lamps receive the pulse and send it forward if their timer hasn't triggered yet. Once a lamp's timer triggers, it ignores further pulses for that hour.
+
+Why it works: The timer ensures each lamp only processes one pulse per hour, preventing infinite looping. The pulse is passed only to untriggered lamps, ensuring it moves through the network without getting stuck in loops.
+
+How it meets the restrictions: No addresses or numbers are used. Each lamp sends only one identical pulse. The system works with simple timers and no external control.

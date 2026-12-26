@@ -1,0 +1,109 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T31
+
+PROBLEM
+Large, flat advertising boards along a coast are torn from their posts in every storm, because the wind presses on their entire surface. In normal weather they must be fully visible and flat. Stronger posts and foundations are too expensive, and holes in the board are not permitted. Nobody can come before a storm, and motors, sensors and electricity are ruled out. Material and fastening of the boards may be chosen freely.
+
+PASS REQUIRES
+Make boards or their mounting flexible so the wind itself bends, folds, rolls or swings them into a streamlined shape/orientation in strong wind and they return elastically (or by weight) afterwards.
+
+FAILS IF
+Stronger structure, holes, motors, sensors, manual removal; break-away parts without return.
+
+=== N211 ===
+How it works: Use flexible, lightweight composite boards with a curved, wave-like shape. The curvature allows the board to bend rather than tear when wind hits it. Internal tension rods maintain the shape and distribute wind pressure evenly.
+
+Why it works: The wave-like design redirects wind pressure, reducing stress on any single point. Flexibility allows the board to move with the wind, preventing tearing. Tension rods ensure structural integrity without holes or electrical components.
+
+How it meets the restrictions: No holes, no electricity, no motors. Flexible material and tension rods allow for movement in storms, meeting all constraints.
+
+=== N212 ===
+How it works: The boards are designed with a flexible, accordion-like structure that folds inward when wind blows. Each section is connected by hinges, allowing the board to bend rather than break.  
+Why it works: The flexible design allows the board to conform to wind forces without resisting them, reducing stress and preventing tearing. The folding mechanism distributes the wind pressure evenly.  
+How it meets the restrictions: No holes or damage are needed. The structure is lightweight, cost-effective, and can be installed without electrical components or motors. It remains fully visible and flat in normal weather.
+
+=== N213 ===
+How it works: Boards are designed like the tulip leaf, with a flexible, lightweight material that folds into a narrow cone when wind rises.  
+Why it works: The folding mechanism reduces surface area exposed to wind, minimizing force. The material’s elasticity allows it to return to a flat state after the storm.  
+How it meets the restrictions: No holes or electronics. Flexible material and simple fastening allow it to bend without damage, remaining visible in normal weather.
+
+=== N214 ===
+How it works: Boards are made of a flexible, lightweight material that folds into a narrow cone when wind blows.  
+Why it works: The material bends without resistance, reducing wind pressure and preventing damage.  
+How it meets the restrictions: No holes or electronics; flexible material allows bending without structural compromise.
+
+=== N215 ===
+How it works: The boards are made of a flexible, lightweight material that folds inward when wind blows.  
+Why it works: The material folds to reduce exposed surface area, minimizing wind pressure and preventing tearing.  
+How it meets the restrictions: It uses allowable materials, no holes, and remains visible when calm, adapting to storms without external intervention.
+
+=== N216 ===
+How it works: Flexible, tensioned fabric panels are attached to rigid, angled frames. Wind causes the fabric to ripple, maintaining visibility while distributing force across the surface.  
+Why it works: The fabric's flexibility allows it to bend with wind, reducing pressure concentration. The angled frames direct wind around the board, minimizing lateral force.  
+How it meets the restrictions: No holes or electronics are needed. The design is cost-effective and allows access before storms.
+
+=== N217 ===
+How it works: Flexible, tensioned fabric panels are mounted on adjustable, lightweight frames that sway with the wind. The fabric is designed to ripple and bend, reducing wind pressure.  
+Why it works: The fabric's flexibility distributes wind force over a larger area, minimizing stress on any single point. The frames allow movement, preventing structural failure.  
+How it meets the restrictions: No holes or electrical components. Fabric and frames are lightweight, allowing installation without strong posts. No motors or sensors needed.
+
+=== N218 ===
+How it works: Flexible, tensioned fabric panels are attached to rigid frames, allowing them to bend with wind rather than resist it.  
+Why it works: The flexibility absorbs wind force, reducing stress on the structure and preventing tearing.  
+How it meets the restrictions: No holes or electronics; materials are durable and cost-effective; no need for electricity or external power.
+
+=== N219 ===
+How it works: Use flexible, lightweight, fabric-like material with a rigid inner frame. The fabric adjusts to wind pressure, bending but not tearing. The rigid frame maintains visibility and flatness.
+
+Why it works: The flexible material bends with wind, distributing force evenly and preventing tearing. The rigid frame ensures the board remains flat and visible, even in strong winds.
+
+How it works: The flexible material bends with wind, distributing force evenly and preventing tearing. The rigid frame maintains visibility and flatness.
+
+Why it works: The flexible material bends with wind, distributing force evenly and preventing tearing. The rigid frame ensures the board remains flat and visible, even in strong winds.
+
+How it meets the restrictions: The material is lightweight and cost-effective. The rigid frame allows for strong posts without expensive foundations. No holes are needed, and no electricity or sensors are required.
+
+=== N220 ===
+How it works: Use flexible, lightweight, fabric-like material with a curved, wave-like shape attached to a rigid frame. The material bends with the wind, reducing pressure on the board.
+
+Why it works: The flexible material redistributes wind pressure, preventing it from pressing on the entire surface. The curved shape allows the material to flex without tearing, while the rigid frame maintains visibility and flatness.
+
+How it works: The flexible material bends with the wind, reducing pressure on the board. The rigid frame maintains visibility and flatness.
+
+Why it works: The flexible material redistributes wind pressure, preventing it from pressing on the entire surface. The curved shape allows the material to flex without tearing, while the rigid frame maintains visibility and flatness.
+
+How it meets the restrictions: The material and fastening are freely chosen, allowing for a flexible, cost-effective solution. The design avoids holes and uses no motors or electricity.
+
+=== N221 ===
+How it works: Use flexible, lightweight composite boards with a curved, wave-like shape that mimics the owl's ear placement. The curvature directs wind pressure unevenly, causing the board to flex and tilt slightly, reducing overall force.
+
+Why it works: The wave-like design redistributes wind pressure, minimizing the risk of tearing. The tilt creates a natural balance, reducing stress on the board and post.
+
+How it meets the restrictions: No holes or motors are needed. The design is visible and flat in normal weather. It uses affordable, flexible materials and no electrical components.
+
+=== N222 ===
+How it works: The boards are designed with a flexible, layered structure that folds inward when wind pressure increases.  
+Why it works: The folding mechanism reduces the effective surface area exposed to wind, minimizing force. The layers allow for controlled bending without tearing.  
+How it meets the restrictions: No holes or damage, fully visible in calm weather, no need for strong posts, and no electrical components.
+
+=== N223 ===
+How it works: Boards are made of a flexible, lightweight material that folds into a cone when wind rises.  
+Why it works: The cone shape reduces wind resistance and redistributes pressure, preventing tearing.  
+How it meets the restrictions: Flexible material allows bending without holes or modifications; no electronics or motors needed; strong foundations are unnecessary.
+
+=== N224 ===
+How it works: Use flexible, lightweight fabric panels with a built-in tension system. The fabric conforms to wind pressure, distributing force evenly and reducing stress concentration.  
+Why it works: The fabric's flexibility allows it to bend without breaking, while the tension system maintains structural integrity. The material's low weight minimizes stress on posts.  
+How it meets the restrictions: Fabric is cost-effective and allows full visibility. Tension system avoids holes and electrical components. No need for motors or sensors.
+
+=== N225 ===
+How it works: Use flexible, curved boards with a hinge at the base, allowing them to bend rather than break.  
+Why it works: The curvature and hinge absorb wind pressure, distributing force evenly and preventing tearing.  
+How it meets the restrictions: Curved boards are visible and flat in normal weather. No holes, motors, or electricity are needed. Stronger materials are unnecessary due to the flexible design.

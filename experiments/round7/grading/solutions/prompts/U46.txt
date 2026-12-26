@@ -1,0 +1,86 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U46
+
+PROBLEM
+A thin metal plate in a machine hums loudly at one fixed frequency. Heavy bolts for holding it are to be put only at places which do not move during the humming, so that they neither rattle loose nor change the vibration. Where these places are cannot be calculated, since the plate has an irregular shape. Measuring instruments, cameras, lasers and touching with the hand are not available. The plate can be laid level and made to hum at will. Ordinary household materials are at hand.
+
+PASS CRITERIA
+Required: strew fine loose grains (sand, salt, sugar) on the level plate; let it hum at its frequency; grains bounce away from moving places and collect at places that do not move (nodal lines); put the bolts there.
+
+FAILS IF
+Calculation, measuring instruments, touching; placing the bolts where the grains have disappeared; bolts at the center or edge by guess.
+
+=== Q0553 ===
+How it works: Lay the plate on a flat surface to ensure consistent vibration patterns. Mark the plate's nodal points by placing objects where it doesn't vibrate.  
+Why it works: Nodes are areas of minimal vibration, where the plate remains still. Placing objects there identifies stable points for bolt placement.  
+How it meets the restrictions: Uses only household materials, no instruments or cameras, and allows repeated confirmation by checking stability.
+
+=== Q0554 ===
+How it works: Place the plate on a surface with loose grains like sand. Hum the plate until it stops. The grains will settle in the areas that do not vibrate.  
+Why it works: The non-vibrating areas will not move the grains, while vibrating areas will cause the grains to move.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows identification of stable points without touching or disrupting the plate.
+
+=== Q0555 ===
+How it works: Attach strings to the plate at various points and tie the other ends to fixed points. Hum the plate until it vibrates. Mark the points where the strings remain taut.  
+Why it works: The vibrating plate will cause strings to go slack at nodes (points of no vibration). Taut strings indicate areas that do not move.  
+How it meets the restrictions: Uses only strings and fixed points, no measuring instruments or touching. The plate can be made to hum and laid level.
+
+=== Q0556 ===
+How it works: Place the metal plate on a surface covered with loose grains like sand or salt. Hum the plate until it vibrates at its fixed frequency. The grains will fly off from the moving parts of the plate.  
+Why it works: The grains are thrown off by the vibrations, leaving behind a trail on the non-moving parts of the plate.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and identifies stationary areas through grain displacement.
+
+=== Q0557 ===
+How it works: Attach strings to the plate at various points and tie the other ends to fixed points. Then hum the plate. The strings will vibrate in resonance with the plate's frequency, causing them to swing. The points where the strings remain still are the nodes of the vibration.
+
+Why it works: Nodes are points of minimal vibration. By observing where the strings stay still, these nodes can be identified as the stable points for bolt placement.
+
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows the plate to be hummed at will.
+
+=== Q0558 ===
+How it works: Use a thin, flexible string to trace the vibration pattern of the plate. Mark points where the string remains taut during vibration. Install bolts only at marked points where the string does not move.  
+Why it works: The string traces the stable, non-vibrating areas of the plate, identifying locations where the plate does not move. Bolts at these points avoid rattling and maintain vibration integrity.  
+How it meets the restrictions: No measuring instruments or cameras are used. The solution uses only household materials and allows the plate to be laid level.
+
+=== Q0559 ===
+How it works: Attach a string to the metal plate and tie the other end to a fixed point. Strike the plate to find its natural resonant frequency. Place the plate on a flat surface and hum it at the determined frequency. Identify nodes where the plate remains still and place bolts there.  
+
+Why it works: Humming at the resonant frequency causes the plate to vibrate, with nodes (still points) forming where the vibration stops. These nodes are stable and do not move.  
+
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows identification of stationary points for bolt placement.
+
+=== Q0560 ===
+How it works: Mark the plate with dots or lines where vibrations are most intense. Use a string or thread to trace the path of vibrations. Identify nodes where the string does not move and install bolts there.  
+Why it works: Nodes are points of minimal vibration, ensuring bolts stay secure. Tracing vibrations reveals these nodes without instruments.  
+How it meets the restrictions: Uses only household materials, no measuring devices, and identifies stable points for bolts.
+
+=== Q0561 ===
+How it works: Attach strings to the plate at various points and tie the other ends to a fixed point. Hum the plate and observe where the strings remain taut.  
+Why it works: The plate's vibrations will cause strings over nodes (points of no movement) to stay taut, while those over antinodes (points of maximum movement) will loosen.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows determining stable points for bolts.
+
+=== Q0562 ===
+How it works: Tap the plate with a metal rod to find nodes of stationary vibration, then mark those nodes with chalk. Install bolts only at the marked nodes.  
+Why it works: Nodes are points of minimal vibration, so bolts here won’t rattle or alter the hum.  
+How it meets the restrictions: Uses only household materials, no measuring instruments, and identifies stable points for bolts.
+
+=== Q0563 ===
+How it works: Place the plate on a surface with loose grains like sand. Hum the plate until it vibrates steadily. The grains will fly off from the moving parts, leaving a trail of grains on the plate where it doesn't vibrate.  
+Why it works: Grains settle in areas of stable vibration, while they are thrown off where the plate moves. This creates a visual map of non-vibrating regions.  
+How it meets the restrictions: Uses only household materials, no measuring tools, and allows identification of stable areas for bolt placement.
+
+=== Q0564 ===
+How it works: Place the metal plate on a flat surface and hum it. Use a thin, flexible material to detect still spots by observing where it remains still during vibration. Mark these spots with dots or lines. Identify and mark spots where the material remains still during vibration.  
+
+Why it works: The still spots indicate areas without movement, ensuring bolts can be placed safely.  
+
+How it meets the restrictions: Uses only household materials, no measuring instruments, and allows humming at will.

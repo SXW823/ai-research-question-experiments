@@ -1,0 +1,97 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T10
+
+PROBLEM
+A courier drone flies through long, straight tunnels whose width changes and is unknown. It should always stay about halfway between the two walls. It has one simple low-resolution camera on the left and one on the right. They report only how fast the wall pattern passes by. They cannot measure distance, and lasers, ultrasound, markings and maps are not available. The drone can move sideways while flying forward at a constant speed.
+
+PASS CRITERIA
+Required: the pattern speeds of the left and right camera are compared and the drone moves sideways until both are equal. The direction (away from the faster side) need not be stated, but if it is stated it must be right. Continuously steering away from the faster side passes even if equal speeds are not mentioned.
+
+FAILS IF
+Direct distance sensors, maps, markings; a stated wrong direction (toward the faster side); no equalizing of both speeds.
+
+=== Q106 ===
+How it works: The drone uses the camera on the left and right to measure the speed of the wall patterns. It adjusts its position so that the speed of the patterns from both sides is equal.  
+Why it works: By matching the apparent speed of the patterns on both sides, the drone effectively maintains a middle position, as the patterns appear to move slower when closer to the wall.  
+How it meets the restrictions: It uses only cameras and adjusts position based on visual feedback, without needing distance measurements, lasers, or other sensors.
+
+=== Q107 ===
+How it works: The drone uses the left and right cameras to measure the speed of the wall pattern. It adjusts its lateral position to keep the speeds equal, maintaining the middle position.  
+Why it works: Equal speed readings indicate the drone is centered between the walls, as the distance to each wall affects the observed speed.  
+How it meets the restrictions: No external sensors or maps are used; only camera data is processed, and movement is controlled solely by lateral adjustments.
+
+=== Q108 ===
+How it works: The drone uses the left and right cameras to measure the speed of the wall pattern on each side. It adjusts its lateral position to make the speeds equal.  
+Why it works: By matching the apparent speed of the patterns, the drone effectively aligns itself with the middle of the tunnel, as the patterns appear to move slower when closer.  
+How it meets the restrictions: It uses only cameras, no lasers or maps, and maintains constant forward speed while adjusting sideways.
+
+=== Q109 ===
+How it works: The drone uses the left and right camera readings to calculate the relative speed of the walls. By comparing the speeds, it determines if it is centered. If one wall appears to move faster, the drone steers sideways to adjust.
+
+Why it works: The relative speed difference indicates the drone's lateral position. Equal speeds mean it's centered, while unequal speeds mean it's off-center. This allows the drone to maintain a middle position without distance measurements.
+
+How it meets the restrictions: Uses only camera inputs, no external sensors or maps. Maintains constant forward speed and adjusts sideways, adhering to the problem constraints.
+
+=== Q110 ===
+How it works: The drone uses the camera on the left and right to measure the speed of the wall patterns. It adjusts its position so that the speed of the patterns from both sides matches.  
+Why it works: By matching the apparent speed of the patterns, the drone effectively aligns itself with the "middle" as perceived by the bees, ensuring equal relative speed from both walls.  
+How it meets the restrictions: It uses only cameras and adjusts position without needing distance measurements, lasers, or maps, fulfilling all constraints.
+
+=== Q111 ===
+How it works: The drone uses cameras on both sides to measure the speed of wall patterns. It adjusts its lateral position so the speed from both cameras is equal, maintaining a middle position.  
+Why it works: Equal pattern speeds indicate the drone is equidistant from both walls, mimicking the bees' behavior.  
+How it meets the restrictions: No distance measurement, lasers, or maps are used. The drone moves sideways while maintaining constant forward speed.
+
+=== Q112 ===
+How it works: The drone uses cameras on both sides to measure the speed of wall patterns passing by. It adjusts its lateral position so that the speed of patterns on both sides matches.  
+Why it works: By matching the perceived speed of patterns on both sides, the drone effectively maintains a central position, similar to how bees adjust to equal stripe speeds.  
+How it meets the restrictions: It uses only cameras and no external sensors, adhering to the constraint of no distance measurement or external references.
+
+=== Q113 ===
+How it works: The drone uses cameras on both sides to measure the speed of the wall patterns. It adjusts its lateral position to balance the rate at which patterns pass by each camera.  
+Why it works: By matching the apparent speed of patterns on both sides, the drone effectively maintains a central position, similar to how bees adjust to equal stripe speeds.  
+How it meets the restrictions: It uses only cameras, no distance measurements or external sensors, and allows for lateral movement while maintaining forward speed.
+
+=== Q114 ===
+How it works: The drone uses the left and right cameras to measure the speed of the wall patterns. It adjusts its lateral position so that the speed of the patterns on both sides matches.  
+Why it works: By matching the apparent speed of the patterns, the drone effectively aligns itself with the middle of the tunnel, as the patterns appear to move slower when closer.  
+How it meets the restrictions: It uses only cameras, no distance measurements or external sensors, and maintains constant forward speed with lateral adjustments.
+
+=== Q115 ===
+How it works: The drone uses the left and right cameras to measure the speed of the wall patterns. It adjusts its lateral position so that the speed of the patterns on both sides matches.  
+Why it works: By matching the apparent speed of the patterns, the drone effectively aligns itself with the middle of the tunnel, as the patterns appear to move slower when closer.  
+How it meets the restrictions: It uses only cameras, no distance measurements or external sensors, and maintains constant forward speed while adjusting sideways.
+
+=== Q116 ===
+How it works: The drone uses the left and right camera feeds to measure the speed of the wall pattern. It calculates the difference in speeds to determine its lateral position relative to the tunnel center. It adjusts its sideways movement to keep the speed difference minimal, maintaining a middle position.
+
+Why it works: The speed difference reflects the drone's lateral position. Equal speeds indicate the drone is centered, while differences mean it's shifted. By adjusting sideways, it maintains the middle position.
+
+How it meets the restrictions: No distance measurements, lasers, or maps are needed. It relies only on camera speed data and constant forward motion.
+
+=== Q117 ===
+How it works: The drone uses the camera on the left and right to measure the speed of the wall patterns. It adjusts its position so that the speed of the patterns from both sides is equal.  
+Why it works: By matching the apparent speed of the patterns on both sides, the drone effectively maintains the middle position, as the patterns appear to move slower when closer to the wall.  
+How it meets the restrictions: It uses only cameras and adjusts position based on visual feedback, without needing distance measurements, lasers, or maps.
+
+=== Q118 ===
+How it works: The drone uses its left and right cameras to measure the speed of wall patterns on both sides. It adjusts its lateral position to match the relative speeds of the patterns, ensuring they pass by at equal rates.  
+Why it works: By matching the relative speeds, the drone effectively maintains a central position, as the bees did by aligning stripe speeds.  
+How it meets the restrictions: It uses only cameras, no lasers or maps, and adjusts position while flying forward at a constant speed.
+
+=== Q119 ===
+How it works: The drone uses cameras on both sides to measure the speed of wall patterns passing by. It adjusts its position so that the speed of patterns on both sides matches, indicating it is halfway.  
+Why it works: By matching the apparent speed of patterns on both sides, the drone effectively mimics the bees' behavior of adjusting to equal stripe speeds, ensuring it stays centered.  
+How it meets the restrictions: It uses only cameras and adjusts position without needing distance measurements, lasers, or maps, adhering to all constraints.
+
+=== Q120 ===
+How it works: The drone uses cameras on both sides to measure the speed of wall patterns passing by. It adjusts its lateral position so that the speed of patterns from both sides matches.  
+Why it works: By matching the apparent speed of patterns on both sides, the drone effectively finds the midpoint based on relative motion, mimicking the bees' behavior.  
+How it meets the restrictions: It uses only cameras and adjusts position without needing distance measurements, lasers, or external markers, adhering to all constraints.

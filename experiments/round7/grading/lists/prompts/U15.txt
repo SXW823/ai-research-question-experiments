@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U15
+
+SOURCE TEXT
+Infrared pictures from the zoo, in sequence. Picture 1, evening, cool: the toucan's body glows faintly through the feathers, and its huge bill is dark, as cold as the air. Picture 2, after a flight in the heat: the bill blazes bright yellow from base to tip. "There are no feathers on it," says the keeper, "but plenty of blood vessels just under the surface. The bird opens them when it is too warm. And when it is cold, it lets hardly any blood in there."
+
+PROBLEM
+An instrument box in the desert contains electronics that constantly give off heat. On hot afternoons it must get rid of a lot of heat, but on icy nights it must lose as little as possible. The box is well insulated, and a liquid circulates through the electronics by means of a small pump that must always run. Fans, heaters, refrigerating machines and movable covers are not allowed. Pipes, simple mechanical fittings and sheet metal of any size are available.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: mount the bare metal sheet outside the insulation as a radiator; a thermostat valve or any other automatic temperature-controlled valve or flow control sends the liquid through it when it is hot and bypasses it or throttles flow when it is cold, so that it loses little heat.
+
+FAILS IF
+Fans, heaters, refrigeration, covers; radiator with permanently constant flow; merely more or less insulation.
+
+KEY ELEMENTS
+1. bare metal sheet outside the insulation
+2. bypassing the sheet in the cold
+3. thermostat valve letting liquid into the sheet
+
+--- LISTS ---
+
+=== Q0421 ===
+1. A heat exchanger to transfer excess heat from electronics to the environment.  
+2. A thermally conductive fluid to carry heat away from the electronics.  
+3. A valve system to control fluid flow based on temperature.  
+4. A thermal insulation layer to minimize heat loss during cold nights.
+
+=== Q0422 ===
+1. Heat pipes to transfer heat from electronics to the exterior.  
+2. Reflective insulation to minimize heat loss at night.  
+3. Valved cooling circuit to control blood flow in heat.  
+4. Thermal expansion joints to prevent damage from temperature changes.
+
+=== Q0423 ===
+1. Insulated material for the box exterior to minimize heat loss.  
+2. Heat exchanger to transfer heat from the electronics to the environment.  
+3. Thermostatic valve to control liquid flow based on temperature.  
+4. Evaporative cooler to dissipate heat through moisture absorption.
+
+=== Q0424 ===
+1. Insulated box with a circulating liquid cooling system.  
+2. Liquid circulates through electronics to absorb and transfer heat.  
+3. Pump adjusts flow rate based on temperature sensors.  
+4. Liquid returns to a heat exchanger to release heat to the environment.
+
+=== Q0425 ===
+1. Heat exchanger tubes to transfer excess heat from electronics to the environment.  
+2. Expansion valve to regulate the flow of cooling liquid based on temperature.  
+3. Thermally conductive sheet metal enclosure to minimize heat loss at night.  
+4. Pump with variable speed to adjust liquid flow according to heat generation.
+
+=== Q0426 ===
+1. Heat exchanger coil to transfer excess heat to the environment.  
+2. Thermostatic valve to control liquid flow based on temperature.  
+3. Insulated housing with adjustable vents for temperature regulation.  
+4. Pump with variable speed to adjust cooling capacity as needed.
+
+=== Q0427 ===
+1. A heat exchanger to transfer excess heat from electronics to the environment.  
+2. A thermally conductive fluid to carry heat away from the electronics.  
+3. A pump to circulate the fluid through the heat exchanger.  
+4. A thermostat to control the fluid flow based on temperature.
+
+=== Q0428 ===
+1. Heat exchanger coil inside the box to radiate excess heat.  
+2. Thermally conductive liquid circulating through the electronics.  
+3. Valves to control liquid flow based on temperature sensors.  
+4. Insulated housing with adjustable vents to manage airflow.
+
+=== Q0429 ===
+1. Heat pipes to transfer heat from electronics to the exterior.  
+2. Reflective insulation to minimize heat loss at night.  
+3. Valved tubing to control blood vessel flow in the electronics.  
+4. Thermal expansion joints to accommodate temperature changes.
+
+=== Q0430 ===
+1. Insulated outer shell to minimize heat loss at night.  
+2. Heat exchanger to transfer excess heat to the environment.  
+3. Thermostatic valve to control liquid flow based on temperature.  
+4. Evaporative cooler to dissipate heat through moisture absorption.
+
+=== Q0431 ===
+1. Heat exchanger tubes inside the electronics to transfer heat away.  
+2. Circulating liquid coolant pumped through the tubes continuously.  
+3. Valves to control the flow of coolant based on temperature sensors.  
+4. Insulated housing to minimize heat loss during cold periods.
+
+=== Q0432 ===
+1. Heat exchanger tubes inside the electronics to transfer heat away.  
+2. Valves controlling fluid flow to adjust cooling efficiency.  
+3. Thermally conductive fluid circulating through the system.  
+4. Temperature sensors triggering valve adjustments automatically.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0433 ===
+A system adjusts blood flow to regulate temperature: increases flow to dissipate heat when warm, reduces flow to retain heat when cold. This mechanism efficiently manages heat exchange without external components.
+
+=== Q0434 ===
+A system adjusts blood flow to regulate temperature: increases flow to dissipate heat when warm, reduces flow to retain heat when cold. This mechanism efficiently manages thermal balance by controlling internal heat exchange.
+
+=== Q0435 ===
+A system adjusts blood flow to regulate temperature: increases flow to dissipate heat when warm, reduces flow to retain heat when cold. This mechanism efficiently manages thermal balance with minimal energy use.

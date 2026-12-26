@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U56
+
+PROBLEM
+Falling rocks strike a long straight steel rail somewhere. A guard device sits at one end of the rail and must tell how far away the impact was. Devices at other places, cameras, and radio signals are not possible, and nobody knows when a rock will fall. How loud an impact is says nothing, since rocks have different weights. The device may contain a contact sensor on the rail and a microphone in the air. Sound travels fifteen times as fast in steel as in air.
+
+PASS CRITERIA
+Required: record the arrival of the impact through steel (first) and through the air (later); measure the time difference; it grows in proportion to distance; compute the distance from it with the known speeds.
+
+FAILS IF
+Second station; loudness; needing to know the moment of impact; only one of the two sound paths.
+
+=== Q505 ===
+How it works: The guard device uses a contact sensor to detect the vibration from the rock impact through the steel rail and a microphone to detect the sound wave through the air. It measures the time difference between the two signals.  
+Why it works: Since sound travels 15 times faster in steel than in air, the time difference allows calculating the distance using the speed of sound in air.  
+How it meets the restrictions: It relies only on the rail and air sensors, no external devices, and works regardless of the impact's loudness.
+
+=== Q506 ===
+How it works: The device uses a contact sensor to detect the rock impact on the rail and a microphone to record the sound. It measures the time difference between the contact sensor detecting the impact and the microphone hearing the sound.  
+Why it works: Sound travels 15 times faster in steel than in air, so the time difference allows calculating the distance using the speed of sound in air.  
+How it meets the restrictions: It relies only on the rail and air, no external devices or signals, and works regardless of rock weight or location.
+
+=== Q507 ===
+How it works: The guard device uses a contact sensor to detect the vibration from the rock impact through the steel rail and a microphone to detect the sound through the air. It measures the time difference between the two signals.  
+Why it works: Since sound travels 15 times faster in steel than in air, the time difference allows calculation of the distance using the speed of sound in air.  
+How it meets the restrictions: It relies only on the rail and air-based sensors, no external devices, and works regardless of the impact's loudness.
+
+=== Q508 ===
+How it works: The device uses a contact sensor to detect the impact on the steel rail and a microphone to listen for the sound in the air. It starts timing when the impact is detected and when the sound is heard.  
+Why it works: The time difference between the steel and air sounds allows calculating the distance, as sound travels 15 times faster in steel.  
+How it meets the restrictions: It uses only the rail and air, no external devices, and works regardless of impact loudness.
+
+=== Q509 ===
+How it works: The guard device uses a contact sensor to detect vibration in the steel rail and a microphone to detect the sound of the impact in the air. It measures the time difference between the vibration and the sound.  
+Why it works: Sound travels 15 times faster in steel than in air, so the vibration arrives first. The time difference allows calculating the distance using the known speed ratios.  
+How it meets the restrictions: It uses only the rail and air, no external devices. It doesn’t rely on loudness, and works regardless of when the impact occurs.
+
+=== Q510 ===
+How it works: The guard device uses a contact sensor to detect vibration in the steel rail and a microphone to detect the sound of the impact in the air. It measures the time difference between the vibration and the sound.  
+Why it works: Sound travels 15 times faster in steel than in air, so the vibration arrives first. The time difference allows calculating the distance using the known speeds.  
+How it meets the restrictions: It uses only the rail and air, no external devices. It doesn’t rely on loudness, and works regardless of when the impact occurs.
+
+=== Q511 ===
+How it works: The guard device uses a contact sensor to detect the vibration from the rock impact through the steel rail and a microphone to detect the sound wave through the air. It measures the time difference between the two signals.  
+Why it works: Since sound travels 15 times faster in steel than in air, the time difference allows calculating the distance using the speed of sound in air.  
+How it meets the restrictions: It relies only on the rail and air-based sensors, no external devices, and works regardless of the impact's loudness.
+
+=== Q512 ===
+How it works: The device uses a contact sensor to detect the rock impact on the rail and a microphone to capture the sound. It records the time difference between the contact sensor detecting the impact and the microphone hearing the sound.  
+Why it works: Sound travels 15 times faster in steel than in air. The time difference allows calculating the distance using the speed of sound in air.  
+How it meets the restrictions: No external devices or signals are needed. It relies only on the rail and air sound, working regardless of rock weight or unknown impact time.
+
+=== Q513 ===
+How it works: The guard device uses a contact sensor to detect the rock impact on the rail and a microphone to record the sound. It measures the time difference between the contact sensor detecting the impact and the microphone hearing the sound.  
+Why it works: Sound travels 15 times faster in steel than in air, so the time difference allows calculating the distance using the speed of sound in air.  
+How it meets the restrictions: No external devices or signals are needed. It relies only on the rail and air sound, working regardless of rock weight or unknown timing.
+
+=== Q514 ===
+How it works: The device uses a contact sensor to detect the impact on the rail and a microphone to capture the sound in the air. It starts timing when the impact is detected and when the sound is heard.  
+Why it works: The time difference between the contact sound and the air sound allows calculating the distance using the known speed ratio (15:1).  
+How it meets the restrictions: No external devices or signals are needed. It relies only on the rail and air sounds, working regardless of rock weight or unknown impact time.
+
+=== Q515 ===
+How it works: The guard device uses a contact sensor to detect vibration through the steel rail and a microphone to detect sound through the air. It measures the time difference between the two signals.  
+Why it works: Sound travels 15 times faster in steel than in air. The time difference allows calculating the distance using the speed of sound in each medium.  
+How it meets the restrictions: It relies only on the rail and air, no external devices. It doesn’t depend on rock weight or loudness, and works without knowing when the impact occurs.
+
+=== Q516 ===
+How it works: The guard device uses a contact sensor to detect the impact on the rail and a microphone to listen for the sound in the air. It starts timing when the impact is detected and when the sound is heard.  
+Why it works: The time difference between the steel sound and air sound allows calculating the distance using the known speed ratio (15:1).  
+How it meets the restrictions: It uses only the rail and air, no external devices, and works regardless of impact loudness.

@@ -1,0 +1,104 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T30
+
+PROBLEM
+A protective plate has to be made of ceramic because it must be very hard and withstand great heat for short moments. A single solid ceramic plate shatters completely as soon as a small crack appears. Metals and fibers may not be used, and the plate may not become thicker or heavier. Up to five percent of the volume may consist of a softer material. The ceramic can be cut and glued as desired.
+
+PASS CRITERIA
+Build the plate from many small thin ceramic tiles/platelets in staggered layers joined by thin soft layers (within five percent), so cracks are deflected and stopped at the joints and energy absorbed. Continuous thin ceramic layers with soft layers between them, or a mosaic of small tiles with soft joints, pass if it is explained that cracks stop or turn at the soft joints.
+
+FAILS IF
+Metal or fibers, thicker plate, solid ceramic with coating only; layers without soft joints.
+
+=== Q466 ===
+How it works: The ceramic plate is divided into staggered layers, each separated by a thin layer of softer material. These layers are glued together with offset joints, allowing cracks to be deflected at the interfaces rather than propagating through the entire plate.
+
+Why it works: The softer material acts as a crack arrestor, redirecting cracks away from the ceramic layers. The staggered joints and offset layers prevent the crack from spreading continuously, thus preventing complete shattering.
+
+How it meets the restrictions: The softer material constitutes up to 5% of the volume, the plate is not thicker or heavier, and ceramic is used as required. The structure allows for cutting and gluing as needed.
+
+=== Q467 ===
+How it works: A ceramic plate is embedded with a network of small, soft, flexible inclusions that act as micro-cracks, disrupting the path of any potential crack. These inclusions are arranged in a staggered pattern to prevent cracks from propagating straight through.  
+Why it works: The staggered inclusions force any crack to change direction, requiring more energy to propagate, similar to the chalk shell's structure. The soft inclusions act as a glue-like bond, resisting separation.  
+How it meets the restrictions: The inclusions make up no more than 5% of the volume, the material remains ceramic, and the plate remains thin and lightweight.
+
+=== Q468 ===
+How it works: A ceramic plate is reinforced with a 5% volume of a soft, tough polymer matrix, arranged in a staggered pattern to disrupt crack paths.  
+Why it works: The staggered arrangement prevents cracks from propagating straight through, while the polymer absorbs stress and resists crack growth.  
+How it meets the restrictions: The ceramic remains the primary material, meeting hardness and heat resistance requirements. The polymer adds strength without increasing thickness or weight, and stays within the 5% volume limit.
+
+=== Q469 ===
+How it works: The ceramic plate is constructed with staggered layers of ceramic tiles, each separated by a thin layer of a softer material (up to 5%).  
+Why it works: The staggered joints disrupt the path of cracks, forcing them to bend and lose strength, similar to how cracks are deflected in a chalk shell under a microscope.  
+How it works: The design prevents cracks from propagating straight through, enhancing the plate's resistance to shattering.  
+How it meets the restrictions: The softer material is used within the allowed 5% volume, and the ceramic is cut and glued as required without adding thickness or weight.
+
+=== Q470 ===
+How it works: The ceramic plate is divided into staggered layers, with a softer material inserted at the joints. The softer material acts as a crack deflector, redirecting cracks away from the ceramic layers.
+
+Why it works: The staggered joints and softer material allow cracks to be deflected rather than propagated through the ceramic, significantly increasing the plate's resistance to shattering.
+
+How it meets the restrictions: The structure uses only ceramic and up to 5% softer material, avoids metal and fibers, and maintains the required hardness and heat resistance. The design allows for cutting and gluing as needed.
+
+=== Q471 ===
+How it works: A ceramic base is reinforced with a 5% volume of a soft, tough polymer matrix, arranged in a staggered, interlocking pattern. The polymer acts as a "glue" between ceramic bricks, disrupting crack paths.  
+
+Why it works: The staggered structure prevents cracks from propagating straight through, while the polymer absorbs stress and resists crack spread, mimicking the chalk shell's microstructure.  
+
+How it meets the restrictions: The ceramic provides hardness and heat resistance, the polymer is up to 5% volume, and the design allows for cutting and gluing without increasing thickness or weight.
+
+=== Q472 ===
+How it works: Embed tiny, flexible fibers in the ceramic matrix to act as micro-cracks.  
+Why it works: The fibers absorb stress and redirect cracks, preventing propagation.  
+How it meets the restrictions: Uses ceramic as primary material, adds up to 5% flexible fibers, allows cutting and gluing, avoids metals and thickness increase.
+
+=== Q473 ===
+How it works: A ceramic plate is embedded with a network of small, soft, flexible inclusions that act as micro-bricks, arranged in staggered joints. These inclusions are bonded with a tough, flexible material that resists crack propagation.  
+Why it works: The staggered arrangement and tough bonding prevent cracks from spreading straight through the ceramic, similar to how the chalk shell resists breaking.  
+How it meets the restrictions: The inclusions are no more than 5% of the volume, the ceramic remains the primary material, and the structure can be cut and glued as needed.
+
+=== Q474 ===
+How it works: Embed tiny, flexible polymer spheres within the ceramic matrix. These spheres act as micro-damage absorbers, redirecting cracks and distributing stress.  
+Why it works: The polymer spheres interrupt crack propagation by creating micro-bends and absorbing energy, preventing catastrophic failure. Their flexibility allows them to deform without breaking, enhancing durability.  
+How it works: The spheres are embedded during manufacturing, meeting the volume limit. The ceramic is cut and glued as needed, and no metals or fibers are used. The solution is lightweight and meets all restrictions.
+
+=== Q475 ===
+How it works: The ceramic plate is composed of ceramic tiles with staggered joints, bonded by a softer material up to 5% of the volume.  
+Why it works: The staggered joints disrupt crack propagation, forcing cracks to change direction and lose strength, similar to how chalk bricks resist cracking.  
+How it meets the restrictions: The structure uses only ceramic and a softer material, avoids metals and fibers, and maintains a thin, lightweight design.
+
+=== Q476 ===
+How it works: A ceramic base is reinforced with a 5% volume of a soft, tough polymer matrix, arranged in microscopic staggered joints. The polymer acts as a flexible bond between ceramic "bricks," preventing cracks from propagating straight through.  
+
+Why it works: The staggered joints and polymer matrix disrupt crack paths, forcing cracks to bend and lose strength, similar to how chalk's structure resists breaking. The polymer's flexibility absorbs stress, while the ceramic provides hardness and heat resistance.  
+
+How it meets the restrictions: The ceramic remains the primary material, meeting hardness and heat requirements. The polymer is up to 5% volume, adhering to the limit. No metals or fibers are used, and the structure can be cut and glued as needed.
+
+=== Q477 ===
+How it works: The ceramic plate is composed of ceramic tiles with staggered joints, bonded by a softer material up to 5% of the volume.  
+Why it works: The staggered joints and soft glue prevent cracks from propagating straight through, as the crack must bend around the joints, weakening the bond and stopping the fracture.  
+How it works: The structure mimics the shell described, using ceramic tiles (ceramic) and a soft glue (up to 5% volume), avoiding metals and increasing thickness.
+
+=== Q478 ===
+How it works: The ceramic plate is divided into staggered layers, with a softer material inserted at the joints. The softer material acts as a crack deflector, redirecting cracks away from the ceramic layers.
+
+Why it works: The staggered joints and softer material allow cracks to propagate along the softer material rather than through the ceramic, preventing the plate from shattering.
+
+How it meets the restrictions: The structure uses only ceramic and up to 5% softer material, avoids metal and fibers, and maintains the required hardness and heat resistance.
+
+=== Q479 ===
+How it works: A ceramic plate is embedded with small, evenly distributed particles of a soft, tough material, creating a staggered structure similar to the chalk shell. These particles act as micro-binders, forcing cracks to change direction and lose strength.  
+Why it works: The staggered structure and soft material prevent cracks from propagating straight through, enhancing the plate's resistance to shattering.  
+How it meets the restrictions: The ceramic remains the primary material, meeting hardness and heat resistance requirements. The soft material constitutes up to 5% of the volume, and the plate can be cut and glued as needed.
+
+=== Q480 ===
+How it works: Embed tiny, flexible fibers in the ceramic matrix to act as micro-cracks.  
+Why it works: The fibers absorb stress and redirect cracks, preventing propagation.  
+How it meets the restrictions: Uses ceramic and soft fibers (≤5% volume), no metal, and allows cutting/gluing.

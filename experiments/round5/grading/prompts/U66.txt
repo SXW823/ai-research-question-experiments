@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U66
+
+PROBLEM
+Small plastic grains are to be removed from river water that contains much plant matter. Each sieve whose holes are smaller than the grains is clogged within minutes. Rinsing, brushes, changing the filter, centrifuges and chemicals are ruled out. The water flows quickly through a wide channel, and it is enough if most of it comes out clean, while a small remainder with all the grains flows on into a collecting basin. Built-in parts of any shape may be placed in the channel.
+
+PASS CRITERIA
+Required: water flows along (not head-on into) a row of slanted plates/slats with gaps larger than the grains; water turns sharply through the gaps to the clean side; grains, due to inertia, cannot follow, bounce off plates and are carried along to the end into the collecting basin; so nothing sits in the gaps and it does not clog.
+
+FAILS IF
+Sieve with holes smaller than the grains and head-on flow; rinsing, brushing, changing; centrifuge; chemicals; merely settling.
+
+=== Q589 ===
+How it works: A wide channel with slats along the side, having wide gaps, is used. Plastic grains are caught between the slats, while clean water flows through the gaps. A collecting basin at the end captures the grains.  
+Why it works: The wide gaps allow clean water to pass, while the slats trap the plastic grains. The grains cannot follow the water's turn and get stuck between the slats.  
+How it meets the restrictions: No clogging, no rinsing or chemicals, and most water exits clean, with grains collected in the basin.
+
+=== Q590 ===
+How it works: Slanting plates are installed in the channel to guide water flow. As water passes, it turns sharply between the plates, while plastic grains bounce off the plates and accumulate in the collecting basin.  
+Why it works: The plates create a path that allows most water to pass through, while grains, being smaller and less flexible, bounce and collect.  
+How it meets the restrictions: The plates are built-in, water flows quickly, and only a small remainder with grains enters the basin, avoiding clogging and needing rinsing or chemicals.
+
+=== Q591 ===
+How it works: A wide channel with slats along the channel having wide gaps is used. Plastic grains are unable to follow the sharp turn of the channel and get stuck, while water slips through the gaps.  
+Why it works: The slats create a path that the plastic grains cannot navigate, causing them to accumulate, while water flows through the gaps, effectively separating the grains.  
+How it meets the restrictions: The setup avoids clogging by relying on the physical inability of grains to follow the turn, uses no rinsing, brushes, or chemicals, and directs the grains to a collecting basin.
+
+=== Q592 ===
+How it works: Use a series of angled, slanted plates in a wide channel to trap small plastic grains. Water flows through the channel, and the grains get caught on the plates.  
+Why it works: The angled plates create a path that forces grains to bounce and settle, similar to manta ray filtration. The plates' design allows water to pass through while trapping larger particles.  
+How it works: The plates are angled to guide grains toward the edges, where they accumulate. The wide channel ensures efficient flow, and the design avoids clogging.
+
+=== Q593 ===
+How it works: A wide channel with slats along the side, having wide gaps, is used. Plastic grains are caught between the slats, while clean water flows through the gaps. A collecting basin at the end captures the grains.  
+Why it works: The wide gaps allow clean water to pass, while the slats trap the plastic grains. The grains, being rigid, cannot follow the water's turn and get stuck.  
+How it meets the restrictions: No clogging, no rinsing or chemicals, and most water exits clean, with grains collected in the basin.
+
+=== Q594 ===
+How it works: A series of slanted plates are installed in the channel, creating wide gaps. As water flows through, it turns sharply, slipping through the gaps. Plastic grains, being larger, bounce off the plates, moving along the channel until they enter the collecting basin.  
+Why it works: The slanted plates guide water through narrow gaps, while plastic grains, unable to navigate the turn, bounce along the plates and eventually flow into the basin.  
+How it works: The design avoids clogging, uses no chemicals or mechanical cleaning, and allows most water to pass cleanly, with grains collected at the end.
+
+=== Q595 ===
+How it works: A series of slanted plates are installed in the channel to guide water flow. As water flows, it turns sharply through the gaps between the plates, allowing clean water to pass through while trapping larger particles.  
+Why it works: The slanted plates create a natural turning mechanism that directs clean water through the gaps, while smaller plastic grains, unable to navigate the turn, bounce off the plates and accumulate.  
+How it meets the restrictions: The design avoids clogging by relying on the physical movement of water and particles, eliminating the need for rinsing, chemicals, or frequent maintenance. The collecting basin at the end captures the trapped grains efficiently.
+
+=== Q596 ===
+How it works: Use a series of inclined plates arranged at angles to guide water flow, with gaps larger than the plastic grains. As water flows, the grains get trapped between the plates, while water slips through.  
+Why it works: The angled plates create a path that allows water to pass through easily, while grains, being smaller and less flexible, get caught and remain in the system.  
+How it meets the restrictions: The setup avoids clogging by using angled plates, doesn’t require rinsing or chemicals, and allows most water to exit clean, with grains collected in a basin.
+
+=== Q597 ===
+How it works: Slanting plates are installed in the channel to guide water flow. As water passes, it turns sharply between the plates, allowing most to pass through while trapping plastic grains.  
+Why it works: The plates create a "blind" effect, directing water through narrow gaps where grains get stuck. Grains bounce off the plates, moving toward the collecting basin.  
+How it meets the restrictions: Plates are built-in parts; water flow is not stopped, and most water exits clean. Grains are directed to the basin, meeting the requirement.
+
+=== Q598 ===
+How it works: Slanting plates are installed in the channel to guide water flow. As water passes, it turns sharply between the plates, while plastic grains bounce off the plates and collect in the throat.  
+Why it works: The plates create a path that allows most water to pass through, while grains are deflected and accumulate in the collecting basin. The large gaps between plates prevent clogging.  
+How it meets the restrictions: The solution uses built-in parts, avoids clogging, and allows most water to flow out clean, with grains collected in the basin.
+
+=== Q599 ===
+How it works: Use a series of inclined plates arranged at angles to guide water flow, similar to manta ray filtration. Small plastic grains are trapped between the plates, while water slips through the gaps.  
+Why it works: The angled plates create a path that allows water to flow through wide gaps, while larger grains are blocked and accumulate. The design mimics the manta ray's ability to filter without choking.  
+How it meets the restrictions: The system avoids clogging by using angled plates, doesn't require rinsing or chemicals, and allows most water to pass cleanly with grains collected in a basin.
+
+=== Q600 ===
+How it works: A series of slanted plates are placed in the channel. As water flows through, it turns sharply between the plates, allowing clean water to pass through the gaps. Plastic grains, being larger, bounce off the plates and move toward the collecting basin.  
+Why it works: The slanted plates create a directional flow that separates grains from clean water. The wide gaps allow most water to pass, while the grains are redirected to the basin.  
+How it works: The design avoids clogging, doesn’t require rinsing or chemicals, and uses the natural flow of water to separate contaminants.

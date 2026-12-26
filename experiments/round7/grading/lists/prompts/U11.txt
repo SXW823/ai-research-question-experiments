@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U11
+
+SOURCE TEXT
+Slow motion film, commentary. Frame 1: the cat falls, back downward, not turning. Frame 5: it bends in the middle. The front paws are drawn in, the hind legs are stretched out wide. Now the front half turns quickly, and the rear half answers with only a small turn the other way. Frame 12: the reverse. Front legs out, hind legs in, and the rear follows. Frame 20: it lands on its feet, although it was never spinning as a whole.
+
+PROBLEM
+A long space probe floats without any spin and must turn around its long axis by 180 degrees so that its antenna faces the Earth. The gas for its nozzles is used up, it has no flywheels, and there is nothing to push off from. It consists of a front half and a rear half, connected by a joint that can bend and twist, but by no more than 90 degrees to either side. At the end both halves must have turned by 180 degrees, and the joint must be straight and untwisted. Each half can also extend its solar panels or fold them against the body.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: twist the halves against each other while one half has its panels folded (easy to turn) and the other extended (hard to turn), so the folded one turns further; then exchange folded and extended and untwist, so the other half follows; net rotation remains although total spin stays zero. Repetition if necessary. (A correct alternative with bent halves both rolling about their own axes also passes.)
+
+FAILS IF
+Gas nozzles, flywheels, pushing off; twisting back and forth without changing the panels or shape, which gives no net turn; twisting the joint beyond its limit or leaving it twisted at the end.
+
+KEY ELEMENTS
+1. panels folded so that this half turns easily
+2. second step in which the other half follows
+3. panels extended so that this half hardly turns
+
+--- LISTS ---
+
+=== Q0661 ===
+1. Joint allows 90° bending in both directions.  
+2. Front and rear halves rotate 180° independently.  
+3. Mechanical linkage ensures synchronized movement.  
+4. Joint returns to straight and untwisted position.
+
+=== Q0662 ===
+1. Connect front and rear halves with a flexible joint allowing 90-degree bending.  
+2. Use internal actuators to rotate each half 180 degrees independently.  
+3. Deploy solar panels to extend and fold for balance during rotation.  
+4. Ensure the joint returns to straight and untwisted after full rotation.
+
+=== Q0663 ===
+1. Connect the two halves with a flexible, 90-degree bendable joint.  
+2. Use internal mechanical actuators to rotate each half 180 degrees.  
+3. Ensure the joint remains straight and untwisted during rotation.  
+4. Lock the halves into place once fully rotated and aligned.
+
+=== Q0664 ===
+1. Joint mechanism allowing 90-degree bending in both directions.  
+2. Internal torque system to rotate each half independently.  
+3. Synchronized timing to ensure both halves turn 180 degrees.  
+4. Locking mechanism to align the joint straight after rotation.
+
+=== Q0665 ===
+1. Joint allows 90-degree bending in opposite directions.  
+2. Front and rear halves rotate in opposite directions.  
+3. Each half extends or folds solar panels as needed.  
+4. Joint remains straight and untwisted after rotation.
+
+=== Q0666 ===
+1. Joint allowing 90-degree bending and twisting between halves.  
+2. Front half rotates clockwise, rear half rotates counterclockwise.  
+3. Each half extends or folds solar panels to balance torque.  
+4. Joint remains straight and untwisted after 180-degree turn.
+
+=== Q0667 ===
+1. A hinge mechanism allowing 90-degree bending between the front and rear halves.  
+2. A torsion spring to twist the joint back to a straight position after rotation.  
+3. Motors to rotate the front and rear halves 180 degrees independently.  
+4. A sensor system to detect when the joint is straight and untwisted.
+
+=== Q0668 ===
+1. Connect front and rear halves with a flexible joint allowing 90-degree bending.  
+2. Use internal actuators to rotate each half 180 degrees independently.  
+3. Align the joint straight and untwisted after both halves complete their rotation.  
+4. Deploy solar panels to balance torque during the rotation process.
+
+=== Q0669 ===
+1. A flexible joint allowing 90-degree bending and twisting.  
+2. A mechanism to rotate each half 180 degrees independently.  
+3. A system to untwist the joint after rotation.  
+4. A method to extend or fold solar panels for optimal orientation.
+
+=== Q0670 ===
+1. A flexible joint allowing 90-degree bending and twisting.  
+2. Mechanism to rotate each half 180 degrees independently.  
+3. Actuators to extend or fold solar panels as needed.  
+4. Alignment system to ensure the joint returns to a straight position.
+
+=== Q0671 ===
+1. Connect front and rear halves with a flexible joint allowing 90-degree bending.  
+2. Use internal mechanisms to rotate each half 180 degrees independently.  
+3. Align the joint straight and untwisted after both halves complete their rotation.  
+4. Deploy solar panels to balance torque during the rotation process.
+
+=== Q0672 ===
+1. Joint that bends 90 degrees to connect front and rear halves.  
+2. Front half rotates clockwise while rear half rotates counterclockwise.  
+3. Each half turns 180 degrees independently through the joint.  
+4. Joint returns to straight and untwisted position after rotation.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0673 ===
+The key mechanism involves using a joint that allows each half to rotate oppositely, enabling a 180-degree turn without spinning the whole object. This works by having each half twist in opposite directions, with the joint remaining straight and untwisted, allowing the probe to reorient without external forces.
+
+=== Q0674 ===
+The key mechanism involves using a joint that allows each half to rotate oppositely, creating a net 180-degree turn while keeping the joint straight. This works by counter-rotating the halves, enabling a turn without spinning the whole probe, using the joint's flexibility.
+
+=== Q0675 ===
+The key mechanism involves using a joint that allows each half to rotate independently. By bending the joint, each half turns in opposite directions, enabling a 180-degree rotation without spinning the whole object, allowing it to reorient without external forces.

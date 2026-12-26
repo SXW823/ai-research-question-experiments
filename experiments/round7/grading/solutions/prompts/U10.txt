@@ -1,0 +1,84 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U10
+
+PROBLEM
+A two-legged robot travels across open country by hopping. In each landing, its motors brake the fall, and for each takeoff they must do the entire work again, so the battery is empty after a kilometer. The robot must continue to hop, at the same height and pace. Wheels and a larger battery are ruled out. The motors are already as efficient as possible, and using them as generators during landing has been tried and returns almost nothing, but the construction of the legs may be changed freely.
+
+PASS CRITERIA
+Required: put an elastic element (spring, elastic tendon) in the legs, which is loaded by the landing and gives back the energy in the next takeoff; motors only replace the losses or hold/tune the spring.
+
+FAILS IF
+Larger battery, wheels, lower hops; only better motors; only recovering energy electrically through the motors; cushioning that absorbs the energy and turns it into heat.
+
+=== Q0589 ===
+How it works: Elastic tendon attached to legs to store energy on landing. Muscles act as anchors to release stored energy on takeoff. Legs designed for efficient energy transfer during hops. Consistent hop height and pace to maintain energy rhythm.  
+
+Why it works: The tendon stores energy during landing and releases it on takeoff, reducing motor work. Muscles anchor the tendon, ensuring efficient energy transfer. Consistent pace and height maintain the energy rhythm, maximizing efficiency.  
+
+How it meets the restrictions: No wheels or larger battery. Motors remain efficient, and energy recovery is optimized through leg design.
+
+=== Q0590 ===
+How it works: The robot's legs are equipped with springs that store energy during landing. Upon takeoff, the stored energy is released to assist in propulsion.  
+Why it works: The spring system reduces the energy required for takeoff by returning energy from landing, improving efficiency.  
+How it meets the restrictions: Springs are used instead of wheels or larger batteries. The design does not alter motor efficiency or use generators, adhering to the constraints.
+
+=== Q0591 ===
+How it works: The robot's legs are designed with a tendon-like structure that stores energy during landing and releases it during takeoff.  
+Why it works: The tendon acts as a spring, returning energy from landing to assist takeoff, reducing the motor workload.  
+How it meets the restrictions: The design uses legs instead of wheels or larger batteries, and the tendon mechanism doesn't require additional motors or power sources.
+
+=== Q0592 ===
+How it works: Incorporate elastic leg tendons to store and release energy during hops, mimicking the kangaroo's tendon mechanism.  
+Why it works: The tendons store energy upon landing and release it during takeoff, reducing the workload on motors.  
+How it meets the restrictions: Uses lightweight composite materials for reduced energy consumption, avoids wheels and larger batteries, and aligns with the robot's hopping motion.
+
+=== Q0593 ===
+How it works: The robot incorporates a spring in each leg that stores energy during landing. Upon takeoff, the spring releases stored energy to assist the motors.  
+Why it works: The spring reduces the work needed for takeoff by returning energy from landing, improving efficiency.  
+How it meets the restrictions: The solution uses legs, not wheels or larger batteries, and avoids modifying motors beyond their current efficiency.
+
+=== Q0594 ===
+How it works: Incorporate a tendon-like structure in the legs to store and release energy during landing and takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and releases it during takeoff, reducing the need for battery power.  
+How it meets the restrictions: Uses existing motors and legs, avoids wheels or larger batteries, and doesn't require changes to motor efficiency.
+
+=== Q0595 ===
+How it works: Flexible tendon-like material in legs stores energy on landing and releases it during takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and returns it during propulsion, reducing motor work.  
+How it meets the restrictions: Uses no wheels or larger battery, avoids motor generators, and modifies leg construction as allowed.
+
+=== Q0596 ===
+How it works: Elastic tendon attached to legs to store energy on landing; Muscle-driven mechanism to release stored energy on takeoff.  
+Why it works: The tendon stores kinetic energy during landing, which is released on takeoff, reducing motor work. The muscle-driven mechanism ensures efficient energy recovery.  
+How it meets the restrictions: No wheels or larger battery needed. Tendon and muscle design are biologically feasible and do not require motor modifications.
+
+=== Q0597 ===
+How it works: Incorporate a tendon-like energy storage in the leg structure. On landing, the tendon stretches to store kinetic energy. On takeoff, it snaps back to propel the robot upward, reusing stored energy instead of continuous motor power.  
+
+Why it works: The tendon stores energy during landing and releases it during takeoff, reducing the need for continuous motor work. This mimics the kangaroo's mechanism, efficiently transferring energy with minimal motor effort.  
+
+How it meets the restrictions: Uses existing motors, no wheels or larger battery needed. The leg structure is modified to include the tendon, complying with the constraint of free construction changes.
+
+=== Q0598 ===
+How it works: Incorporate a tendon-like structure in the legs to store and release energy during landing and takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and releases it during takeoff, reducing the need for battery power.  
+How it meets the restrictions: Uses existing motors efficiently, avoids adding wheels or batteries, and allows leg modification without violating constraints.
+
+=== Q0599 ===
+How it works: Elastic tendons in legs store energy on landing and release it on takeoff, reducing motor work.  
+Why it works: The tendons mimic the kangaroo's tendon, recovering energy from each landing to assist takeoff, improving efficiency.  
+How it meets the restrictions: Uses legs only, no wheels or larger battery, aligns with motor efficiency limits and allows tendon modification.
+
+=== Q0600 ===
+How it works: Incorporate a tendon-like structure in the legs to store and release energy during landing and takeoff.  
+Why it works: The tendon stores kinetic energy upon landing and releases it during takeoff, reducing the need for battery power.  
+How it meets the restrictions: Uses existing motors and legs, avoids wheels or larger batteries, and doesn't require changing motor efficiency.

@@ -1,0 +1,113 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U68
+
+SOURCE TEXT
+What the cook found. While drawing the goose she cut open a muscle as big as a fist, and something grated on the knife. Pebbles, a whole handful, polished like the ones from a brook. "Poor thing, it ate stones." "Not poor at all," said the farmer. "It has no teeth. It looks for them on the path. If I keep geese on boards with nothing but corn, they get thin, and the corn comes out whole."
+
+PROBLEM
+Hard dried grains must be ground to fine flour in a closed, soft rubber container, which can only be squeezed and kneaded from outside by two weak motors. Blades, rollers, millstones and any firmly installed hard parts would damage the rubber or need bearings and are not permitted. The kneading alone only pushes the grains around. Loose things may be put in, provided they can be separated from the flour easily afterward.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: put loose hard bodies (pebbles, steel or ceramic balls) together with the grains in the container; the kneading makes them rub and press against each other, crushing the grains between them; then separate them from the flour by sieving (separation may be mentioned briefly).
+
+FAILS IF
+Blades, rollers, millstones, fixed hard parts; stronger kneading only; soaking the grains so there is no flour.
+
+KEY ELEMENTS
+1. loose hard balls among the grains
+
+--- LISTS ---
+
+=== Q0046 ===
+1. Use a soft rubber container with a sealed lid.  
+2. Install two weak motors for external squeezing and kneading.  
+3. Place grains in a mesh sieve to separate flour from loose particles.  
+4. Ensure all grinding components are soft to prevent damage to the rubber.
+
+=== Q0047 ===
+1. Soft rubber container to hold grains without damage.  
+2. Two weak motors to squeeze and knead the container.  
+3. Loose grains that can be separated from flour easily.  
+4. Closed system to prevent flour from escaping during processing.
+
+=== Q0048 ===
+1. Rubber container with sealed lid for containment  
+2. Two weak motors for external squeezing and kneading  
+3. Sieve or separator to remove loose particles  
+4. Soft, non-abrasive grinding surface inside container
+
+=== Q0049 ===
+1. Rubber container with tight seal for enclosed grinding  
+2. Two weak motors for external squeezing and kneading  
+3. Sieve to separate loose particles from fine flour  
+4. Soft, non-abrasive surface for grain contact during processing
+
+=== Q0050 ===
+1. Rubber container with soft, flexible walls  
+2. Two weak motors for external squeezing and kneading  
+3. Sieve to separate loose materials from flour  
+4. Adjustable grinding chamber with movable parts
+
+=== Q0051 ===
+1. Soft rubber container to protect against damage.  
+2. Two weak motors to apply external squeezing force.  
+3. Loose grains that can be separated from flour.  
+4. No hard parts to prevent container damage.
+
+=== Q0052 ===
+1. Soft rubber container to hold and protect the grains.  
+2. Two weak motors to squeeze and knead the container.  
+3. Loose grains that can be separated from flour afterward.  
+4. No hard parts to prevent damage to the rubber container.
+
+=== Q0053 ===
+1. Rubber container with soft, non-abrasive walls  
+2. Two weak motors for external squeezing and kneading  
+3. Sieve or separator to remove loose materials  
+4. Adjustable grinding surface to prevent damage
+
+=== Q0054 ===
+1. Soft rubber container with no hard parts  
+2. Two weak motors for external squeezing  
+3. Grains separated from flour after processing  
+4. Mechanism to prevent damage from hard objects
+
+=== Q0055 ===
+1. Soft rubber container for holding grains and flour  
+2. Two weak motors for external squeezing and kneading  
+3. Sieve to separate loose materials from fine flour  
+4. Adjustable partition to control grain flow and mixing
+
+=== Q0056 ===
+1. Use a rubber container with soft, flexible walls.  
+2. Insert grains into the container with a narrow opening.  
+3. Squeeze and knead the container manually or with weak motors.  
+4. Separate loose particles from flour after processing.
+
+=== Q0057 ===
+1. Rubber container with tight seal for closed grinding process  
+2. Two weak motors for external squeezing and kneading  
+3. Soft, flexible interior surface to prevent damage  
+4. Sieve or separator to remove loose particles after grinding
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0058 ===
+The process involves gently moving ingredients in a flexible container to separate and soften them without damaging it. This works because soft, flexible materials can be manipulated without requiring hard parts, ensuring the container remains intact and functional.
+
+=== Q0059 ===
+The mechanism involves using gentle, external force to move materials without damaging the container. This works because soft, flexible containers can withstand mild pressure, allowing for effective processing without requiring hard parts that could harm the container.
+
+=== Q0060 ===
+The mechanism involves using gentle, external force to move materials without damaging the container. This works because soft, flexible containers can withstand mild pressure, allowing for safe, non-destructive processing of loose materials.

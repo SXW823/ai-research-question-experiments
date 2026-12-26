@@ -1,0 +1,103 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T23
+
+PROBLEM
+A grain-sized robot is to jump over a step that is fifty times its own height. Its tiny motor is far too weak for this: even at full power it can deliver only a hundredth of the power needed during the short push-off. A stronger motor or larger battery does not fit in, and explosives and compressed gas are forbidden. The robot has plenty of time between jumps, at least a minute.
+
+PASS CRITERIA
+The motor slowly tensions an elastic element (spring), a latch holds it, and releasing the latch delivers the stored energy in a very short time for the jump.
+
+FAILS IF
+Stronger motor/battery, explosive, gas, direct motor drive; spring with no holding/release idea.
+
+=== Q001 ===
+How it works: The robot uses a spring-loaded mechanism that stores energy in a compressed coil. When the robot approaches the step, the coil is compressed, and a release mechanism triggers the rapid decompression, converting stored potential energy into kinetic energy for the jump.  
+Why it works: The spring mechanism efficiently stores and releases energy, allowing the robot to generate enough force for a jump over a step fifty times its height.  
+How it meets the restrictions: The solution uses no explosives, compressed gas, or large batteries, and the spring mechanism is compact and efficient, fitting within the robot's size constraints.
+
+=== Q002 ===
+How it works: The robot uses a rubbery pad as a spring to store energy. It compresses the pad before jumping, allowing it to store potential energy. During the jump, the pad decompresses, converting stored energy into kinetic energy to overcome the step.
+
+Why it works: The spring-like pad efficiently stores and releases energy, enabling the robot to generate enough force with a weak motor by leveraging mechanical energy storage rather than relying solely on the motor's power.
+
+How it meets the restrictions: The solution uses no stronger motor or explosives, fits within the robot's size, and allows sufficient time for energy storage and compression.
+
+=== Q003 ===
+How it works: The robot uses a spring-loaded mechanism with a flexible pad that stores energy when compressed. A hook holds the pad in place, and a tiny motor triggers the release, launching the robot upward.  
+Why it works: The spring and pad store potential energy, which is rapidly released to generate the necessary force for the jump, mimicking the flea's mechanism.  
+How it meets the restrictions: The system uses no explosives or compressed gas, fits within the robot's size, and allows sufficient time for energy storage and release.
+
+=== Q004 ===
+How it works: The robot uses a series of elastic filaments stretched across its legs, storing potential energy. Before jumping, it releases this energy in a controlled burst to generate enough force.  
+Why it works: The stored elastic energy provides a powerful, rapid push-off without requiring high power output. The controlled release mimics the flea's mechanism, using stored energy efficiently.  
+How it meets the restrictions: No external power source or explosive materials are used. The design is compact, allowing for a minute of preparation time to stretch the filaments.
+
+=== Q005 ===
+How it works: The robot uses a spring-loaded mechanism that stores energy over time, releasing it in a rapid, controlled burst to generate the necessary jump. A small, high-strength material acts as a spring, compressed slowly to build up energy.  
+
+Why it works: The spring mechanism allows the robot to store and release energy efficiently, mimicking the flea's muscle and hook system. The slow compression ensures energy is built up without requiring immediate high power.  
+
+How it meets the restrictions: The system uses no explosives or compressed gas, fits within the robot's size, and allows for a controlled, powerful push-off when needed.
+
+=== Q006 ===
+How it works: The robot uses a spring-loaded mechanism, similar to a flea's leg, where a small, weak motor compresses a rubbery pad (spring) and engages a latch. Once compressed, the latch is released, allowing the spring to rapidly propel the robot upward.
+
+Why it works: The spring stores potential energy during the compression phase, which is released in a short burst to generate the necessary force for the jump, compensating for the weak motor's limited power.
+
+How it meets the restrictions: The mechanism uses no explosives, compressed gas, or large batteries. The spring and latch system fits within the robot's size and allows sufficient time for compression and release before the next jump.
+
+=== Q007 ===
+How it works: The robot uses a spring-loaded mechanism with a rubbery pad that is slowly compressed by a slow muscle, held in place by a hook. A tiny muscle then releases the hook, allowing the pad to rapidly expand and propel the robot upward.  
+Why it works: The slow compression builds up potential energy, and the sudden release converts it into kinetic energy, enabling the robot to jump over the step.  
+How it meets the restrictions: The mechanism uses no explosives, compressed gas, or large batteries, and the slow build-up and rapid release fit within the robot's time constraints.
+
+=== Q008 ===
+How it works: The robot uses a rubbery pad as a spring to store energy. It compresses the pad before jumping, storing potential energy. During the jump, the pad releases this energy to propel the robot over the step.  
+Why it works: The spring-like pad efficiently stores and releases energy, allowing the robot to achieve the necessary force with minimal power input.  
+How it meets the restrictions: No stronger motor or explosives are needed. The spring mechanism works within the robot's size and power constraints, and the one-minute interval allows sufficient time to recharge the pad.
+
+=== Q009 ===
+How it works: The robot uses a spring-loaded mechanism, similar to a flea's leg, compressed by a weak motor. A latch holds the spring in place, and a tiny motor slowly releases the latch, allowing the spring to propel the robot upward.  
+Why it works: The spring stores energy during the compression phase, and the slow release of the latch ensures the stored energy is fully utilized in a short push-off, maximizing the jump height.  
+How it meets the restrictions: The weak motor only needs to compress the spring, not provide power during the jump. The spring and latch are small, allowing the robot to fit within size constraints, and the process is safe and non-explosive.
+
+=== Q010 ===
+How it works: The robot uses a flexible, elastic material attached to a spring-loaded mechanism that is slowly compressed over time. When the robot reaches the edge of the step, the spring is released, launching the robot upward.  
+Why it works: The elastic material stores potential energy during compression, which is converted to kinetic energy upon release, providing the necessary force to jump over the step.  
+How it meets the restrictions: The mechanism uses no explosives, compressed gas, or large batteries, and the spring and elastic material are small enough to fit on the robot.
+
+=== Q011 ===
+How it works: The robot uses a rubbery pad as a spring to store energy. It compresses the pad before takeoff, allowing it to release stored energy for a powerful push-off.  
+Why it works: The spring mechanism amplifies the weak motor's power by converting stored elastic energy into kinetic energy during the jump.  
+How it meets the restrictions: No stronger motor or explosives are needed. The spring system fits within the robot's size and uses no forbidden materials.
+
+=== Q012 ===
+How it works: The robot uses a elastic band stretched across its body, storing potential energy. When released, the band rapidly contracts, propelling the robot upward.  
+Why it works: The elastic band stores energy when stretched and releases it quickly, providing a sudden burst of force similar to the flea's mechanism.  
+How it meets the restrictions: The band is small and lightweight, fitting within the robot’s size. It doesn’t require extra power, avoids explosives, and works within the time limit for multiple jumps.
+
+=== Q013 ===
+How it works: The robot uses a spring-loaded mechanism, similar to a flea's leg, to store energy during a pre-jump phase. A weak motor compresses the spring, and a latch holds it in place. Once the motor stops, the latch releases, allowing the spring to propel the robot upward.
+
+Why it works: The spring stores potential energy during the pre-jump, which is converted to kinetic energy during the leap. This method amplifies the motor's power output through mechanical advantage.
+
+How it meets the restrictions: The spring and latch use no additional power, avoiding the need for a stronger motor. The one-minute window allows sufficient time to compress the spring and release it safely.
+
+=== Q014 ===
+How it works: The robot uses a elastic membrane stretched across its back, pre-tensioned by a spring. Before jumping, the spring is compressed, storing energy. Upon release, the spring rapidly expands, launching the robot upward.
+
+Why it works: The elastic membrane stores potential energy when compressed, which is converted to kinetic energy during the jump. This method efficiently uses stored energy without requiring high-power motors.
+
+How it meets the restrictions: The spring and membrane are small, fitting within the robot's size. No high-power motor or explosive is needed, and the process occurs quickly enough for the robot to jump over the step.
+
+=== Q015 ===
+How it works: The robot uses a series of controlled, slow muscle contractions to build up potential energy in a flexible pad, similar to the flea's mechanism. A hook holds the pad until a final, rapid muscle contraction releases it, launching the robot.  
+Why it works: The slow buildup allows the robot to store energy efficiently, and the sudden release provides the necessary force for a high jump, maximizing efficiency.  
+How it meets the restrictions: It uses no explosives, compressed gas, or large batteries, and the process is slow enough to allow for a minute between jumps.

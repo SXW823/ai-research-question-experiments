@@ -1,0 +1,107 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T20
+
+PROBLEM
+A simple optical sensor plate with 10,000 light cells must show scratches on metal sheets. The lighting is very uneven: one corner is fifty times brighter than the other, and it varies over the day. A fixed brightness limit marks whole areas as scratched. Lighting, camera and sheets cannot be changed, no reference image is available, and there is no central computer. Each cell can exchange its value only with the cells next to it. Each cell gives its brightness on a logarithmic scale.
+
+PASS REQUIRES
+Each cell subtracts the average of its neighboring cells' values, so smooth illumination cancels and only local differences such as scratches remain, which are then compared with a limit. Dividing the raw (non-logarithmic) brightness by the neighbors' average also passes.
+
+FAILS IF
+Global or fixed threshold, central computer, reference image, changed lighting; averaging/smoothing with neighbours without taking the difference.
+
+=== N451 ===
+How it works: Cells average brightness with neighbors, suppressing uniform brightness. Bright areas dominate, while uniform areas fade. Scratches, with contrast, remain.
+
+Why it works: Logarithmic scale emphasizes differences. Uniform brightness cancels out, leaving contrast from scratches. Bright corners overwhelm, but scratches create contrast where light changes.
+
+How it meets the restrictions: No external changes, no computer. Cells only communicate locally. Log scale handles uneven lighting.
+
+=== N452 ===
+How it works: Cells adjust their brightness by averaging neighbors' values, subtracting the average to simulate contrast. Bright areas dominate, creating visible scratches where contrast is highest.  
+Why it works: Logarithmic scaling emphasizes differences, so bright corners stand out against uniform areas. Neighbors' averaging reduces uniform brightness, highlighting edges.  
+How it meets the restrictions: No external changes, no computer, only local cell communication. Logarithmic scale ensures no reference image is needed.
+
+=== N453 ===
+How it works: Use a diffusion filter to smooth brightness across cells, averaging local values.  
+Why it works: Diffusion reduces extreme brightness variations, making uniform areas more detectable.  
+How it meets the restrictions: No external hardware, no computation, no reference, and only local cell exchange.
+
+=== N454 ===
+How it works: Cells adjust brightness logarithmically, amplifying differences at edges. Neighboring cells share values, smoothing uniform areas and highlighting bright/dark boundaries.  
+Why it works: Logarithmic scaling emphasizes contrast, making edges stand out. Local averaging reduces uniformity, so only significant differences remain.  
+How it meets the restrictions: No external changes, no computer, no reference. Cells only communicate locally, using logarithmic values to detect scratches via contrast.
+
+=== N455 ===
+How it works: Cells iteratively share brightness with neighbors, averaging values locally. Over time, uniform areas average out, while bright edges remain distinct. Logarithmic scaling ensures small differences are amplified.
+
+Why it works: Uniform lighting averages out, leaving only bright edges visible. Logarithmic scaling highlights contrast, making scratches (edges) stand out.
+
+How it works: Cells iteratively share brightness with neighbors, averaging values locally. Over time, uniform areas average out, while bright edges remain distinct. Logarithmic scaling ensures small differences are amplified.
+
+Why it works: Uniform lighting averages out, leaving only bright edges visible. Logarithmic scaling highlights contrast, making scratches (edges) stand out.
+
+How it meets the restrictions: No external changes, no computer, only local cell communication. Logarithmic scale avoids needing reference images or external calibration.
+
+=== N456 ===
+How it works: Cells adjust their brightness logarithmically, amplifying differences at edges. Neighboring cells share values, smoothing uniform areas and highlighting borders.  
+Why it works: Logarithmic scaling emphasizes contrast, making bright-dark boundaries visible. Local averaging reduces uniformity, isolating scratches via edge detection.  
+How it meets the restrictions: No external changes, no computer, no reference. Cells only communicate locally, using logarithmic scaling to detect variations.
+
+=== N457 ===
+How it works: Cells adjust their brightness by averaging neighbors' values, subtracting their influence. Bright areas dominate, while uniform lighting silences cells. Scratches appear where bright meets dark.
+
+Why it works: Logarithmic scale emphasizes differences. Bright corners overwhelm uniform areas, creating contrast at edges, which correspond to scratches.
+
+How it meets the restrictions: No external changes, no computer. Cells only communicate with neighbors, using logarithmic scaling to detect contrasts.
+
+=== N458 ===
+How it works: Cells average brightness with neighbors, creating a smoothed gradient. Scratches appear as sharp edges where brightness changes abruptly.  
+Why it works: Logarithmic scaling emphasizes differences, making edges stand out. Brightness gradients from uneven lighting are averaged, highlighting scratches.  
+How it meets the restrictions: No external changes, no computer, only local cell communication. Logarithmic scale handles varying brightness.
+
+=== N459 ===
+How it works: Use a gradient descent-like approach where each cell iteratively adjusts its brightness value based on neighboring cells, converging to a uniform distribution.  
+Why it works: This method averages out local variations through local adjustments, reducing the impact of extreme brightness differences.  
+How it meets the restrictions: No external computing resources, no reference images, and only local cell communication are used, adhering to all constraints.
+
+=== N460 ===
+How it works: Use a spiral pattern of light cells, where each new cell is placed at a fraction of a turn from the previous, mimicking the phyllotaxis of leaves. This ensures even spacing and avoids overlap.  
+Why it works: The spiral pattern prevents light overlap, ensuring each cell captures unique light data, improving scratch detection accuracy.  
+How it meets the restrictions: No external changes, no computer, uses only local cell exchanges, and operates on logarithmic scale as required.
+
+=== N461 ===
+How it works: Cells adjust their brightness by averaging neighbors' values, subtracting their influence. Bright areas dominate, while uniform lighting suppresses activity. Scratches, where brightness changes abruptly, remain active.
+
+Why it works: The system emphasizes edges (scratches) by suppressing uniform lighting, aligning with the crab's eye mechanism. Differences, not absolute values, are detected.
+
+How it meets the restrictions: Local averaging and logarithmic scaling allow cell-to-cell communication only. No external changes or computers are needed.
+
+=== N462 ===
+How it works: Use a cellular automaton where each light cell updates its value based on neighbors, spreading brightness anomalies across the grid.  
+Why it works: The spreading process mimics the plant's leaf arrangement, ensuring no two cells align, creating unique patterns that highlight scratches.  
+How it meets the restrictions: No external changes, no computer, no reference image. Logarithmic scale ensures gradual, measurable differences.
+
+=== N463 ===
+How it works: Use a diffusion grid between cells to average brightness. Cells share values with neighbors, smoothing out extreme brightness differences.  
+Why it works: Diffusion reduces sharp contrasts, helping identify scratches via gradual brightness changes. Logarithmic scaling ensures small differences are detectable.  
+How it meets the restrictions: No external changes, no computer, only local cell communication. Diffusion grid adapts to uneven lighting without reference images.
+
+=== N464 ===
+How it works: Use a cellular automaton where each light cell updates its value based on neighbors, mimicking the phyllotactic pattern. Brightness values propagate through the grid, spreading out to fill gaps.
+
+Why it works: The logarithmic scale and neighbor-based updates ensure even distribution, similar to how leaves arrange to avoid overlap. This spreads brightness to cover uneven areas.
+
+How it meets the restrictions: No external changes, no computer, no reference. Cells only interact with neighbors, and the process adapts to varying light conditions.
+
+=== N465 ===
+How it works: Use a diffusion filter to smooth brightness across cells, averaging local values.  
+Why it works: Diffusion reduces extreme brightness variations, making uniform areas more detectable.  
+How it meets the restrictions: No external devices, no computing, no references, and only local cell exchanges.

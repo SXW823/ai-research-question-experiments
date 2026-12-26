@@ -1,0 +1,1 @@
+{"dev_none_A":0.719,"dev_source_A":0.781,"rule":"harden if none>0.85; simplify if source<0.50","decision":"no change, run test once","utc":"2026-12-22T21:31:50Z"}

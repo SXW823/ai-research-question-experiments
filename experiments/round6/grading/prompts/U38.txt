@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U38
+
+PROBLEM
+A light bridge of metal bars stands in a remote valley. How it will be used is unknown, and traffic changes over the years. It should have as little material as possible, yet be strong where it is needed. A small robot lives permanently on the bridge. It can rework the bars in any way, but only a few grams of metal a day, and it may carry simple measuring instruments for the bar on which it stands. It has no plan of the bridge, no computer model and no contact with engineers.
+
+PASS CRITERIA
+Required: the robot goes around and measures strain at each bar under real use; where strain is high, it adds material; where strain stays low, it removes material; it keeps doing this permanently, so the structure adapts to changing traffic, by local rule only. Optional: minimum thickness.
+
+FAILS IF
+Central plan, model or engineer; one-time reinforcement; the same thickness everywhere; only adding without removing.
+
+=== Q925 ===
+How it works: The robot periodically reinforces the bridge by adding thin layers of metal to critical stress points identified through vibration analysis and load testing.  
+Why it works: Vibration patterns and load responses indicate weak spots, allowing targeted reinforcement without unnecessary material use.  
+How it meets the restrictions: Minimal material addition, no computer models required, and simple tools enable the robot to maintain strength with minimal resource use.
+
+=== Q926 ===
+How it works: The robot periodically reinforces the bridge by adding thin layers of metal to critical stress points identified through vibration analysis and load testing.  
+Why it works: Vibration patterns and load distribution indicate weak areas, allowing targeted reinforcement without unnecessary material use.  
+How it meets the restrictions: Minimal material addition, no computer models required, and simple tools enable the robot to identify and repair only the necessary parts.
+
+=== Q927 ===
+How it works: The robot continuously monitors stress points by measuring deformation on each bar. It reinforces thinnest areas by adding metal, and removes excess metal from less stressed regions.  
+Why it works: The robot adapts the bridge's structure in real-time, optimizing strength where needed while minimizing material.  
+How it meets the restrictions: It uses minimal daily metal, no external plans, and no complex systems, relying on simple measurements and local adjustments.
+
+=== Q928 ===
+How it works: The robot continuously monitors stress points by measuring subtle deformations in the metal bars. It reinforces thin areas by adding small, strategically placed metal segments and removes excess material from less stressed regions.  
+Why it works: The robot uses real-time data to adapt the bridge's structure, ensuring strength where needed and minimal material use.  
+How it meets the restrictions: It uses only a few grams daily, no computer models, and operates autonomously without external contact.
+
+=== Q929 ===
+How it works: The robot periodically reinforces the bridge by adding thin layers of metal to critical stress points identified through vibration analysis and load testing.  
+Why it works: Vibration patterns and load distribution indicate weak spots, allowing targeted reinforcement without unnecessary material use.  
+How it meets the restrictions: Minimal material addition, no computer models required, and simple tools enable the robot to maintain strength with minimal resource use.
+
+=== Q930 ===
+How it works: The robot continuously monitors stress points by measuring subtle vibrations and deformations on the bars. It reinforces thin areas by adding small, strategically placed metal segments and removes excess material from less stressed regions.  
+Why it works: The robot uses real-time data to adapt the bridge’s structure, ensuring strength where needed and minimal material use.  
+How it meets the restrictions: It uses only a few grams daily, no computer models, and operates autonomously without external contact.
+
+=== Q931 ===
+How it works: The robot continuously monitors each bar for strain. Where strain is high, it adds metal to strengthen the area. Where strain is low, it removes metal to reduce unnecessary weight.  
+Why it works: High strain areas require more strength, while low strain areas can safely have less material. This adaptive approach ensures strength where needed and minimizes material use.  
+How it meets the restrictions: The robot uses only a few grams of metal daily, avoids complex systems, and adapts without a plan or computer model.
+
+=== Q932 ===
+How it works: The robot continuously measures strain on each bar. Where strain is high, it applies metal to strengthen those areas. Where strain is low, it files off excess metal to reduce weight.  
+Why it works: This adaptive approach ensures strength where needed and minimizes material, matching the bridge's evolving use.  
+How it meets the restrictions: The robot uses only a few grams daily, no computer models, and operates autonomously with simple tools.
+
+=== Q933 ===
+How it works: The robot continuously monitors each bar for strain. Where strain is high, it adds metal to strengthen the area. Where strain is low, it removes metal to reduce unnecessary weight.  
+Why it works: High strain areas require more strength, while low strain areas can safely lose material. This mimics the natural adaptation of bones, where builders and eaters maintain balance.  
+How it meets the restrictions: It uses only a few grams of metal daily, no computer models, and operates autonomously, adapting the bridge over time to its unknown use.
+
+=== Q934 ===
+How it works: The robot continuously monitors strain on each bar. Where strain is high, it applies metal to strengthen those areas. Where strain is low, it files off excess metal to reduce weight.  
+Why it works: This adaptive approach ensures strength where needed and minimizes material, matching the bridge's evolving use.  
+How it meets the restrictions: The robot uses minimal metal daily, no computer models, and operates autonomously with simple tools, adhering to all constraints.
+
+=== Q935 ===
+How it works: The robot continuously monitors each bar for strain. Where strain is high, it adds metal to strengthen the area. Where strain is low, it removes metal to reduce unnecessary weight.  
+Why it works: High strain areas require more strength, while low strain areas can afford to be thinner. The robot adapts the bridge in real time, ensuring strength where needed and minimal material elsewhere.  
+How it meets the restrictions: It uses only a few grams of metal daily, no computer models, and no external contact. It adjusts the bridge dynamically, optimizing strength and weight over time.
+
+=== Q936 ===
+How it works: The robot continuously measures strain on each bar. Where strain is high, it applies metal to strengthen those areas. Where strain is low, it files off metal to reduce excess material.  
+Why it works: This adaptive approach ensures strength where needed and minimizes material, optimizing the bridge's performance over time.  
+How it meets the restrictions: The robot uses minimal metal per day, no computer models, and operates autonomously with simple tools, adhering to all constraints.

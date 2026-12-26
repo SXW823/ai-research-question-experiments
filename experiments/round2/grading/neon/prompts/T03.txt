@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T03
+
+PROBLEM
+A pump constantly sends warm water at 38 degrees from a tank to a measuring probe in an icy lake and back again. The probe works at any temperature above freezing, but the water returning at 3 degrees cools the tank, and heating it costs too much. The flow cannot be reduced or interrupted, better insulation brings nothing, and no additional energy or heat pump may be used. The two pipes run side by side for ten meters.
+
+PASS REQUIRES
+Bring outgoing and returning pipes into close thermal contact over their length with opposite flow directions, so that outgoing water preheats returning water (counterflow heat exchange).
+
+FAILS IF
+More insulation, less flow, additional heating or a heat pump; heat exchange with something other than the returning water.
+
+=== N496 ===
+How it works: Install a heat exchanger between the pump and the tank to transfer heat from the returning 3°C water to the incoming 38°C water before it enters the lake.  
+Why it works: The heat exchanger transfers heat from the cold return water to the warm supply water, maintaining the tank's temperature without additional energy.  
+How it meets the restrictions: No new energy source, no interruption, no additional pumps, and no changes to the flow rate or insulation.
+
+=== N497 ===
+How it works: Install a heat exchanger between the pump and the tank to transfer heat from the returning cold water to the warm water before it returns to the tank.  
+Why it works: The heat exchanger transfers heat from the cold return water to the warm outgoing water, maintaining the tank's temperature without additional energy.  
+How it meets the restrictions: It doesn’t reduce flow, interrupt it, or add energy. It uses existing pipes and meets all constraints.
+
+=== N498 ===
+How it works: Install a heat exchanger between the tank and the return pipe to transfer heat from the returning water to the air in the lake.  
+Why it works: The heat exchanger transfers the 3°C heat from the return water to the surrounding ice, preventing the tank from cooling.  
+How it works: The heat exchanger meets all restrictions by not adding energy, not interrupting flow, and not requiring additional insulation or pumps.
+
+=== N499 ===
+How it works: Install a heat exchanger between the pump and the tank to transfer heat from the returning water to the tank.  
+Why it works: The heat exchanger transfers warmth from the cold return water to the tank, preventing it from cooling.  
+How it meets the restrictions: No additional energy or heat pump is needed, flow remains constant, and insulation is not required.
+
+=== N500 ===
+How it works: Reverse the flow so the cold water from the probe goes to the tank first, then the warm water from the tank goes to the probe.  
+Why it works: Cold water absorbs heat from the tank before reaching the probe, preventing the tank from cooling. Warm water then transfers heat efficiently to the probe without cooling the tank.  
+How it meets the restrictions: No additional energy, insulation, or flow changes are needed. Flow remains constant, and the setup adheres to all constraints.
+
+=== N501 ===
+How it works: Reverse the flow so the cold water from the probe goes to the tank first, then the warm water from the tank goes to the probe.  
+Why it works: Cold water from the probe transfers heat to the tank before returning, warming the tank and reducing the need for external heating.  
+How it meets the restrictions: No flow reduction, no additional energy, no insulation changes, and no heat pump used.
+
+=== N502 ===
+How it works: Install a heat exchanger between the pump and the probe to transfer heat from the returning water to the incoming water.  
+Why it works: The heat exchanger transfers the coldness of the returning water to the incoming warm water, maintaining the probe's temperature above freezing.  
+How it meets the restrictions: No additional energy is used, no flow interruption, and no insulation or heat pump is required.
+
+=== N503 ===
+How it works: Install a heat exchanger between the pump and the tank to transfer heat from the returning water to the tank.  
+Why it works: The heat exchanger transfers the heat from the cold return water to the tank, maintaining the tank's temperature without additional energy.  
+How it meets the restrictions: It doesn't reduce flow, interrupt operation, or add energy. It uses existing pipes and doesn't require new equipment.
+
+=== N504 ===
+How it works: Install a heat exchanger between the pump and the return pipe to transfer heat from the returning water to the incoming warm water before it enters the lake.  
+Why it works: The heat exchanger transfers heat from the cold return water to the warm supply water, maintaining the supply temperature and reducing the tank's cooling.  
+How it meets the restrictions: No additional energy or equipment is added, flow remains unchanged, and the solution adheres to the given constraints.
+
+=== N505 ===
+How it works: Reverse the flow so the cold water from the probe goes to the tank first, then the warm water from the tank goes to the probe.  
+Why it works: Cold water absorbs heat from the tank before reaching the probe, preventing the tank from cooling. Warm water transfers heat to the probe, maintaining its function.  
+How it meets the restrictions: No additional energy or equipment is needed. Flow remains constant, insulation is not required, and no interruptions occur.
+
+=== N506 ===
+How it works: Install a heat exchanger between the pump and the tank to transfer heat from the returning 3°C water to the incoming 38°C water before it enters the lake.  
+Why it works: The heat exchanger transfers thermal energy from the cold return water to the warm supply water, maintaining the tank's temperature without additional energy.  
+How it meets the restrictions: No new energy source, no interruptions, no modifications to the pipeline, and no additional pumps or insulation.
+
+=== N507 ===
+How it works: Install a heat exchanger between the pump and the probe to transfer heat from the returning water to the incoming water.  
+Why it works: The heat exchanger transfers the coldness of the returning water to the incoming warm water, maintaining the probe's temperature above freezing.  
+How it meets the restrictions: No flow reduction, insulation, or additional energy is used. The solution uses existing pipes and equipment, complying with all constraints.
+
+=== N508 ===
+How it works: Install a heat exchanger between the pump and the tank to transfer heat from the returning water to the tank.  
+Why it works: The heat exchanger transfers warmth from the cold return water to the tank, preventing it from cooling.  
+How it meets the restrictions: No additional energy or heat pump is needed, flow cannot be reduced, and insulation is not required.
+
+=== N509 ===
+How it works: Install a heat exchanger between the tank and the return pipe to transfer heat from the returning water to the air in the lake.  
+Why it works: The heat exchanger transfers the heat from the cold return water to the surrounding environment, preventing the tank from cooling.  
+How it meets the restrictions: No additional energy or pumps are used, flow is uninterrupted, and insulation is not required.
+
+=== N510 ===
+How it works: Install a heat exchanger between the pump and the probe to transfer heat from the returning water to the incoming water.  
+Why it works: The heat exchanger transfers the cold temperature of the returning water to the incoming warm water, maintaining the probe's temperature above freezing.  
+How it meets the restrictions: No flow reduction, insulation, or additional energy is used. The solution uses existing pipes and a passive heat exchanger.

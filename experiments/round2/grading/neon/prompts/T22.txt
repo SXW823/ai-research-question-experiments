@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T22
+
+PROBLEM
+An alarm mat in a garden is meant to report people. Falling twigs, single hailstones and falling fruit strike it now and then and set off false alarms. They all produce exactly the same brief contact as a footstep, so a single contact says nothing, and its strength cannot be measured. A person crossing the mat makes several contacts within a few seconds. The electronics are extremely simple, and cameras or other sensors are not allowed.
+
+PASS REQUIRES
+Trigger the alarm only when at least two (or several) contacts occur within a short time window of a few seconds; a single contact is forgotten when the window has passed.
+
+FAILS IF
+Alarm at single contact; strength/weight threshold; counter without time limit; other sensors.
+
+=== N511 ===
+How it works: The alarm mat uses multiple sensors spaced closely together to detect repeated, rapid contacts. Each contact is short and identical for twigs, hail, or fruit. Only a sequence of multiple, rapid, and consistent contacts indicates a person.  
+Why it works: A person's footsteps create a pattern of multiple, quick contacts, distinguishing them from single, random contacts. This pattern is recognized as a person crossing.  
+How it meets the restrictions: No cameras or complex systems are used. Simple sensors detect contact patterns, meeting the requirement for minimal electronics.
+
+=== N512 ===
+How it works: Use a sequence detector that identifies patterns of contacts within a specific time window.  
+Why it works: A person's footsteps create a distinct sequence of contacts, while twigs, hailstones, and fruit produce random or single contacts.  
+How it meets the restrictions: The detector is simple, uses only contact sensing, and does not require cameras or complex systems.
+
+=== N513 ===
+How it works: Use a timer that resets after each contact. If a contact is followed by another within 5 seconds, it is considered a person.  
+Why it works: People make multiple contacts within seconds, while twigs, hail, or fruit cause single contacts. The timer distinguishes repeated contacts from single ones.  
+How it meets the restrictions: No cameras or complex systems. Simple timer-based logic works with minimal components.
+
+=== N514 ===
+How it works: Multiple contacts are averaged over time to distinguish patterns.  
+Why it works: A person's repeated, rhythmic contacts match the average of a person's stride, while random events are sporadic and inconsistent.  
+How it meets the restrictions: Uses only simple electronics, no cameras or complex sensors, and relies on time-averaging to filter out random contacts.
+
+=== N515 ===
+How it works: The alarm mat uses multiple sensors spaced apart to detect sequential contacts. Each contact is registered, and if the same sensor is triggered again within a short time, it is considered a false alarm. Only when multiple sensors in sequence are triggered within a short time frame is it confirmed as a person.
+
+Why it works: Sequential and timed contacts from different sensors distinguish human movement from random events, as humans make multiple, timed contacts while twigs or hailstones do not.
+
+How it meets the restrictions: No cameras or complex systems are used; simple sensors and timing logic suffice.
+
+=== N516 ===
+How it works: Use a sequence detector that identifies patterns of contacts within a specific time window.  
+Why it works: A person’s footsteps create a distinct sequence of contacts, while twigs, hailstones, or fruit produce random single contacts.  
+How it meets the restrictions: The detector is simple, requires no cameras, and relies only on contact timing, avoiding false alarms from single or random contacts.
+
+=== N517 ===
+How it works: Multiple contacts are averaged over time to distinguish patterns.  
+Why it works: A person's repeated contacts create a consistent pattern, while random events are sporadic.  
+How it meets the restrictions: Uses only simple electronics, no cameras or complex sensors.
+
+=== N518 ===
+How it works: Use a sequence detector that identifies patterns of multiple brief contacts within a few seconds.  
+Why it works: Falling objects cause single contacts, while a person’s steps create a sequence of contacts, distinguishing human movement from random events.  
+How it meets the restrictions: Simple electronics without cameras or complex sensors, relying on contact timing and pattern recognition.
+
+=== N519 ===
+How it works: The system uses a timer that resets with each contact. If a contact is followed by another within 20 seconds, it is considered a person.  
+Why it works: A person makes multiple contacts within seconds, resetting the timer, while twigs, hailstones, or fruit cause single contacts that do not reset the timer.  
+How it meets the restrictions: No cameras or complex sensors are used; simple electronics track contact frequency and timing.
+
+=== N520 ===
+How it works: Use a timer that resets after each contact. If a contact is followed by another within 5 seconds, it is considered a person.  
+Why it works: People make multiple contacts within seconds, while twigs, hail, or fruit cause single contacts. The timer distinguishes between single and multiple contacts.  
+How it meets the restrictions: No cameras or complex systems; relies on simple timing and contact counting.
+
+=== N521 ===
+How it works: Multiple contacts are averaged over time to distinguish patterns.  
+Why it works: A person's repeated, rhythmic contacts match the average of a person's steps, while random events are sporadic and inconsistent.  
+How it meets the restrictions: Uses only simple electronics, no cameras or complex sensors, and relies on timing and averaging.
+
+=== N522 ===
+How it works: The alarm mat uses a series of pressure sensors arranged in a grid. Each sensor detects a contact and sends a signal. Only when multiple consecutive sensors are activated within a short time frame does it confirm a person's presence.  
+Why it works: Multiple contacts in quick succession indicate a person walking, while random single contacts (like twigs) are too isolated to trigger the alarm.  
+How it meets the restrictions: No cameras or complex systems are needed; simple electronics suffice to distinguish patterns of contact.
+
+=== N523 ===
+How it works: The system uses a timer that resets with each contact. If a contact is followed by another within 20 seconds, it is considered a person.  
+Why it works: A person makes multiple contacts within seconds, resetting the timer, while twigs, hailstones, or fruit cause single contacts that do not reset the timer.  
+How it meets the restrictions: No cameras or complex sensors are used; simple timing logic distinguishes between single and multiple contacts.
+
+=== N524 ===
+How it works: Use a timer that resets after each contact. If a contact is followed by another within 5 seconds, it is considered a person.  
+Why it works: People make multiple contacts within seconds, while twigs, hail, or fruit cause single contacts. The timer distinguishes between single and multiple contacts.  
+How it meets the restrictions: No cameras or complex systems. Simple timer-based logic works with basic electronics.
+
+=== N525 ===
+How it works: The system uses a timer that resets with each contact. If a contact is followed by another within 20 seconds, it is considered a person.  
+Why it works: A person makes multiple contacts within seconds, resetting the timer, while twigs, hailstones, or fruit cause single contacts that do not reset the timer.  
+How it meets the restrictions: No cameras or complex sensors are used; simple timing logic distinguishes between single and multiple contacts.

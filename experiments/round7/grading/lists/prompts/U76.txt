@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U76
+
+SOURCE TEXT
+Beach, low tide, Caribbean. A large empty shell has been washed ashore. A hermit crab comes, feels it, too big, and stays sitting there. A second one, a third, a little larger. Then something comes about that I would not have believed: they line up, holding on to each other, the biggest in front, the smallest at the back. At last a really big one arrives and slips into the empty shell. And now it goes click, click, click down the line, and a moment later only one tiny shell is left lying there.
+
+PROBLEM
+Fifty robots have each a battery case of a certain size, and every robot has grown, so that almost all of them need a case one size larger than their own. A single new case, the largest size, has been delivered. At present, the robots fight for it, one gets it, and the others leave empty-handed. The robots cannot build or alter cases. They can see each other's sizes and wait, and no one can do without a case for more than a few seconds.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the robots line up by size; the largest (fitting) takes the new case and leaves its old one; the next smaller takes that immediately, and so on down the line; so one new case gives a larger case to many, and the smallest old case remains over.
+
+FAILS IF
+Fighting or lottery for the one case; building or altering; everyone removing the case at once and waiting long; smallest first.
+
+KEY ELEMENTS
+1. robots ordered by size
+2. each robot moving into the case just left by the larger one
+
+--- LISTS ---
+
+=== Q0406 ===
+1. Robots wait in order of size, largest first, to share the largest case.  
+2. A robot takes the case if it matches its size or is one size larger.  
+3. Robots signal their size to others to coordinate case allocation.  
+4. Robots leave immediately if they cannot get a suitable case.
+
+=== Q0407 ===
+1. Robots identify the largest case and agree to share it.  
+2. A robot with the largest size takes the case immediately.  
+3. Smaller robots wait until the largest case is taken.  
+4. Robots use visible size markers to determine order.
+
+=== Q0408 ===
+1. Robots agree on a priority order based on size to determine who gets the largest case.  
+2. A designated robot acts as a mediator to resolve conflicts over the case.  
+3. Robots use visible size markers to identify and avoid conflicts with others.  
+4. A time limit is enforced to ensure quick resolution and prevent prolonged disputes.
+
+=== Q0409 ===
+1. Robots identify the largest case and agree to share it.  
+2. A robot with the largest size takes the case immediately.  
+3. Smaller robots wait until the largest case is taken.  
+4. Robots follow a rule to avoid conflict and ensure fair access.
+
+=== Q0410 ===
+1. Robots identify the largest case and agree it belongs to the biggest robot.  
+2. Smaller robots wait in order of size behind the largest robot.  
+3. The largest robot takes the case and moves back to its own size.  
+4. Other robots follow to claim smaller cases as they pass.
+
+=== Q0411 ===
+1. Robots agree on a priority order based on size.  
+2. Largest robot takes the shell first, then others follow.  
+3. Smaller robots wait in line behind larger ones.  
+4. Each robot holds onto the shell as it moves forward.
+
+=== Q0412 ===
+1. Robots line up in order of size.  
+2. Largest robot takes the largest case.  
+3. Smaller robots follow, passing the case down.  
+4. Each robot releases the case when it finds its size.
+
+=== Q0413 ===
+1. Robots wait in order of size, smallest first, to form a line.  
+2. The largest robot takes the largest case and returns to the front.  
+3. Each robot passes the case to the next larger one in line.  
+4. The smallest robot receives the case after it has been passed through the line.
+
+=== Q0414 ===
+1. Robots line up in order of size.  
+2. Largest robot takes the largest case first.  
+3. Smaller robots wait in sequence behind larger ones.  
+4. Each robot passes the case to the next in line.
+
+=== Q0415 ===
+1. Line of robots waiting in order of size.  
+2. Largest robot takes the largest case first.  
+3. Smaller robots hold onto the case until it's theirs.  
+4. Robots release the case when their size is matched.
+
+=== Q0416 ===
+1. Robots observe each other's sizes to determine order.  
+2. Larger robots wait for smaller ones to release the case.  
+3. The largest robot takes the case when it arrives.  
+4. Smaller robots follow and release the case when needed.
+
+=== Q0417 ===
+1. Robots agree on a priority order based on size.  
+2. A robot with the largest case takes it first.  
+3. Smaller robots wait in line behind larger ones.  
+4. Robots pass the case along the line until it's taken.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0418 ===
+The key mechanism is a sequential adjustment where smaller entities wait for larger ones to take a resource, allowing the largest to access it without conflict. This works because each entity takes turns, ensuring the largest can finally use the resource.
+
+=== Q0419 ===
+The key mechanism is a sequential adjustment where smaller entities wait for larger ones to take a resource, allowing the largest to claim it. This works because each entity can observe others and wait for the right moment, ensuring the largest gets the resource efficiently.
+
+=== Q0420 ===
+The key mechanism is a sequential allocation system where smaller units (like crabs) wait in line, allowing the largest to take the resource. This ensures efficient use of the limited resource by letting smaller ones hold onto it until the largest can claim it, preventing waste and conflict.

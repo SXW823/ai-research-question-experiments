@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U39
+
+SOURCE TEXT
+Under the atomic force microscope a team from Santa Barbara pulled at the glue of the abalone shell. They expected a smooth curve. It came out like a saw: the force rises, falls, rises, falls. The long molecule is laid in loops, and each loop is tied off with a weak little knot. Before the thread itself tears, a knot opens, and a piece of hidden length comes free. Then the next one. Each time work is used up, and the thread is still whole.
+
+PROBLEM
+A mooring line holds a small raft. The line must be short and stiff in daily use, so that the raft stays in place. A few times a year a violent jerk occurs which tears any stiff line, because it cannot give way. An elastic line would absorb the jerk but lets the raft drift every day, and it throws the raft back like a slingshot. A thicker line does not fit through the eye. Ropes and cords of any sort may be used and worked in any way.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: lay part of the strong line in folds or loops, fastened together with weaker threads/stitches; these are strong enough for daily loads, so the line is short and stiff; in a jerk the weak ones break one after another before the main line, releasing length and using up energy; the main line stays whole.
+
+FAILS IF
+Thicker or simply elastic line; a single weak link that breaks and frees the raft; all extra length released with no resistance.
+
+KEY ELEMENTS
+1. energy used up step by step during a jerk
+2. thin stitches that break before the main line
+3. folds with extra length
+
+--- LISTS ---
+
+=== Q0166 ===
+1. Flexible segments connected by weak knots  
+2. Weak knots break under stress to absorb force  
+3. Segments remain intact under normal tension  
+4. Structure maintains stiffness while allowing controlled failure
+
+=== Q0167 ===
+1. Repeating weak knots along the line  
+2. Looped molecular structure in the material  
+3. Sequential failure of knots under stress  
+4. Controlled release of energy during jerks
+
+=== Q0168 ===
+1. Use a core of high-strength fiber for daily stiffness.  
+2. Wrap with elastic cord for sudden jerk absorption.  
+3. Tie a secure knot at the eye for proper fit and strength.  
+4. Regularly check and adjust the line for wear and tear.
+
+=== Q0169 ===
+1. Use a braided fiber core for stiffness and flexibility.  
+2. Embed elastic polymer strands for shock absorption.  
+3. Twist fibers in opposite directions for controlled elasticity.  
+4. Apply a rigid outer sheath to maintain shape during use.
+
+=== Q0170 ===
+1. A braided fiber core for stiffness and strength  
+2. Elastic coatings to absorb sudden jerks  
+3. Adjustable eye splice for easy threading  
+4. Regular tension checks to maintain line integrity
+
+=== Q0171 ===
+1. Repeating weak knots along the line  
+2. Looped molecular structure in the material  
+3. Sequential breaking of knots under stress  
+4. Stiffness maintained until sudden force occurs
+
+=== Q0172 ===
+1. A braided fiber core for stiffness and strength  
+2. Elastic coatings to absorb sudden jerks  
+3. Adjustable eye ring for secure attachment  
+4. Reinforced loops for controlled slippage
+
+=== Q0173 ===
+1. Stiff mooring line for daily stability  
+2. Elastic section to absorb sudden jerks  
+3. Thicker line with flexible eye loop  
+4. System to adjust line tension regularly
+
+=== Q0174 ===
+1. Use a composite fiber core for stiffness and elasticity.  
+2. Embed a sacrificial loop within the line for controlled breaking.  
+3. Thread the line through a reinforced eye for secure attachment.  
+4. Apply a tension-limiting coating to prevent premature fraying.
+
+=== Q0175 ===
+1. Stiff mooring line for daily stability  
+2. Elastic recovery element for sudden jerks  
+3. Thinner line that fits through the eye  
+4. System to adjust line tension regularly
+
+=== Q0176 ===
+1. Stiff mooring line for daily stability  
+2. Elastic section to absorb sudden jerks  
+3. Thinner line for easy passage through the eye  
+4. Reinforced connection to prevent slippage
+
+=== Q0177 ===
+1. A braided fiber core for stiffness and strength  
+2. Elastic coating to absorb sudden jerks  
+3. Adjustable eye splice for easy threading  
+4. Regular tension checks to maintain performance
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0178 ===
+A structure is designed with repeated, weak points that allow controlled failure. These points break sequentially, releasing energy gradually and preventing sudden rupture. This design balances stiffness for daily use and flexibility for sudden stress, ensuring safety and functionality.
+
+=== Q0179 ===
+A structure is designed with repeated, weak connections that break sequentially, allowing controlled release of stress. This prevents immediate failure under stress while maintaining stiffness until needed. The mechanism ensures safety and functionality under varying conditions.
+
+=== Q0180 ===
+A structure is designed with repeated, flexible segments connected by weak points. These weak points break under stress, allowing the structure to absorb force without breaking, while maintaining stiffness under normal use. This design balances strength and flexibility for different stress conditions.

@@ -1,0 +1,1 @@
+{"layer": 12, "norm": 40.994102478027344, "strengths": [0.5, 0.3], "primary": 0.5, "seeds": {"perm": "1100-1104", "rand": "5000-5002"}, "wording": "B", "note": "0.5 chosen by the frozen rule; 0.3 secondary, both fixed before any test injection"}

@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U26
+
+SOURCE TEXT
+Time lapse in the vineyard, one hour per second. The young tendril is not at rest. Its tip draws circles in the air, wider and wider, like someone looking for the light switch in the dark. For a long time, nothing. Then it brushes against the wire. From this moment the circling is over: the side that was touched stops growing, the other side goes on, and the tendril wraps itself around the wire, once, twice, five times. Now it holds in any storm.
+
+PROBLEM
+A long flexible robot arm hangs from a balloon and is to fasten itself to a lamp post somewhere within its reach. There is no camera and no distance sensor, and the position of the post is unknown. The only sensors are contact pads along the arm. The arm can bend toward any side at every point. Hooks, magnets and glue are ruled out, and the arm must hold on to the smooth post even in wind.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the arm sweeps through space in circles or other systematic search movement until a pad touches the post; contact triggers bending toward the touched side; further contacts continue the bending, so that the arm winds around the post and holds. Winding or wrapping around the post is enough; the number of turns need not be stated.
+
+FAILS IF
+Camera, distance sensor, hooks, magnets, glue; grasping with no search movement; only pressing against the post.
+
+KEY ELEMENTS
+1. arm curving around the post
+2. sweeping search movement of the arm
+
+--- LISTS ---
+
+=== Q1006 ===
+1. Sensors along the arm detect contact with the post.  
+2. The arm bends toward contact to locate the post.  
+3. The arm wraps around the post multiple times for grip.  
+4. Feedback loops adjust tension to secure the hold.
+
+=== Q1007 ===
+1. Use a series of weighted links to lower the arm to the lamp post.  
+2. Attach a friction-based grip to the end of the arm for secure hold.  
+3. Deploy a sensor array along the arm to detect contact with the post.  
+4. Implement a feedback system to adjust the arm's angle and position in real time.
+
+=== Q1008 ===
+1. Flexible arm with tactile sensors along its length  
+2. Mechanism to adjust bending direction based on contact feedback  
+3. Continuous movement toward the target until secure grip is achieved  
+4. Design to maintain hold despite external forces like wind
+
+=== Q1009 ===
+1. Contact sensors along the robot arm to detect touch.  
+2. Mechanism to bend the arm toward the source of contact.  
+3. System to wrap the arm around the lamp post repeatedly.  
+4. Feedback loop to adjust growth or movement continuously.
+
+=== Q1010 ===
+1. Sensors at intervals along the arm to detect contact with the post.  
+2. A mechanism to adjust the arm's curvature based on sensor feedback.  
+3. A gripping structure at the end of the arm to secure the post.  
+4. A system to stabilize the arm against wind forces once contact is made.
+
+=== Q1011 ===
+1. Flexible arm with touch-sensitive nodes along its length.  
+2. Mechanism to bend and adjust direction based on contact feedback.  
+3. Looping motion to wrap around the lamp post multiple times.  
+4. Secure grip maintained through tension and repeated contact.
+
+=== Q1012 ===
+1. Sensors along the arm detect contact with the post.  
+2. The arm moves in a spiral pattern to find the post.  
+3. Once contact is made, the arm wraps around the post.  
+4. The arm adjusts tension to secure the grip against wind.
+
+=== Q1013 ===
+1. Sensors along the arm detect contact with the post.  
+2. The arm moves in a spiral pattern to search for the post.  
+3. Once contact is made, the arm wraps around the post.  
+4. The arm adjusts its curvature to secure the grip.
+
+=== Q1014 ===
+1. Use a series of weighted loops along the arm to create a grappling hook effect.  
+2. Attach a flexible, friction-based clamping mechanism at the end of the arm.  
+3. Deploy the arm in a spiral pattern to ensure contact with the lamp post.  
+4. Implement a tension-based feedback system to adjust the arm's position in real time.
+
+=== Q1015 ===
+1. Sensors along the arm detect contact with the lamp post.  
+2. The arm moves in a spiral pattern to find the post.  
+3. Once contact is made, the arm adjusts to secure itself.  
+4. The arm uses tension to hold onto the post against wind.
+
+=== Q1016 ===
+1. Sensors on the arm to detect contact with the post.  
+2. A mechanism to adjust the arm's shape for optimal reach.  
+3. A locking device to secure the arm to the post.  
+4. A method to stabilize the arm against wind forces.
+
+=== Q1017 ===
+1. Sensors along the arm detect contact with the lamp post.  
+2. The arm bends and moves to find the post through trial and error.  
+3. Once contact is made, the arm wraps around the post multiple times.  
+4. The arm adjusts its position to secure itself against wind forces.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1018 ===
+The key mechanism involves a flexible structure that senses contact and adjusts growth direction to wrap around an object. It uses tactile feedback to guide itself toward the target, ensuring a secure grip through continuous adjustment until it securely holds the object.
+
+=== Q1019 ===
+The key mechanism involves a flexible structure that senses contact and adjusts growth direction to wrap around an object. It uses touch to guide itself, ensuring a secure hold by wrapping around the target, similar to a vine finding a support. This works because the structure adapts to contact, ensuring a firm grip even in movement.
+
+=== Q1020 ===
+The key mechanism is using touch to guide growth or movement toward a target. By sensing contact, the system directs growth or movement to wrap around the target, ensuring a secure hold through continuous adjustment and adaptation to the environment.

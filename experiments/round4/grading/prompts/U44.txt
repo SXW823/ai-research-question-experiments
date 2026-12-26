@@ -1,0 +1,84 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U44
+
+PROBLEM
+Seed trays in a remote mountain hut must be kept at 33 degrees for seven weeks, with a deviation of at most one or two degrees, although the weather changes. There is no electricity, no fuel, no fire, and no hot spring. Huge amounts of damp leaves and grass lie around the hut, as well as sand. A gardener is there all day, has a thermometer and a shovel, and nothing else to do.
+
+PASS CRITERIA
+Required: make a large heap of damp rotting leaves/grass, whose decay gives off heat, with the trays in or on it; check the temperature regularly; when too warm, open/remove cover or let air/heat out; when too cold, add cover (sand) or fresh material.
+
+FAILS IF
+Fire, electricity, fuel; heap without control of temperature; insulation only without source of heat.
+
+=== Q253 ===
+How it works: The gardener uses damp leaves and sand to create an insulated heap around the seed trays, maintaining a stable temperature. He regularly scrapes and piles sand to adjust the heap's insulation and heat retention.  
+Why it works: The heap retains heat from decomposing leaves and sand, providing a natural, stable environment similar to the mallee fowl's nest.  
+How it meets the restrictions: The solution uses only available materials (damp leaves, sand) and no external energy, staying within the temperature range and meeting the seven-week duration.
+
+=== Q254 ===
+How it works: Use the male mallee fowl's method to create a heat retention heap. Stack damp leaves and grass into a large heap, cover with sand, and use the shovel to manage the heap, keeping it warm.  
+Why it works: The heap retains heat from decomposing organic matter, similar to the mallee fowl's heap, maintaining a stable temperature.  
+How it meets the restrictions: No electricity or fuel is needed; uses available damp leaves, grass, and sand. Shovel is used for heap management, meeting all constraints.
+
+=== Q255 ===
+How it works: Use the male mallee fowl's heap method. Build a large sand heap with damp leaves and grass, covering the seed trays. The heap retains heat from decomposing organic matter, maintaining warmth.  
+Why it works: Decomposing leaves and grass generate heat through microbial activity, similar to the mallee fowl's heap. This natural insulation keeps the temperature stable.  
+How it meets the restrictions: No electricity or fuel needed. Uses available damp leaves, grass, and sand. Shovel is used to manage the heap, ensuring temperature control without violating constraints.
+
+=== Q256 ===
+How it works: The gardener uses damp leaves and sand to create a insulated heap, similar to the mallee fowl's nest. He stirs the heap daily with a shovel to circulate heat and uses a thermometer to monitor temperature. When it's too warm, he removes sand to let heat escape; when it's too cold, he adds a layer of leaves and sand to retain heat.
+
+Why it works: The damp leaves retain heat, and the sand insulates the heap, maintaining a stable temperature. Stirring ensures even heat distribution, while the thermometer ensures the temperature stays within the required range.
+
+How it meets the restrictions: No electricity or fuel is used. Damp leaves and sand are available. The thermometer and shovel are provided. The method works with changing weather and no external heat sources.
+
+=== Q257 ===
+How it works: A heap of damp leaves and sand is built around the seed trays, acting as a natural insulator and heat retention system. The gardener regularly stirs the heap to circulate warmth and maintain temperature.  
+Why it works: The heap retains heat from the leaves and sand, providing a stable environment similar to the mallee fowl's heap. The gardener's maintenance ensures consistent temperature.  
+How it meets the restrictions: No electricity or fuel is used, relying on natural materials and manual labor, staying within the required temperature range of 33°±2°.
+
+=== Q258 ===
+How it works: The gardener uses damp leaves and sand to build a heap similar to the mallee fowl's nest. He periodically stirs the heap with a shovel to circulate heat and adjusts the sand layer to regulate temperature.  
+Why it works: The damp leaves retain heat, and the sand acts as an insulator. Stirring maintains warmth, while adjusting the sand layer controls heat retention, mimicking the mallee fowl's natural temperature regulation.  
+How it meets the restrictions: No electricity or fuel is used. The solution uses available materials (leaves, sand) and tools (shovel, thermometer) to maintain the required temperature without violating any constraints.
+
+=== Q259 ===
+How it works: The gardener uses damp leaves and sand to create a heat-retentive heap, similar to the male mallee fowl's nest. He stirs the heap daily with a shovel to regulate temperature, acting as a thermometer by checking the heap's warmth. He removes sand when it's too warm to release heat, and adds layers when it's too cold to insulate.
+
+Why it works: The damp leaves retain heat, while sand provides insulation. Daily stirring maintains a stable temperature, mimicking the natural thermoregulation of the mallee fowl.
+
+How it meets the restrictions: No electricity or fuel is used. Damp leaves and sand are available. The gardener's thermometer and shovel are used to manage the heap, ensuring temperature stays within the required range.
+
+=== Q260 ===
+How it works: Use the male mallee fowl's method to create a heat retention heap. Stack damp leaves and grass into a large heap, cover with sand, and use the shovel to adjust the heap, ensuring even heat distribution.  
+Why it works: The organic material decomposes slowly, generating heat, and the sand insulates the heap, maintaining a stable temperature.  
+How it meets the restrictions: No electricity or fuel is needed. Damp leaves and sand are available. The shovel allows manual adjustments, and the heap remains within the desired temperature range.
+
+=== Q261 ===
+How it works: The gardener uses damp leaves and sand to create a thermal heap, similar to the mallee fowl's nest. The leaves retain heat, and the sand insulates the tray. The gardener stirs the heap daily to regulate temperature, scraping sand to release heat when it's too cold or piling sand to trap heat when it's too warm.  
+Why it works: The natural insulation and heat retention of leaves and sand, combined with manual adjustment, mimic the mallee fowl's method of temperature regulation.  
+How it meets the restrictions: No electricity or fuel is used, and all materials are available. The gardener's thermometer and shovel allow precise temperature control without violating constraints.
+
+=== Q262 ===
+How it works: The gardener uses damp leaves and sand to create a thermal heap, similar to the male mallee fowl's nest. He piles the leaves and sand in a heap, covering the seed trays. He periodically stirs the heap with a shovel to regulate temperature, scraping off cold sand or adding layers as needed.  
+Why it works: The damp leaves retain heat, and the sand insulates the trays. Stirring mimics the mallee fowl's behavior, maintaining a stable temperature by balancing heat retention and release.  
+How it meets the restrictions: No electricity or fuel is used. Damp leaves and sand are available. The gardener uses a shovel and thermometer to monitor and adjust the heap, ensuring the temperature stays within the required range.
+
+=== Q263 ===
+How it works: Use a large heap of damp leaves and sand as insulation, placed over the seed trays. The gardener regularly stirs the heap to maintain temperature and moisture, ensuring the trays stay at 33°C.  
+Why it works: The heap acts as a natural insulator, retaining heat from the rotting organic material. The gardener's maintenance ensures consistent temperature and prevents overheating or cooling.  
+How it meets the restrictions: No electricity or fuel is used. The solution relies on available resources (leaves, sand) and manual labor, staying within the constraints of the remote environment.
+
+=== Q264 ===
+How it works: The gardener uses damp leaves and sand to create a thermal heap, similar to the mallee fowl's nest. He stirs the heap daily to regulate temperature, using the thermometer to check and adjust as needed. He covers the heap with sand when it's too warm and adds more leaves when it's too cold.
+
+Why it works: The damp leaves retain heat, and the sand insulates the heap, maintaining a stable temperature. The gardener's adjustments mimic the mallee fowl's behavior, ensuring the temperature stays within the desired range.
+
+How it meets the restrictions: No electricity or fuel is used. The solution relies on available materials (leaves, sand) and the gardener's tools (thermometer, shovel), fitting the remote, resource-limited environment.

@@ -1,0 +1,296 @@
+{
+ "I01": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I02": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I03": {
+  "facts_ok": true,
+  "facts_note": "事实成立，但所列出处未见“把节点状态的平方加进读出层”这句的依据；可补 https://link.aps.org/accepted/10.1103/PhysRevLett.120.024102（读出为 P1r+P2r²）。“唯一解、不会陷入局部最优”出处也未直接写，是岭回归（正则化系数大于 0）的数学性质。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I04": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I05": {
+  "facts_ok": true,
+  "facts_note": "事实成立，但所列出处主要研究线性回声状态网络，支持定义和“不超过节点数”，不支持“与输入缩放和非线性有关、非线性增强时线性记忆通常下降”；非线性削弱记忆可补 https://pmc.ncbi.nlm.nih.gov/articles/PMC5579006。输入缩放的影响我没有找到直接写明的出处，属领域常识判断。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I06": {
+  "facts_ok": true,
+  "facts_note": "所列 DOI 页面未能打开，用作者主页上的同一论文核对：https://petertino.github.io/web/PAPERS/scr_tnn.pdf ，结构、权重和“表现相当”均成立。该文未讨论硬件实现，“便于用硬件实现”没有得到此出处支持。跳跃连接是后续论文：https://petertino.github.io/web/PAPERS/esn_jumps.pdf 。",
+  "hint": false,
+  "hint_note": "边界情况：“表现与随机储备池相当”间接说明随机连接并非必需，但没有直接点破，按现有定义判为否。",
+  "wording": ""
+ },
+ "I07": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I08": {
+  "facts_ok": true,
+  "facts_note": "事实成立，但末句“长期统计特征仍可能与真实系统相近”在所列出处中没有；应补 https://arxiv.org/pdf/1710.07313 。所列出处也没有定义“有效预测时间”和误差界限，只以李雅普诺夫时间为单位展示误差。",
+  "hint": false,
+  "hint_note": "边界情况：末句接近点破“逐点预测失效就等于模型失效”，但只是陈述评价事实，判为否。",
+  "wording": ""
+ },
+ "I09": {
+  "facts_ok": true,
+  "facts_note": "事实成立。不同节点用不同泄漏率有出处支持；“把几个储备池逐层连接”在所列出处中没有，可补 https://ar5iv.arxiv.org/html/1712.04323 。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I10": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "I11": {
+  "facts_ok": true,
+  "facts_note": "事实成立。摘要页只支持前半部分；延迟个数与间隔、乘积项增长、预热数据和测试系统须看全文：https://arxiv.org/pdf/2106.07688 。",
+  "hint": true,
+  "hint_note": "“可以不建立储备池”“也不必挑选随机矩阵”直接说出了“必须有随机循环储备池”这一常见前提可能不成立。若该前提属于某个子题的目标答案，应避免把本段配给该子题，或改写。",
+  "wording": ""
+ },
+ "I12": {
+  "facts_ok": true,
+  "facts_note": "事实成立。出处支持加噪与岭回归作用相近、噪声幅度需逐一试；“运行阶段通常不再加噪”和“太小没有作用、太大降低精度”出处未直接写，属常见做法。",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "ID1": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "ID2": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F01": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F02": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F03": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F04": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F05": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F06": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F07": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F08": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F09": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F10": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": "“早期的一些调律法则让少数常用调”易误读成“法则”，改为“早期的一些调律法会让少数常用调”；“把误差均匀分到每个音上”不准确，被均分的是各个五度的偏差，改为“把误差均匀分到各个五度上”。"
+ },
+ "F11": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "F12": {
+  "facts_ok": true,
+  "facts_note": "砧木影响树体大小和部分病害抗性，见 https://extension.umd.edu/resource/all-about-apple-rootstocks ；但抗病能力并非全由砧木决定，品种自身也有差别，“决定”说得过满。",
+  "hint": false,
+  "hint_note": "",
+  "wording": "“下面的砧木决定树的高矮和抗病能力”改为“下面的砧木主要影响树的高矮和部分抗病能力”。"
+ },
+ "FD1": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "FD2": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T01": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T02": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T03": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T04": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T05": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T06": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T07": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T08": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T09": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T10": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T11": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "T12": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "D01": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ },
+ "D02": {
+  "facts_ok": true,
+  "facts_note": "",
+  "hint": false,
+  "hint_note": "",
+  "wording": ""
+ }
+}

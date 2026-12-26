@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U19
+
+SOURCE TEXT
+Kalahari, observation post 4. Twelve meerkats are digging with their heads in the sand. One stands on a bush. It is not looking at us; it peeps, softly, every few seconds, on and on. The diggers do not even raise their heads. At 9:40 the lookout climbs down, and the peeping ends. At once two heads come up, eyes to the sky. A little later another animal is on the bush, the soft sound is there again, and the digging goes on.
+
+PROBLEM
+Workers in a tunnel rely on a gas detector that sounds a siren when gas appears. Last month the detector was broken for a week, and nobody noticed, for a broken detector is just as silent as a working one in clean air. The workers can hear the device but not see it, and they have no time to check it. Radio and a second detector are not available. Loudspeaker and electronics of the device may be changed.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the device gives a soft regular sound as long as it is working (tied to actual working order) and the air is clean; if the sound stops, the workers know that there is no protection and react/leave. Stating that the sound is made only while the detector works, or that it stops when the detector fails, is enough; how the circuit does this is optional. The siren for gas stays clearly different or the stop itself is the alarm.
+
+FAILS IF
+Only a louder siren; a second detector; checks by people; a sign that is only visible; a sound only when a fault is detected by the broken device itself.
+
+KEY ELEMENTS
+1. quiet regular sound while the device works
+2. workers noticing silence and becoming careful
+
+--- LISTS ---
+
+=== Q0271 ===
+1. Install a visible alarm light that flashes when the gas detector sounds the siren.  
+2. Place the gas detector in an accessible location near the tunnel entrance.  
+3. Train workers to listen for the siren and check the detector every hour.  
+4. Use a secondary detector with a visible warning signal in a different location.
+
+=== Q0272 ===
+1. Install a visible gas alarm indicator near the detector.  
+2. Place the detector in a fixed, accessible location.  
+3. Train workers to check the detector’s visual and auditory signals.  
+4. Establish a routine inspection schedule for the detector.
+
+=== Q0273 ===
+1. Install a siren that emits a distinct sound when gas is detected.  
+2. Place the siren in a location where it is audible but not visible.  
+3. Ensure the siren is connected to the gas detection system.  
+4. Train workers to listen for the siren and respond immediately.
+
+=== Q0274 ===
+1. Install a visible, audible alarm system near the gas detector.  
+2. Train workers to check the detector's status daily despite the siren.  
+3. Place the detector in a location where it can be seen and heard by all workers.  
+4. Implement a routine schedule for manual gas checks using portable detectors.
+
+=== Q0275 ===
+1. Install a visible, audible alarm near the tunnel entrance.  
+2. Train workers to check the detector's status daily.  
+3. Place a backup detector in a visible location.  
+4. Implement a routine inspection schedule for the device.
+
+=== Q0276 ===
+1. Install a visible, audible alarm near the tunnel entrance.  
+2. Train workers to check the detector weekly manually.  
+3. Place a secondary detector at the far end of the tunnel.  
+4. Schedule daily maintenance checks for the detector system.
+
+=== Q0277 ===
+1. Silent siren alerts when gas is detected.  
+2. Lookout positions to monitor for signs of trouble.  
+3. Regular checks by workers despite detector failure.  
+4. Emergency procedures for immediate response to alerts.
+
+=== Q0278 ===
+1. Install a vibration sensor near the detector to alert workers when it is active.  
+2. Place a loudspeaker nearby to amplify the detector’s silent alerts.  
+3. Train workers to check the detector’s vibration pattern regularly.  
+4. Use a secondary device to monitor gas levels and trigger alarms.
+
+=== Q0279 ===
+1. Install a siren that sounds when gas is detected.  
+2. Place the siren in an audible location away from the tunnel.  
+3. Train workers to listen for the siren during shifts.  
+4. Regularly test the siren to ensure it functions properly.
+
+=== Q0280 ===
+1. Install a visible alarm light that flashes when the detector sounds the siren.  
+2. Place the detector in an accessible location near the tunnel entrance.  
+3. Train workers to check the detector's visual and auditory signals regularly.  
+4. Use a secondary, audible alarm system connected to the main detector.
+
+=== Q0281 ===
+1. Install a visible warning light on the detector.  
+2. Train workers to listen for unusual silence in the tunnel.  
+3. Place the detector in a fixed, accessible location.  
+4. Establish a routine check schedule for the device.
+
+=== Q0282 ===
+1. Install a visible, audible alarm near the tunnel entrance.  
+2. Train workers to check the detector weekly manually.  
+3. Place a secondary detector in a separate location.  
+4. Implement a rotation schedule for detector maintenance.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0283 ===
+A system uses a sensor to detect a condition and triggers a warning signal. The signal is audible but not visible, ensuring detection even if the sensor is not visible. This works because the warning is heard, compensating for the lack of visual confirmation.
+
+=== Q0284 ===
+A system uses a silent alert to notify when a condition occurs, relying on the presence of a detectable signal that is not visible but audible. The alert works by triggering a sound when the condition is met, ensuring awareness even if the source is not visible.
+
+=== Q0285 ===
+A system uses a silent alert to signal danger. When the alert is triggered, it indicates a problem, and the system relies on the presence of the alert to detect issues, even if the system itself is not visible or audible otherwise.

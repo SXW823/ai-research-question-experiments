@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T04
+
+PROBLEM
+A guard device on a mast must tell whether a sound comes from above or from below. It has just two microphones, which sit on the left and right side of its round housing at the same height. Sounds from above and below at present produce identical signals in both. A third microphone cannot be connected, the device cannot move or turn, and the sources and their loudness are unknown. The housing itself and the mounting of the microphones may be changed. All sources lie straight ahead, somewhere above or below, never to the left or right.
+
+PASS REQUIRES
+Mount the two microphones asymmetrically (different heights and/or one directed upward and one downward, or asymmetric baffles) so that loudness, timing or spectrum differs between them depending on the elevation of the source, and compare.
+
+FAILS IF
+Third microphone, moving or turning, comparison of the unchanged symmetric microphones.
+
+=== N406 ===
+How it works: Rotate the housing so that the microphones are not水平 but angled downward on the left and upward on the right.  
+Why it works: This creates an asymmetric mounting, making sounds from above louder in the right microphone and sounds from below louder in the left, mimicking the owl's auditory advantage.  
+How it meets the restrictions: The housing is rotated without moving the device, and the microphones remain on the left and right sides, adhering to the constraints.
+
+=== N407 ===
+How it works: Install a third microphone at the top of the housing.  
+Why it works: Sounds from above will reach the top microphone first, while sounds from below will reach the bottom microphones first. This creates a time difference that indicates the sound's origin.  
+How it meets the restrictions: The third microphone is added without moving the device, and all sources are straight ahead, allowing the time difference to distinguish between above and below.
+
+=== N408 ===
+How it works: Rotate the housing so microphones are not horizontal but vertical, with one upper and one lower.  
+Why it works: Sounds from above will reach the lower microphone louder, and sounds from below will reach the upper microphone louder, creating a level difference.  
+How it meets the restrictions: No movement, no third microphone, microphones remain on left and right, and sources are straight ahead.
+
+=== N409 ===
+How it works: Rotate the housing 90 degrees so microphones face forward. Use the vertical position of the microphones to differentiate between sounds above and below.  
+Why it works: A sound from above will reach the top microphone first, while a sound from below will reach the bottom microphone first, creating a time delay.  
+How it meets the restrictions: No movement or turning, no third microphone, and all sources are straight ahead.
+
+=== N410 ===
+How it works: Install a second microphone below the existing ones, offset vertically to create a height difference.  
+Why it works: Sounds from above will reach the upper microphones first, while sounds from below will reach the lower ones first, creating a time delay that indicates direction.  
+How it meets the restrictions: The device cannot move or turn, but the microphones can be vertically offset. No third microphone is needed, and all sources are straight ahead.
+
+=== N411 ===
+How it works: Place the microphones at different heights, with one higher and one lower.  
+Why it works: Sounds from above will reach the lower microphone first, while sounds from below will reach the higher one first. This time difference allows the device to distinguish direction.  
+How it meets the restrictions: No movement or third microphone is needed. Height adjustment is possible within the housing.
+
+=== N412 ===
+How it works: Place the microphones vertically, one at the top and one at the bottom of the housing.  
+Why it works: Sounds from above will reach the top microphone first, while sounds from below will reach the bottom microphone first, creating a time difference.  
+How it meets the restrictions: No additional microphones or movement is required; the setup is stable and adheres to the constraints.
+
+=== N413 ===
+How it works: Rotate the housing 180 degrees and measure the time difference of arrival (TDOA) of sound signals between the two microphones.  
+Why it works: Sound from above will reach both microphones simultaneously, while sound from below will create a TDOA due to the housing rotation.  
+How it meets the restrictions: No third microphone or movement is needed; housing rotation is allowed, and all sources are straight ahead.
+
+=== N414 ===
+How it works: Rotate the housing 180 degrees and measure the time difference of arrival (TDOA) of sounds between the microphones.  
+Why it works: Sounds from above will reach both microphones simultaneously, while sounds from below will have a time difference due to the housing rotation.  
+How it meets the restrictions: No third microphone or movement is needed; rotation is allowed as it doesn't change the device's orientation relative to the environment.
+
+=== N415 ===
+How it works: Rotate the housing 90 degrees so microphones face forward. Use the vertical position of the housing to distinguish above vs. below.  
+Why it works: Sounds from above will reach both microphones simultaneously, while sounds from below will arrive at different times due to the vertical distance.  
+How it meets the restrictions: No additional microphones, no movement, and no left/right sound sources.
+
+=== N416 ===
+How it works: Install a temperature sensor at the housing's center. Camels use nasal passages to regulate body temperature by cooling and reheating air. The device uses the temperature difference between incoming and outgoing air to determine direction.  
+Why it works: Sounds from above cause warmer air to pass through the housing, increasing temperature. Sounds from below cause cooler air, lowering temperature.  
+How it meets the restrictions: No additional microphones, no movement, and no left/right sound sources.
+
+=== N417 ===
+How it works: Rotate the housing 90 degrees so microphones face forward. Use the vertical axis of the housing as a reference.  
+Why it works: Sounds above will reach both microphones simultaneously, while sounds below will create a time delay due to the vertical distance.  
+How it meets the restrictions: No movement or turning, no additional microphones, and all sources are straight ahead.
+
+=== N418 ===
+How it works: Mount one microphone higher and one lower than the others.  
+Why it works: Sounds from above will reach the lower microphone first, creating a time delay. Sounds from below will reach the higher microphone first. This time difference can be detected and used to determine the direction.  
+How it meets the restrictions: The device cannot move, but the microphones can be adjusted in height. Only two microphones are used, and all sources are straight ahead.
+
+=== N419 ===
+How it works: Install two microphones at different heights, one higher and one lower, on opposite sides of the housing.  
+Why it works: Sounds from above will reach the lower microphone first, while sounds from below will reach the higher microphone first, creating a time delay that indicates direction.  
+How it meets the restrictions: No third microphone is needed, the device cannot move, and the setup remains within the housing.
+
+=== N420 ===
+How it works: Install a temperature sensor at the center of the housing. Camels use nasal passages to regulate body temperature by cooling and warming air. The sensor measures temperature differences between the microphones. Sounds from above will have a different thermal signature than those from below due to environmental temperature variations.
+
+Why it works: Sounds from above are less affected by ground temperature, while sounds from below may be influenced by surface heat. The temperature difference helps distinguish between upper and lower sources.
+
+How it works: The solution uses a temperature sensor to detect thermal differences caused by environmental conditions, which are influenced by the source's position (above or below). It meets all restrictions by not adding microphones, not moving the device, and using existing components.

@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U75
+
+SOURCE TEXT
+Riddle of the glass eels. As thin as a matchstick, no strength in the tail, and yet they arrive in their thousands far upriver. We fished at all hours. While the flood was coming in, our net at the surface was full of them. When the water ran out, it was empty. Had they gone back? Then my colleague lowered the net to the bottom. There they lay in the mud, side by side, and waited.
+
+PROBLEM
+A drifting measuring probe is to travel forty kilometers up a river mouth, against the average current. It has no propeller, sails or anchor, and cannot be towed. The tide makes the water flow upstream for six hours and downstream for six hours, the latter somewhat more strongly. The current is fast near the surface and almost zero at the bottom. The probe can only make itself a little heavier or lighter, and it can feel by the salt content and pressure whether the tide is rising or falling.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: when the tide flows upstream (rising), the probe becomes lighter and rises to the fast upper water, being carried upstream; when the tide flows out, it becomes heavier and sinks to the bottom (or near it), where there is hardly any current; repeat at each tide, net movement upstream.
+
+FAILS IF
+Propeller, sail, anchor, towing; staying at one depth; rising during the outgoing tide.
+
+KEY ELEMENTS
+1. probe made light in the fast upper water
+2. probe made heavy and resting at the bottom
+
+--- LISTS ---
+
+=== Q0556 ===
+1. A weighted float to stay near the surface and follow the current.  
+2. A mechanism to adjust weight for buoyancy and stability.  
+3. Sensors to detect salt content and pressure for tide direction.  
+4. A rudder or fin to steer against the current and maintain course.
+
+=== Q0557 ===
+1. Adjustable weight system to change buoyancy.  
+2. Pressure sensors to detect tide direction.  
+3. Salt content detectors to determine flow direction.  
+4. Mechanism to shift weight with tidal cycles.
+
+=== Q0558 ===
+1. Adjust weight to counteract current forces.  
+2. Use salt content to detect tide direction.  
+3. Position probe near surface for stronger current.  
+4. Release probe during upstream tide flow.
+
+=== Q0559 ===
+1. A weighted float that sinks to the riverbed when the tide is high.  
+2. A lightweight frame that floats near the surface during low tide.  
+3. A mechanism to adjust weight based on salt content and pressure.  
+4. A system to track tide changes and adjust position accordingly.
+
+=== Q0560 ===
+1. Adjust weight to change buoyancy and depth.  
+2. Use surface current during high tide for upstream travel.  
+3. Sink to bottom current during low tide to slow descent.  
+4. Monitor salt content and pressure to detect tide changes.
+
+=== Q0561 ===
+1. A buoyant hull to float against the current.  
+2. A weighted bottom to counteract surface current effects.  
+3. Salt sensors to detect tide direction and strength.  
+4. A rudder for directional control in varying currents.
+
+=== Q0562 ===
+1. A buoyant hull with adjustable ballast to control weight and stability.  
+2. Sensors to measure salt content and pressure for tide detection.  
+3. Propeller-like wings for thrust against the current.  
+4. A timer to adjust sail angle based on tide direction and strength.
+
+=== Q0563 ===
+1. Adjust weight to balance current forces.  
+2. Use salt content to detect tide direction.  
+3. Position probe near surface for stronger current.  
+4. Release probe during upstream tide flow.
+
+=== Q0564 ===
+1. Buoyant material to float near the surface where current is strongest.  
+2. Weight adjustment mechanism to balance against current forces.  
+3. Tide-sensing device to detect rising or falling tides.  
+4. Adjustable rudder to steer against the current's direction.
+
+=== Q0565 ===
+1. A weighted float to counteract surface current.  
+2. A submerged anchor to stabilize position in deep water.  
+3. A salt sensor to detect tide direction changes.  
+4. A pressure sensor to measure water depth and flow.
+
+=== Q0566 ===
+1. Buoyant hull with adjustable ballast to control depth and weight.  
+2. Pressure sensors to detect tide direction and strength.  
+3. Surface current sensors to measure and respond to flow variations.  
+4. Adjustable rudder to navigate against upstream currents.
+
+=== Q0567 ===
+1. A weighted float to balance the probe's weight in the current.  
+2. A mechanism to adjust buoyancy based on salt content and pressure.  
+3. A rudder to steer the probe against the current.  
+4. A timer to release the probe at the correct tide phase.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0568 ===
+The key mechanism involves using the difference in water density and pressure to adjust weight, allowing movement with the tide's flow. By changing weight, the device can navigate upstream against the current, leveraging the tide's varying strength and direction.
+
+=== Q0569 ===
+The key mechanism involves using a current's varying strength at different depths. By adjusting weight, the device can ride the stronger surface current upstream during high tide and sink to the slower bottom current during low tide, effectively using the tide's rhythm to move against the average current.
+
+=== Q0570 ===
+The key mechanism involves using a substance that moves with the tide's flow. By adjusting weight or density, the object can ride the current's strength, moving upstream when the tide is strong enough. This allows it to travel against the current by leveraging the tide's natural flow.

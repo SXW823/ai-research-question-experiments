@@ -1,0 +1,11 @@
+lines {'ok': '397 (42%)', 'copy': '354 (37%)', 'wrong': '205 (21%)'} key true 75 /240 items with any 39
+claude key ok 30/75 40.0 key not ok 17/165 10.3
+  within-item, mixed items 26 +19.2
+   source items with >=1 right self-map 23.9 none 17.1
+   map items with >=1 right self-map 64.1 none 57.7
+   shuffled items with >=1 right self-map 49.6 none 34.1
+neon key ok 21/75 28.0 key not ok 11/165 6.7
+  within-item, mixed items 26 +13.5
+   source items with >=1 right self-map 21.4 none 10.6
+   map items with >=1 right self-map 48.7 none 42.3
+   shuffled items with >=1 right self-map 36.8 none 21.1

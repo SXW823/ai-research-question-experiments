@@ -1,0 +1,98 @@
+{
+ "A01": {
+  "solution": "Pulse-coupled oscillators: each beacon runs its own cycle and, whenever it sees a neighbour's flash, jumps its phase slightly forward (flashing at once if that passes the threshold); repeated small nudges pull all into unison without a master.",
+  "easy": "高"
+ },
+ "A02": {
+  "solution": "Ant-trail rule: robots spray ink continuously in both directions and choose a corridor with probability rising with ink strength; the short corridor is re-inked more often per time, evaporation removes old/blocked choices, and a small random choice rate rediscovers reopened corridors.",
+  "easy": "高"
+ },
+ "A03": {
+  "solution": "Flow-reinforced adaptation: each throttle opens further when its own flow is above a threshold and slowly closes (to a small minimum leak) when flow is low, so used routes grow wide and unused ones shrink; the residual leak lets new routes regrow.",
+  "easy": "中"
+ },
+ "A04": {
+  "solution": "Run-and-tumble: compare the present reading with that of a few seconds ago; if rising, keep going straight (turn rarely), if falling or equal, turn by a random angle soon.",
+  "easy": "高"
+ },
+ "A05": {
+  "solution": "Quorum sensing: every robot in the tank releases dye at a constant rate; as dye decays, concentration tracks the number present; all push when the concentration exceeds the level calibrated for a bit more than thirty robots, optionally releasing more dye once triggered to synchronise.",
+  "easy": "高"
+ },
+ "A06": {
+  "solution": "Predict the self-noise from the axis command signals with a learned internal model (adaptive filter), subtract the prediction from the microphone signal, and keep adapting the model slowly so it follows the drift; the unpredicted crackle remains.",
+  "easy": "高"
+ },
+ "A07": {
+  "solution": "Stochastic resonance: use the shaker to add weak random (broadband) vibration of tuned strength so that sway plus noise crosses the threshold preferentially at sway peaks; find the sway frequency from the spectrum/periodicity of the closing times over weeks.",
+  "easy": "中"
+ },
+ "A08": {
+  "solution": "Bet hedging: every pump draws a random start delay, a mix of early and widely spread late starts, so each brief return kills only a fraction while some water comes soon if power stays.",
+  "easy": "高"
+ },
+ "A09": {
+  "solution": "Choose the prime 23 s: it shares no factor with any period 2-12, so coincidence with period p happens only every 23*p seconds, the rarest possible.",
+  "easy": "高"
+ },
+ "A10": {
+  "solution": "Mount cable and arms with passive mechanical break-away joints (predetermined weak points) that tear off at a pull below what the motors can deliver and the lining can bear, so the robot sacrifices the stuck part and drives out.",
+  "easy": "高"
+ },
+ "A11": {
+  "solution": "Penguin-huddle rotation: a robot feeling strong wind/cold on its side leaves the windward edge, drives along the flank to the lee side and joins there, so everybody is exposed only for short turns; the group stays dense.",
+  "easy": "高"
+ },
+ "A12": {
+  "solution": "Jamming avoidance: each vehicle shifts its tone away from the other's: if the other is higher go lower, if the other is lower go higher, until the difference is big enough.",
+  "easy": "高"
+ },
+ "C01": {
+  "solution": "Mix two dyes in fixed ratio in the ink, one fading fast and one slowly or not at all; the colour ratio gives age independently of the amount. Choose the tile whose ratio shows the most fading.",
+  "easy": "中"
+ },
+ "C02": {
+  "solution": "Use one physical token (e.g. a ring) that the grippers can pass: at a meeting the robot holding it has right of way (the other reverses) and hands it over; next time the roles are swapped. The object replaces memory.",
+  "easy": "中"
+ },
+ "C03": {
+  "solution": "Fix several thin sacrificial strips parallel to the hook, with notches of graded sharpness, so they feel the same load cycles and are calibrated to crack at one quarter, half and three quarters of the hook's life; the visitor counts broken strips.",
+  "easy": "低"
+ },
+ "C04": {
+  "solution": "Weigh A, B, A at equal one-minute spacing; the mean of the two A readings is the reading A would have had at the time of B, so linear creep cancels; compare with B (or ABBA).",
+  "easy": "中"
+ },
+ "C05": {
+  "solution": "Each value carries a freshness number set to maximum by the river robot; robots lower it by one at every meeting, and at each meeting both adopt the value with the higher number; at zero the value is deleted, so all go blank if the source dies.",
+  "easy": "中"
+ },
+ "C06": {
+  "solution": "Shift chain: a robot that senses a gap on its western side moves one place west into it; this opens a gap for its eastern neighbour, which does the same, until the gap reaches the east end where a spare steps in.",
+  "easy": "中"
+ },
+ "C07": {
+  "solution": "Granular jamming gripper: a loose elastic bag filled with grains is pressed over the part and moulds to it; pumping the air out jams the grains and holds the part; letting air in releases it.",
+  "easy": "中"
+ },
+ "C08": {
+  "solution": "Make priority costly in the access chip: each module gets an equal budget of credits, a message costs more the higher its declared priority, credits refill slowly; so 10 is worth using only when really urgent.",
+  "easy": "中"
+ },
+ "C09": {
+  "solution": "Both computers run the same prediction model (daily/tidal rhythm plus last corrections); the buoy compares it with the measured value and transmits only when the error approaches one degree, whereupon both update the model.",
+  "easy": "中"
+ },
+ "C10": {
+  "solution": "Fix an obstacle (post or wedge) in the middle a little upstream of the outlet, so it carries the pressure of the crowd behind and breaks the arch-forming force in front of the opening.",
+  "easy": "中"
+ },
+ "C11": {
+  "solution": "Insert a known number of realistic artificial cracks at known random places into the images; the share of these the program misses estimates its miss rate on real cracks.",
+  "easy": "中"
+ },
+ "C12": {
+  "solution": "A label with a chemical reaction or dye diffusion that speeds up with temperature just as the glue's damage does (same activation energy), irreversibly changing colour; past a printed reference colour the box is rejected.",
+  "easy": "中"
+ }
+}

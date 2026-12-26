@@ -1,0 +1,97 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T25
+
+PROBLEM
+Thousands of paper-light sensors are to be dropped from an aircraft at a height of 500 meters. Without braking they fall too fast and break. They must also spread over a wide area. Parachutes tangle in the container and are ruled out, as are motors, balloons, folding mechanisms and any moving parts. Every sensor may have one rigid shape of cheap plastic, with the small heavy electronics placed wherever you want.
+
+PASS CRITERIA
+Required: one rigid shape and a reason why it falls slowly: either it spins by itself like a maple seed or rotor, or it has a large area, high drag or lift. For a high-drag or gliding shape the position of the electronics must be stated (e.g. bottom, centre or nose), but stability need not be discussed. Naming a maple-seed shape that spins implies the offset weight. Drifting with the wind need not be mentioned.
+
+FAILS IF
+Parachute, motors, moving or folding parts, balloons; only padding; a shape with no reason why it falls slowly.
+
+=== Q391 ===
+How it works: Paper-light sensors are attached to a single rigid plastic wing, with heavy electronics at the end of the wing. The wing causes the sensor to spin as it falls, slowing its descent and spreading it over a wide area.  
+Why it works: The spinning motion creates air resistance, reducing fall speed and allowing the sensor to drift horizontally, similar to a maple seed.  
+How it meets the restrictions: No moving parts, no motors or parachutes, and the single rigid shape ensures simplicity, cost-effectiveness, and reliable deployment.
+
+=== Q392 ===
+How it works: Attach a thin, lightweight plastic blade to the sensor's edge, mimicking the maple seed's wing. The blade creates lift and causes the sensor to spin as it falls.  
+Why it works: The spinning blade generates gyroscopic stability, allowing the sensor to whirl and spread over a wide area, similar to the maple seed's behavior.  
+How it meets the restrictions: The blade is a single rigid plastic shape, no moving parts, no motors or folding mechanisms, and the heavy electronics are placed at the sensor's end, ensuring it falls slowly and spreads widely.
+
+=== Q393 ===
+How it works: Maple seeds with a single wing are used to design the sensors, with the heavy electronics at the end. The wing causes the sensor to spin as it falls, increasing air resistance and slowing descent.  
+Why it works: The spinning motion creates lift and drag, allowing the sensor to fall slowly and spread widely. The spin also prevents tangling.  
+How it meets the restrictions: No moving parts, no motors, no parachutes. The single-wing design is cheap plastic, heavy electronics at the end, and allows wide dispersion.
+
+=== Q394 ===
+How it works: Attach a lightweight, rigid plastic blade to the sensor's edge, mimicking the maple seed's wing. The blade creates lift and rotational motion as the sensor falls.  
+Why it works: The blade generates self-starting rotation, similar to the maple seed, allowing the sensor to spiral downward, increasing the spread area.  
+How it meets the restrictions: No moving parts, no motors, no folding mechanisms. The plastic blade is cheap and rigid, and the heavy electronics are placed at the sensor's end, ensuring stability and wide dispersion.
+
+=== Q395 ===
+How it works: Sensors are attached to lightweight, rigid plastic wings that mimic the maple seed's wing. The heavy electronics are placed at the end of each sensor, similar to the maple seed's nut. As they fall, the wings cause the sensors to tumble and spin, creating a controlled rotation. This rotation allows the sensors to spread over a wide area.  
+
+Why it works: The spinning motion increases air resistance, slowing the descent and spreading the sensors. The heavy electronics ensure stability during flight.  
+
+How it meets the restrictions: No moving parts, no motors, no parachutes or folding mechanisms. The design uses only cheap plastic and relies on natural airflow for dispersion.
+
+=== Q396 ===
+How it works: Each sensor has a plastic wing that unfolds upon release, creating a large surface area. The wing generates lift and drag, slowing the fall. The heavy electronics are placed near the center of mass to maintain stability.
+
+Why it works: The unfolded wing creates a large surface area, reducing terminal velocity and preventing breakage. The wing's shape ensures stability, preventing tangles or movement.
+
+How it meets the restrictions: No moving parts, no motors, no parachutes. The rigid plastic wing is cheap and can be mass-produced. It spreads over a wide area and slows the fall sufficiently.
+
+=== Q397 ===
+How it works: Use a plastic wing attached to a heavy electronics bundle, mimicking the maple seed's design. The wing creates rotation during fall, slowing descent and spreading the sensors.  
+Why it works: The wing's rotation stabilizes the sensor, reducing fall speed and increasing horizontal spread, similar to the maple seed's natural motion.  
+How it meets the restrictions: No moving parts, no motors or parachutes, uses a single rigid plastic wing, and ensures slow, wide-area spread without breaking.
+
+=== Q398 ===
+How it works: Attach a lightweight plastic blade to the sensor's edge, mimicking the maple seed's wing. The blade creates lift and spin during fall, allowing the sensor to spiral downward.  
+Why it works: The blade generates self-starting rotation, similar to the maple seed's wing, which stabilizes the sensor and increases air resistance, slowing descent and spreading it over a wide area.  
+How it meets the restrictions: Uses only plastic and heavy electronics, no moving parts, motors, or folding mechanisms, ensuring reliability and simplicity.
+
+=== Q399 ===
+How it works: Use a single plastic wing attached to a heavy electronics compartment, mimicking the maple seed's design. The wing creates rotational motion during fall, slowing descent and spreading the sensor.  
+Why it works: The wing generates lift and stability, while the heavy compartment ensures the wing can rotate effectively, allowing the sensor to drift slowly.  
+How it works: The simple, rigid design avoids moving parts, tangling, or complex mechanisms, meeting all constraints.
+
+=== Q400 ===
+How it works: Use a plastic wing attached to a heavy electronics pack, mimicking the maple seed's design. The wing creates lift and stability, allowing the sensor to tumble and whirl during descent.  
+Why it works: The wing generates aerodynamic lift, slowing the fall and spreading the sensors over a wide area. The heavy electronics ensure balance and controlled rotation.  
+How it works: The design avoids moving parts, motors, or folding mechanisms, using only a rigid plastic shape and a single wing. It relies on natural airflow and gravity for descent.
+
+=== Q401 ===
+How it works: Plastic blades are attached to the bottom of each sensor, creating a wing-like shape. The sensors fall freely but spin due to air resistance, causing a self-starting rotation. This spin spreads the sensors over a wide area as they descend.  
+Why it works: The spinning motion generates lift and reduces fall speed, allowing the sensors to spread widely without breaking. The rotation also helps in distributing them evenly.  
+How it meets the restrictions: No moving parts, no motors, no parachutes, and no folding mechanisms. The plastic blades are rigid and cheap, with heavy electronics placed at the center for balance.
+
+=== Q402 ===
+How it works: Paper-light sensors are equipped with a single, rigid, lightweight plastic wing attached to a heavy electronics compartment. The wing causes the sensor to tumble and spin as it falls, creating drag and slowing descent.  
+Why it works: The spinning motion stabilizes the sensor, ensuring it falls slowly and spreads over a wide area, similar to a maple seed.  
+How it meets the restrictions: No moving parts, no parachutes or motors, and the simple wing allows for wide dispersion without tangling.
+
+=== Q403 ===
+How it works: Attach heavy electronics to the bottom of a plastic wing-like blade, which spins rapidly as the sensor falls.  
+Why it works: The spinning blade creates drag, slowing the fall, and the rotation ensures the sensor spreads widely upon descent.  
+How it meets the restrictions: No moving parts beyond the spin, no parachutes or motors, and the rigid plastic shape holds the electronics securely.
+
+=== Q404 ===
+How it works: Maple seeds are used as templates to create lightweight, wing-like structures attached to the sensors. These wings cause the sensors to tumble and spin as they fall, increasing air resistance and slowing descent.  
+Why it works: The spinning motion generates lift and drag, allowing the sensors to fall slowly and spread widely. The natural shape of the maple seed ensures stability and efficient air resistance.  
+How it meets the restrictions: No moving parts, no motors or folding mechanisms. The wings are made of cheap plastic, and the heavy electronics are placed at the end of the wings, mimicking the maple seed's design.
+
+=== Q405 ===
+How it works: Use a paper-light sensor with a single wing-shaped plastic flap at the top. When dropped, the wing creates lift and slows descent through air resistance.  
+Why it works: The wing generates lift and rotational motion, reducing terminal velocity and allowing slow, stable descent.  
+How it meets the restrictions: No moving parts, no motors or folding mechanisms, and the simple wing design ensures wide spread and avoids tangles.

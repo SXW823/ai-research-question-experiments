@@ -1,0 +1,86 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U28
+
+PROBLEM
+Thin measuring sticks are dropped on dry, loose soil and lie on it or stand in small cracks. In the course of weeks, each should work its way a few centimeters down into the ground. It may contain no motor, battery, or electronics, and nobody can press it in. The only thing that changes at the site is the air: the nights are damp, the days are dry. The sticks can be made of any material with any surface.
+
+PASS CRITERIA
+Required: parts that change shape (bend, spread, lengthen) as humidity changes, driven by day and night; barbs or slanted hairs which let the stick slide downward but not back; so each daily cycle pushes it a little deeper.
+
+FAILS IF
+Motor, battery, pressing from outside, weight alone; movement to and fro with no one-way grip; barbs with no source of movement.
+
+=== Q733 ===
+How it works: Use biodegradable polymer sticks with hydrophilic coatings.  
+Why it works: The hydrophilic coating absorbs moisture at night, creating capillary action that pulls the stick downward during the day as it dries.  
+How it meets the restrictions: No motors, batteries, or electronics. The material is biodegradable, and the process is passive, relying on natural moisture cycles.
+
+=== Q734 ===
+How it works: Measuring sticks with barbs that allow sliding only downward are embedded in the soil. Their surfaces have bristles that spread apart during the day and close at night, creating friction.  
+Why it works: The daily cycle of dry days and damp nights causes the bristles to change shape, generating friction that pushes the sticks downward. The barbs ensure movement only in one direction.  
+How it meets the restrictions: No motors or electronics are used. The sticks self-deepen using natural humidity changes, and their materials and design comply with the given constraints.
+
+=== Q735 ===
+How it works: Measuring sticks with barbs that allow sliding only downward are embedded in the soil. Their surfaces have bristles that spread apart during the day and close at night, creating friction.  
+Why it works: The daily cycle of dry days and damp nights causes the bristles to change shape, generating friction that pushes the sticks downward. The barbs ensure movement only in one direction.  
+How it meets the restrictions: No motor or electronics are used. The sticks self-drive using natural humidity changes, and their materials are adaptable.
+
+=== Q736 ===
+How it works: Use biodegradable polymer sticks coated with a hydrophilic material.  
+Why it works: The hydrophilic coating absorbs moisture at night, creating capillary action that pulls the stick downward during the day as it dries.  
+How it meets the restrictions: No motors, batteries, or electronics. The material is inert and degrades naturally, complying with all conditions.
+
+=== Q737 ===
+How it works: Measuring sticks with barbs that allow sliding only downward are embedded in the soil. Their surfaces are designed to absorb moisture at night, causing them to expand slightly, and shrink during the day when dry. This expansion and contraction move the sticks downward over weeks.  
+Why it works: The daily cycle of damp nights and dry days creates a consistent force that pushes the sticks into the soil. The barbs prevent lateral movement, ensuring progress only downward.  
+How it works: No motor, battery, or electronics are needed. The sticks rely on natural humidity changes and mechanical deformation to function, meeting all restrictions.
+
+=== Q738 ===
+How it works: Use capillary action and soil moisture to drive the sticks downward. The sticks are coated with a hydrophilic material to enhance water absorption. As the soil dries during the day and nights become damp, water is drawn up the sticks, causing them to expand and push into the soil.
+
+Why it works: Capillary action pulls water up the sticks, creating a force that pushes them into the soil. The hydrophilic coating increases water absorption, ensuring consistent movement over weeks.
+
+How it meets the restrictions: No motors, batteries, or electronics are used. The system relies on natural soil moisture cycles, requiring no external power or manual intervention.
+
+=== Q739 ===
+How it works: Measuring sticks with barbs that allow sliding only downward are embedded in the soil. Their surfaces are designed to absorb moisture at night, causing them to expand slightly, and shrink during the day when dry. This expansion and contraction push the sticks deeper. A measuring stick that works itself deeper uses this natural cycle.
+
+Why it works: The daily cycle of damp nights and dry days causes the sticks to expand and contract, using the soil's resistance to move them downward. The barbs prevent upward movement, ensuring progress.
+
+How it meets the restrictions: No motor, battery, or electronics are used. The sticks rely on natural humidity changes, and their design allows them to be pressed into the soil without external force.
+
+=== Q740 ===
+How it works: Measuring sticks with barbs that allow sliding only downward are embedded in the soil. Their surfaces have bristles that spread apart during the day and close at night, creating a gripping effect.  
+Why it works: The bristles' behavior—spreading in dry conditions and clumping in damp nights—creates a self-driving mechanism. During the day, the dry bristles allow the stick to slide down, while at night, the damp bristles grip the soil, pulling the stick deeper.  
+How it meets the restrictions: No motors or electronics are used. The sticks rely on natural humidity changes, and their barbed design ensures they work independently and self-deepen.
+
+=== Q741 ===
+How it works: Use capillary action and soil moisture to drive the sticks downward. The sticks are coated with a hydrophilic material to enhance water absorption. As the soil dries during the day and nights become damp, water rises through the sticks via capillary action, pushing them into the soil.
+
+Why it works: Capillary action allows water to move upward through the hydrophilic coating, creating a suction force that pushes the sticks into the soil. The natural moisture cycle of the soil provides the necessary energy without external power.
+
+How it meets the restrictions: No motor, battery, or electronics are used. The sticks are driven by natural environmental conditions, and the material is chosen to be compatible with the soil and environmental conditions.
+
+=== Q742 ===
+How it works: Measuring sticks with barbs that allow sliding only downward are embedded in the soil. Their surfaces are designed to absorb moisture at night, causing them to expand slightly, and contract during the day when dry. This expansion and contraction, combined with the barbs, push the sticks deeper into the soil over weeks.
+
+Why it works: The moisture-driven expansion and contraction create a self-propelling force. The barbs prevent upward movement, ensuring the sticks only slide down. The natural cycle of damp nights and dry days provides the energy without external power.
+
+How it meets the restrictions: No motor, battery, or electronics are used. The sticks rely on environmental moisture changes, and their design allows them to be pushed into the ground without manual intervention.
+
+=== Q743 ===
+How it works: Use lightweight, porous materials like sand or gravel filled into hollow sticks. As moisture from nights seeps in and evaporates during days, capillary action pulls water upward, causing the sticks to expand and sink slightly.  
+Why it works: Capillary action and moisture cycles create pressure differences, pushing the sticks into the soil. The porous material allows water movement without external power.  
+How it meets the restrictions: No motor, battery, or electronics. Materials are natural and non-mechanical, meeting all site conditions over weeks.
+
+=== Q744 ===
+How it works: Use biodegradable polymer sticks with capillary action and hydrophilic surfaces.  
+Why it works: Capillary action draws moisture at night, causing the sticks to absorb water and swell, while dry days allow water to evaporate, creating a suction effect that pulls the sticks downward.  
+How it meets the restrictions: No motors, batteries, or electronics. Material is biodegradable, and the process is passive, relying on natural moisture cycles.

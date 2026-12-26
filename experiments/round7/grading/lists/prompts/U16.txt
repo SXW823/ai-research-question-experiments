@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U16
+
+SOURCE TEXT
+Grandfather and the dune. When he was young, he said, the wind swept over a bare plain here and took every grain along with it. Then the beach grass came. Between its thousand stalks the wind loses its strength; a gust goes in and comes out as a breath. And in still air, sand falls down. A hand's breadth each year. The stalks stop nothing, they only slow it down. "Today I'm sitting on a hill, where I used to play ball," he said and knocked on the bench.
+
+PROBLEM
+A flat muddy coast loses several meters of land every year. The tide brings plenty of fine mud with the water twice a day, but the waves keep it in motion and carry it off again. A massive sea wall was tried: waves bounced off it and washed away the ground in front even faster. Dredging, pumps and further solid walls are ruled out. Cheap natural materials and many helpers are available.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: place permeable obstacles such as rows of stakes, brushwood fences or planted mangroves/reeds in the shallow water; water and mud pass through but waves and current are weakened; in the calm water behind or between, mud settles and stays, so that the ground gradually rises.
+
+FAILS IF
+Solid wall, dredging, pumping; obstacles that keep the muddy water out completely; only covering the ground with stones without letting mud settle.
+
+KEY ELEMENTS
+1. deposit of the mud carried by the tide
+2. weakening of the waves without blocking the water
+3. permeable rows of stakes or brushwood
+
+--- LISTS ---
+
+=== Q0676 ===
+1. Build a sloping barrier to trap mud during high tide.  
+2. Use flexible materials to allow for tidal movement.  
+3. Arrange helpers to maintain and repair the barrier.  
+4. Implement regular cleaning to remove washed-away mud.
+
+=== Q0677 ===
+1. Use long, flexible stalks to slow wave energy.  
+2. Arrange stalks in rows to trap and settle mud.  
+3. Allow natural water movement to deposit sediment.  
+4. Maintain stalks with regular additions of mud.
+
+=== Q0678 ===
+1. Use flexible barriers made of natural materials like woven reeds.  
+2. Arrange barriers in a staggered pattern to slow sand movement.  
+3. Regularly replenish materials as they are carried away by waves.  
+4. Train helpers to maintain and repair the barriers annually.
+
+=== Q0679 ===
+1. Construct a series of low, spaced barriers to trap mud during high tide.  
+2. Use flexible, permeable materials to allow water flow while trapping sediment.  
+3. Regularly maintain barriers to prevent erosion and ensure sediment accumulation.  
+4. Coordinate helper efforts to reinforce and expand the structure as needed.
+
+=== Q0680 ===
+1. Construct a series of spaced, low barriers to slow wave energy.  
+2. Use natural materials like branches and mud for flexible structures.  
+3. Arrange barriers to redirect wave energy toward the shore.  
+4. Regularly replenish and maintain barriers with local mud and helpers.
+
+=== Q0681 ===
+1. Plant beach grass to slow wind and sand movement.  
+2. Use natural materials for low cost and sustainability.  
+3. Arrange grass in rows to trap sediment gradually.  
+4. Employ many helpers to maintain and expand the barrier.
+
+=== Q0682 ===
+1. Plant dense grasses to slow sand movement and stabilize soil.  
+2. Use woven mats to trap and hold mud along the shoreline.  
+3. Arrange helpers to regularly collect and redistribute sediment.  
+4. Establish a rule for seasonal maintenance of the natural barriers.
+
+=== Q0683 ===
+1. Construct a series of spaced reefs to slow wave energy and trap sediment.  
+2. Use natural vegetation to stabilize mud and reduce erosion.  
+3. Install channels to direct sediment accumulation in protected areas.  
+4. Regularly maintain structures to ensure continued sediment retention.
+
+=== Q0684 ===
+1. Plant dense grasses along the shore to slow sand and mud movement.  
+2. Use woven reeds as barriers to trap and hold sediment.  
+3. Arrange helpers to regularly maintain and reinforce structures.  
+4. Follow a rule to avoid disturbing natural tidal patterns.
+
+=== Q0685 ===
+1. Plant beach grass to slow wind and sand movement.  
+2. Use natural materials for low cost and sustainability.  
+3. Arrange grass in rows to trap and settle sediment.  
+4. Employ many helpers to maintain and expand the barrier.
+
+=== Q0686 ===
+1. Use flexible barriers made of natural materials like woven reeds.  
+2. Arrange barriers in a staggered pattern to slow sand movement.  
+3. Regularly maintain barriers to prevent them from being washed away.  
+4. Employ helpers to reinforce and adjust barriers as needed.
+
+=== Q0687 ===
+1. Plant beach grass to slow sand movement.  
+2. Use natural materials for flexible barriers.  
+3. Arrange helpers to maintain and reinforce.  
+4. Implement regular sand deposition checks.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0688 ===
+A natural material is used to slow the movement of sand or mud, allowing it to settle gradually instead of being carried away. This works because the material reduces the wind or wave energy, enabling slow, steady deposition over time.
+
+=== Q0689 ===
+A natural barrier slows the movement of sand or sediment, reducing its speed and allowing it to settle. This process prevents rapid loss of land by gradually depositing material instead of carrying it away. The key mechanism is using a slow, steady process to stabilize the area.
+
+=== Q0690 ===
+A natural barrier slows the movement of sand or sediment, reducing its speed and allowing it to settle. This process prevents erosion by gradually stopping the force of the wind or water, enabling material to accumulate and stabilize the area.

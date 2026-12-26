@@ -1,0 +1,101 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T09
+
+PROBLEM
+A light drone must land gently on unknown ground. Its only sensor is a simple camera that looks downward and reports how fast the ground pattern moves or grows in the image. It cannot measure height or speed, it does not know the size of anything on the ground, and additional sensors, radio aids and maps are impossible. The drone can change its thrust. At touchdown its speed must be almost zero.
+
+PASS CRITERIA
+Required: a rule that thrust is controlled so that the image motion or expansion rate stays constant (or at a set value) during the descent. An explanation why speed then falls with height is NOT required. A final touchdown step is optional. Keeping the rate at or below a fixed limit during the whole descent passes, and so does thrust that is continuously set in proportion to the image rate. A general statement such as "more thrust when the pattern grows faster", with no target, limit or proportional rule, fails.
+
+FAILS IF
+Requires estimated height or speed, known object sizes, extra sensors; simply "slow down when the ground seems near" without a rule based on image rate.
+
+=== Q166 ===
+How it works: The drone uses a camera to track the rate at which ground patterns move in the downward view. As the drone descends, the apparent speed of the ground increases. The drone adjusts its thrust to slow down when the ground appears to move faster, ensuring a gentle landing.  
+
+Why it works: By matching the ground streaming rate to a target speed, the drone mimics the bee's method of adjusting flight speed to maintain a consistent visual reference, resulting in a controlled descent.  
+
+How it meets the restrictions: The solution uses only a camera and thrust control, avoiding height or speed measurement, and adheres to the lack of additional sensors, radio aids, or maps.
+
+=== Q167 ===
+How it works: The drone adjusts its thrust to maintain a constant rate of image motion in the downward camera feed. As the drone descends, it slows down to keep the ground pattern's movement rate steady.  
+Why it works: This method mimics the bee's strategy, ensuring the drone approaches at the correct speed for a gentle landing without needing height or speed measurements.  
+How it meets the restrictions: It uses only a camera and thrust control, avoiding additional sensors, maps, or radio aids, and ensures near-zero touchdown speed.
+
+=== Q168 ===
+How it works: The drone adjusts its thrust to maintain a constant rate of ground movement in the camera feed, mimicking the bee's strategy.  
+Why it works: By keeping the ground's apparent speed constant, the drone ensures a steady descent, reducing impact speed to near zero.  
+How it meets the restrictions: It uses only a camera and thrust, no height or speed sensors, and avoids external aids or maps.
+
+=== Q169 ===
+How it works: The drone uses a camera to track the rate at which the ground pattern moves in the image. It adjusts its thrust to maintain a constant rate of ground movement, ensuring a gentle landing.  
+Why it works: By keeping the ground pattern's movement rate constant, the drone effectively mimics the bee's method of controlling altitude and speed through visual feedback.  
+How it meets the restrictions: It uses only a camera and adjusts thrust, avoiding height, speed, and size measurements, adhering to the problem's constraints.
+
+=== Q170 ===
+How it works: The drone adjusts its thrust to maintain a constant rate of ground motion in the camera feed, mimicking the bee's behavior.  
+Why it works: By keeping the ground's apparent speed constant, the drone ensures a steady descent, reducing impact speed to near zero.  
+How it meets the restrictions: It uses only a camera and thrust, no height sensors or external data, adhering to the problem's constraints.
+
+=== Q171 ===
+How it works: The drone uses a camera to track the rate at which ground patterns move in the downward view. As the drone descends, the apparent speed of the ground increases. The drone adjusts its thrust to slow down when the ground appears to move faster, ensuring a gentle landing.  
+Why it works: By matching the ground's apparent movement rate, the drone mimics the bee's method of maintaining a consistent visual stream, allowing it to control descent speed without direct altitude or speed measurements.  
+How it meets the restrictions: The solution uses only a camera and adjusts thrust, avoiding direct altitude or speed measurement, and adheres to the lack of additional sensors or maps.
+
+=== Q172 ===
+How it works: The drone adjusts its thrust to maintain a constant rate of ground motion in the camera feed, mimicking the bee's strategy.  
+Why it works: By keeping the ground's apparent speed constant, the drone ensures a steady descent, reducing impact speed to near zero.  
+How it meets the restrictions: It uses only a camera and thrust, no height sensors or external data, adhering to the problem's constraints.
+
+=== Q173 ===
+How it works: The drone uses a camera to track the rate at which ground patterns move in the image, adjusting its thrust to maintain a constant streaming rate, similar to a bee's method.  
+Why it works: By keeping the ground pattern's apparent speed constant, the drone effectively mimics the bee's approach, ensuring a gentle landing without knowing height or speed.  
+How it meets the restrictions: It uses only a camera and thrust control, avoiding additional sensors, maps, or radio aids, and ensures zero speed at touchdown.
+
+=== Q174 ===
+How it works: The drone uses a camera to track the rate at which ground patterns move in the downward view. As the drone descends, the apparent speed of the ground increases. The drone adjusts its thrust to slow down when the ground appears to move faster, ensuring a gentle landing.  
+
+Why it works: By matching the ground's apparent movement rate, the drone mimics the bee's method of maintaining a steady visual stream, allowing it to control descent speed without direct height or speed measurements.  
+
+How it meets the restrictions: It uses only a camera and adjusts thrust, avoiding additional sensors, maps, or radio aids, adhering to all given constraints.
+
+=== Q175 ===
+How it works: The drone adjusts its thrust to maintain a constant rate of image motion in the camera. As the drone descends, it slows down to keep the ground pattern's movement steady.  
+Why it works: This method mimics the bee's strategy, ensuring the drone approaches at the correct speed for a gentle landing without knowing height or distance.  
+How it meets the restrictions: It uses only a camera and thrust control, no external sensors or maps, and achieves near-zero speed at touchdown.
+
+=== Q176 ===
+How it works: The drone uses a camera to track the rate at which the ground pattern moves in the image. It adjusts its thrust to maintain a constant streaming rate, slowing down as the ground appears to move faster.  
+Why it works: By keeping the ground streaming rate steady, the drone mimics the bee's method of maintaining a consistent perceived distance, ensuring a gentle landing.  
+How it meets the restrictions: It uses only a camera and adjusts thrust, avoiding height measurement, speed measurement, and external aids, fulfilling all constraints.
+
+=== Q177 ===
+How it works: The drone adjusts its thrust to maintain a constant rate of image motion in the camera. As the drone descends, it slows down to keep the ground pattern moving at the same speed in the image.  
+Why it works: This mimics the bee's method of maintaining a steady visual stream, ensuring the drone approaches at the correct speed for a gentle landing.  
+How it meets the restrictions: It uses only a camera and thrust control, no height or speed sensors, and avoids external aids, fulfilling all constraints.
+
+=== Q178 ===
+How it works: The drone uses the camera to track the apparent motion of the ground pattern in the image. By analyzing the rate of motion, it calculates the relative speed towards the ground. It adjusts its thrust to slow down based on this calculated speed.
+
+Why it works: The drone infers its descent speed from the image motion, which correlates with actual speed due to the fixed camera angle. Adjusting thrust based on this estimate reduces speed to near zero at touchdown.
+
+How it meets the restrictions: No height or size measurements are needed. It uses only the camera for motion analysis, avoiding external sensors or maps. Thrust control is adjusted in real-time based on image data, ensuring gentle landing.
+
+=== Q179 ===
+How it works: The drone uses the camera to track the apparent motion of the ground pattern in the image. By analyzing the speed of this motion, it calculates the rate of descent. It adjusts its thrust to maintain a constant image motion speed, ensuring a gentle landing.
+
+Why it works: The relationship between the drone's speed and the apparent motion in the image allows it to infer descent rate. By keeping the image motion constant, the drone maintains a consistent touchdown speed.
+
+How it meets the restrictions: It uses only a camera, no height or speed sensors, and no external aids, adhering to all constraints.
+
+=== Q180 ===
+How it works: The drone uses visual feedback from the camera to estimate the rate of change of the ground pattern in the image, adjusting its thrust to maintain a constant image growth rate.  
+Why it works: A constant image growth rate corresponds to a constant approach speed, allowing the drone to adjust thrust to reduce speed smoothly.  
+How it meets the restrictions: No height or speed sensors are needed; the drone uses only visual feedback and can adjust thrust without external aids or maps.

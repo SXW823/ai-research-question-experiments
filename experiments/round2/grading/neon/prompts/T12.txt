@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T12
+
+PROBLEM
+A capture drone must catch a runaway balloon that drifts sideways at an unknown constant speed. The only sensor on the drone is a camera with a compass, which shows in which direction the balloon lies. Distance and speed of the balloon cannot be measured or estimated. Flying straight at the currently seen position has turned out to be a long chase in a curve and uses too much battery. The drone is somewhat faster than the balloon.
+
+PASS REQUIRES
+Steer so that the compass direction (bearing) to the balloon stays constant: if the bearing drifts, turn further in the direction of the drift; this leads to a straight interception path. Stating that the drone must also be closing in is optional.
+
+FAILS IF
+Pointing directly at the balloon at all times, estimating distance or speed, waiting; keeping the balloon in the image centre by turning toward it.
+
+=== N076 ===
+How it works: The drone uses the camera and compass to track the balloon's direction and adjusts its trajectory to match the balloon's sideways drift, using a predictive algorithm to anticipate the balloon's position.  
+Why it works: The algorithm predicts the balloon's future position based on its constant speed and direction, allowing the drone to fly a straight path toward the predicted point rather than the current one.  
+How it meets the restrictions: It doesn't measure distance or speed, relies only on direction, and uses a straight path to conserve battery.
+
+=== N077 ===
+How it works: The drone uses the camera and compass to track the balloon's direction, adjusting its heading to always face where the balloon will be next. It calculates the balloon's trajectory based on its constant speed and adjusts its path accordingly.  
+Why it works: By predicting the balloon's future position and adjusting course, the drone follows a curved path that minimizes distance, ensuring it catches the balloon efficiently.  
+How it meets the restrictions: It uses only visual and directional data, no distance or speed measurements, and maintains a straight flight path relative to the balloon's movement.
+
+=== N078 ===
+How it works: The drone uses the camera and compass to track the balloon's direction and adjust its flight path in real-time using a predictive algorithm.  
+Why it works: The algorithm predicts the balloon's future position based on its direction and the drone's speed, allowing the drone to intercept efficiently.  
+How it meets the restrictions: It doesn't measure distance or speed, only direction, and flies directly toward the predicted position, minimizing battery use.
+
+=== N079 ===
+How it works: The drone uses the camera and compass to track the balloon's direction and adjusts its flight path to match the balloon's sideways drift. It flies in a spiral pattern, gradually increasing the radius to account for the balloon's constant speed.  
+Why it works: The spiral path allows the drone to cover more ground while maintaining a steady approach, ensuring it eventually intercepts the balloon without overshooting.  
+How it meets the restrictions: No distance or speed measurements are needed; the drone relies solely on direction and relative motion, staying within sensor capabilities.
+
+=== N080 ===
+How it works: The drone uses the camera and compass to track the balloon's direction, adjusting its path to always head toward the predicted future position of the balloon based on its constant speed.  
+Why it works: By accounting for the balloon's drift, the drone follows a curved path that intercepts the balloon's trajectory, leveraging the drone's speed advantage.  
+How it meets the restrictions: No distance or speed measurement is needed; the solution relies only on direction and the assumption of constant speed, using the drone's faster speed to ensure capture.
+
+=== N081 ===
+How it works: The drone maintains a constant compass bearing on the balloon, adjusting its heading slightly as the balloon drifts sideways. It flies in a straight line while continuously correcting its direction to account for the balloon's drift.  
+Why it works: This method ensures the drone stays on the balloon's path by compensating for the drift, allowing it to intercept the balloon efficiently.  
+How it meets the restrictions: It uses only a compass and no distance or speed sensors, adhering to the problem constraints and conserving battery.
+
+=== N082 ===
+How it works: The drone uses dead reckoning and compass data to predict the balloon's path, adjusting its trajectory based on relative motion.  
+Why it works: By estimating the balloon's constant speed and direction, the drone can calculate a pursuit curve that minimizes interception time.  
+How it meets the restrictions: No distance or speed measurement is needed; only direction and relative motion are used, adhering to sensor limitations.
+
+=== N083 ===
+How it works: The drone maintains a constant compass bearing on the balloon, adjusting its heading slightly as the balloon drifts sideways. It flies in a straight line while continuously correcting its direction to account for the balloon's drift.  
+Why it works: This method ensures the drone stays on the balloon's path by compensating for the drift, allowing it to intercept the balloon efficiently.  
+How it meets the restrictions: It uses only a compass and no distance or speed measurements, conserving battery and adhering to the sensor limitations.
+
+=== N084 ===
+How it works: The drone uses the camera and compass to track the balloon's direction, adjusting its path to always head toward the direction the balloon is moving, not its current position.  
+Why it works: This approach exploits the balloon's constant speed and direction, allowing the drone to intercept it by matching its trajectory.  
+How it meets the restrictions: It avoids measuring distance or speed, relying only on direction, and uses minimal energy by flying directly toward the balloon's predicted path.
+
+=== N085 ===
+How it works: The drone uses the camera and compass to track the balloon's direction and adjusts its heading to maintain a constant angle relative to the balloon's direction. It flies in a pursuit curve to intercept the balloon.  
+Why it works: The pursuit curve ensures the drone continuously heads toward the balloon's current direction, accounting for its movement. The drone's speed is sufficient to intercept.  
+How it meets the restrictions: No distance or speed estimation is needed. The drone uses only direction data and maintains a steady course, conserving battery and adhering to sensor limitations.
+
+=== N086 ===
+How it works: The drone maintains a constant compass bearing on the balloon, adjusting its heading slightly as the balloon drifts sideways. It flies in a straight line while continuously correcting its direction to account for the balloon's drift.  
+Why it works: This method ensures the drone stays on the balloon's potential path, leveraging the balloon's constant speed and direction. The drone's faster speed allows it to close the distance effectively.  
+How it meets the restrictions: No distance or speed measurements are needed. The compass provides direction, and steering corrections align with the balloon's drift, using minimal battery.
+
+=== N087 ===
+How it works: The drone uses the camera and compass to track the balloon's direction, adjusting its path to follow the balloon's trajectory by predicting its future position based on the observed direction and the drone's speed.  
+Why it works: The drone's faster speed allows it to intercept the balloon by continuously updating its course to align with the balloon's expected position, leveraging the known direction and relative speed.  
+How it meets the restrictions: It avoids measuring distance or speed, relying solely on direction and relative motion, ensuring it uses available sensors and conserves battery.
+
+=== N088 ===
+How it works: The drone uses the camera and compass to track the balloon's direction, adjusting its heading to always face where the balloon will be next. It calculates the balloon's trajectory based on its constant speed and adjusts its path accordingly.  
+Why it works: By predicting the balloon's future position, the drone can fly along a straight line toward the predicted point, minimizing energy use and ensuring a faster catch.  
+How it meets the restrictions: It avoids measuring distance or speed, relying only on direction and constant speed assumptions, and uses a straight-line approach to conserve battery.
+
+=== N089 ===
+How it works: The drone uses the camera and compass to track the balloon's direction and adjusts its flight path to match the balloon's sideways drift, using predictive algorithms to anticipate the balloon's position.  
+Why it works: The drone's speed is greater than the balloon's, allowing it to close the distance while accounting for the balloon's constant sideways movement.  
+How it meets the restrictions: It relies only on visual and directional data, avoiding distance and speed measurements, and uses efficient path planning to minimize battery use.
+
+=== N090 ===
+How it works: The drone calculates the balloon's future position based on its current direction and estimated speed, adjusting its trajectory to intercept the balloon.  
+Why it works: By predicting the balloon's movement, the drone can fly towards where the balloon will be, not where it is, ensuring a direct path.  
+How it meets the restrictions: Uses only direction data, no distance or speed measurements, and avoids prolonged, energy-intensive straight-line chases.

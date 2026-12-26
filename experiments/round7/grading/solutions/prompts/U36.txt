@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U36
+
+PROBLEM
+A thousand sensors on a mountain have one single message each to send to the valley during the next month. A faulty device near the receiver destroys messages: whenever it hears one, it blots it out, but it then needs three seconds until it can destroy the next. At present, the sensors transmit at random times, one by one, and nearly every message is lost. The receiver can receive many messages on different channels at the same time. The device cannot be removed, outshouted or fooled by dummies. All sensors have exact clocks.
+
+PASS CRITERIA
+Required: all sensors send at the same agreed moment (or in a very short time window), on different channels; the device can destroy only one or a few in this time; so nearly all messages get through. Sending in a few large groups, each at one agreed moment, also passes.
+
+FAILS IF
+Random or evenly spread times; removing, jamming or deceiving the device; stronger signal; repeating the messages one by one (each sensor has only one).
+
+=== Q0025 ===
+How it works: Sensors transmit at one agreed moment each day.  
+Why it works: This reduces collisions and ensures messages are received before the faulty device can destroy them.  
+How it meets the restrictions: All sensors have exact clocks, so synchronized transmission is possible. The solution does not require removing or outshouting the device, adhering to constraints.
+
+=== Q0026 ===
+How it works: Sensors transmit messages in batches spaced 3 seconds apart.  
+Why it works: The faulty device needs 3 seconds between messages, so batches avoid overlap.  
+How it meets the restrictions: Batches respect the 3-second delay, no external interference, and use exact clocks for timing.
+
+=== Q0027 ===
+How it works: Use time-synchronized sensors to transmit messages in fixed intervals, schedule transmissions to avoid overlap with the faulty device's active period, and implement a redundant receiver array to handle overlapping signals.  
+Why it works: Fixed intervals ensure consistent transmission, avoiding the faulty device's active window. Redundant receivers capture overlapping signals, increasing message recovery.  
+How it meets the restrictions: Sensors use exact clocks for synchronization, no device removal or trickery is needed, and error-correcting codes are not required as overlapping is handled by redundancy.
+
+=== Q0028 ===
+How it works: Use synchronized timers to coordinate sensor transmission times, ensuring messages are sent in non-overlapping intervals.  
+Why it works: This prevents multiple sensors from transmitting at the same time, reducing the chance of message collisions and increasing the likelihood of messages reaching the receiver before the faulty device can destroy them.  
+How it meets the restrictions: Synchronized timers align with exact clocks, avoiding the need for redundant receivers or frequency channels. It does not alter the faulty device or require external interference.
+
+=== Q0029 ===
+How it works: Sensors transmit at fixed intervals, using multiple channels to send messages simultaneously. Faulty device is isolated in a separate channel to limit damage.  
+Why it works: Fixed intervals prevent overlap, reducing the chance of the faulty device detecting messages. Multiple channels allow the receiver to process messages without interference. Isolating the faulty device ensures it only affects its channel.  
+How it meets the restrictions: Sensors use exact clocks for timing. Faulty device cannot be removed or outshouted. Messages are sent in a controlled manner, avoiding random transmission.
+
+=== Q0030 ===
+How it works: Sensors transmit at a synchronized, agreed moment each day.  
+Why it works: This ensures messages are sent during a window when the faulty device is inactive, reducing collisions.  
+How it meets the restrictions: All sensors have exact clocks, so synchronization is possible. The solution doesn’t require removing or fooling the device, adhering to constraints.
+
+=== Q0031 ===
+How it works: Implement time-synchronized transmission intervals for sensors and deploy error-correcting codes to reconstruct lost messages.  
+Why it works: Synchronized transmission reduces overlap, minimizing the chance the faulty device hears a message. Error-correcting codes allow recovery from lost messages, ensuring reliability.  
+How it meets the restrictions: Sensors use exact clocks for synchronization, no external devices are modified, and the solution avoids overlapping transmissions.
+
+=== Q0032 ===
+How it works: Sensors transmit messages in batches spaced 3 seconds apart.  
+Why it works: The receiver can process multiple messages simultaneously, and the 3-second gap ensures the faulty device cannot destroy more than one message per batch.  
+How it meets the restrictions: Batch transmission avoids random timing issues, and the 3-second interval aligns with the device’s recovery time, preventing overlap.
+
+=== Q0033 ===
+How it works: Sensors synchronize to send messages at one agreed moment each day.  
+Why it works: This avoids overlap, reducing the chance the faulty device can blot out messages.  
+How it meets the restrictions: All sensors have exact clocks, so synchronization is possible. The solution doesn’t require removing or outshouting the device, adhering to constraints.
+
+=== Q0034 ===
+How it works: Sensors transmit messages in batches spaced 3 seconds apart.  
+Why it works: The faulty device needs 3 seconds between messages, so batched transmissions avoid overlap.  
+How it meets the restrictions: Batch spacing ensures no overlap, no external interference, and maintains exact clock timing.
+
+=== Q0035 ===
+How it works: Sensors transmit messages at fixed intervals. Receiver uses multiple parallel channels to process messages. Faulty device is isolated and disabled after three seconds. Messages are repeated periodically to ensure delivery.  
+
+Why it works: Fixed intervals reduce collision chances. Parallel channels allow simultaneous reception. Isolating the faulty device prevents it from destroying messages. Repetition ensures messages reach the receiver despite interference.  
+
+How it meets the restrictions: Sensors use exact clocks for synchronized transmission. Faulty device cannot be removed or fooled. Receiver handles multiple messages simultaneously. Repetition ensures delivery without relying on external methods.
+
+=== Q0036 ===
+How it works: Use a buffer to store incoming messages temporarily and implement a delay mechanism between message destructions.  
+Why it works: The buffer stores messages until the faulty device is unable to destroy them, while the delay ensures the device cannot destroy messages too frequently.  
+How it meets the restrictions: Sensors transmit at random times, but the buffer and delay do not require changing their behavior. The solution does not remove or fool the device, adhering to the constraints.

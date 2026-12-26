@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U44
+
+SOURCE TEXT
+The bird that never broods. The male mallee fowl has built a heap as large as a car. In its center, under the sand, leaves rot, and there the eggs lie. Every morning he comes and sticks his open beak into the heap, as if he were tasting it. Then he goes to work. On some days he scrapes the sand off so that steam rises. On others he piles on a thick layer. For months he does nothing else, and the eggs stay as warm as under a hen.
+
+PROBLEM
+Seed trays in a remote mountain hut must be kept at 33 degrees for seven weeks, with a deviation of at most one or two degrees, although the weather changes. There is no electricity, no fuel, no fire, and no hot spring. Huge amounts of damp leaves and grass lie around the hut, as well as sand. A gardener is there all day, has a thermometer and a shovel, and nothing else to do.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: make a large heap of damp rotting leaves/grass, whose decay gives off heat, with the trays in or on it; check the temperature regularly; when too warm, open/remove cover or let air/heat out; when too cold, add cover (sand) or fresh material.
+
+FAILS IF
+Fire, electricity, fuel; heap without control of temperature; insulation only without source of heat.
+
+KEY ELEMENTS
+1. source of heat
+2. letting heat out when it is too warm
+3. covering better when it is too cold
+
+--- LISTS ---
+
+=== Q0151 ===
+1. Use damp leaves and grass to insulate the seed trays.  
+2. Build a sand bed beneath the trays to retain heat.  
+3. Cover trays with a thick layer of leaves at night to prevent cooling.  
+4. Regularly shovel loose sand to maintain even heat distribution.
+
+=== Q0152 ===
+1. Heap sand and damp leaves to insulate the trays.  
+2. Use the thermometer to monitor and adjust temperature.  
+3. Scoop and replace sand daily to maintain warmth.  
+4. Shade trays during sunny days to prevent overheating.
+
+=== Q0153 ===
+1. Use damp leaves and grass to insulate the seed trays.  
+2. Build a sand bed under the trays to retain heat.  
+3. Cover the trays with a thick layer of leaves at night.  
+4. Shovel snow away from the trays daily to maintain temperature.
+
+=== Q0154 ===
+1. Heap damp leaves and sand to insulate and retain heat.  
+2. Use organic matter to generate and maintain warmth.  
+3. Regularly scrape and pile sand to regulate temperature.  
+4. Monitor temperature with a thermometer to ensure stability.
+
+=== Q0155 ===
+1. Heap damp leaves and sand to insulate and retain heat.  
+2. Use the heap as a natural heat source beneath the trays.  
+3. Regularly stir the heap to maintain even temperature.  
+4. Monitor temperature with the thermometer daily.
+
+=== Q0156 ===
+1. Build a sand heap to insulate the seed trays.  
+2. Use damp leaves and grass to retain heat and moisture.  
+3. Daily scrape and pile sand to maintain temperature.  
+4. Monitor temperature with a thermometer and adjust as needed.
+
+=== Q0157 ===
+1. Build a sand and leaf heap to retain heat.  
+2. Use organic matter to insulate and generate warmth.  
+3. Regularly adjust the heap to maintain temperature.  
+4. Monitor with a thermometer to ensure stability.
+
+=== Q0158 ===
+1. Heap of damp leaves and sand to insulate and retain heat.  
+2. Daily scraping and piling to regulate temperature and humidity.  
+3. Thermometer to monitor and maintain the required 33-degree range.  
+4. Shovel to manipulate the heap and ensure even heat distribution.
+
+=== Q0159 ===
+1. Build a sand heap to insulate the seed trays.  
+2. Use damp leaves and grass to retain moisture.  
+3. Daily scrape and pile sand to regulate temperature.  
+4. Monitor temperature with a thermometer regularly.
+
+=== Q0160 ===
+1. Insulate the trays with thick layers of damp leaves and grass.  
+2. Use sand as a thermal mass to absorb and retain heat.  
+3. Cover the trays with a cloth to reduce heat loss and moisture.  
+4. Shovel snow away regularly to maintain the desired temperature.
+
+=== Q0161 ===
+1. Heap damp leaves and sand to insulate the trays.  
+2. Use the shovel to scrape and pile sand for temperature control.  
+3. Monitor thermometer daily to adjust the heap as needed.  
+4. Keep the heap covered to retain heat and protect from weather.
+
+=== Q0162 ===
+1. Build a sand heap to insulate the seed trays.  
+2. Use damp leaves and grass to retain moisture.  
+3. Daily scrape and pile sand to regulate temperature.  
+4. Monitor temperature with a thermometer regularly.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0163 ===
+A male mallee fowl maintains a warm environment for its eggs by shaping a heap of leaves and sand, keeping the eggs warm through consistent manipulation of the heap. This method ensures a stable temperature despite external changes.
+
+=== Q0164 ===
+A male mallee fowl maintains a warm environment for its eggs by manipulating sand and organic matter, keeping them at a stable temperature. This method ensures consistent warmth without external heat sources.
+
+=== Q0165 ===
+A male mallee fowl builds a heated mound to keep eggs warm. He manipulates sand and organic matter to regulate temperature, maintaining warmth through physical adjustments. This method ensures consistent heat without external energy sources.

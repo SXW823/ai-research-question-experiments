@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U04
+
+SOURCE TEXT
+Letter from an island, 1764. They showed me a tree which they call holy. It stands alone on the ridge. Not a drop of rain had fallen for months, and yet the ground below it was wet, and in the pit at its foot stood clear water. In the mornings the clouds come creeping over the ridge and pass through its crown. I looked closely: tiny beads hang on every leaf edge, run together, grow heavy and fall.
+
+PROBLEM
+A village on a dry coast has almost no rain, and the ground water is salty. On most mornings, however, thick fog drifts slowly over the hills behind the village with a light wind. The village needs several hundred liters of drinking water a day. Electricity, cooling machines and chemicals are not available, and there are no streams. Simple building material such as poles, cloth, netting and gutters can be bought.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: put up many fine obstacles such as nets or mesh in the drifting fog, across the wind; tiny fog droplets are caught on the threads, merge and run down by gravity; gutters or a basin collect the water.
+
+FAILS IF
+Cooling machines, desalination, chemicals, rain collection only; a closed wall or closed sheet as the only collecting surface with no fine structure the fog passes through or around.
+
+KEY ELEMENTS
+1. nets with fine threads
+2. droplets merging and flowing down
+3. gutter and tank
+
+--- LISTS ---
+
+=== Q0886 ===
+1. Collect rainwater from the tree's leaves using cloth and gutters.  
+2. Channel collected water through poles into a pit below the tree.  
+3. Allow water to settle and purify naturally in the pit.  
+4. Use the clear water for drinking and daily use.
+
+=== Q0887 ===
+1. Collect fog using a large cloth stretched over a pole and gutter.  
+2. Direct fog into a container via the gutter system to collect water.  
+3. Use sunlight to evaporate and condense water from the collected fog.  
+4. Collect condensed water in a storage container for drinking use.
+
+=== Q0888 ===
+1. Collect rainwater from the tree's leaves using cloth and gutters.  
+2. Direct collected water through poles into a pit for storage.  
+3. Use fog to supplement water by capturing moisture with nets.  
+4. Regularly check and maintain the collection system to ensure efficiency.
+
+=== Q0889 ===
+1. Collect fog using cloth and netting stretched over poles.  
+2. Channel fog into gutters to gather water efficiently.  
+3. Store collected water in containers to ensure daily supply.  
+4. Use solar energy to power the fog collection system.
+
+=== Q0890 ===
+1. Netting is stretched over a pole to catch fog.  
+2. Gutter channels direct condensation to a collection pit.  
+3. Water collects in the pit and is gathered by hand.  
+4. The system operates efficiently in cool, foggy mornings.
+
+=== Q0891 ===
+1. Collect fog using cloth and netting stretched over poles.  
+2. Direct fog into gutters to channel water into containers.  
+3. Use sunlight to evaporate and condense water from collected fog.  
+4. Store condensed water in containers for daily use.
+
+=== Q0892 ===
+1. Collect fog using a pole and cloth to trap moisture.  
+2. Direct condensed water through a gutter system to a pit.  
+3. Ensure the pit is deep enough to collect and store water.  
+4. Position the structure to catch fog during morning mist.
+
+=== Q0893 ===
+1. A pole supports a cloth to catch fog.  
+2. A gutter channels condensation to a pit.  
+3. A pit collects water and allows it to settle.  
+4. Wind directs fog to the collecting surface.
+
+=== Q0894 ===
+1. Collect fog using cloth and gutters along the ridge.  
+2. Condense moisture from fog into a collection pit.  
+3. Filter collected water through sand and charcoal.  
+4. Store purified water in sealed containers.
+
+=== Q0895 ===
+1. Collect fog using cloth and poles to gather moisture.  
+2. Channel collected water through gutters into a pit.  
+3. Allow water to sit and filter naturally in the pit.  
+4. Use sunlight to evaporate and condense fresh water from the pit.
+
+=== Q0896 ===
+1. Collect rainwater from the tree's leaves using cloth and gutters.  
+2. Direct collected water through poles into a pit for storage.  
+3. Use the fog to supplement water supply with a netting and wind arrangement.  
+4. Regularly clean gutters to ensure efficient water collection.
+
+=== Q0897 ===
+1. Collect fog using cloth and gutters along the hills.  
+2. Channel collected water into a shallow pit for natural filtration.  
+3. Build a simple still to evaporate and condense salt from the water.  
+4. Regularly clean and maintain the collection system to ensure efficiency.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0898 ===
+A structure collects moisture from fog, converting it into water through condensation. The fog condenses on surfaces, forming droplets that collect and drain as usable water. This method works because fog contains water vapor that condenses when it comes into contact with cooler surfaces.
+
+=== Q0899 ===
+A structure collects moisture from fog, converting it into water through condensation. The fog is trapped by a surface, causing water droplets to form and collect, providing a sustainable water source in dry conditions.
+
+=== Q0900 ===
+A structure collects moisture from fog, converting it into water through condensation. The fog is trapped and condensed on surfaces, then collected and directed to a storage area. This method works because fog contains water vapor that condenses when it comes into contact with a cooler surface.

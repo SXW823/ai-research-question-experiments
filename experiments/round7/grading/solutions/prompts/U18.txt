@@ -1,0 +1,90 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U18
+
+PROBLEM
+A factory needs a spray nozzle for a new thick liquid. The shape is described by thirty numbers, and nobody understands how they influence the spray. Calculation is impossible. However, a machine can print a hundred nozzles a day and automatically measure how well each one sprays. Trying all combinations would take longer than the age of the Earth. Among the first hundred random shapes, a few spray slightly better than the rest.
+
+PASS CRITERIA
+Required: test many shapes; choose the best few; make many new shapes from them with small changes (random or systematic); test again and choose; repeat for many rounds. Combining good shapes is optional. A statistical or learning model fitted to the measured results also passes if it is used to choose the next batch, the batch is printed and measured, and this is repeated for many rounds.
+
+FAILS IF
+Complete search; calculating the spray from theory without printing and measuring; choosing the best of the first hundred and stopping; new completely random shapes every day with no use of the good ones.
+
+=== Q0817 ===
+How it works: Use the machine to print and measure 100 nozzles daily, selecting the best few to produce the next batch. Repeat this process over time.  
+Why it works: By continuously refining the nozzle shapes based on performance, the best traits are preserved and slightly modified, leading to optimal results.  
+How it meets the restrictions: It avoids exhaustive combinations, uses available resources efficiently, and leverages automated measurement and printing.
+
+=== Q0818 ===
+How it works: Use the machine to print and test nozzles daily, selecting the best ones to produce offspring nozzles with small random changes. Repeat this process over weeks, allowing only the best-performing nozzles to contribute to the next generation.
+
+Why it works: This mimics natural selection, where small random changes (mutations) are tested, and only the best ones are retained, leading to gradual improvement in spray performance.
+
+How it meets the restrictions: It avoids exhaustive testing, uses the machine efficiently, and relies on random changes to evolve optimal nozzles without understanding the thirty numbers' influence.
+
+=== Q0819 ===
+How it works: The machine prints 100 nozzles daily with random thirty-number shapes. Each is measured for spray performance. Best-performing nozzles are selected to reproduce the next generation, with random variations introduced. This process repeats until nozzles spray optimally.
+
+Why it works: Random variation mimics natural selection, allowing the best traits to persist. Over generations, the nozzles adapt to the liquid's requirements through iterative testing and selection.
+
+How it meets the restrictions: It avoids exhaustive testing by focusing on iterative improvement, using the machine's capabilities efficiently. It doesn't require understanding the thirty numbers' influence, relying on performance data instead.
+
+=== Q0820 ===
+How it works: Use a machine to print and test nozzles randomly, selecting the best ones to produce the next generation.  
+Why it works: Mimics natural selection, where slight variations lead to better performance over generations.  
+How it meets the restrictions: Efficiently finds optimal shapes without exhaustive computation, using random mutation and selection.
+
+=== Q0821 ===
+How it works: Use the machine to print and test hundred nozzles daily, selecting the best few to produce more nozzles with small random changes. Repeat this process over weeks.  
+Why it works: Random changes mimic natural selection, gradually improving nozzle performance through trial and error.  
+How it meets the restrictions: It avoids exhaustive testing, uses available resources, and follows the machine's capability to print and measure.
+
+=== Q0822 ===
+How it works: Use a machine to print and test 100 nozzles daily, selecting the best few to produce the next generation. Repeat this process over many cycles.  
+Why it works: This mimics natural selection, where small random changes (mutations) lead to better solutions over time.  
+How it meets the restrictions: It avoids exhaustive calculations, uses available resources efficiently, and finds good solutions through iterative improvement.
+
+=== Q0823 ===
+How it works: The machine prints 100 nozzles daily with random 30-number shapes. Each is automatically tested for spray performance. Best-performing nozzles are selected to reproduce the next generation, with random variations introduced in each new set.  
+Why it works: This mimics natural selection, where only the best-performing nozzles pass on their traits, leading to gradual improvement over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses the machine's capabilities, and introduces controlled randomness for evolution.
+
+=== Q0824 ===
+How it works: The machine prints 100 nozzles daily with random thirty-number shapes. Each is measured for spray performance. Best-performing nozzles are selected to reproduce offspring with random variations. Over time, the nozzles evolve to spray better.
+
+Why it works: Random variations mimic natural selection, allowing the best traits to persist. The machine efficiently tests and selects nozzles, avoiding exhaustive trials.
+
+How it meets the restrictions: It uses the machine’s daily output, avoids manual testing, and relies on random variation, not understanding the thirty-number influence.
+
+=== Q0825 ===
+How it works: Use a machine to print and test 100 nozzles daily, selecting the top few for reproduction. Each new nozzle is slightly modified from a parent, mimicking natural selection.  
+Why it works: This mimics evolutionary algorithms, where small random changes lead to better solutions over time.  
+How it meets the restrictions: It avoids exhaustive testing, uses only 100 nozzles per day, and relies on gradual improvement rather than brute force.
+
+=== Q0826 ===
+How it works: The factory uses a machine to print 100 nozzles daily, each with random shapes described by thirty numbers. Each nozzle is measured for spraying performance. Better-performing nozzles are selected for reproduction, retaining random variations and testing them over time.  
+Why it works: This mimics natural selection, where random variations are tested and only the best-performing nozzles are kept, leading to gradual improvement.  
+How it meets the restrictions: It avoids exhaustive combinations, uses available machinery, and focuses on incremental improvements through repeated testing.
+
+=== Q0827 ===
+How it works: Use the machine to print and test nozzles daily, selecting the best ones to produce offspring nozzles with small random changes. Repeat this process over weeks, allowing only the best-performing nozzles to contribute to the next generation.
+
+Why it works: This mimics natural selection, where small random changes (mutations) are tested, and only the best survive, leading to gradual improvement in nozzle performance.
+
+How it meets the restrictions: It avoids exhaustive testing, uses available machinery, and relies on random variations to optimize the nozzle design.
+
+=== Q0828 ===
+How it works: The factory uses a machine to print 100 spray nozzles daily, each with thirty random shape numbers. Each nozzle is measured for spraying performance. The best-performing nozzles are selected to create the next generation, with random variations introduced in each new batch.  
+
+Why it works: This process mimics natural selection, where only the best-performing nozzles reproduce, leading to gradual improvement over generations. Random variations ensure diversity, allowing the system to adapt to the complex shape parameters.  
+
+How it meets the restrictions: It avoids exhaustive testing by focusing on selective reproduction and random variation, making it feasible within a reasonable time frame.

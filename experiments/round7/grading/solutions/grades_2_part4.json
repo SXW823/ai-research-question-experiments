@@ -1,0 +1,1202 @@
+{
+ "Q0721": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0722": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0723": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0724": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0725": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0726": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0727": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0728": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0729": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0730": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0731": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0732": {
+  "pass": false,
+  "other": false,
+  "note": "想靠比空气暖的地面让水结冰，方向错误，也没有向夜空散热"
+ },
+ "Q0733": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0734": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0735": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0736": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0737": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0738": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0739": {
+  "pass": false,
+  "other": false,
+  "note": "只有一次收放差别，没有交换收放后再扭回"
+ },
+ "Q0740": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0741": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0742": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只有一次收放差别，没有交换收放后再扭回"
+ },
+ "Q0743": {
+  "pass": false,
+  "other": false,
+  "note": "只有一次收放差别，没有交换收放后再扭回"
+ },
+ "Q0744": {
+  "pass": false,
+  "other": false,
+  "note": "只说两半各自或反向转180度，没有靠收放电池板交替改变转动难易"
+ },
+ "Q0745": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0746": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0747": {
+  "pass": false,
+  "other": false,
+  "note": "用水凝胶保湿，酶仍处在潮湿环境里"
+ },
+ "Q0748": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0749": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0750": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0751": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0752": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0753": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0754": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：先把酶单独干成粉再加糖，干燥时已经塌缩"
+ },
+ "Q0755": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0756": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0757": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0758": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0759": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0760": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：说灰尘由气流带到收集处，而不是由移动的粘液层带走"
+ },
+ "Q0761": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0762": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0763": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0764": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0765": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0766": {
+  "pass": false,
+  "other": false,
+  "note": "没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0767": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0768": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有把粘住的灰尘带到气流外的收集处"
+ },
+ "Q0769": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0770": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0771": {
+  "pass": false,
+  "other": false,
+  "note": "只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0772": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0773": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0774": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0775": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0776": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0777": {
+  "pass": false,
+  "other": false,
+  "note": "只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0778": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0779": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0780": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只写了剥离松开，没有写沿表面下拉加载来抓牢"
+ },
+ "Q0781": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0782": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0783": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0784": {
+  "pass": false,
+  "other": false,
+  "note": "以拍音“稳定”为准，没有要求拍音变慢到五秒以上"
+ },
+ "Q0785": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0786": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0787": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：说调到两音“争吵”出现明显拍音为止，方向不清"
+ },
+ "Q0788": {
+  "pass": false,
+  "other": false,
+  "note": "以拍音“稳定”为准，没有要求拍音变慢到五秒以上"
+ },
+ "Q0789": {
+  "pass": false,
+  "other": false,
+  "note": "以拍音“稳定”为准，没有要求拍音变慢到五秒以上"
+ },
+ "Q0790": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说慢到能听清，没有五秒的标准"
+ },
+ "Q0791": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0792": {
+  "pass": false,
+  "other": false,
+  "note": "以拍音“稳定”为准，没有要求拍音变慢到五秒以上"
+ },
+ "Q0793": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0794": {
+  "pass": false,
+  "other": false,
+  "note": "刚性杆，并与步频同步"
+ },
+ "Q0795": {
+  "pass": false,
+  "other": false,
+  "note": "没有说悬挂很软且载荷几乎保持在同一高度"
+ },
+ "Q0796": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0797": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0798": {
+  "pass": false,
+  "other": false,
+  "note": "没有说悬挂很软且载荷几乎保持在同一高度"
+ },
+ "Q0799": {
+  "pass": false,
+  "other": false,
+  "note": "没有说悬挂很软且载荷几乎保持在同一高度"
+ },
+ "Q0800": {
+  "pass": false,
+  "other": false,
+  "note": "刚性杆，并与步频同步"
+ },
+ "Q0801": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0802": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0803": {
+  "pass": false,
+  "other": false,
+  "note": "说载荷随步伐升降"
+ },
+ "Q0804": {
+  "pass": false,
+  "other": false,
+  "note": "弹性与步频一致，会共振"
+ },
+ "Q0805": {
+  "pass": false,
+  "other": false,
+  "note": "靠屋顶或树叶收雨水，没有让雾穿过细网"
+ },
+ "Q0806": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0807": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0808": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只用一整块布接雾，没有让雾穿过的细密结构"
+ },
+ "Q0809": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0810": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0811": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0812": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0813": {
+  "pass": false,
+  "other": false,
+  "note": "靠屋顶或树叶收雨水，没有让雾穿过细网"
+ },
+ "Q0814": {
+  "pass": false,
+  "other": false,
+  "note": "靠屋顶或树叶收雨水，没有让雾穿过细网"
+ },
+ "Q0815": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只用一整块布接雾，没有让雾穿过的细密结构"
+ },
+ "Q0816": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0817": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0818": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0819": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0820": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0821": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0822": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0823": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0824": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0825": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0826": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0827": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0828": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0829": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0830": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0831": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：图案在货架或货架标签上，不在奶酪轮上"
+ },
+ "Q0832": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0833": {
+  "pass": false,
+  "other": false,
+  "note": "要靠紫外灯才能看见"
+ },
+ "Q0834": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0835": {
+  "pass": false,
+  "other": false,
+  "note": "每个轮子各有一个标识，制作者无从知道哪个是真的"
+ },
+ "Q0836": {
+  "pass": false,
+  "other": false,
+  "note": "每个轮子各有一个标识，制作者无从知道哪个是真的"
+ },
+ "Q0837": {
+  "pass": false,
+  "other": false,
+  "note": "图案在货架或货架标签上，不在奶酪轮上"
+ },
+ "Q0838": {
+  "pass": false,
+  "other": false,
+  "note": "每个轮子各有一个标识，制作者无从知道哪个是真的"
+ },
+ "Q0839": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0840": {
+  "pass": false,
+  "other": false,
+  "note": "每个轮子各有一个标识，制作者无从知道哪个是真的"
+ },
+ "Q0841": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写快速收拢、趁沙子松开时下移"
+ },
+ "Q0842": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：快速张开造出间隙再伸入软脚，与收拢松沙的步骤相反"
+ },
+ "Q0843": {
+  "pass": false,
+  "other": false,
+  "note": "没有写快速收拢、趁沙子松开时下移"
+ },
+ "Q0844": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说反复开合造出小间隙，没有说快速收拢时下移"
+ },
+ "Q0845": {
+  "pass": false,
+  "other": false,
+  "note": "靠真空把锚抬起，方向错误"
+ },
+ "Q0846": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：快速张开造出间隙再伸入软脚，与收拢松沙的步骤相反"
+ },
+ "Q0847": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说反复开合造出小间隙，没有说快速收拢时下移"
+ },
+ "Q0848": {
+  "pass": false,
+  "other": false,
+  "note": "靠真空把锚抬起，方向错误"
+ },
+ "Q0849": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：没有写快速收拢、趁沙子松开时下移"
+ },
+ "Q0850": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0851": {
+  "pass": false,
+  "other": false,
+  "note": "没有写快速收拢、趁沙子松开时下移"
+ },
+ "Q0852": {
+  "pass": false,
+  "other": false,
+  "note": "没有写快速收拢、趁沙子松开时下移"
+ },
+ "Q0853": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：说粗糙面抓住酱，油只是帮助流下，没有说纹理留住油"
+ },
+ "Q0854": {
+  "pass": false,
+  "other": false,
+  "note": "没有用粗糙表面锁住一层液体让酱滑下"
+ },
+ "Q0855": {
+  "pass": false,
+  "other": false,
+  "note": "没有用粗糙表面锁住一层液体让酱滑下"
+ },
+ "Q0856": {
+  "pass": false,
+  "other": false,
+  "note": "没有用粗糙表面锁住一层液体让酱滑下"
+ },
+ "Q0857": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0858": {
+  "pass": false,
+  "other": false,
+  "note": "没有用粗糙表面锁住一层液体让酱滑下"
+ },
+ "Q0859": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：说粗糙面抓住酱、不让它滑下，自相矛盾"
+ },
+ "Q0860": {
+  "pass": false,
+  "other": false,
+  "note": "仍是防水涂层加空气隙，没有液体"
+ },
+ "Q0861": {
+  "pass": false,
+  "other": false,
+  "note": "没有用粗糙表面锁住一层液体让酱滑下"
+ },
+ "Q0862": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0863": {
+  "pass": false,
+  "other": false,
+  "note": "没有用粗糙表面锁住一层液体让酱滑下"
+ },
+ "Q0864": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：说粗糙面抓住酱，油只是帮助流下，没有说纹理留住油"
+ },
+ "Q0865": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0866": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0867": {
+  "pass": false,
+  "other": false,
+  "note": "只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0868": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0869": {
+  "pass": false,
+  "other": false,
+  "note": "只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0870": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0871": {
+  "pass": false,
+  "other": false,
+  "note": "只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0872": {
+  "pass": false,
+  "other": false,
+  "note": "只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0873": {
+  "pass": false,
+  "other": false,
+  "note": "只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0874": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说快速来回移动，没有说曝光期间按车速向后移、相对货架静止"
+ },
+ "Q0875": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0876": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0877": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说绳圈受力松开，没有说弱处逐个断开耗能"
+ },
+ "Q0878": {
+  "pass": false,
+  "other": false,
+  "note": "靠弹性层或打滑吸收，没有逐个断开的弱连接"
+ },
+ "Q0879": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0880": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0881": {
+  "pass": false,
+  "other": false,
+  "note": "靠弹性层或打滑吸收，没有逐个断开的弱连接"
+ },
+ "Q0882": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0883": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0884": {
+  "pass": false,
+  "other": false,
+  "note": "弱结把各段串联，断开后筏子就脱开"
+ },
+ "Q0885": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0886": {
+  "pass": false,
+  "other": false,
+  "note": "靠弹性层或打滑吸收，没有逐个断开的弱连接"
+ },
+ "Q0887": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0888": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说绳圈受力松开，没有说弱处逐个断开耗能"
+ },
+ "Q0889": {
+  "pass": false,
+  "other": false,
+  "note": "没有虹吸管，满了只会细细溢出"
+ },
+ "Q0890": {
+  "pass": false,
+  "other": false,
+  "note": "没有虹吸管，满了只会细细溢出"
+ },
+ "Q0891": {
+  "pass": false,
+  "other": false,
+  "note": "用了阀门"
+ },
+ "Q0892": {
+  "pass": false,
+  "other": false,
+  "note": "没有虹吸管，满了只会细细溢出"
+ },
+ "Q0893": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说出水管在满水位处弯折，没有说从底部进水、向下伸到更低处，不能确定会把水箱抽空"
+ },
+ "Q0894": {
+  "pass": false,
+  "other": false,
+  "note": "没有虹吸管，满了只会细细溢出"
+ },
+ "Q0895": {
+  "pass": false,
+  "other": false,
+  "note": "用了阀门"
+ },
+ "Q0896": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：倒U形管接在水源上，说成共振，没有把水箱抽空"
+ },
+ "Q0897": {
+  "pass": false,
+  "other": false,
+  "note": "没有虹吸管，满了只会细细溢出"
+ },
+ "Q0898": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：弯管接在水源到水箱之间，不是出水虹吸"
+ },
+ "Q0899": {
+  "pass": false,
+  "other": false,
+  "note": "没有虹吸管，满了只会细细溢出"
+ },
+ "Q0900": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说出水管在满水位处弯折，没有说从底部进水、向下伸到更低处，不能确定会把水箱抽空"
+ },
+ "Q0901": {
+  "pass": false,
+  "other": false,
+  "note": "没有正常工作时持续发出的提示声"
+ },
+ "Q0902": {
+  "pass": false,
+  "other": false,
+  "note": "提示声人听不见"
+ },
+ "Q0903": {
+  "pass": false,
+  "other": false,
+  "note": "没有正常工作时持续发出的提示声"
+ },
+ "Q0904": {
+  "pass": false,
+  "other": false,
+  "note": "没有正常工作时持续发出的提示声"
+ },
+ "Q0905": {
+  "pass": false,
+  "other": false,
+  "note": "靠看得见的信号，工人看不到"
+ },
+ "Q0906": {
+  "pass": false,
+  "other": false,
+  "note": "没有正常工作时持续发出的提示声"
+ },
+ "Q0907": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0908": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0909": {
+  "pass": false,
+  "other": false,
+  "note": "没有正常工作时持续发出的提示声"
+ },
+ "Q0910": {
+  "pass": false,
+  "other": false,
+  "note": "靠看得见的信号，工人看不到"
+ },
+ "Q0911": {
+  "pass": false,
+  "other": false,
+  "note": "靠看得见的信号，工人看不到"
+ },
+ "Q0912": {
+  "pass": false,
+  "other": false,
+  "note": "没有正常工作时持续发出的提示声"
+ },
+ "Q0913": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0914": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0915": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0916": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0917": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0918": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0919": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0920": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0921": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0922": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0923": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0924": {
+  "pass": false,
+  "other": false,
+  "note": "只说线条错动可见，没有说间距或角度略有差别产生大幅移动的暗带，也没有说整片明暗变化"
+ },
+ "Q0925": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0926": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0927": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0928": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0929": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0930": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0931": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0932": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0933": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0934": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0935": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只测厚度，没有测应变或受力"
+ },
+ "Q0936": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0937": {
+  "pass": false,
+  "other": false,
+  "note": "没有找出不动点或圆弧的共同中心"
+ },
+ "Q0938": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0939": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0940": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0941": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0942": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0943": {
+  "pass": false,
+  "other": false,
+  "note": "没有找出不动点或圆弧的共同中心"
+ },
+ "Q0944": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0945": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0946": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0947": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0948": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0949": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0950": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0951": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0952": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0953": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0954": {
+  "pass": false,
+  "other": false,
+  "note": "拿不准：只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0955": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0956": {
+  "pass": true,
+  "other": false,
+  "note": ""
+ },
+ "Q0957": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ },
+ "Q0958": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0959": {
+  "pass": false,
+  "other": false,
+  "note": "只说在高低风层之间循环，没有说迎风爬升、顺风俯冲"
+ },
+ "Q0960": {
+  "pass": true,
+  "other": false,
+  "note": "拿不准"
+ }
+}

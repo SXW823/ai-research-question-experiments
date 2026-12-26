@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U33
+
+SOURCE TEXT
+The whale that broke the rules. Scientists like smooth front edges. A humpback, thirty tons, turns in circles so tight that it catches its own bubbles, and the front edges of its flippers are lumpy, with knobs as big as fists in a row. A mistake of nature? In the test basin the lumpy model was tilted more and more. Between the knobs the water was squeezed into fast little streams that clung to the back for longer. The smooth one had long given up.
+
+PROBLEM
+The rudder of a ferry works well at small angles. In tight curves, however, it must be turned so steeply that the water suddenly no longer follows its rear side: the flow breaks away along its entire length at once, and the steering force collapses. The rudder may not become larger, there is no room for a second one, and pumps, moving flaps and higher speed are ruled out. Making the front edge evenly rounder, thicker or sharper has been tried and did not help. Other changes to the front edge are allowed.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: put a row of rounded bumps, waves, teeth or notches on the front edge; between them, faster streams/vortices are formed that keep the flow attached to the rear side at steeper angles; so the breakaway occurs later and not everywhere at once.
+
+FAILS IF
+Larger or second rudder, pumps, flaps, higher speed; bumps on the rear edge only; roughening without effect on flow; a front edge that is only smoother, rounder, thicker or sharper but still straight.
+
+KEY ELEMENTS
+1. bumps on the front edge
+2. flow that stays attached to the rear side longer
+
+--- LISTS ---
+
+=== Q1156 ===
+1. Adjust front edge shape to guide water flow.  
+2. Use rounded, thickened front edge design.  
+3. Ensure even curvature to prevent flow separation.  
+4. Maintain smooth surface to enhance water adherence.
+
+=== Q1157 ===
+1. Add a curved leading edge to the rudder surface.  
+2. Use a high-strength, corrosion-resistant alloy for the front edge.  
+3. Install a vortex generator on the rudder's front edge.  
+4. Implement a regular maintenance schedule for rudder inspections.
+
+=== Q1158 ===
+1. Add small rounded protrusions to the rudder front edge.  
+2. Space protrusions evenly to guide water smoothly.  
+3. Adjust protrusion size to control flow separation.  
+4. Test and refine protrusion arrangement in a water tunnel.
+
+=== Q1159 ===
+1. Add small bumps to the rudder's front edge to disrupt flow.  
+2. Position bumps evenly to guide water along the rear side.  
+3. Use high-density material for bumps to maintain structure.  
+4. Test and adjust bump placement for optimal flow control.
+
+=== Q1160 ===
+1. Add micro-riblets to the rudder front edge to reduce turbulence.  
+2. Use a high-precision coating to maintain smooth water flow.  
+3. Adjust the angle of the rudder based on real-time water flow data.  
+4. Install a feedback system to correct steering deviations instantly.
+
+=== Q1161 ===
+1. Add a small, curved bump on the rudder front edge.  
+2. Use a high-strength, corrosion-resistant alloy for the bump.  
+3. Position the bump to create a smooth flow separation point.  
+4. Test and adjust bump curvature for optimal performance.
+
+=== Q1162 ===
+1. Add small protrusions along the rudder's front edge.  
+2. Position protrusions to disrupt water flow separation.  
+3. Use durable material for protrusions to withstand stress.  
+4. Test and adjust protrusion spacing for optimal performance.
+
+=== Q1163 ===
+1. Adjust front edge curvature to guide water flow smoothly.  
+2. Use rounded, thickened edges to prevent flow separation.  
+3. Modify flipper shape to maintain rear side water attachment.  
+4. Ensure steady, controlled movement in tight turning conditions.
+
+=== Q1164 ===
+1. Add a curved leading edge to the rudder surface.  
+2. Use a high-strength, corrosion-resistant alloy for the front edge.  
+3. Install a vortex generator on the rudder's front edge.  
+4. Implement a regular maintenance schedule for rudder inspections.
+
+=== Q1165 ===
+1. Add micro-grooves to the rudder's front edge to disrupt flow separation.  
+2. Use high-impact polymer for a smoother, more durable surface.  
+3. Angle the front edge at 15 degrees to optimize water interaction.  
+4. Test in a wind tunnel to refine the groove and angle configuration.
+
+=== Q1166 ===
+1. Curved front edge with gradual radius  
+2. Micro-textured surface to delay flow separation  
+3. Adjustable angle mechanism for tight turns  
+4. Real-time flow monitoring system for feedback
+
+=== Q1167 ===
+1. Adjust front edge curvature to guide water flow smoothly.  
+2. Use rounded, thickened edges to prevent flow separation.  
+3. Modify flipper shape to maintain rear-side water attachment.  
+4. Ensure continuous flow by reducing turbulence at the front.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1168 ===
+The key mechanism involves modifying the front edge to control fluid flow. By adjusting the edge's shape, the flow remains attached, preventing separation and maintaining steering effectiveness, especially in tight turns.
+
+=== Q1169 ===
+The key mechanism involves modifying the front edge to control fluid flow. By adjusting the edge's shape, the flow remains attached, preventing separation and maintaining steering effectiveness, especially in tight turns.
+
+=== Q1170 ===
+The key mechanism involves modifying a front edge to control fluid flow. By adjusting the edge to prevent flow separation, the system maintains effective steering. Smooth edges fail, but shaped edges guide water properly, ensuring force and control.

@@ -1,0 +1,90 @@
+claude agree 0.9683333333333334 19 unresolved 0
+claude-neon agree 0.8933333333333333 kappa 0.7829552005968732 C+N- 63 C-N+ 1 ambiguous ['T02', 'T04', 'T07', 'T08', 'T09', 'T10', 'T12', 'T13', 'T14', 'T15', 'T16', 'T17', 'T18', 'T19', 'T20', 'T21', 'T23', 'T24', 'T25', 'T28', 'T29', 'T31', 'T33', 'T35', 'T36', 'T37', 'T38', 'T39']
+
+ claude 40 {'source': np.float64(41.7), 'map': np.float64(65.8), 'maponly': np.float64(32.5), 'selfmap': np.float64(50.0), 'selfsum': np.float64(44.2)}
+  map-source: +24.2 [+10.0,+38.3] p=0.0026
+  maponly-source: -9.2 [-23.3,+5.8] p=0.2768
+  maponly-map: -33.3 [-48.3,-18.3] p=0.0002
+  selfmap-source: +8.3 [-3.3,+19.2] p=0.1975
+  selfmap-selfsum: +5.8 [-2.5,+14.2] p=0.2542
+  selfsum-source: +2.5 [-9.2,+13.3] p=0.7808
+
+ claude unambiguous 12 {'source': np.float64(38.9), 'map': np.float64(41.7), 'maponly': np.float64(22.2), 'selfmap': np.float64(36.1), 'selfsum': np.float64(27.8)}
+  map-source: +2.8 [-22.2,+27.8] p=1.0000
+  maponly-source: -16.7 [-47.2,+13.9] p=0.4082
+  maponly-map: -19.4 [-44.4,+2.8] p=0.2529
+  selfmap-source: -2.8 [-27.8,+19.4] p=1.0000
+  selfmap-selfsum: +8.3 [-5.6,+22.2] p=0.4997
+  selfsum-source: -11.1 [-33.3,+5.6] p=0.5002
+
+ neon 40 {'source': np.float64(30.8), 'map': np.float64(53.3), 'maponly': np.float64(26.7), 'selfmap': np.float64(39.2), 'selfsum': np.float64(32.5)}
+  map-source: +22.5 [+8.3,+36.7] p=0.0045
+  maponly-source: -4.2 [-18.3,+10.0] p=0.6508
+  maponly-map: -26.7 [-40.8,-12.5] p=0.0015
+  selfmap-source: +8.3 [-4.2,+20.0] p=0.2380
+  selfmap-selfsum: +6.7 [-1.7,+15.8] p=0.2068
+  selfsum-source: +1.7 [-9.2,+12.5] p=0.8804
+
+ neon unambiguous 12 {'source': np.float64(38.9), 'map': np.float64(41.7), 'maponly': np.float64(22.2), 'selfmap': np.float64(30.6), 'selfsum': np.float64(27.8)}
+  map-source: +2.8 [-22.2,+25.0] p=1.0000
+  maponly-source: -16.7 [-47.2,+13.9] p=0.4061
+  maponly-map: -19.4 [-44.4,+2.8] p=0.2512
+  selfmap-source: -8.3 [-36.1,+16.7] p=0.7489
+  selfmap-selfsum: +2.8 [-8.3,+16.7] p=1.0000
+  selfsum-source: -11.1 [-33.3,+5.6] p=0.4997
+
+ both 40 {'source': np.float64(30.8), 'map': np.float64(53.3), 'maponly': np.float64(26.7), 'selfmap': np.float64(39.2), 'selfsum': np.float64(31.7)}
+  map-source: +22.5 [+8.3,+36.7] p=0.0046
+  maponly-source: -4.2 [-18.3,+10.0] p=0.6506
+  maponly-map: -26.7 [-41.7,-12.5] p=0.0014
+  selfmap-source: +8.3 [-3.3,+20.0] p=0.2337
+  selfmap-selfsum: +7.5 [-0.8,+16.7] p=0.1391
+  selfsum-source: +0.8 [-9.2,+10.8] p=1.0000
+
+ both unambiguous 12 {'source': np.float64(38.9), 'map': np.float64(41.7), 'maponly': np.float64(22.2), 'selfmap': np.float64(30.6), 'selfsum': np.float64(27.8)}
+  map-source: +2.8 [-22.2,+27.8] p=1.0000
+  maponly-source: -16.7 [-47.2,+13.9] p=0.4067
+  maponly-map: -19.4 [-44.4,+2.8] p=0.2504
+  selfmap-source: -8.3 [-36.1,+16.7] p=0.7485
+  selfmap-selfsum: +2.8 [-8.3,+16.7] p=1.0000
+  selfsum-source: -11.1 [-33.3,+5.6] p=0.4985
+T01 0/0 0/0 0/0 0/0 0/0
+T02 2/2 3/3 3/3 3/1 2/2
+T03 0/0 0/0 0/0 0/0 0/0
+T04 1/1 1/1 1/1 1/1 0/0
+T05 3/3 3/3 0/0 3/3 3/3
+T06 0/0 0/0 0/0 0/0 0/0
+T07 0/0 1/1 0/0 1/1 3/3
+T08 3/2 3/3 3/2 2/2 2/1
+T09 3/3 3/3 2/2 3/3 3/3
+T10 1/1 0/0 3/3 3/3 3/3
+T11 0/0 0/0 0/0 0/0 0/0
+T12 0/0 3/3 1/0 0/0 0/0
+T13 2/2 3/3 2/2 1/0 0/0
+T14 2/2 3/0 0/0 3/3 3/2
+T15 2/1 3/2 3/0 3/2 3/2
+T16 0/0 3/1 3/3 0/0 0/0
+T17 1/0 3/0 0/0 0/0 0/0
+T18 1/1 3/3 1/1 2/2 2/1
+T19 2/2 3/1 0/0 3/3 3/3
+T20 0/0 3/3 0/0 1/1 1/2
+T21 2/2 3/3 0/0 3/3 3/3
+T22 2/2 3/3 3/3 3/3 3/3
+T23 1/0 3/3 0/0 2/1 3/0
+T24 3/0 3/2 1/0 2/0 3/0
+T25 3/3 3/3 2/2 3/3 3/3
+T26 3/3 0/0 1/1 1/0 0/0
+T27 3/3 3/3 1/1 3/3 3/3
+T28 0/0 2/2 0/0 1/1 0/0
+T29 0/0 0/0 0/0 1/1 1/1
+T30 0/0 3/3 3/3 2/2 0/0
+T31 3/0 1/1 2/2 2/0 2/0
+T32 3/3 3/3 0/0 0/0 1/1
+T33 2/1 3/2 0/0 2/0 1/0
+T34 0/0 0/0 0/0 1/0 0/0
+T35 0/0 0/0 0/0 0/0 1/0
+T36 1/0 0/0 0/0 3/3 1/0
+T37 0/0 3/3 2/2 2/2 0/0
+T38 1/0 3/3 2/1 0/0 0/0
+T39 0/0 2/0 0/0 0/0 0/0
+T40 0/0 0/0 0/0 0/0 0/0

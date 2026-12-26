@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U73
+
+SOURCE TEXT
+Two foresters, two forests. In the first, each fire was put out within an hour for eighty years. They were proud of it. Needles and dead branches lay knee-deep. Then came a dry summer and a lightning stroke, and nothing was left, not even the ground. In the second the old forester goes through every few years on a damp, windless morning with a torch, when everyone knows about it. It crackles, it smokes, by noon it is over. "I pay in small coins," he says.
+
+PROBLEM
+Every winter snow collects on a steep slope above a road. After weeks without an event, a huge avalanche comes down at an unpredictable moment and buries everything. Barriers, tunnels and moving the road are too expensive, and snow cannot be carried away. The road can be closed for an hour at any time. The slope is within sight of a safe place from which small explosive charges can be used.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: regularly/early trigger small avalanches on purpose, after each notable snowfall and before much snow has collected, with charges from the safe place; the road is closed beforehand and then opened again; thus a large amount never builds up.
+
+FAILS IF
+Barriers, tunnel, moving the road; only warning or waiting; a single blast after a huge amount has already collected as the regular procedure.
+
+KEY ELEMENTS
+1. small avalanches released often
+2. chosen time with closed road and small charge
+
+--- LISTS ---
+
+=== Q0766 ===
+1. Place explosive charges on the slope near the road.  
+2. Set charges to detonate at predetermined intervals.  
+3. Use a timer to trigger charges when snow accumulates.  
+4. Ensure charges are safely accessible for detonation.
+
+=== Q0767 ===
+1. Install seismic sensors to detect avalanche triggers.  
+2. Deploy controlled detonations to clear snow buildup.  
+3. Establish a warning system to alert road users.  
+4. Schedule detonations during off-peak traffic hours.
+
+=== Q0768 ===
+1. Place explosive charges on the slope near the road.  
+2. Set charges to detonate at random intervals.  
+3. Ensure charges are safely triggered from a secure location.  
+4. Monitor weather and snow conditions regularly.
+
+=== Q0769 ===
+1. Explosive charges placed on the slope to trigger controlled avalanches.  
+2. Safe observation point from which charges are detonated.  
+3. Scheduled timing to mimic natural avalanche conditions.  
+4. Rule to allow one-hour road closure for the controlled event.
+
+=== Q0770 ===
+1. Explosive charges placed on the slope to trigger controlled avalanches.  
+2. Safe observation point from which charges are detonated.  
+3. Scheduled timing to avoid dangerous weather conditions.  
+4. Rule to allow one hour of road closure for the controlled event.
+
+=== Q0771 ===
+1. Place explosive charges on the slope near the road.  
+2. Set charges to detonate at predetermined intervals.  
+3. Use a timer to trigger charges when snow accumulates.  
+4. Ensure charges are safely accessible from the safe observation point.
+
+=== Q0772 ===
+1. Sensors to detect snow buildup on the slope.  
+2. Explosives placed at key points along the slope.  
+3. System to trigger explosions automatically when detected.  
+4. Safety protocol to ensure explosions occur from a safe distance.
+
+=== Q0773 ===
+1. Install explosive charges on a safe, visible elevation.  
+2. Set charges to detonate at predetermined intervals.  
+3. Use remote triggering to minimize risk to personnel.  
+4. Monitor weather and snow conditions before each detonation.
+
+=== Q0774 ===
+1. Install seismic sensors to detect avalanche triggers.  
+2. Place explosives at key points along the slope.  
+3. Schedule regular controlled explosions during safe hours.  
+4. Establish a rapid response team for immediate action.
+
+=== Q0775 ===
+1. Explosive charges placed on the slope to trigger controlled avalanches.  
+2. Safe observation point from which charges are detonated.  
+3. Schedule for detonations based on snow accumulation patterns.  
+4. Rule to close the road for one hour after each controlled avalanche.
+
+=== Q0776 ===
+1. Sensors to detect snow buildup on the slope.  
+2. Explosives placed in a safe, accessible location.  
+3. System to trigger explosions automatically.  
+4. Rule to allow one-hour road closure for explosions.
+
+=== Q0777 ===
+1. Install sensors to detect snow accumulation on the slope.  
+2. Use explosives to clear snow from the slope periodically.  
+3. Set a timer for controlled explosive detonations.  
+4. Establish a safety protocol for explosive operations.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0778 ===
+A controlled, predictable event is used to prevent a larger, destructive one. By intentionally causing a smaller, manageable occurrence, the risk of a catastrophic event is mitigated. This balances risk and control.
+
+=== Q0779 ===
+A controlled, predictable event is used to prevent a catastrophic one. By intentionally creating a smaller, manageable disaster, it releases built-up pressure and prevents a larger, more destructive one from occurring.
+
+=== Q0780 ===
+A controlled, predictable event is used to prevent a larger, unpredictable disaster. By creating a small, controlled incident, the system mimics the natural disaster, reducing its impact and preventing a catastrophic outcome.

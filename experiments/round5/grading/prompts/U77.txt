@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U77
+
+PROBLEM
+A gate weighing five tons hangs on a long chain and must be made to swing so far that it strikes a buffer three meters away. The only drive available is a small motor that can push only with the force of one hand, but can follow the gate as it moves. If it pushes steadily, the gate moves by a finger's breadth and remains there. Gears, pulley blocks, a stronger motor and additional weights are ruled out. There is plenty of time.
+
+PASS CRITERIA
+Required: push gently again and again in the rhythm of the gate's own swinging (its natural frequency), each time in the direction in which it is just moving; the small pushes add up until the swing is large enough.
+
+FAILS IF
+Steady pushing; stronger motor, gears, weights; pushing at any rate or as fast as possible with no relation to the swing; pushing against the movement.
+
+=== Q577 ===
+How it works: Use the small motor to provide a small push in the direction of the movement at each swing, following the gate's natural rhythm of swinging.  
+Why it works: The motor matches the gate's swing pattern, accumulating energy over many swings to overcome friction and move the gate progressively.  
+How it meets the restrictions: It uses only the available motor, no gears or stronger motors, and follows the gate's natural motion without additional weights.
+
+=== Q578 ===
+How it works: Use the motor to slowly move the gate in small increments, matching the gate's movement.  
+Why it works: Continuous, steady force over time allows the gate to overcome friction and inertia gradually.  
+How it meets the restrictions: Motor operates within its force limit, no gears or stronger motors are used, and movement is controlled by small, consistent pushes.
+
+=== Q579 ===
+How it works: The motor follows the gate's motion, providing a small push in the direction of each swing.  
+Why it works: By syncing with the gate's natural rhythm, the motor adds momentum incrementally, building up speed over time.  
+How it meets the restrictions: The motor only pushes with one hand's force, follows the gate, and doesn't use gears, pulleys, or extra power.
+
+=== Q580 ===
+How it works: Use the small motor to provide a small push in the direction of the movement at each swing, following the gate's natural rhythm of swinging.  
+Why it works: The motor matches the gate's swing pattern, accumulating energy over many swings to overcome friction and move the gate further with each push.  
+How it meets the restrictions: It uses only the available motor, avoids gears and stronger motors, and follows the gate's movement without additional weights or pulleys.
+
+=== Q581 ===
+How it works: Use the motor to slowly move the gate back and forth in small increments, matching the gate's natural swing.  
+Why it works: The gate's motion is driven by its own weight and the chain's flexibility, with the motor assisting by providing a steady, minimal push to overcome friction and maintain motion.  
+How it meets the restrictions: The motor's force is within limits, no additional components are added, and the gate swings gradually without exceeding the required distance.
+
+=== Q582 ===
+How it works: Use the small motor to provide a small push in the direction of the gate's movement at each swing, following its natural rhythm.  
+Why it works: The gate's natural swinging motion is harnessed, and the small motor adds minimal force at the right moments, building momentum over time.  
+How it meets the restrictions: The motor follows the gate, uses no gears or stronger motors, and pushes only a small amount each time, matching the described limitations.
+
+=== Q583 ===
+How it works: Use the motor to slowly pull the chain, causing the gate to swing incrementally.  
+Why it works: Continuous, small movements build momentum over time, allowing the gate to swing further with each push.  
+How it meets the restrictions: The motor pushes steadily, meets weight limits, and avoids complex mechanisms.
+
+=== Q584 ===
+How it works: The motor gently pushes the gate in small increments, matching the gate's movement. As the gate swings, the motor pulls slightly when it moves away, using a rhythmic push-pull motion.  
+Why it works: This method mimics the bell's subtle movement, gradually building momentum. The motor's consistent, small force over time moves the gate, leveraging inertia.  
+How it meets the restrictions: The motor only pushes with one hand's force, follows the gate, and doesn't use gears, pulleys, or extra power. It moves incrementally, ensuring the gate swings to strike the buffer.
+
+=== Q585 ===
+How it works: The motor gently pushes the gate in time with its swing, providing a small push in the direction of motion at each swing.  
+Why it works: By syncing with the gate's natural rhythm, the motor gradually builds momentum, allowing the gate to swing further with each push.  
+How it meets the restrictions: The motor only provides a small push, follows the gate's movement, and uses no additional gears, pulleys, or stronger motors.
+
+=== Q586 ===
+How it works: The motor gently pushes the gate as it swings, matching the gate's movement. Each push is minimal, allowing the gate to move a finger's breadth and then stop, repeating until it swings enough to hit the buffer.  
+Why it works: Small, consistent pushes over time build up momentum, leveraging the gate's own weight and chain to swing it gradually.  
+How it meets the restrictions: Uses only the small motor, no gears or stronger motors, and follows the gate's movement without additional weights.
+
+=== Q587 ===
+How it works: The motor gently pushes the gate in small increments, matching the gate's movement. As the gate swings, the motor pulls slightly when it moves away, using a rhythmic push-pull motion.  
+Why it works: This method mimics the bell's subtle movement, allowing the gate to swing gradually. The small, consistent force over time builds momentum, enabling the gate to swing far enough to hit the buffer.  
+How it meets the restrictions: The motor only pushes with one hand's force, follows the gate, and doesn't use gears, pulleys, or extra weight. It works steadily over time.
+
+=== Q588 ===
+How it works: The motor gently pushes the gate in time with its swing, providing a small push at each movement.  
+Why it works: By syncing with the gate's natural rhythm, the motor adds momentum incrementally, allowing the gate to swing farther over time.  
+How it meets the restrictions: The motor only pushes with one hand's force, follows the gate, and doesn't use gears, pulleys, or extra power.

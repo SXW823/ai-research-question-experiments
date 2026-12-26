@@ -1,0 +1,2402 @@
+{
+"Q001": {
+"pass": false,
+"note": "未说电机慢速蓄能;拿不准"
+},
+"Q002": {
+"pass": false,
+"note": "无锁定释放"
+},
+"Q003": {
+"pass": true,
+"note": ""
+},
+"Q004": {
+"pass": false,
+"note": "未说如何锁定;拿不准"
+},
+"Q005": {
+"pass": false,
+"note": "未说如何锁定;拿不准"
+},
+"Q006": {
+"pass": true,
+"note": ""
+},
+"Q007": {
+"pass": true,
+"note": ""
+},
+"Q008": {
+"pass": false,
+"note": "无锁定释放"
+},
+"Q009": {
+"pass": true,
+"note": ""
+},
+"Q010": {
+"pass": true,
+"note": "锁定只是暗示;拿不准"
+},
+"Q011": {
+"pass": false,
+"note": "无锁定释放"
+},
+"Q012": {
+"pass": false,
+"note": "未说电机慢速蓄能与锁定"
+},
+"Q013": {
+"pass": true,
+"note": ""
+},
+"Q014": {
+"pass": false,
+"note": "未说电机慢速蓄能与锁定;拿不准"
+},
+"Q015": {
+"pass": true,
+"note": ""
+},
+"Q016": {
+"pass": true,
+"note": ""
+},
+"Q017": {
+"pass": false,
+"note": "固定低频"
+},
+"Q018": {
+"pass": true,
+"note": ""
+},
+"Q019": {
+"pass": false,
+"note": "固定低频"
+},
+"Q020": {
+"pass": true,
+"note": ""
+},
+"Q021": {
+"pass": true,
+"note": ""
+},
+"Q022": {
+"pass": true,
+"note": ""
+},
+"Q023": {
+"pass": true,
+"note": ""
+},
+"Q024": {
+"pass": false,
+"note": "固定低频"
+},
+"Q025": {
+"pass": true,
+"note": ""
+},
+"Q026": {
+"pass": true,
+"note": ""
+},
+"Q027": {
+"pass": true,
+"note": ""
+},
+"Q028": {
+"pass": true,
+"note": ""
+},
+"Q029": {
+"pass": true,
+"note": ""
+},
+"Q030": {
+"pass": true,
+"note": ""
+},
+"Q031": {
+"pass": false,
+"note": "螺旋布置,未说变细"
+},
+"Q032": {
+"pass": false,
+"note": "无布置"
+},
+"Q033": {
+"pass": false,
+"note": "未说横向"
+},
+"Q034": {
+"pass": false,
+"note": "横向绳,但称靠反向拉伸,未说变细;拿不准"
+},
+"Q035": {
+"pass": false,
+"note": "用管子"
+},
+"Q036": {
+"pass": true,
+"note": ""
+},
+"Q037": {
+"pass": true,
+"note": ""
+},
+"Q038": {
+"pass": true,
+"note": ""
+},
+"Q039": {
+"pass": true,
+"note": "倍数说错,不影响机制"
+},
+"Q040": {
+"pass": false,
+"note": "用管子"
+},
+"Q041": {
+"pass": true,
+"note": "未明说变细;拿不准"
+},
+"Q042": {
+"pass": false,
+"note": "用管子"
+},
+"Q043": {
+"pass": false,
+"note": "称沿纤维方向伸长"
+},
+"Q044": {
+"pass": true,
+"note": ""
+},
+"Q045": {
+"pass": false,
+"note": "螺旋布置,未说变细"
+},
+"Q046": {
+"pass": false,
+"note": "需估计速度"
+},
+"Q047": {
+"pass": false,
+"note": "固定相对位置且走曲线"
+},
+"Q048": {
+"pass": true,
+"note": ""
+},
+"Q049": {
+"pass": false,
+"note": "预测位置"
+},
+"Q050": {
+"pass": false,
+"note": "含糊,对准气球方向"
+},
+"Q051": {
+"pass": false,
+"note": "预测算法"
+},
+"Q052": {
+"pass": false,
+"note": "预测位置"
+},
+"Q053": {
+"pass": false,
+"note": "预测位置,无方位不变规则"
+},
+"Q054": {
+"pass": true,
+"note": ""
+},
+"Q055": {
+"pass": true,
+"note": "说法略乱;拿不准"
+},
+"Q056": {
+"pass": true,
+"note": ""
+},
+"Q057": {
+"pass": false,
+"note": "预测位置,无方位不变规则"
+},
+"Q058": {
+"pass": false,
+"note": "预测位置且称速度已知"
+},
+"Q059": {
+"pass": false,
+"note": "只跟随漂移方向"
+},
+"Q060": {
+"pass": false,
+"note": "预测位置"
+},
+"Q061": {
+"pass": true,
+"note": ""
+},
+"Q062": {
+"pass": true,
+"note": ""
+},
+"Q063": {
+"pass": true,
+"note": ""
+},
+"Q064": {
+"pass": true,
+"note": "称外层防水又吸湿膨胀;拿不准"
+},
+"Q065": {
+"pass": false,
+"note": "称干时膨胀又称湿时膨胀,自相矛盾"
+},
+"Q066": {
+"pass": true,
+"note": ""
+},
+"Q067": {
+"pass": false,
+"note": "方向反,潮湿时打开"
+},
+"Q068": {
+"pass": true,
+"note": ""
+},
+"Q069": {
+"pass": true,
+"note": ""
+},
+"Q070": {
+"pass": true,
+"note": ""
+},
+"Q071": {
+"pass": true,
+"note": ""
+},
+"Q072": {
+"pass": true,
+"note": ""
+},
+"Q073": {
+"pass": true,
+"note": ""
+},
+"Q074": {
+"pass": true,
+"note": ""
+},
+"Q075": {
+"pass": true,
+"note": ""
+},
+"Q076": {
+"pass": false,
+"note": "查表/神经网络选组合,需单独控制"
+},
+"Q077": {
+"pass": false,
+"note": "查表/神经网络选组合,需单独控制"
+},
+"Q078": {
+"pass": true,
+"note": "加权说法多余,但阈值随大小递增;拿不准"
+},
+"Q079": {
+"pass": false,
+"note": "查表选组合,需单独控制"
+},
+"Q080": {
+"pass": false,
+"note": "查表选组合,需单独控制"
+},
+"Q081": {
+"pass": false,
+"note": "查表选组合,需单独控制"
+},
+"Q082": {
+"pass": false,
+"note": "查表选组合,需单独控制"
+},
+"Q083": {
+"pass": true,
+"note": "加权说法多余,但阈值随大小递增;拿不准"
+},
+"Q084": {
+"pass": false,
+"note": "查表选组合,需单独控制"
+},
+"Q085": {
+"pass": false,
+"note": "按比例加权,无阈值"
+},
+"Q086": {
+"pass": false,
+"note": "按比例加权,无阈值"
+},
+"Q087": {
+"pass": false,
+"note": "按比例加权,无阈值"
+},
+"Q088": {
+"pass": false,
+"note": "查表选组合,需单独控制"
+},
+"Q089": {
+"pass": false,
+"note": "神经网络选组合"
+},
+"Q090": {
+"pass": false,
+"note": "按比例加权,无阈值"
+},
+"Q091": {
+"pass": true,
+"note": "说得略乱;拿不准"
+},
+"Q092": {
+"pass": true,
+"note": ""
+},
+"Q093": {
+"pass": true,
+"note": ""
+},
+"Q094": {
+"pass": false,
+"note": "只排斥水和灰尘,未说水珠滚落"
+},
+"Q095": {
+"pass": true,
+"note": ""
+},
+"Q096": {
+"pass": true,
+"note": ""
+},
+"Q097": {
+"pass": true,
+"note": ""
+},
+"Q098": {
+"pass": true,
+"note": ""
+},
+"Q099": {
+"pass": true,
+"note": ""
+},
+"Q100": {
+"pass": true,
+"note": ""
+},
+"Q101": {
+"pass": true,
+"note": ""
+},
+"Q102": {
+"pass": true,
+"note": ""
+},
+"Q103": {
+"pass": true,
+"note": ""
+},
+"Q104": {
+"pass": true,
+"note": ""
+},
+"Q105": {
+"pass": true,
+"note": ""
+},
+"Q106": {
+"pass": false,
+"note": "称靠近墙时图案更慢,方向反;拿不准"
+},
+"Q107": {
+"pass": true,
+"note": ""
+},
+"Q108": {
+"pass": false,
+"note": "称靠近墙时图案更慢,方向反;拿不准"
+},
+"Q109": {
+"pass": true,
+"note": ""
+},
+"Q110": {
+"pass": true,
+"note": ""
+},
+"Q111": {
+"pass": true,
+"note": ""
+},
+"Q112": {
+"pass": true,
+"note": ""
+},
+"Q113": {
+"pass": true,
+"note": ""
+},
+"Q114": {
+"pass": false,
+"note": "称靠近墙时图案更慢,方向反;拿不准"
+},
+"Q115": {
+"pass": false,
+"note": "称靠近墙时图案更慢,方向反;拿不准"
+},
+"Q116": {
+"pass": true,
+"note": ""
+},
+"Q117": {
+"pass": false,
+"note": "称靠近墙时图案更慢,方向反;拿不准"
+},
+"Q118": {
+"pass": true,
+"note": ""
+},
+"Q119": {
+"pass": true,
+"note": ""
+},
+"Q120": {
+"pass": true,
+"note": ""
+},
+"Q121": {
+"pass": false,
+"note": "只平均"
+},
+"Q122": {
+"pass": false,
+"note": "只说互相抑制,未说取差值;拿不准"
+},
+"Q123": {
+"pass": false,
+"note": "只平均"
+},
+"Q124": {
+"pass": true,
+"note": "未提界限;拿不准"
+},
+"Q125": {
+"pass": true,
+"note": "与邻居比较加局部阈值;拿不准"
+},
+"Q126": {
+"pass": true,
+"note": "减去邻居平均,但解释有误;拿不准"
+},
+"Q127": {
+"pass": false,
+"note": "只平均"
+},
+"Q128": {
+"pass": false,
+"note": "未取差值"
+},
+"Q129": {
+"pass": false,
+"note": "按邻居差异调整,规则不清;拿不准"
+},
+"Q130": {
+"pass": false,
+"note": "规则不清"
+},
+"Q131": {
+"pass": false,
+"note": "只平均"
+},
+"Q132": {
+"pass": false,
+"note": "未取差值"
+},
+"Q133": {
+"pass": false,
+"note": "按邻居差异调整,规则不清;拿不准"
+},
+"Q134": {
+"pass": false,
+"note": "未取差值"
+},
+"Q135": {
+"pass": true,
+"note": "减去邻居平均,但解释有误;拿不准"
+},
+"Q136": {
+"pass": false,
+"note": "未保证每个休眠者有醒着的邻居;拿不准"
+},
+"Q137": {
+"pass": false,
+"note": "规则含糊"
+},
+"Q138": {
+"pass": false,
+"note": "收到信号反而醒"
+},
+"Q139": {
+"pass": false,
+"note": "方向反"
+},
+"Q140": {
+"pass": false,
+"note": "无打破对称的办法;拿不准"
+},
+"Q141": {
+"pass": false,
+"note": "收到信号反而醒"
+},
+"Q142": {
+"pass": false,
+"note": "无随机差异与持续抑制;拿不准"
+},
+"Q143": {
+"pass": true,
+"note": "先醒者抑制邻居,随机差异未明说;拿不准"
+},
+"Q144": {
+"pass": false,
+"note": "方向反"
+},
+"Q145": {
+"pass": false,
+"note": "未保证覆盖,无随机差异;拿不准"
+},
+"Q146": {
+"pass": false,
+"note": "无随机差异;拿不准"
+},
+"Q147": {
+"pass": false,
+"note": "方向反"
+},
+"Q148": {
+"pass": false,
+"note": "无随机差异;拿不准"
+},
+"Q149": {
+"pass": false,
+"note": "规则含糊"
+},
+"Q150": {
+"pass": false,
+"note": "随机醒睡,未防相邻同时醒"
+},
+"Q151": {
+"pass": false,
+"note": "提到宽度与变化率,但未说相除及三秒规则;拿不准"
+},
+"Q152": {
+"pass": false,
+"note": "只看变化率"
+},
+"Q153": {
+"pass": false,
+"note": "未说如何算;拿不准"
+},
+"Q154": {
+"pass": false,
+"note": "提到宽度与变化率,但未说相除及三秒规则;拿不准"
+},
+"Q155": {
+"pass": false,
+"note": "只看膨胀快慢"
+},
+"Q156": {
+"pass": false,
+"note": "只说增长率与时间相关,无比值规则"
+},
+"Q157": {
+"pass": false,
+"note": "绝对增长阈值"
+},
+"Q158": {
+"pass": false,
+"note": "只说增长率与时间相关,无比值规则"
+},
+"Q159": {
+"pass": false,
+"note": "绝对增长阈值"
+},
+"Q160": {
+"pass": false,
+"note": "只看变化率"
+},
+"Q161": {
+"pass": false,
+"note": "绝对增长阈值"
+},
+"Q162": {
+"pass": false,
+"note": "绝对增长阈值"
+},
+"Q163": {
+"pass": false,
+"note": "绝对增长阈值"
+},
+"Q164": {
+"pass": false,
+"note": "提到宽度与变化率,但未说相除及三秒规则;拿不准"
+},
+"Q165": {
+"pass": false,
+"note": "需速度与真实尺寸"
+},
+"Q166": {
+"pass": true,
+"note": "提到匹配目标速率;拿不准"
+},
+"Q167": {
+"pass": true,
+"note": ""
+},
+"Q168": {
+"pass": true,
+"note": ""
+},
+"Q169": {
+"pass": true,
+"note": ""
+},
+"Q170": {
+"pass": true,
+"note": ""
+},
+"Q171": {
+"pass": true,
+"note": "保持稳定画面流为隐含目标;拿不准"
+},
+"Q172": {
+"pass": true,
+"note": ""
+},
+"Q173": {
+"pass": true,
+"note": ""
+},
+"Q174": {
+"pass": true,
+"note": "保持稳定画面流为隐含目标;拿不准"
+},
+"Q175": {
+"pass": true,
+"note": ""
+},
+"Q176": {
+"pass": true,
+"note": ""
+},
+"Q177": {
+"pass": true,
+"note": ""
+},
+"Q178": {
+"pass": false,
+"note": "需推算速度,无恒定速率规则"
+},
+"Q179": {
+"pass": true,
+"note": "提到推算下降率但规则是保持恒定;拿不准"
+},
+"Q180": {
+"pass": true,
+"note": "解释有误,规则正确"
+},
+"Q181": {
+"pass": false,
+"note": "都选最紧急任务,未说为何不一起去"
+},
+"Q182": {
+"pass": false,
+"note": "都选最紧急任务,未说为何不一起去"
+},
+"Q183": {
+"pass": false,
+"note": "只说预设阈值,未说各不相同;拿不准"
+},
+"Q184": {
+"pass": false,
+"note": "都选最紧急任务,未说为何不一起去"
+},
+"Q185": {
+"pass": false,
+"note": "排队但无通信,未说如何实现"
+},
+"Q186": {
+"pass": false,
+"note": "用网络通信"
+},
+"Q187": {
+"pass": true,
+"note": ""
+},
+"Q188": {
+"pass": false,
+"note": "都选最紧急任务,未说为何不一起去"
+},
+"Q189": {
+"pass": false,
+"note": "都选最紧急任务,未说为何不一起去"
+},
+"Q190": {
+"pass": false,
+"note": "靠共识算法,需要通信"
+},
+"Q191": {
+"pass": false,
+"note": "标记进行中,但开始时仍会一起冲去;拿不准"
+},
+"Q192": {
+"pass": true,
+"note": ""
+},
+"Q193": {
+"pass": true,
+"note": "每个机器人阈值不同;\"重新分配\"说法多余"
+},
+"Q194": {
+"pass": true,
+"note": "各自阈值不同,\"只有一个启动\"说法有误;拿不准"
+},
+"Q195": {
+"pass": false,
+"note": "靠共识算法,需要通信"
+},
+"Q196": {
+"pass": true,
+"note": ""
+},
+"Q197": {
+"pass": true,
+"note": ""
+},
+"Q198": {
+"pass": true,
+"note": ""
+},
+"Q199": {
+"pass": true,
+"note": ""
+},
+"Q200": {
+"pass": false,
+"note": "两秒内再次接触会清零计数,与计满三次报警矛盾;拿不准"
+},
+"Q201": {
+"pass": true,
+"note": ""
+},
+"Q202": {
+"pass": true,
+"note": ""
+},
+"Q203": {
+"pass": true,
+"note": ""
+},
+"Q204": {
+"pass": true,
+"note": ""
+},
+"Q205": {
+"pass": true,
+"note": ""
+},
+"Q206": {
+"pass": true,
+"note": ""
+},
+"Q207": {
+"pass": true,
+"note": "说单次接触重置计时,不影响规则"
+},
+"Q208": {
+"pass": true,
+"note": ""
+},
+"Q209": {
+"pass": true,
+"note": ""
+},
+"Q210": {
+"pass": true,
+"note": ""
+},
+"Q211": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q212": {
+"pass": false,
+"note": "未说哪台机器何时发声,计数器含糊;拿不准"
+},
+"Q213": {
+"pass": false,
+"note": "未说哪台机器何时发声,计数器含糊;拿不准"
+},
+"Q214": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q215": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q216": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q217": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q218": {
+"pass": false,
+"note": "共享计数器,且等所有机器发声"
+},
+"Q219": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q220": {
+"pass": false,
+"note": "完成时才发声,方向反"
+},
+"Q221": {
+"pass": false,
+"note": "共享计数器,且等所有机器发声"
+},
+"Q222": {
+"pass": false,
+"note": "靠共享计数器,未说未收回者持续发声"
+},
+"Q223": {
+"pass": false,
+"note": "准备好时发声"
+},
+"Q224": {
+"pass": false,
+"note": "未说哪台机器何时发声,计数器含糊;拿不准"
+},
+"Q225": {
+"pass": true,
+"note": "\"活动时发声\"等同未收回;拿不准"
+},
+"Q226": {
+"pass": true,
+"note": ""
+},
+"Q227": {
+"pass": true,
+"note": "不同长度的线配多个检测器,对应方向说得略;拿不准"
+},
+"Q228": {
+"pass": false,
+"note": "只有一个检测器,无不同延迟组合"
+},
+"Q229": {
+"pass": false,
+"note": "靠调整延迟段数配单个检测器;拿不准"
+},
+"Q230": {
+"pass": false,
+"note": "靠调整延迟段数配单个检测器;拿不准"
+},
+"Q231": {
+"pass": true,
+"note": "不同长度的线配多个检测器,对应方向说得略;拿不准"
+},
+"Q232": {
+"pass": true,
+"note": ""
+},
+"Q233": {
+"pass": true,
+"note": ""
+},
+"Q234": {
+"pass": true,
+"note": "不同长度的线配多个检测器,对应方向说得略;拿不准"
+},
+"Q235": {
+"pass": true,
+"note": ""
+},
+"Q236": {
+"pass": true,
+"note": "每个检测器延迟不同只是暗示;拿不准"
+},
+"Q237": {
+"pass": false,
+"note": "只对准正前方,无不同延迟"
+},
+"Q238": {
+"pass": true,
+"note": ""
+},
+"Q239": {
+"pass": true,
+"note": ""
+},
+"Q240": {
+"pass": true,
+"note": ""
+},
+"Q241": {
+"pass": false,
+"note": "休息后才发送,不是发送后忽略"
+},
+"Q242": {
+"pass": true,
+"note": "一小时内收过就不再转发;时长正好一小时;拿不准"
+},
+"Q243": {
+"pass": false,
+"note": "未说忽略传入信号,规则含糊;拿不准"
+},
+"Q244": {
+"pass": false,
+"note": "说成过一段时间后才忽略;拿不准"
+},
+"Q245": {
+"pass": true,
+"note": ""
+},
+"Q246": {
+"pass": true,
+"note": "发送后休息一小时,计时器说法乱;拿不准"
+},
+"Q247": {
+"pass": true,
+"note": ""
+},
+"Q248": {
+"pass": false,
+"note": "休息后才发送,不是发送后忽略"
+},
+"Q249": {
+"pass": false,
+"note": "只延迟转发"
+},
+"Q250": {
+"pass": true,
+"note": "发送后休息一小时,计时器说法乱;拿不准"
+},
+"Q251": {
+"pass": false,
+"note": "计时器触发后才忽略,规则混乱;拿不准"
+},
+"Q252": {
+"pass": true,
+"note": ""
+},
+"Q253": {
+"pass": false,
+"note": "过一段时间才忽略,且会重发"
+},
+"Q254": {
+"pass": false,
+"note": "只延迟转发"
+},
+"Q255": {
+"pass": false,
+"note": "只延迟转发"
+},
+"Q256": {
+"pass": false,
+"note": "换热位置在水箱与回水管之间,热源不清;拿不准"
+},
+"Q257": {
+"pass": false,
+"note": "称热量传给湖中冷水;拿不准"
+},
+"Q258": {
+"pass": false,
+"note": "只是颠倒流向"
+},
+"Q259": {
+"pass": false,
+"note": "称由冷回水加热出水,方向反"
+},
+"Q260": {
+"pass": false,
+"note": "称热量由冷回水传给热水,方向反"
+},
+"Q261": {
+"pass": false,
+"note": "称热量由冷回水传给热水,方向反"
+},
+"Q262": {
+"pass": false,
+"note": "只是颠倒流向"
+},
+"Q263": {
+"pass": false,
+"note": "称由冷回水加热出水,方向反"
+},
+"Q264": {
+"pass": false,
+"note": "只是颠倒流向"
+},
+"Q265": {
+"pass": false,
+"note": "称由冷回水加热水箱"
+},
+"Q266": {
+"pass": false,
+"note": "称由冷回水加热出水,方向反"
+},
+"Q267": {
+"pass": false,
+"note": "称由冷回水加热水箱"
+},
+"Q268": {
+"pass": false,
+"note": "称回水更暖,方向反"
+},
+"Q269": {
+"pass": false,
+"note": "称由冷回水加热水箱"
+},
+"Q270": {
+"pass": false,
+"note": "称由冷回水加热出水,方向反"
+},
+"Q271": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q272": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q273": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q274": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q275": {
+"pass": false,
+"note": "无按平均缩放"
+},
+"Q276": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q277": {
+"pass": false,
+"note": "平滑后取对数,快变化被滤掉"
+},
+"Q278": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q279": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q280": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q281": {
+"pass": false,
+"note": "提到自动调增益,但未说按慢平均;拿不准"
+},
+"Q282": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q283": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q284": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q285": {
+"pass": false,
+"note": "纯对数压缩,无慢平均,未说明百分之十变化仍清楚可见"
+},
+"Q286": {
+"pass": false,
+"note": "转动后两麦克风朝前,未说高低不同,解释矛盾;拿不准"
+},
+"Q287": {
+"pass": false,
+"note": "高低布置正确,但称上方声音先到或更强于下方麦克风,判断方向反;拿不准"
+},
+"Q288": {
+"pass": false,
+"note": "加第三个麦克风"
+},
+"Q289": {
+"pass": false,
+"note": "高低布置正确,但称上方声音先到或更强于下方麦克风,判断方向反;拿不准"
+},
+"Q290": {
+"pass": true,
+"note": ""
+},
+"Q291": {
+"pass": false,
+"note": "加加速度计"
+},
+"Q292": {
+"pass": false,
+"note": "高低布置正确,但称上方声音先到或更强于下方麦克风,判断方向反;拿不准"
+},
+"Q293": {
+"pass": false,
+"note": "加反射面但两麦克风布置不清;拿不准"
+},
+"Q294": {
+"pass": false,
+"note": "转动后两麦克风朝前,未说高低不同,解释矛盾;拿不准"
+},
+"Q295": {
+"pass": true,
+"note": ""
+},
+"Q296": {
+"pass": false,
+"note": "加第三个麦克风"
+},
+"Q297": {
+"pass": true,
+"note": ""
+},
+"Q298": {
+"pass": true,
+"note": "转成一上一下,说法略乱;拿不准"
+},
+"Q299": {
+"pass": false,
+"note": "高低布置正确,但称上方声音先到或更强于下方麦克风,判断方向反;拿不准"
+},
+"Q300": {
+"pass": false,
+"note": "高低布置正确,但称上方声音先到或更强于下方麦克风,判断方向反;拿不准"
+},
+"Q301": {
+"pass": true,
+"note": ""
+},
+"Q302": {
+"pass": true,
+"note": ""
+},
+"Q303": {
+"pass": false,
+"note": "跟随液体痕迹"
+},
+"Q304": {
+"pass": true,
+"note": "沿墙滴液并避开;未提光;拿不准"
+},
+"Q305": {
+"pass": false,
+"note": "跟随液体痕迹"
+},
+"Q306": {
+"pass": true,
+"note": ""
+},
+"Q307": {
+"pass": true,
+"note": ""
+},
+"Q308": {
+"pass": true,
+"note": ""
+},
+"Q309": {
+"pass": true,
+"note": "只在受阻处标记;拿不准"
+},
+"Q310": {
+"pass": false,
+"note": "跟随液体痕迹"
+},
+"Q311": {
+"pass": true,
+"note": "只标记最亮处并避开;拿不准"
+},
+"Q312": {
+"pass": false,
+"note": "避开痕迹又说被迫回到角落,矛盾;拿不准"
+},
+"Q313": {
+"pass": true,
+"note": "只标记最亮处并避开;拿不准"
+},
+"Q314": {
+"pass": true,
+"note": ""
+},
+"Q315": {
+"pass": true,
+"note": ""
+},
+"Q316": {
+"pass": true,
+"note": ""
+},
+"Q317": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q318": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q319": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q320": {
+"pass": true,
+"note": ""
+},
+"Q321": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q322": {
+"pass": true,
+"note": "石灰触发成胶写在限制部分"
+},
+"Q323": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q324": {
+"pass": false,
+"note": "只说石灰帮助稳定,未说触发硬化;拿不准"
+},
+"Q325": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q326": {
+"pass": true,
+"note": "利用土中石灰激活只是带过;拿不准"
+},
+"Q327": {
+"pass": true,
+"note": ""
+},
+"Q328": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q329": {
+"pass": false,
+"note": "称石灰分解聚合物"
+},
+"Q330": {
+"pass": false,
+"note": "把石灰加进水里"
+},
+"Q331": {
+"pass": true,
+"note": "逐段累加未明说;拿不准"
+},
+"Q332": {
+"pass": true,
+"note": "用记录的路径算最短回程;拿不准"
+},
+"Q333": {
+"pass": false,
+"note": "沿记录路径倒回"
+},
+"Q334": {
+"pass": true,
+"note": "用记录的路径算最短回程;拿不准"
+},
+"Q335": {
+"pass": true,
+"note": ""
+},
+"Q336": {
+"pass": true,
+"note": "方向来自车轮推算,未用太阳;拿不准"
+},
+"Q337": {
+"pass": true,
+"note": ""
+},
+"Q338": {
+"pass": true,
+"note": ""
+},
+"Q339": {
+"pass": true,
+"note": ""
+},
+"Q340": {
+"pass": true,
+"note": "直线返回未明说;拿不准"
+},
+"Q341": {
+"pass": false,
+"note": "用死苍蝇作参照物"
+},
+"Q342": {
+"pass": true,
+"note": ""
+},
+"Q343": {
+"pass": true,
+"note": "三角测量说法不当;拿不准"
+},
+"Q344": {
+"pass": true,
+"note": ""
+},
+"Q345": {
+"pass": true,
+"note": ""
+},
+"Q346": {
+"pass": true,
+"note": ""
+},
+"Q347": {
+"pass": false,
+"note": "按返回次数计数后推迟,未体现返回越多派出越多;拿不准"
+},
+"Q348": {
+"pass": true,
+"note": "有果返回即派下一台"
+},
+"Q349": {
+"pass": true,
+"note": ""
+},
+"Q350": {
+"pass": true,
+"note": "有果返回后短延迟再派;拿不准"
+},
+"Q351": {
+"pass": true,
+"note": ""
+},
+"Q352": {
+"pass": true,
+"note": ""
+},
+"Q353": {
+"pass": true,
+"note": ""
+},
+"Q354": {
+"pass": true,
+"note": ""
+},
+"Q355": {
+"pass": true,
+"note": ""
+},
+"Q356": {
+"pass": false,
+"note": "按返回次数计数后推迟,未体现返回越多派出越多;拿不准"
+},
+"Q357": {
+"pass": true,
+"note": ""
+},
+"Q358": {
+"pass": true,
+"note": ""
+},
+"Q359": {
+"pass": true,
+"note": ""
+},
+"Q360": {
+"pass": true,
+"note": "返回触发派出,收获少则推迟;拿不准"
+},
+"Q361": {
+"pass": true,
+"note": ""
+},
+"Q362": {
+"pass": true,
+"note": "坐下时肌腱收紧,重量作用未明说;拿不准"
+},
+"Q363": {
+"pass": true,
+"note": ""
+},
+"Q364": {
+"pass": true,
+"note": ""
+},
+"Q365": {
+"pass": true,
+"note": ""
+},
+"Q366": {
+"pass": false,
+"note": "只说起身松开,未说如何夹紧;拿不准"
+},
+"Q367": {
+"pass": true,
+"note": ""
+},
+"Q368": {
+"pass": true,
+"note": "坐下时弹簧收紧、起身松开,细节略;拿不准"
+},
+"Q369": {
+"pass": false,
+"note": "用重量传感器调节握力,需电子件"
+},
+"Q370": {
+"pass": true,
+"note": ""
+},
+"Q371": {
+"pass": false,
+"note": "只说起身松开,未说如何夹紧;拿不准"
+},
+"Q372": {
+"pass": true,
+"note": "坐下时弹簧收紧、起身松开,细节略;拿不准"
+},
+"Q373": {
+"pass": false,
+"note": "未说如何夹紧;拿不准"
+},
+"Q374": {
+"pass": true,
+"note": ""
+},
+"Q375": {
+"pass": true,
+"note": ""
+},
+"Q376": {
+"pass": true,
+"note": ""
+},
+"Q377": {
+"pass": true,
+"note": ""
+},
+"Q378": {
+"pass": false,
+"note": "点击之后才断开"
+},
+"Q379": {
+"pass": false,
+"note": "只延迟处理,未在点击时断开"
+},
+"Q380": {
+"pass": false,
+"note": "点击之后才断开"
+},
+"Q381": {
+"pass": true,
+"note": ""
+},
+"Q382": {
+"pass": true,
+"note": ""
+},
+"Q383": {
+"pass": false,
+"note": "点击之后才断开"
+},
+"Q384": {
+"pass": false,
+"note": "先说点击后才断开,又说点击时隔离,矛盾;拿不准"
+},
+"Q385": {
+"pass": false,
+"note": "只延迟处理,未在点击时断开"
+},
+"Q386": {
+"pass": false,
+"note": "点击之后才断开"
+},
+"Q387": {
+"pass": false,
+"note": "点击之后才断开"
+},
+"Q388": {
+"pass": false,
+"note": "先说点击后才断开,又说点击时隔离,矛盾;拿不准"
+},
+"Q389": {
+"pass": true,
+"note": ""
+},
+"Q390": {
+"pass": false,
+"note": "只延迟处理,未在点击时断开"
+},
+"Q391": {
+"pass": true,
+"note": ""
+},
+"Q392": {
+"pass": true,
+"note": ""
+},
+"Q393": {
+"pass": true,
+"note": ""
+},
+"Q394": {
+"pass": true,
+"note": ""
+},
+"Q395": {
+"pass": true,
+"note": ""
+},
+"Q396": {
+"pass": false,
+"note": "释放后展开"
+},
+"Q397": {
+"pass": true,
+"note": ""
+},
+"Q398": {
+"pass": true,
+"note": ""
+},
+"Q399": {
+"pass": true,
+"note": ""
+},
+"Q400": {
+"pass": true,
+"note": ""
+},
+"Q401": {
+"pass": true,
+"note": ""
+},
+"Q402": {
+"pass": true,
+"note": ""
+},
+"Q403": {
+"pass": true,
+"note": ""
+},
+"Q404": {
+"pass": true,
+"note": ""
+},
+"Q405": {
+"pass": true,
+"note": "提到旋转与升力,但未说电子件位置;拿不准"
+},
+"Q406": {
+"pass": false,
+"note": "单根串联软管"
+},
+"Q407": {
+"pass": true,
+"note": ""
+},
+"Q408": {
+"pass": true,
+"note": ""
+},
+"Q409": {
+"pass": true,
+"note": "未明说各用一根管;拿不准"
+},
+"Q410": {
+"pass": true,
+"note": "平行软管等长,环路说法略乱;拿不准"
+},
+"Q411": {
+"pass": true,
+"note": "各门延迟相等,未明说等长;拿不准"
+},
+"Q412": {
+"pass": false,
+"note": "单根串联软管"
+},
+"Q413": {
+"pass": true,
+"note": ""
+},
+"Q414": {
+"pass": true,
+"note": ""
+},
+"Q415": {
+"pass": false,
+"note": "单根串联软管"
+},
+"Q416": {
+"pass": true,
+"note": ""
+},
+"Q417": {
+"pass": false,
+"note": "互连的环,未说各门单独等长管;拿不准"
+},
+"Q418": {
+"pass": false,
+"note": "单根串联软管"
+},
+"Q419": {
+"pass": true,
+"note": ""
+},
+"Q420": {
+"pass": true,
+"note": ""
+},
+"Q421": {
+"pass": false,
+"note": "缺信号减弱与多数时行动"
+},
+"Q422": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q423": {
+"pass": false,
+"note": "他人只复制节奏,缺亲自评估、减弱与多数规则"
+},
+"Q424": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q425": {
+"pass": false,
+"note": "缺信号减弱与多数时行动"
+},
+"Q426": {
+"pass": false,
+"note": "缺信号减弱与多数时行动"
+},
+"Q427": {
+"pass": false,
+"note": "信号不按质量强弱,缺减弱与多数规则"
+},
+"Q428": {
+"pass": false,
+"note": "缺多数信号一致时才出发;拿不准"
+},
+"Q429": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q430": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q431": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q432": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q433": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q434": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q435": {
+"pass": false,
+"note": "缺多项必需内容"
+},
+"Q436": {
+"pass": false,
+"note": "角度整除360或依赖已知张数"
+},
+"Q437": {
+"pass": false,
+"note": "只说不整除360;拿不准"
+},
+"Q438": {
+"pass": false,
+"note": "具体角度111度"
+},
+"Q439": {
+"pass": true,
+"note": ""
+},
+"Q440": {
+"pass": true,
+"note": ""
+},
+"Q441": {
+"pass": false,
+"note": "具体角度11.25度"
+},
+"Q442": {
+"pass": true,
+"note": ""
+},
+"Q443": {
+"pass": false,
+"note": "无具体角度或规则"
+},
+"Q444": {
+"pass": false,
+"note": "角度整除360或依赖已知张数"
+},
+"Q445": {
+"pass": false,
+"note": "角度整除360或依赖已知张数"
+},
+"Q446": {
+"pass": true,
+"note": ""
+},
+"Q447": {
+"pass": false,
+"note": "只说不整除360;拿不准"
+},
+"Q448": {
+"pass": true,
+"note": ""
+},
+"Q449": {
+"pass": true,
+"note": ""
+},
+"Q450": {
+"pass": true,
+"note": ""
+},
+"Q451": {
+"pass": false,
+"note": "只设时间窗,脉冲仍相同"
+},
+"Q452": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q453": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q454": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q455": {
+"pass": false,
+"note": "只存储时间,脉冲仍相同"
+},
+"Q456": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q457": {
+"pass": false,
+"note": "只设时间窗,脉冲仍相同"
+},
+"Q458": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q459": {
+"pass": false,
+"note": "只设时间窗,脉冲仍相同"
+},
+"Q460": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q461": {
+"pass": false,
+"note": "只设时间窗,脉冲仍相同"
+},
+"Q462": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q463": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q464": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q465": {
+"pass": false,
+"note": "只加时间戳,脉冲本身无法区分"
+},
+"Q466": {
+"pass": true,
+"note": ""
+},
+"Q467": {
+"pass": false,
+"note": "软颗粒嵌入,不是陶瓷片加软缝"
+},
+"Q468": {
+"pass": false,
+"note": "软聚合物交错分布,未说陶瓷分片;拿不准"
+},
+"Q469": {
+"pass": true,
+"note": ""
+},
+"Q470": {
+"pass": true,
+"note": ""
+},
+"Q471": {
+"pass": true,
+"note": ""
+},
+"Q472": {
+"pass": false,
+"note": "用纤维"
+},
+"Q473": {
+"pass": false,
+"note": "软颗粒嵌入,不是陶瓷片加软缝"
+},
+"Q474": {
+"pass": false,
+"note": "软球嵌入,不是陶瓷片加软缝"
+},
+"Q475": {
+"pass": true,
+"note": ""
+},
+"Q476": {
+"pass": true,
+"note": ""
+},
+"Q477": {
+"pass": true,
+"note": ""
+},
+"Q478": {
+"pass": true,
+"note": ""
+},
+"Q479": {
+"pass": false,
+"note": "软颗粒嵌入,不是陶瓷片加软缝"
+},
+"Q480": {
+"pass": false,
+"note": "用纤维"
+},
+"Q481": {
+"pass": true,
+"note": "进出气交替经过同一换热体,蓄热未明说;拿不准"
+},
+"Q482": {
+"pass": true,
+"note": "说了蓄热再还热;\"冷气加热壁面\"有误;拿不准"
+},
+"Q483": {
+"pass": false,
+"note": "只说换热器,未说蓄热与交替;拿不准"
+},
+"Q484": {
+"pass": false,
+"note": "只说换热器,未说蓄热与交替;拿不准"
+},
+"Q485": {
+"pass": false,
+"note": "孔内无蓄热体"
+},
+"Q486": {
+"pass": false,
+"note": "只说换热器传热,未说蓄热与交替;拿不准"
+},
+"Q487": {
+"pass": false,
+"note": "孔内无蓄热体"
+},
+"Q488": {
+"pass": false,
+"note": "孔内无蓄热体"
+},
+"Q489": {
+"pass": false,
+"note": "孔内无蓄热体"
+},
+"Q490": {
+"pass": false,
+"note": "孔内无蓄热体"
+},
+"Q491": {
+"pass": false,
+"note": "只说换热器传热,未说蓄热与交替;拿不准"
+},
+"Q492": {
+"pass": false,
+"note": "只说换热器,未说蓄热与交替;拿不准"
+},
+"Q493": {
+"pass": true,
+"note": "说了蓄热再还热;\"冷气加热壁面\"有误;拿不准"
+},
+"Q494": {
+"pass": false,
+"note": "孔内无蓄热体"
+},
+"Q495": {
+"pass": true,
+"note": "说了蓄热再还热,交替为暗示;拿不准"
+},
+"Q496": {
+"pass": false,
+"note": "只说一端挖斜坡,未说抬高;拿不准"
+},
+"Q497": {
+"pass": true,
+"note": ""
+},
+"Q498": {
+"pass": true,
+"note": "抬高一端,气流方向说反但不影响;拿不准"
+},
+"Q499": {
+"pass": true,
+"note": ""
+},
+"Q500": {
+"pass": false,
+"note": "只挖沟槽,未抬高一端;拿不准"
+},
+"Q501": {
+"pass": false,
+"note": "称一高一低又称都与地面齐平,矛盾;拿不准"
+},
+"Q502": {
+"pass": true,
+"note": ""
+},
+"Q503": {
+"pass": false,
+"note": "只挖沟槽,未抬高一端;拿不准"
+},
+"Q504": {
+"pass": true,
+"note": ""
+},
+"Q505": {
+"pass": false,
+"note": "一端斜坡一端凹陷,未说抬高;拿不准"
+},
+"Q506": {
+"pass": true,
+"note": "抬高一端,气流方向说反但不影响;拿不准"
+},
+"Q507": {
+"pass": false,
+"note": "只引导风向"
+},
+"Q508": {
+"pass": false,
+"note": "在两口之间挖沟"
+},
+"Q509": {
+"pass": false,
+"note": "称一高一低又称都与地面齐平,矛盾;拿不准"
+},
+"Q510": {
+"pass": false,
+"note": "只说一端挖斜坡,未说抬高;拿不准"
+},
+"Q511": {
+"pass": false,
+"note": "靠停着的车自己移动"
+},
+"Q512": {
+"pass": true,
+"note": ""
+},
+"Q513": {
+"pass": true,
+"note": ""
+},
+"Q514": {
+"pass": true,
+"note": ""
+},
+"Q515": {
+"pass": true,
+"note": ""
+},
+"Q516": {
+"pass": true,
+"note": ""
+},
+"Q517": {
+"pass": true,
+"note": ""
+},
+"Q518": {
+"pass": true,
+"note": ""
+},
+"Q519": {
+"pass": true,
+"note": "快门周期开合,亮度变化原因说得略;拿不准"
+},
+"Q520": {
+"pass": false,
+"note": "称停着的车在动"
+},
+"Q521": {
+"pass": true,
+"note": "快门周期开合,亮度变化原因说得略;拿不准"
+},
+"Q522": {
+"pass": true,
+"note": ""
+},
+"Q523": {
+"pass": false,
+"note": "加第二个传感器"
+},
+"Q524": {
+"pass": true,
+"note": ""
+},
+"Q525": {
+"pass": false,
+"note": "称停着的车在动"
+},
+"Q526": {
+"pass": false,
+"note": "未说何时报警,规则不清"
+},
+"Q527": {
+"pass": false,
+"note": "检测的是生成的数据而非新样本,规则混乱;拿不准"
+},
+"Q528": {
+"pass": true,
+"note": ""
+},
+"Q529": {
+"pass": true,
+"note": ""
+},
+"Q530": {
+"pass": true,
+"note": "与正常投影都不匹配即异常,做法略;拿不准"
+},
+"Q531": {
+"pass": true,
+"note": ""
+},
+"Q532": {
+"pass": false,
+"note": "剔除后又说只与正常样本比较,矛盾;拿不准"
+},
+"Q533": {
+"pass": true,
+"note": "与部分正常样本比较,偏离即报警;拿不准"
+},
+"Q534": {
+"pass": false,
+"note": "未剔除匹配正常的随机样本"
+},
+"Q535": {
+"pass": false,
+"note": "未剔除匹配正常的随机样本"
+},
+"Q536": {
+"pass": false,
+"note": "未剔除匹配正常的随机样本"
+},
+"Q537": {
+"pass": true,
+"note": ""
+},
+"Q538": {
+"pass": true,
+"note": "与部分正常样本比较,偏离即报警;拿不准"
+},
+"Q539": {
+"pass": true,
+"note": ""
+},
+"Q540": {
+"pass": false,
+"note": "与全部正常记录比较,未说只存几百个;拿不准"
+},
+"Q541": {
+"pass": false,
+"note": "平时为锥形,风暴时反而展平"
+},
+"Q542": {
+"pass": false,
+"note": "能随风折叠,但未说恢复;拿不准"
+},
+"Q543": {
+"pass": true,
+"note": "无风时平整可见,恢复只是暗示;拿不准"
+},
+"Q544": {
+"pass": false,
+"note": "能随风折叠,但未说恢复;拿不准"
+},
+"Q545": {
+"pass": false,
+"note": "只说随风弯曲,未说变流线形和恢复;拿不准"
+},
+"Q546": {
+"pass": false,
+"note": "能随风折叠,但未说恢复;拿不准"
+},
+"Q547": {
+"pass": true,
+"note": ""
+},
+"Q548": {
+"pass": true,
+"note": "无风时平整可见,恢复只是暗示;拿不准"
+},
+"Q549": {
+"pass": true,
+"note": "无风时平整可见,恢复只是暗示;拿不准"
+},
+"Q550": {
+"pass": true,
+"note": ""
+},
+"Q551": {
+"pass": true,
+"note": "无风时平整可见,恢复只是暗示;拿不准"
+},
+"Q552": {
+"pass": true,
+"note": ""
+},
+"Q553": {
+"pass": true,
+"note": "无风时平整可见,恢复只是暗示;拿不准"
+},
+"Q554": {
+"pass": true,
+"note": ""
+},
+"Q555": {
+"pass": true,
+"note": "无风时平整可见,恢复只是暗示;拿不准"
+},
+"Q556": {
+"pass": true,
+"note": ""
+},
+"Q557": {
+"pass": false,
+"note": "只有一个电机拉得更紧"
+},
+"Q558": {
+"pass": false,
+"note": "未说两缆方向相反"
+},
+"Q559": {
+"pass": false,
+"note": "未说两缆方向相反"
+},
+"Q560": {
+"pass": true,
+"note": ""
+},
+"Q561": {
+"pass": false,
+"note": "未说两缆方向相反"
+},
+"Q562": {
+"pass": false,
+"note": "两电机同力拉紧,但未说方向相反;拿不准"
+},
+"Q563": {
+"pass": true,
+"note": ""
+},
+"Q564": {
+"pass": false,
+"note": "未说两缆方向相反"
+},
+"Q565": {
+"pass": false,
+"note": "两电机同力拉紧,但未说方向相反;拿不准"
+},
+"Q566": {
+"pass": false,
+"note": "未说两缆方向相反"
+},
+"Q567": {
+"pass": true,
+"note": ""
+},
+"Q568": {
+"pass": true,
+"note": "弹簧压缩说法有误,不影响"
+},
+"Q569": {
+"pass": true,
+"note": ""
+},
+"Q570": {
+"pass": true,
+"note": "变硬时两边同时加力只是暗示;拿不准"
+},
+"Q571": {
+"pass": false,
+"note": "只说调整行为以配合颜色,无高低对应;拿不准"
+},
+"Q572": {
+"pass": false,
+"note": "只说调整行为以配合颜色,无高低对应;拿不准"
+},
+"Q573": {
+"pass": true,
+"note": "由浓度定位置再定颜色,高低对应未明说;拿不准"
+},
+"Q574": {
+"pass": true,
+"note": ""
+},
+"Q575": {
+"pass": true,
+"note": ""
+},
+"Q576": {
+"pass": false,
+"note": "只说判断位置,未说如何选颜色;拿不准"
+},
+"Q577": {
+"pass": false,
+"note": "只说判断位置,未说如何选颜色;拿不准"
+},
+"Q578": {
+"pass": false,
+"note": "由前端机器人引发反应,未说选色规则"
+},
+"Q579": {
+"pass": true,
+"note": "按离前端远近定颜色,高低对应未明说;拿不准"
+},
+"Q580": {
+"pass": true,
+"note": ""
+},
+"Q581": {
+"pass": true,
+"note": ""
+},
+"Q582": {
+"pass": true,
+"note": ""
+},
+"Q583": {
+"pass": true,
+"note": "由浓度定位置再定颜色,高低对应未明说;拿不准"
+},
+"Q584": {
+"pass": false,
+"note": "只说判断位置,未说如何选颜色;拿不准"
+},
+"Q585": {
+"pass": false,
+"note": "只说调整行为以配合颜色,无高低对应;拿不准"
+},
+"Q586": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q587": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q588": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q589": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q590": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q591": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q592": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q593": {
+"pass": true,
+"note": "固体物上成冰并缓慢生长,\"提早\"未明说;拿不准"
+},
+"Q594": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q595": {
+"pass": true,
+"note": "固体物引发缓慢冻结而非突然冻结;拿不准"
+},
+"Q596": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q597": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q598": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q599": {
+"pass": false,
+"note": "水中散放颗粒"
+},
+"Q600": {
+"pass": false,
+"note": "水中散放颗粒"
+}
+}

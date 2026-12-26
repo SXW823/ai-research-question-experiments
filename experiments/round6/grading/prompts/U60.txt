@@ -1,0 +1,84 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U60
+
+PROBLEM
+Two hundred robots carry stones from a quarry to a building site through a passage that is wide enough for about five robots. Loaded and empty robots meet head-on, dodge, and block each other. Loaded ones are heavy and hardly able to turn; empty ones are nimble. There is no control center, no signals, no marking on the ground, and the robots can only perceive others directly in front of them and whether these are loaded. Traffic in both directions must flow at the same time.
+
+PASS CRITERIA
+Required: a simple local rule: loaded robots go straight on in the middle and do not (or hardly) dodge; empty ones turn aside when they meet a loaded one and move along the sides; so lanes form by themselves (loaded in the middle, empty on both sides), both directions flow at once. (Another workable purely local lane rule, e.g. everyone keeps to the right with loaded ones having priority, passes.)
+
+FAILS IF
+Central control, signals, ground markings; alternating one-way traffic; both kinds dodge in the same random way.
+
+=== Q541 ===
+How it works: Robots follow predefined paths, with loaded ones staying center, empty ones swerving to sides.  
+Why it works: Loaded robots stay steady, avoiding collisions; empty ones navigate around them, forming lanes naturally.  
+How it meets the restrictions: No control center, no signals, no markings. Robots only react to immediate front obstacles, ensuring safe, uncontrolled flow.
+
+=== Q542 ===
+How it works: Robots use predefined paths, with loaded ones staying centered and empty ones swerving to the sides.  
+Why it works: Loaded robots stay in the middle, avoiding collisions, while empty ones navigate around them, creating natural lanes.  
+How it meets the restrictions: No control center, no signals, and no ground markings. Robots only respond to direct front obstacles, ensuring safe, self-organized traffic flow.
+
+=== Q543 ===
+How it works: Loaded robots go straight in the middle, while empty robots dodge to the side.  
+Why it works: Loaded robots, being heavier and less maneuverable, stay in the center, allowing empty robots to navigate around them. This creates natural lanes without control systems.  
+How it meets the restrictions: No signals, markings, or control centers are needed. Robots only perceive front-facing objects and load status, ensuring compliance with the problem constraints.
+
+=== Q544 ===
+How it works: Robots use a priority system where loaded ones have higher priority and yield to empty ones.  
+Why it works: Loaded robots, being heavier, can't turn, so they yield to empty ones, which can maneuver around them.  
+How it meets the restrictions: No control center, no signals, and no ground markings. Robots only act on direct perception, ensuring safe, continuous traffic flow.
+
+=== Q545 ===
+How it works: Loaded robots go straight in the middle, while empty robots dodge to the side.  
+Why it works: Loaded robots, being heavier and less maneuverable, stay in the center, keeping traffic lanes clear. Empty robots, being faster, avoid collisions by moving to the sides.  
+How it meets the restrictions: No control center, signals, or markings are needed. Robots only act on direct perception of others in front of them and whether they are loaded.
+
+=== Q546 ===
+How it works: Loaded robots stay in the middle lane, while empty robots take the side lanes. Loaded robots prioritize going straight, avoiding turns. Empty robots dodge to the side when they see a loaded robot ahead.
+
+Why it works: Loaded robots, being heavier and less maneuverable, stay in the middle where traffic is most controlled. Empty robots, being faster, take side lanes to avoid collisions. This reduces head-on meetings and allows both directions to flow smoothly.
+
+How it meets the restrictions: No control center, signals, or markings. Robots only use direct perception of front obstacles and load status. Lanes form naturally based on behavior, ensuring no external control is needed.
+
+=== Q547 ===
+How it works: Robots use onboard sensors to detect front-facing robots. Loaded robots prioritize yielding to empty ones, adjusting speed to avoid collisions. Empty robots accelerate to clear paths, creating flow.  
+Why it works: Yielding behavior reduces conflicts, while speed adjustments maintain order. Loaded robots’ limited turning allows structured movement.  
+How it meets the restrictions: No external signals or markings. Robots rely only on direct front-facing perception. Bidirectional flow is managed through natural yielding and speed adjustments.
+
+=== Q548 ===
+How it works: Robots use a priority system where loaded ones have higher priority and yield to empty ones.  
+Why it works: Loaded robots, being heavier, can't turn, so they yield to empty ones, which can maneuver around them.  
+How it meets the restrictions: No control center, signals, or markings; robots only act on direct perception.
+
+=== Q549 ===
+How it works: Robots use a priority system where loaded ones have higher priority and yield to empty ones.  
+Why it works: Loaded robots, being heavier, can't turn, so they yield to empty ones, which can maneuver around them.  
+How it meets the restrictions: No control center, no signals, and no ground markings. Robots only perceive directly in front of them, ensuring safe, unimpeded flow.
+
+=== Q550 ===
+How it works: Robots follow predefined paths, with loaded ones staying center, empty ones swerving to sides.  
+Why it works: Loaded robots stay steady, empty ones dodge, creating lanes without control.  
+How it meets the restrictions: No signals, no marking, robots only sense front and load status.
+
+=== Q551 ===
+How it works: Robots use simple sensors to detect front-facing obstacles and adjust speed accordingly. Loaded robots slow down when approaching an empty robot, allowing it to pass first. Empty robots yield to loaded ones to prevent collisions.
+
+Why it works: This behavior mimics traffic rules, with empty robots prioritizing passage to clear paths for loaded ones. It relies on direct perception without external signals.
+
+How it meets the restrictions: No control center, signals, or markings. Robots only perceive immediate front obstacles and load status, adhering to the problem constraints.
+
+=== Q552 ===
+How it works: Robots use onboard sensors to detect front-facing obstacles and adjust speed accordingly. Loaded robots slow down when approaching an empty robot, allowing it to pass first. Empty robots yield to loaded ones to prevent collisions.
+
+Why it works: This behavior mimics traffic rules, with empty robots prioritizing passage to clear paths for loaded ones. It leverages natural instinct to avoid collisions and maintain flow.
+
+How it meets the restrictions: No external control, signals, or markings. Robots rely only on direct front-facing perception, adhering to the no-control and no-marking constraints.

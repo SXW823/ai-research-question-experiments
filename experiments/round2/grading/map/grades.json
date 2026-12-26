@@ -1,0 +1,242 @@
+{
+ "T01": [
+  true,
+  false,
+  true,
+  false
+ ],
+ "T02": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T03": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T04": [
+  true,
+  false,
+  true,
+  false
+ ],
+ "T05": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T06": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T07": [
+  true,
+  false,
+  false,
+  false
+ ],
+ "T08": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T09": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T10": [
+  false,
+  false,
+  true,
+  true
+ ],
+ "T11": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T12": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T13": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T14": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T15": [
+  false,
+  true,
+  true,
+  true
+ ],
+ "T16": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T17": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T18": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "T19": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T20": [
+  true,
+  false,
+  false,
+  false
+ ],
+ "T21": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "T22": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T23": [
+  false,
+  true,
+  true,
+  true
+ ],
+ "T24": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T25": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T26": [
+  false,
+  true,
+  true,
+  true
+ ],
+ "T27": [
+  false,
+  true,
+  true,
+  true
+ ],
+ "T28": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T29": [
+  true,
+  false,
+  true,
+  false
+ ],
+ "T30": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "T31": [
+  false,
+  false,
+  false,
+  true
+ ],
+ "T32": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T33": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T34": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T35": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "T36": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "T37": [
+  true,
+  false,
+  false,
+  true
+ ],
+ "T38": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T39": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "T40": [
+  true,
+  true,
+  true,
+  true
+ ]
+}

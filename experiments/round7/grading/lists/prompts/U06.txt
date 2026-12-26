@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U06
+
+SOURCE TEXT
+Overheard at the garden fence. "She is blind as a mole, you know, and yet she runs straight to the fly." "How does she know where?" "Look how she sits, right in the center, with every foot on a different spoke. The spokes are taut and dry. The sticky spiral between them is slack. If something wriggles, one spoke trembles more than the others. She turns to that side and off she goes."
+
+PROBLEM
+A round safety net, forty meters wide, hangs over a building site. When something falls into it, a guard device should at once tell in which direction, seen from the middle, the object lies. Cameras, radar and lights are not possible because of dust. Only one box with electronics may be mounted, exactly in the middle of the net; no sensors may be placed anywhere else. The way the net is knotted may be changed.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: taut radial lines run from the edge or all parts of the net to the center; the box measures vibration or tension separately on each radial line, where it ends at the center; the line or neighboring lines with the strongest (or first) signal indicate the direction. Optional: slack cross connections.
+
+FAILS IF
+Sensors distributed in the net, cameras, radar; one single sensor for the whole net without separate signals from different lines.
+
+KEY ELEMENTS
+1. line with the strongest signal
+2. separate vibration sensors at the center
+3. taut radial lines of the net
+
+--- LISTS ---
+
+=== Q0391 ===
+1. Taut spokes arranged in a circle around the center.  
+2. Slack spiral between spokes to detect movement.  
+3. Sensor in the center to detect tremors in spokes.  
+4. System to determine direction based on which spoke trembles.
+
+=== Q0392 ===
+1. A single sensor at the center detects movement and direction.  
+2. A rotating mirror system reflects light to track object position.  
+3. A motorized arm adjusts to point toward the detected direction.  
+4. A signal transmitter sends the direction to the guard station.
+
+=== Q0393 ===
+1. A single sensor at the center detects movement and direction.  
+2. A rotating mirror system reflects light to determine object position.  
+3. A motorized camera rotates to face the detected direction.  
+4. A signal transmitter sends direction data to the guard station.
+
+=== Q0394 ===
+1. Taut spokes arranged in a circle around the net.  
+2. Sticky spiral between spokes to detect movement.  
+3. Sensor in the center to track spoke vibrations.  
+4. Algorithm to calculate direction from vibration data.
+
+=== Q0395 ===
+1. Taut spokes arranged in a circle around the center.  
+2. Slack spiral between spokes to detect movement.  
+3. Sensors aligned to detect tremors in spokes.  
+4. Electronics system to determine direction from tremor data.
+
+=== Q0396 ===
+1. Taut spokes arranged in a circle around the center.  
+2. Object causes slight vibration in one spoke.  
+3. Electronics detect vibration and determine direction.  
+4. System sends signal to indicate the object’s direction.
+
+=== Q0397 ===
+1. Central sensor detects movement in all directions.  
+2. Spokes are tensioned and arranged in a circle.  
+3. Slack between spokes allows for movement detection.  
+4. Object's movement causes uneven tension in spokes.
+
+=== Q0398 ===
+1. Taut spokes arranged in a circle around the center.  
+2. Slack spiral between spokes to detect movement.  
+3. Central sensor measures tension changes in spokes.  
+4. Algorithm translates tension imbalances to direction.
+
+=== Q0399 ===
+1. A single sensor at the center detects movement and direction.  
+2. A rotating mirror system reflects light to track object position.  
+3. A motorized arm adjusts to point toward the detected direction.  
+4. A signal transmitter sends direction data to the guard station.
+
+=== Q0400 ===
+1. Central sensor detects movement in all directions.  
+2. Taut spokes form a circular framework.  
+3. Slack area between spokes indicates movement.  
+4. Guard device analyzes which spoke trembles first.
+
+=== Q0401 ===
+1. Taut spokes arranged in a spiral pattern around the net.  
+2. Sensors at the center to detect vibrations from movement.  
+3. Electronics box processes vibration data to determine direction.  
+4. Spokes are tensioned to amplify vibrations from specific directions.
+
+=== Q0402 ===
+1. Taut spokes arranged in a circle around the center.  
+2. Slack spiral between spokes to detect movement.  
+3. Sensor at the center to detect tremors in spokes.  
+4. System to determine direction based on which spoke trembles.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0403 ===
+A system uses a central point to detect movement direction by analyzing how forces affect different parts. When something moves, it causes uneven tension in connected elements, allowing the central device to determine the direction of movement. This works because the imbalance reveals the source's direction.
+
+=== Q0404 ===
+A system uses a central point to detect direction by analyzing how disturbances affect different parts. By observing which part moves more, the direction is determined. This works because the central point allows for precise detection of asymmetry in movement. (60 words)
+
+=== Q0405 ===
+A system uses a central point to detect movement direction by analyzing how disturbances affect different parts. By observing which part moves more, the direction is determined, leveraging structural design to isolate movement sources. This works because the central point captures directional cues from localized disturbances.

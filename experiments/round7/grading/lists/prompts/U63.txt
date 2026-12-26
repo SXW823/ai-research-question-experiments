@@ -1,0 +1,116 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U63
+
+SOURCE TEXT
+Try this. Look at the dot at the end of this line and do not move your eyes. You notice that somebody is standing beside the door, but not who it is. Whether he waves, yes. His face, no. Now you may look over. Only a spot as large as your thumbnail at arm's length do we see really sharply, all the rest is a rough sketch. You had never noticed that, had you? For as soon as something stirs in the sketch, the spot is already there.
+
+PROBLEM
+A guard robot must keep an eye on a wide square and be able to read name tags on it. Its computer can process only ten thousand image points at a time. If these are spread evenly over the entire square, no tag is legible. If they are concentrated on a small section, the robot misses everything else. More computing power and a second camera are ruled out. The camera can be turned quickly, and the distribution of the image points on the chip may be chosen freely.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: image points dense in a small central area and sparse/coarse over the wide rest; the coarse part detects movement or interesting things; then the camera turns quickly so that the dense center points there and reads the tag.
+
+FAILS IF
+More computing power, second camera; even distribution; sharp center with no wide coarse surroundings, or without turning toward the interesting place.
+
+KEY ELEMENTS
+1. dense image points in the center
+2. few image points over the wide surroundings
+3. turning the camera to the place
+4. movement noticed in the coarse area
+
+--- LISTS ---
+
+=== Q0511 ===
+1. Move camera rapidly to scan the entire square in quick succession.  
+2. Distribute image points dynamically to cover the square evenly.  
+3. Use a high-resolution sensor to capture detailed images of small areas.  
+4. Prioritize processing high-contrast areas to detect name tags clearly.
+
+=== Q0512 ===
+1. Focus spot at arm's length for sharp name tag reading.  
+2. Camera rapidly shifts to scan the entire square.  
+3. Image points concentrated in a small area for clarity.  
+4. Remaining area processed as a rough sketch for broader context.
+
+=== Q0513 ===
+1. Divide the square into small, evenly spaced regions.  
+2. Assign a focused cluster of image points to each region.  
+3. Rapidly switch the camera to the region with a tag in view.  
+4. Use a dynamic allocation system to adjust point distribution.
+
+=== Q0514 ===
+1. Move camera rapidly to scan different sections of the square.  
+2. Distribute image points dynamically across the square's area.  
+3. Use a focused spot for detailed reading when needed.  
+4. Adjust processing priority to highlight potential name tag areas.
+
+=== Q0515 ===
+1. Use a rotating camera to sweep across the square continuously.  
+2. Divide the square into smaller, manageable regions for focused scanning.  
+3. Allocate image processing resources dynamically to high-priority areas.  
+4. Implement a priority queue to handle urgent detections first.
+
+=== Q0516 ===
+1. Focus lens on a small section of the square to capture sharp details.  
+2. Use a movable camera to scan different areas of the square.  
+3. Adjust image processing to prioritize edges and text in the focused area.  
+4. Limit processing to the focused region to stay within the computer’s capacity.
+
+=== Q0517 ===
+1. Divide the square into smaller, evenly spaced sections.  
+2. Use a camera that can rapidly switch between sections.  
+3. Assign image points to each section based on priority.  
+4. Process image points in cycles to cover the entire area.
+
+=== Q0518 ===
+1. Divide the square into small, evenly spaced regions.  
+2. Use the camera to scan each region sequentially.  
+3. Adjust focus to sharp detail in each region.  
+4. Process only the region under focus at each moment.
+
+=== Q0519 ===
+1. Divide the square into ten thousand equal regions.  
+2. Assign one image point to each region for broad coverage.  
+3. Use a camera that can rapidly scan across the square.  
+4. Adjust the camera's focus to sharpness only when a region is being scanned.
+
+=== Q0520 ===
+1. Focus lens on a small area to highlight name tags.  
+2. Use a movable camera to scan the square quickly.  
+3. Distribute image points densely near name tag locations.  
+4. Adjust processing to prioritize areas with high density.
+
+=== Q0521 ===
+1. Use a rotating camera to scan the entire square continuously.  
+2. Divide the square into small, fixed regions for focused imaging.  
+3. Allocate image processing to each region sequentially.  
+4. Switch camera focus rapidly between regions to cover all areas.
+
+=== Q0522 ===
+1. Use a rotating camera to sweep across the square continuously.  
+2. Divide the square into small, evenly spaced regions for focused scanning.  
+3. Allocate image processing resources dynamically to high-priority regions.  
+4. Implement a priority queue to handle urgent areas first.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0523 ===
+The key mechanism involves focusing attention on a small area to detect details, while the rest remains blurred. This works because the brain prioritizes sharp focus, allowing critical details to be recognized even when most of the scene is a rough sketch.
+
+=== Q0524 ===
+The key mechanism involves focusing attention on a small area to detect details, while keeping the rest in a rough sketch. This works because human vision is sharply focused on a small spot, allowing critical details to be recognized despite the rest being less clear.
+
+=== Q0525 ===
+The key mechanism involves focusing attention on a small area to detect details, while the rest remains blurred. This works because the brain prioritizes sharp focus, allowing critical details to be recognized even when most of the scene is unclear.

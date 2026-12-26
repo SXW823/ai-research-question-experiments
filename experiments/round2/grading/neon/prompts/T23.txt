@@ -1,0 +1,103 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T23
+
+PROBLEM
+A grain-sized robot is to jump over a step that is fifty times its own height. Its tiny motor is far too weak for this: even at full power it can deliver only a hundredth of the power needed during the short push-off. A stronger motor or larger battery does not fit in, and explosives and compressed gas are forbidden. The robot has plenty of time between jumps, at least a minute.
+
+PASS REQUIRES
+The motor slowly tensions an elastic element (spring), a latch holds it, and releasing the latch delivers the stored energy in a very short time for the jump.
+
+FAILS IF
+Stronger motor/battery, explosive, gas, direct motor drive; spring with no holding/release idea.
+
+=== N376 ===
+How it works: The robot uses a series of elastic bands stretched across a platform to store potential energy. During push-off, the bands release energy to propel the robot over the step.  
+Why it works: The elastic bands store energy when stretched, and releasing them provides a force to lift the robot. The energy from the bands is sufficient to overcome the step with the robot's limited motor power.  
+How it meets the restrictions: No stronger motor or battery is needed. The system is safe, uses no explosives or compressed gas, and allows sufficient time for the robot to reset the bands.
+
+=== N377 ===
+How it works: The robot uses a series of tiny, elastic filaments that store energy like a spring. Before jumping, the filaments are compressed, storing potential energy. During the jump, the filaments rapidly release this energy, providing a powerful push-off.
+
+Why it works: The stored elastic energy from the filaments compensates for the weak motor. The filaments act as a mechanical energy amplifier, converting stored potential energy into kinetic energy for the jump.
+
+How it meets the restrictions: The system uses no explosives, compressed gas, or large batteries. The filaments are small and can be made from lightweight materials, fitting the size and power constraints. The robot has time to recharge the filaments between jumps.
+
+=== N378 ===
+How it works: The robot uses a spring-loaded mechanism, similar to a flea's leg, compressed by a weak motor. A latch holds the spring in place, and a tiny motor slowly releases the latch, allowing the spring to propel the robot upward.  
+Why it works: The spring stores energy during the compression phase, and the slow release of the latch ensures the stored energy is fully utilized in a short push-off, maximizing the jump height.  
+How it meets the restrictions: The weak motor only needs to compress the spring, not provide power during the jump. The spring and latch are small, allowing the robot to fit within size constraints, and the process is safe and non-explosive.
+
+=== N379 ===
+How it works: The robot uses a series of small, elastic filaments attached to its body. During push-off, the filaments compress and store energy, which is then released to propel the robot over the step.  
+Why it works: The elastic filaments store and release energy efficiently, allowing the robot to generate sufficient force with minimal power input.  
+How it meets the restrictions: It uses no explosives, compressed gas, or large batteries. The filaments are lightweight and fit within the robot's size, meeting all constraints.
+
+=== N380 ===
+How it works: The robot uses a spring-loaded mechanism, similar to a flea's leg, to store energy during a pre-jump phase. A weak motor compresses the spring, and a latch holds it in place. Once the motor stops, the latch releases, allowing the spring to propel the robot upward.
+
+Why it works: The spring stores potential energy during the pre-jump, which is converted to kinetic energy during the leap. This method amplifies the motor's power output through mechanical advantage.
+
+How it meets the restrictions: The spring and latch use no additional power, avoiding the need for a stronger motor. The one-minute window allows sufficient time to compress the spring and release it safely.
+
+=== N381 ===
+How it works: The robot uses a elastic membrane stretched across its back, pre-tensioned by a spring. Before jumping, the spring is compressed, storing energy. Upon release, the spring rapidly expands, launching the robot upward.
+
+Why it works: The elastic membrane stores potential energy when compressed, which is converted to kinetic energy during the jump. This method efficiently uses stored energy without requiring high-power motors.
+
+How it meets the restrictions: The spring and membrane are small, fitting within the robot's size. No high-power motor or explosive is needed, and the process occurs quickly enough for the robot to jump over the step.
+
+=== N382 ===
+How it works: The robot uses a series of elastic bands stretched across a platform to store potential energy. During push-off, the bands release energy to propel the robot over the step.  
+Why it works: The elastic bands store and release energy efficiently, allowing the robot to gain enough velocity without requiring high power.  
+How it works: The solution uses no external power source, avoids explosives, and fits within the robot's size, meeting all restrictions.
+
+=== N383 ===
+How it works: The robot uses a spring-loaded mechanism, similar to a flea's leg, where a small, weak motor compresses a rubbery pad (spring) and engages a latch. Once compressed, the latch is released, allowing the spring to rapidly propel the robot upward.
+
+Why it works: The spring stores potential energy during the compression phase, which is released in a short burst to generate the necessary force for the jump, compensating for the weak motor's limited power.
+
+How it meets the restrictions: The mechanism uses no explosives, compressed gas, or large batteries. The spring and latch system fits within the robot's size and allows sufficient time for compression and release before the next jump.
+
+=== N384 ===
+How it works: The robot uses a elastic band stretched across its body, storing potential energy. When released, the band rapidly contracts, propelling the robot upward.  
+Why it works: The elastic band stores energy when stretched and releases it quickly, providing a sudden burst of force similar to the flea's mechanism.  
+How it meets the restrictions: The band is small and lightweight, fitting within the robot’s size. It doesn’t require extra power, avoids explosives, and works within the time limit for multiple jumps.
+
+=== N385 ===
+How it works: The robot uses a series of elastic filaments attached to its feet, pre-stretched and stored with potential energy. Upon jump-off, the filaments release energy in a controlled manner, providing a gradual and sustained force over time.  
+Why it works: The gradual force allows the robot to accumulate enough momentum over the minute preparation period, overcoming the step without needing high power.  
+How it meets the restrictions: No stronger motor or explosives are needed; the solution is mechanical, uses no batteries, and fits within the robot's size.
+
+=== N386 ===
+How it works: The robot uses a series of small, elastic filaments attached to its feet. These filaments store energy during the approach and release it during the push-off to amplify the force.  
+Why it works: The stored elastic energy from the filaments provides an additional force boost, allowing the robot to generate enough power to jump over the step without increasing motor power or size.  
+How it meets the restrictions: The solution uses no explosives, compressed gas, or larger batteries. It relies on elastic deformation, which is safe and fits within the robot’s size.
+
+=== N387 ===
+How it works: The robot uses a series of controlled, sequential muscle-like actuators to build up momentum over time. Each actuator contracts slowly, storing energy in elastic filaments, similar to a flea's jump.
+
+Why it works: By spreading the force over minutes, the robot can accumulate enough energy to generate the required power for the jump, using the same principle as the flea's pre-leap muscle tension.
+
+How it meets the restrictions: It avoids high-power components, uses no explosives or gas, and fits within the robot's size, as energy is stored incrementally and released in a controlled manner.
+
+=== N388 ===
+How it works: The robot uses a series of elastic filaments stretched between its feet and the ground. Before jumping, it compresses these filaments to store energy.  
+Why it works: The stored elastic potential energy is released during the jump, providing the necessary force to overcome the step.  
+How it meets the restrictions: No external power source or explosive is used. The motor only needs to compress the filaments, requiring minimal power. The design allows for sufficient time between jumps to reset the system.
+
+=== N389 ===
+How it works: The robot uses a series of elastic filaments stretched across its legs, storing potential energy. Before jumping, it releases this energy in a controlled burst to generate enough force.  
+Why it works: The stored elastic energy provides a powerful, rapid push-off without requiring high power output. The controlled release mimics the flea's mechanism, using stored energy efficiently.  
+How it meets the restrictions: No external power source or explosive materials are used. The design is compact, allowing for a minute of preparation time to stretch the filaments.
+
+=== N390 ===
+How it works: The robot uses a series of tiny, controlled movements to build up momentum through sequential muscle-like contractions, similar to the flea's leap.  
+Why it works: These contractions create a cumulative effect, allowing the robot to generate enough force over time to overcome the step, as seen in the flea's use of a slow muscle and a hook.  
+How it meets the restrictions: It avoids needing a strong motor or explosive materials, using only the robot's own mechanisms and sufficient time to prepare for the jump.

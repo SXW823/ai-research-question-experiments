@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U67
+
+SOURCE TEXT
+Guided tour through the throat, please keep your hands inside the car. On your left you see the carpet. It is wet and sticky, and whatever flies in with the air gets stuck on it: soot, pollen, a small fly. Now feel how the car moves by itself. Under the carpet, millions of tiny brushes beat in time and push it upward, about a centimeter a minute. New carpet is made below without a pause. At the top we all get swallowed. Exit through the stomach.
+
+PROBLEM
+An air duct leads to a clean room. Dust of all sizes should stick to its walls and not come loose again. A sticky coating works well, but after two weeks it is covered with dust, and nothing more sticks. The duct may not be opened, and filter mats, which would hinder the air, water sprays and electric fields are ruled out. A thick, sticky, harmless liquid and small quiet drives inside the wall are available.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the sticky layer on the walls is kept moving slowly (by belt, small brushes, gravity/drives) and carries the caught dust away to a collecting point outside the airflow; fresh sticky liquid is constantly supplied at the other end, so the surface always stays sticky.
+
+FAILS IF
+Fixed coating, replaced by hand; filter mat; water spray; electric field; moving without removal of the dust or without fresh sticky surface.
+
+KEY ELEMENTS
+1. continuous supply of fresh sticky liquid
+2. dust carried to a collecting point
+3. small drives in the wall moving the layer
+
+--- LISTS ---
+
+=== Q0196 ===
+1. Install a sticky coating inside the duct walls to trap dust particles.  
+2. Use a thick, harmless liquid to maintain the sticky surface over time.  
+3. Employ small quiet drives to continuously clean the coated walls.  
+4. Ensure the system operates without opening the duct or using filters or sprays.
+
+=== Q0197 ===
+1. Apply a thick, sticky coating inside the duct walls.  
+2. Install small quiet drives to agitate the coating regularly.  
+3. Use a harmless liquid to enhance the coating's adhesion.  
+4. Schedule periodic agitation to prevent dust from accumulating.
+
+=== Q0198 ===
+1. Install a sticky coating inside the duct walls to trap dust particles.  
+2. Use a thick, harmless liquid to maintain the sticky surface over time.  
+3. Employ small quiet drives to continuously clean the coated walls.  
+4. Ensure the system operates without opening the duct or using filters or sprays.
+
+=== Q0199 ===
+1. Apply a thick, sticky coating to the duct walls.  
+2. Install small quiet drives to shake off accumulated dust.  
+3. Use a sticky, harmless liquid to enhance dust adhesion.  
+4. Schedule regular intervals for drive activation to maintain cleanliness.
+
+=== Q0200 ===
+1. Apply thick, sticky liquid to duct walls to create a durable adhesive layer.  
+2. Use quiet drives to continuously spread the liquid evenly along the duct interior.  
+3. Install sensors to monitor dust accumulation and trigger liquid replenishment.  
+4. Ensure the liquid remains non-conductive to avoid electrical interference.
+
+=== Q0201 ===
+1. Sticky coating applied to duct walls to trap dust particles.  
+2. Continuous renewal system to replace worn-out coating layers.  
+3. Mechanism to push fresh coating material onto duct surfaces.  
+4. Design to prevent dust from becoming airborne once trapped.
+
+=== Q0202 ===
+1. Apply sticky coating to duct walls to trap dust particles.  
+2. Install small quiet drives to periodically clean the coating.  
+3. Use thick, sticky liquid to reinforce dust-trapping ability.  
+4. Ensure duct remains sealed to prevent dust from entering.
+
+=== Q0203 ===
+1. Apply a long-lasting, sticky, harmless liquid coating inside the duct.  
+2. Install microbrushes to continuously sweep dust into the coating.  
+3. Use a quiet, low-power motor to drive the microbrushes continuously.  
+4. Ensure the coating remains intact by avoiding moisture and physical disturbance.
+
+=== Q0204 ===
+1. Install a sticky coating inside the duct walls to trap dust particles.  
+2. Use a thick, harmless liquid to maintain the sticky surface over time.  
+3. Employ small, quiet drives to continuously clean the coated walls.  
+4. Ensure the duct remains sealed to prevent dust from escaping or entering.
+
+=== Q0205 ===
+1. Apply thick, sticky liquid to duct walls to trap dust.  
+2. Use quiet drives to continuously spread the liquid along walls.  
+3. Ensure liquid forms a continuous, sticky coating without gaps.  
+4. Avoid any actions that would disrupt the sticky layer or allow dust to escape.
+
+=== Q0206 ===
+1. Apply a thick, sticky liquid to the duct walls.  
+2. Use quiet mechanisms to reinforce the coating.  
+3. Ensure the liquid forms a continuous, sticky layer.  
+4. Prevent dust from becoming airborne by trapping it.
+
+=== Q0207 ===
+1. Sticky coating applied to duct walls to trap dust particles.  
+2. Mechanism to replace coating periodically without opening duct.  
+3. System that pushes new coating material into duct from inside.  
+4. Design prevents dust from becoming loose once coated.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0208 ===
+A system uses a sticky coating to trap dust, preventing it from escaping. The coating remains effective initially but becomes overwhelmed over time. To address this, a mechanism is introduced to continuously replace the coating, ensuring dust remains adhered and the system remains clean.
+
+=== Q0209 ===
+A system uses a sticky coating to trap dust, preventing it from becoming airborne. The coating remains effective initially but becomes overwhelmed over time. To address this, a mechanism is introduced to continuously renew the coating, ensuring dust sticks permanently. This works by maintaining a consistent, sticky surface that traps particles without requiring external intervention.
+
+=== Q0210 ===
+A system uses a sticky coating to trap dust, preventing it from becoming airborne. The coating remains effective initially but becomes overwhelmed over time. To address this, a thick, sticky liquid and quiet mechanisms are used to continuously reinforce the coating, ensuring dust sticks permanently.

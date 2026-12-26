@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U49
+
+PROBLEM
+Meadows behind a dike collect rain water every winter. They lie higher than the sea at low tide, but lower than the sea at high tide. A simple open pipe through the dike lets sea water in twice a day. Pumps, electricity, windmills, and people who open and close something are ruled out. The solution should also work at night and during storms, for decades, with as little as possible that can wear out.
+
+PASS CRITERIA
+Required: put a flap/one-way valve on the pipe through the dike (sea side) that opens by the pressure of water from inside at low tide and is pushed shut by the higher sea water at high tide; no drive needed.
+
+FAILS IF
+Pumps, electricity, people; open pipe; gate opened by a motor or time switch; flap that opens in the wrong direction.
+
+=== Q949 ===
+How it works: A hinged flap is installed at the base of the dike, opening automatically at low tide to allow rainwater to flow into the meadow. At high tide, the flap closes tightly, preventing seawater from entering.  
+Why it works: The flap's design allows it to open when water levels drop (low tide) and close when levels rise (high tide), mimicking the doorway metaphor.  
+How it meets the restrictions: No electricity, pumps, or mechanical systems are needed. The flap is simple, durable, and functions reliably over time, even during storms and at night.
+
+=== Q950 ===
+How it works: A hinged flap is installed at the base of the dike, opening automatically at low tide to allow rainwater to flow into the meadow. At high tide, the flap closes tightly, preventing seawater from entering.  
+Why it works: The flap's design allows it to open when water levels drop (low tide) and close when levels rise (high tide), mimicking the natural movement of the sea.  
+How it meets the restrictions: No electricity, pumps, or mechanical systems are needed. The flap is simple, durable, and functions reliably through storms and night, lasting for decades with minimal maintenance.
+
+=== Q951 ===
+How it works: A hinged flap on the sea side of the dike opens automatically at low tide, allowing rain water from the meadows to flow through a pipe into the sea. At high tide, the flap is pressed shut by the sea pressure, preventing seawater from entering.  
+Why it works: The flap mechanism uses the natural tide cycle to control water flow, leveraging the difference in sea level to open and close without mechanical assistance.  
+How it meets the restrictions: It requires no power, no maintenance, and works continuously through storms and nights, lasting decades with minimal wear.
+
+=== Q952 ===
+How it works: A series of small, strategically placed openings in the dike allow seawater to flow in and out with the tide.  
+Why it works: The openings act as natural siphons, using the difference in water levels between high and low tide to move water in and out without external power.  
+How it meets the restrictions: No pumps, electricity, or mechanical parts are needed. The system is self-sustaining, durable, and functions day and night, even during storms.
+
+=== Q953 ===
+How it works: A series of small, evenly spaced pipes are installed through the dike, allowing water to flow in and out with the tide.  
+Why it works: The pipes act like the "curtain of skin" in the metaphor, opening with the low tide to let water in and closing with high tide to prevent water from entering.  
+How it works: The pipes are designed to function without power, relying on natural tidal forces. They are durable and require minimal maintenance, working effectively through storms and at night.
+
+=== Q954 ===
+How it works: A pipe is installed through the dike, allowing seawater to flow in during high tide and out during low tide via the natural siphoning effect.  
+Why it works: The pipe creates a siphon during high tide, drawing water through the dike and out during low tide, using gravity and tidal forces.  
+How it meets the restrictions: No electricity, pumps, or mechanical parts are needed. It operates automatically with natural tides, works night and stormy conditions, and requires minimal maintenance over decades.
+
+=== Q955 ===
+How it works: A hinged flap is installed at the base of the dike, opening automatically at low tide to allow rainwater to flow into the meadow. At high tide, the flap closes tightly, preventing seawater from entering.  
+Why it works: The flap's design allows it to open when water pressure is low (low tide) and close when pressure is high (high tide), mimicking the doorway metaphor.  
+How it meets the restrictions: No mechanical parts, no power source, and no moving components, ensuring durability and operation through storms and nights for decades.
+
+=== Q956 ===
+How it works: A hinged flap on the sea side of the dike opens when the tide is low, allowing rainwater from the meadows to flow through a pipe into the sea. At high tide, the flap is pressed shut by the sea water, preventing backflow.  
+Why it works: The flap uses the natural tide to control water flow, leveraging the difference in water levels between high and low tide.  
+How it meets the restrictions: No pumps, electricity, or manual intervention are needed. The flap and pipe are simple, durable, and function reliably over decades with minimal maintenance.
+
+=== Q957 ===
+How it works: A series of open channels and sluice gates are built along the dike, allowing seawater to flow in and out with the tide.  
+Why it works: The natural tide cycle creates a siphoning effect, drawing water in during high tide and expelling it during low tide.  
+How it meets the restrictions: No mechanical parts, no electricity, no pumps. It operates automatically with the tide, working day and night, and is durable over decades.
+
+=== Q958 ===
+How it works: A series of openings in the dike allow seawater to flow in and out with the tide.  
+Why it works: The dike's openings act as natural siphons, using the tide's rise and fall to move water in and out without mechanical assistance.  
+How it meets the restrictions: No pumps, electricity, or moving parts. It works continuously, including at night and during storms, and is durable over decades.
+
+=== Q959 ===
+How it works: A pipe is installed through the dike, allowing seawater to flow in during high tide and out during low tide via siphonic action.  
+Why it works: The natural siphon effect creates a continuous flow without external power, using the difference in water levels between high and low tide.  
+How it works: The pipe operates passively, relying on tidal forces, requiring no electricity, pumps, or mechanical parts, and is durable for decades.
+
+=== Q960 ===
+How it works: A hinged flap on the sea side of the dike opens when the tide is low, allowing rainwater from the meadows to flow out through a pipe through the dike. At high tide, the flap is pressed shut by the sea pressure.  
+Why it works: The flap acts like the curtain in the surgeon's analogy, opening only when the pressure (low tide) is on the meadow side, letting water escape. High tide pressure closes it, preventing seawater from entering.  
+How it meets the restrictions: No moving parts, no electricity or pumps. It works at all times, including night and storms, and is durable for decades.

@@ -1,0 +1,170 @@
+R01	Through one shared cable, a master computer commands the ink valves of eight print units 1000 times per second. With the added units the cable is saturated and colors flicker. Targets for color density change only a few times an hour, and each unit has its own density sensor. Which design change best addresses this problem?
+  A. Let the master send valve positions at every moment, and let each unit operate its own ink motor.
+  B. Let the master send density targets when a job changes, and let each unit operate its own ink valve.
+  C. Let denser ink open its valve further, so that colors reach full strength faster by reinforcing themselves.
+  D. Lay a second cable that can carry all the valve commands alone if the first cable is cut.
+R02	During a power cut in a village, a railway crossing barrier remained up as trains went by. Its single motor, which is undamaged, runs on mains electricity. Such cuts happen several times a year, sometimes for hours. Moving the barrier takes little energy. Which design change best addresses this problem?
+  A. Let barrier movement feed extra current to its own motor, so that lowering becomes faster as it proceeds.
+  B. Add a battery large enough to raise and lower the barrier through several hours of operation.
+  C. Fix the total power for the crossing and divide it between lamps and barrier, one gaining what the other loses.
+  D. Add a second motor strong enough to raise and lower the barrier through several hours of operation.
+R03	A telescope dome is closed by one motor when rain begins. The rain sensor and controller have never failed. The motor has jammed twice, both times exposing the mirror to rain. The dome's shutter could also slide shut under its own weight if it were released from the motor. Which design change best addresses this problem?
+  A. Measure shutter position and adjust motor current so that the remaining opening shrinks steadily to zero.
+  B. Add a second rain sensor that signals the motor early and lets it close the shutter by itself.
+  C. Add a clutch that releases the shutter from the motor and lets it slide shut by itself.
+  D. Have the observatory manager set nightly goals and let each dome decide its own opening schedule.
+R04	A smart building has 300 rooms. The building manager's software opens and closes each radiator valve itself, based on energy prices, and ignores that sun, people and windows alter each room within minutes. Occupants complain, but the price strategy saves money. Each valve has a small thermostat chip that is not in use. Which design change best addresses this problem?
+  A. Let warmer rooms open their valves wider, so that a room which begins to warm heats up ever faster.
+  B. Fix the building's total heat and divide it among rooms, one room gaining what the other rooms lose.
+  C. Let the software set each valve's opening target, and let the valve chip hold the valve at that target.
+  D. Let the software set each room's temperature target, and let the valve chip hold the room at that target.
+R05	Three container cranes each choose their own next job, always the closest container. Each crane moves quickly and precisely. Yet ships leave late, since cranes often fetch containers that are not needed for hours. Only the harbor office knows the ship schedule. It has no knowledge of crane swing or rope dynamics. Which design change best addresses this problem?
+  A. Let cranes hold each other back in proportion to their activity, until just one of the cranes is working.
+  B. Let the office give each crane its number of moves per hour, and let the crane choose its next container.
+  C. Let the office give each crane its next container and deadline, and let the crane control its own motion.
+  D. Fix the total number of crane hours and split them by ship, one ship gaining what the others lose.
+R06	A data center needs the full flow of its four cooling pumps, each running at maximum speed and supplying a quarter. If one pump stops, the servers overheat before a technician can come. The remaining pumps keep regulating their flow precisely. Which design change best addresses this problem?
+  A. Add a standby pump of half that size, so that it starts when any of the four stops.
+  B. Add a fifth pump of the same size, so that any four of the five supply the full flow.
+  C. Keep total flow fixed and steer it between server rows, so that hot rows gain what cool rows lose.
+  D. Measure server temperature and raise the speed of the pumps when it climbs, lowering it when it drops.
+R07	A chemical reactor is shut down by software in the same controller that runs normal temperature regulation. In an incident, a software crash froze the controller: regulation stopped, and the shutdown never triggered. Before the crash, regulation was accurate and stable. Which design change best addresses this problem?
+  A. Measure reactor temperature more often and adjust the cooling valve against every deviation from the set point.
+  B. Add a hard-wired trip with its own temperature sensor that can shut down the reactor by itself.
+  C. Add a second shutdown routine with its own temperature sensor that can shut down the reactor by itself.
+  D. Let regulation and shutdown routines block each other, so that only the more urgent one is ever active.
+R08	A mountain cable car is slowed by one disc brake on the drive wheel. The drive wheel is linked to the cable by a gearbox. Engineers worry about a gearbox fracture, because the cabin would then run free. Brake force is ample and brake control has been precise in all tests. Which design change best addresses this problem?
+  A. Fix the total braking force and divide it between uphill and downhill cabins, one gaining what the other loses.
+  B. Let two brakes release each other in proportion to their own force, until one of them does all the work.
+  C. Add a second brake that grips the cable itself and is strong enough to stop the cabin alone.
+  D. Add a second brake that grips the drive wheel and is strong enough to stop the cabin alone.
+R09	Every five minutes an operator sets the output of 60 small generators and does well at running cheap units most. When a factory starts, frequency deviates within seconds. Letting every generator run as it likes has been suggested, but the cost advantage would be lost. Which design change best addresses this problem?
+  A. Let the operator set each unit's base output, and let the unit react to frequency around that value.
+  B. Let the operator set each unit's exact output, and let the unit hold that value against every change.
+  C. Build a second control room that can direct all 60 generators if the first control room fails.
+  D. Let each generator push down the output of the others as its own grows, until one supplies the grid.
+R10	Once per orbit, ground staff send every satellite of an imaging swarm a list of single thruster firings. Between contacts, small disturbances go uncorrected and the formation degrades. The staff know which formation the next image needs, and satellites are able to sense their neighbors. Which design change best addresses this problem?
+  A. Have staff send a fuel limit once per orbit, and let each satellite fire its thrusters to choose its place.
+  B. Let each satellite push its neighbors out of position by its own thrust, until one satellite holds the center.
+  C. Fix the total fuel of the swarm and assign it by satellite, one gaining firings that the others give up.
+  D. Have staff send the desired formation once per orbit, and let each satellite fire its thrusters to hold its place.
+R11	In emergencies a single hydraulic unit turns the blades of an offshore turbine out of the wind. It performs correctly until it fails, always without warning, and technicians can visit only twice a year. In a storm last winter it failed and the rotor oversped. Which design change best addresses this problem?
+  A. Measure rotor speed continuously and turn the blades slightly outward whenever it exceeds the target speed.
+  B. Add a second hydraulic cylinder on the same oil supply that can feather all three blades by itself.
+  C. Add an electric pitch drive with its own battery that can feather all three blades by itself.
+  D. Let rising rotor speed twist the blades so that they catch more wind and the rotor speeds up further.
+R12	During pouring, one hydraulic cylinder holds a ladle in a steel mill. The cylinder is oversized and well regulated, yet a burst hose would remove all pressure and drop the ladle. On offer are a check valve from one firm and a mechanical locking pawl from another. Which design change best addresses this problem?
+  A. Fit a locking pawl on the ladle frame that is strong enough to carry the full ladle.
+  B. Let downward motion open the supply valve further, so that the ladle moves faster the more it has moved.
+  C. Fit a second cylinder on the supply hose that is strong enough to carry the full ladle.
+  D. Have the melt shop set a pouring goal and let each ladle station manage its own tilt and speed.
+R13	A satellite points its antenna using three reaction wheels, one per axis. After four years, bearing wear is expected to stop one of the wheels at random, and then one axis is lost. Launch mass allows one more wheel, mounted in any orientation. Pointing accuracy is excellent while all wheels run. Which design change best addresses this problem?
+  A. Mount the extra wheel parallel to the busiest axis, so that it can replace a stopped wheel.
+  B. Mount the extra wheel at an angle to all three axes, so that it can replace a stopped wheel.
+  C. Have ground control set daily pointing goals and let the satellite arrange its own wheel motions.
+  D. Compare antenna angle with its target and turn the wheels so as to shrink the difference at every moment.
+R14	A hexapod robot walks over rubble. A central brain computes the exact angle of all 18 joints for each step from a map. The map is coarse, and feet often land on stones that are not in it, so the robot stumbles. Direction and speed chosen by the brain are good. Each leg has contact sensors. Which design change best addresses this problem?
+  A. Let the brain set direction and step rhythm, and let each leg adapt its joint angles to the ground.
+  B. Compare the robot's place on the map with its goal and turn the body so as to reduce the distance.
+  C. Let the brain set all the joint angles, and let each leg adapt its motor currents to reach them.
+  D. Let each leg hold back all other legs in proportion to its load, until a single leg carries the motion.
+R15	For each field, a combine harvester's assistant fixes the header height, drum speed and fan speed. It judges correctly whether speed or grain quality matters more. Inside the field, however, bumps and moisture vary from second to second and grain is lost. Which design change best addresses this problem?
+  A. Let the assistant set goals for loss and quality, and let each unit adjust its height or speed to meet them.
+  B. Let the assistant set the height and speed for each field, and let each unit adjust its motor to hold them.
+  C. Measure the harvester's distance from the row and steer the wheels so as to reduce the deviation.
+  D. Fix total engine power and divide it among drum, fan and header, one gaining what the others lose.
+R16	The wheel commands of 200 warehouse robots are all computed 50 times a second by a central computer. With the larger fleet, messages arrive late and robots avoid obstacles too slowly. The center's traffic planning is good, and every robot carries a capable processor. Which design change best addresses this problem?
+  A. Let robots that move faster be sent more commands, so that quick robots become quicker still over time.
+  B. Measure message delay in the network and slow the whole fleet when it rises, speeding up when it falls.
+  C. Let the center send each robot its speed limit, and let the robot work out its route and wheel motion.
+  D. Let the center send each robot its route and deadline, and let the robot work out its wheel motion.
+R17	The controller of an elevator knows the cabin position solely by counting motor turns. Whenever an electrical glitch erases the counter, the cabin has to creep down to the ground floor. Only counter electronics are vulnerable. Normal service should continue after a glitch. Which design change best addresses this problem?
+  A. Add a second counter in the same electronics, so that position can be read from either of them.
+  B. Let every counted turn raise motor speed, so that the cabin gains speed in proportion to its own motion.
+  C. Add coded marks in the shaft with their own sensor, so that position can be read at any time.
+  D. Have a building controller assign floors to each cabin and let each cabin plan its own speed profile.
+R18	Every zone of an airport baggage belt has one roller motor. A motor fails at random about once a week, and because bags cannot skip a zone, the entire line stops. Speed is well regulated. Rollers in adjacent zones are close enough to be joined by a drive belt. Which design change best addresses this problem?
+  A. Let each zone slow the neighboring zones in proportion to its own speed, until one zone alone is running.
+  B. Let bag motion increase motor current, so that a moving bag is driven faster and faster along the line.
+  C. Link neighboring zones by belt and choose motors that can each move the rollers of one zone.
+  D. Link neighboring zones by belt and choose motors that can each move the rollers of two zones.
+R19	A port crane's position is found by satellite navigation. When the crane works beside tall ships, the signal is blocked for minutes and it must stop. In open sky the accuracy is excellent. A second identical satellite receiver was tried on the same mast and lost signal at the same moments. Which design change best addresses this problem?
+  A. Fix the total number of crane moves and divide them between ships, one ship gaining what another loses.
+  B. Add a third receiver and a taller mast, from which the crane can work out its position at any time.
+  C. Add wheel encoders and rail markers, from which the crane can work out its position at any time.
+  D. Compare crane position with the target and drive the wheels so as to reduce the remaining distance.
+R20	Forty automated carts in a maintenance shop receive each turn and stop from a dispatcher program. If a corridor is blocked they wait minutes while every instruction is rewritten. The program is excellent at deciding which part goes where first. The carts themselves can see obstacles. Which design change best addresses this problem?
+  A. Let every delivery bring a cart further deliveries, so that busy carts become busier as the day goes on.
+  B. Let each cart block nearby carts in proportion to its own speed, until only the fastest keeps moving.
+  C. Let the dispatcher assign turns and stops, and let each cart find its own speed between them.
+  D. Let the dispatcher assign parts and destinations, and let each cart find its own turns and stops.
+R21	In an electric bus, the driver assistant decides torque for all four wheels directly from the traffic situation, ten times a second. On ice, a wheel starts spinning within 20 milliseconds, long before the assistant's next decision. Its judgment of how strongly the bus should accelerate is sound. Which design change best addresses this problem?
+  A. Let wheel spin add torque to the same wheel, so that a spinning wheel clears the ice by spinning faster.
+  B. Fit a second motor at each wheel that can drive it fully if the first motor burns out.
+  C. Let the assistant request a torque for each wheel, and let a fast unit at each wheel deliver it exactly.
+  D. Let the assistant request a total acceleration, and let a fast unit at each wheel find a torque without spin.
+R22	The five stands of a rolling mill each have a fast controller that holds the roll gap perfectly at a value entered years ago. For the old steel grade the final thickness is right, but a new grade needs another split of reduction among the stands and comes out wrong. Which design change best addresses this problem?
+  A. Add a sixth stand that can take over the work of any one stand that breaks down.
+  B. Add a coordinator that gives each stand a speed limit for the grade and leaves gap targets to the stand.
+  C. Give each stand a faster gap sensor and correct the rolls more strongly for each deviation from its typed value.
+  D. Add a coordinator that gives each stand a gap target for the grade and leaves gap control to the stand.
+R23	A tugboat has one diesel generator for its winch and its bow thruster. In harbor maneuvers, both demand full power and the generator stalls. The captain needs thrust when turning and winch pull when towing, seldom both at once. The generator cannot be enlarged, and both machines must stay partly available at all times. Which design change best addresses this problem?
+  A. Share generator power by the current maneuver, moving part of the winch's share to the thruster while turning.
+  B. Share generator power by the current maneuver, moving part of the thruster's share to the winch while turning.
+  C. Let winch and thruster each cut the other in proportion to its own power, until one is fully off.
+  D. Let thruster load raise the thruster's own power demand, so that its thrust builds up faster and faster.
+R24	A surgical robot reads each joint angle from two encoders. Both encoders are mounted on the same small circuit board, powered by one regulator. During an operation the regulator failed and both readings vanished together. The robot must keep working safely through any single electrical fault. Which design change best addresses this problem?
+  A. Let a surgical planner set motion limits for each joint and leave each joint to follow its own path.
+  B. Give both encoders finer resolution and shielding, so that either encoder alone can report the angle.
+  C. Let each encoder suppress the signal of the other, so that only the stronger of the two readings is used.
+  D. Give one encoder its own board and regulator, so that either encoder alone can report the angle.
+R25	Engineers raised a chemical plant's profit by letting a slow, price-aware optimizer write the positions of twelve valves directly, bypassing the fast controller at each valve. Calm days are now more profitable, but any pressure disturbance passes through the plant uncorrected for ten minutes. Which design change best addresses this problem?
+  A. Let the optimizer set pressure and flow targets, and let the fast controllers move the valves to hold them.
+  B. Install a second optimizer that can write all twelve positions if the first optimizer goes down.
+  C. Fix the total flow through the twelve valves, so that opening one of them closes the others by as much.
+  D. Let the optimizer set valve position targets, and let the fast controllers move the valves to hold them.
+R26	One program computes the six motor currents of a polishing robot 100 times per second. Joint vibration can only be rejected at about 5000 updates per second, but the path planning inside the program is too heavy to run any faster. Which design change best addresses this problem?
+  A. Let the planner issue joint current targets, and let fast joint units adjust the voltages to meet them.
+  B. Let the planner issue joint position targets, and let fast joint units adjust the currents to meet them.
+  C. Let each joint reduce the current of the other joints as its own rises, until one joint does the motion.
+  D. Run the same program on a second computer that can take over all six axes if the first one crashes.
+R27	Either of two fans, both installed at one end of a tunnel, can clear the smoke alone. According to simulations, a vehicle fire at that end would destroy them both. Fire may break out anywhere. At the other end there are power, a duct and free space. Which design change best addresses this problem?
+  A. Measure smoke density and raise fan speed when it climbs, lowering it again once the air becomes clear.
+  B. Move one of the fans to the far portal and keep it able to clear the smoke alone.
+  C. Add one more fan at the present portal and keep it able to clear the smoke alone.
+  D. Let hot smoke drive the fans harder, so that more air feeds the fire and the flow grows by itself.
+R28	An active car suspension has one computer that sets damper force at each wheel from a comfort model, 20 times per second. Potholes load a wheel for only 10 milliseconds. The comfort model correctly decides whether a ride should be soft or firm. Local chips at the dampers could react in 1 millisecond. Which design change best addresses this problem?
+  A. Fit a second damper at each wheel that can carry the full load if the first one leaks.
+  B. Let the comfort model set how much force each wheel should get, and let damper chips hold that force.
+  C. Measure seat vibration over the trip and reduce the car's speed when it is high, raising it when low.
+  D. Let the comfort model set how soft each wheel should be, and let damper chips vary the force accordingly.
+R29	A deep-sea vehicle releases its ballast to surface in an emergency. An electromagnet holds the ballast and lets go when a command is sent by the main computer. In one test the computer flooded, but the vehicle's battery stayed alive, so the magnet kept holding. Crew safety depends on release. Which design change best addresses this problem?
+  A. Fix the total ballast and shift it between bow and stern, one end gaining what the other end loses.
+  B. Add a corroding link that drops the ballast by itself after a fixed number of hours under water.
+  C. Have the mother ship set depth goals and let the vehicle manage its own ballast and thrusters.
+  D. Add a second battery that powers the ballast magnet by itself for a fixed number of hours under water.
+R30	Every one of a city's ten water towers has a pump controller that holds its level constant with great precision. In the evening, though, the pumps all start at once and overload the grid, as none of them knows the state of the whole city. Any level from 60 to 90 percent is safe. Which design change best addresses this problem?
+  A. Add a city scheduler that sets each tower's level target by the hour and leaves pumping to the tower.
+  B. Give every tower a finer level sensor and correct its pump more strongly for each small deviation.
+  C. Fix the total water stored and move it among towers, so that one tower gains what the others lose.
+  D. Add a city scheduler that sets one constant level target for all and leaves pumping to the tower.
+R31	A pacemaker-testing rig senses pulses through one thin lead that flexes with every beat. After millions of cycles, leads crack without warning, and the test must be restarted from zero. Signal quality is perfect until the crack. The device under test offers two separate sensing ports. Which design change best addresses this problem?
+  A. Run a second lead to the other port, so that the pulses can also be read from there.
+  B. Have a test manager set the beat program and let each rig arrange its own sensing and logging.
+  C. Let each sensing port mute the other in proportion to its signal, so that only the stronger port is heard.
+  D. Run a thicker lead to the present port, so that the pulses can always be read from there.
+R32	Four swiveling thrusters on a small underwater vehicle can each cancel a sideways push. When a current hits, all four local controllers respond at once, and the total thrust overshoots badly. Any one thruster is strong enough. The best one is the one facing the current, whose flow sensor reads highest. No central unit exists. Which design change best addresses this problem?
+  A. Add a fifth thruster with its own battery that can cancel the push if any of the four fails.
+  B. Let each controller send a signal that holds the others back, stronger the lower its own flow reading.
+  C. Let each controller send a signal that holds the others back, stronger the higher its own flow reading.
+  D. Let each thruster's own thrust raise its flow reading, so that its response keeps building up by itself.
+R33	A prosthetic hand is run by signals from the user's muscles. The user must consciously control the force of every finger all the time, which is exhausting, and eggs get broken. Users have no trouble signaling which kind of grasp they want. Fingertips contain force sensors that are not yet used. Which design change best addresses this problem?
+  A. Let the user choose the force of each finger, and let finger circuits adjust each motor to realize it.
+  B. Let the user choose the grasp and firmness, and let finger circuits adjust each force to realize it.
+  C. Measure the user's fatigue and lower the hand's motor speed when it rises, raising it when it falls.
+  D. Let finger force increase the muscle signal gain, so that each grip tightens itself more and more.
+R34	A hospital oxygen monitor uses the median of three sensors, all of the same model and all switched on the same day. A firmware fault causes this model to read too high after 497 days of operation. Otherwise the monitor has proved reliable. Which design change best addresses this problem?
+  A. Replace two of the sensors by models from other makers and keep using the median of three.
+  B. Fix the total oxygen supply and divide it among wards, one ward gaining what the others give up.
+  C. Replace two of the sensors by new units of this model and keep using the median of three.
+  D. Let each sensor lower the output of the others by its own reading, so that the highest reading prevails.

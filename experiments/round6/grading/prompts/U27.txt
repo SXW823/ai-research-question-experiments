@@ -1,0 +1,94 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U27
+
+PROBLEM
+A small underwater device is to catch single tiny shrimps that dart away within a hundredth of a second when anything approaches. The pump of the device is very weak and needs half an hour to move a spoonful of water. Nets, poison, light and fast motors are ruled out. A chamber with springy walls and a small door can be built, and the device may wait as long as it likes.
+
+PASS CRITERIA
+Required: the weak pump slowly removes water from the closed chamber, so that its springy walls are pulled in/underpressure is stored; when a shrimp touches or triggers a sensor at the door, the door opens suddenly; water rushes in and pulls the shrimp along; the door closes, and the cycle starts again (closing required, reset optional).
+
+FAILS IF
+Pump that sucks directly at the moment of capture; nets, light, poison; chasing the shrimp; door that opens without stored underpressure.
+
+=== Q937 ===
+How it works: A chamber with springy walls and a small door is filled with water. A weak pump slowly creates underpressure. When a shrimp enters, the sudden inflow carries it toward the door. The trigger at the door opens it, releasing the shrimp into the chamber.  
+Why it works: The springy walls collapse slightly, creating a vacuum that traps the shrimp. The door opens suddenly, releasing it into the chamber where it is held until retrieved.  
+How it meets the restrictions: No nets, poison, light, or fast motors are used. The weak pump operates slowly, and the device can wait indefinitely.
+
+=== Q938 ===
+How it works: A chamber with springy walls and a small door is filled with water. The weak pump slowly creates underpressure, drawing water out through the walls. When a shrimp touches the door's trigger, the door opens, allowing water and the shrimp to rush back in. The springy walls quickly restore the chamber's shape, trapping the shrimp.
+
+Why it works: The slow underpressure mimics the plant's process, and the trigger ensures the door opens only when a shrimp approaches. The springy walls rapidly restore the chamber, capturing the shrimp in a flash.
+
+How it meets the restrictions: No nets, poison, light, or fast motors are used. The weak pump operates over half an hour, and the device waits as long as needed.
+
+=== Q939 ===
+How it works: A chamber with springy walls and a small door is filled with water. The weak pump slowly creates underpressure, drawing water out through the walls. When a shrimp touches the door's trigger, the door opens, allowing water and the shrimp to rush back in. The springy walls snap shut, trapping the shrimp.
+
+Why it works: The slow underpressure mimics the plant's pumping, and the trigger ensures the door opens only when a shrimp approaches. The springy walls rapidly restore pressure, capturing the shrimp in a flash.
+
+How it meets the restrictions: No nets, poison, light, or fast motors are used. The weak pump operates over half an hour, and the device waits as long as needed.
+
+=== Q940 ===
+How it works: A chamber with springy walls and a small door is filled with water. A weak pump slowly creates underpressure. When a shrimp enters, the sudden inflow carries it toward the door. The trigger at the door releases the springy walls, snapping the door shut and trapping the shrimp.
+
+Why it works: The springy walls and sudden inflow create a rapid closure that catches the shrimp before it can escape. The weak pump ensures slow underpressure buildup, allowing the device to wait indefinitely.
+
+How it meets the restrictions: No nets, poison, light, or fast motors are used. The weak pump and springy chamber comply with all constraints.
+
+=== Q941 ===
+How it works: A chamber with springy walls and a small door is filled with water. A weak pump slowly creates underpressure. When a shrimp enters, the sudden inflow carries it toward the door. The trigger at the door opens it, releasing the shrimp into the chamber.  
+Why it works: The springy walls confine the shrimp, while the slow underpressure ensures the shrimp is drawn in. The door opens rapidly to release the shrimp, preventing it from escaping.  
+How it meets the restrictions: No nets, poison, light, or fast motors are used. The weak pump and slow underpressure comply with the device's limitations.
+
+=== Q942 ===
+How it works: The device uses a chamber with springy walls and a small door. It slowly pumps water out, creating a vacuum that pulls the walls inward. When a water flea approaches, it triggers the door to open, allowing water and the flea to rush back in. The door then closes rapidly.
+
+Why it works: The slow pumping creates a vacuum, mimicking the pond plant's mechanism. The springy walls and door respond to the flea's touch, ensuring quick capture.
+
+How it meets the restrictions: It uses no nets, poison, light, or fast motors. The weak pump operates slowly, and the device can wait indefinitely, adhering to all constraints.
+
+=== Q943 ===
+How it works: The device uses a chamber with springy walls and a small door. It slowly pumps water out, creating a vacuum that pulls the walls inward. When a water flea approaches, it triggers the door to open, allowing water and the flea to rush back in. The door then closes rapidly.
+
+Why it works: The slow pumping creates a vacuum, mimicking the pond plant's mechanism. The springy walls and door respond to contact, ensuring the flea is captured quickly.
+
+How it meets the restrictions: It uses no nets, poison, light, or fast motors. The weak pump operates slowly, and the device can wait as long as needed.
+
+=== Q944 ===
+How it works: A chamber with flexible walls and a small door is filled with water. Shrimps are attracted to the chamber. When a shrimp enters, the flexible walls compress slightly, triggering a mechanical release mechanism that opens the door, allowing the shrimp to be caught.  
+Why it works: The springy walls detect the shrimp's movement, triggering the door to open quickly enough to catch the shrimp before it can escape.  
+How it works: The system uses no nets, poison, or light, and the slow movement of the chamber allows it to wait as long as needed.
+
+=== Q945 ===
+How it works: A chamber with elastic walls and a small door is filled with water. Shrimps are attracted to the chamber. When a shrimp enters, the elastic walls compress slightly, creating a brief pressure change that triggers a mechanism to open the door, releasing the shrimp into a collection container.  
+Why it works: The elastic walls detect the shrimp's presence through pressure changes, ensuring only shrimps are released. The door opens quickly enough to catch the shrimp before it can escape.  
+How it meets the restrictions: No nets, poison, or light are used. The system is slow, allowing the device to wait as long as needed, and the weak pump is not required for operation.
+
+=== Q946 ===
+How it works: A chamber with flexible walls and a small door is filled with water. Shrimps are attracted to the chamber. When a shrimp enters, the flexible walls compress slightly, triggering a mechanism to close the door rapidly. A weak pump then slowly circulates water to ensure shrimps are trapped.
+
+Why it works: The flexible walls detect shrimp movement, allowing the door to close before the shrimp can escape. The slow pump ensures shrimps are not swept away, while the chamber's design minimizes energy use.
+
+How it meets the restrictions: No nets, poison, or light are used. The weak pump and flexible walls comply with the speed and power constraints, and the device can wait indefinitely.
+
+=== Q947 ===
+How it works: The device uses a chamber with springy walls and a small door. It slowly pumps water out, creating a vacuum that pulls the walls inward. When a water flea approaches, it triggers the door to open, allowing water and the flea to rush back in. The door then closes rapidly.
+
+Why it works: The slow pumping creates a vacuum, mimicking the pond plant's mechanism. The springy walls and door respond to the flea's touch, ensuring quick capture.
+
+How it meets the restrictions: It uses no nets, poison, light, or fast motors. The weak pump operates slowly, and the device can wait as long as needed.
+
+=== Q948 ===
+How it works: The device has a chamber with springy walls and a small door. A weak pump slowly creates underpressure, drawing water into the chamber. When a shrimp touches the door's trigger, the door opens suddenly, allowing water and the shrimp to rush back into the chamber. The springy walls then snap back, sealing the door and trapping the shrimp.
+
+Why it works: The slow underpressure mimics the plant's process, and the sudden inflow carries the shrimp into the chamber. The springy walls and door mechanism efficiently trap the shrimp without external power.
+
+How it meets the restrictions: It uses no nets, poison, light, or fast motors. The weak pump operates slowly, and the device can wait as long as needed.

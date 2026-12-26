@@ -1,0 +1,2042 @@
+{
+ "T01": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N316": {
+    "pass": false
+   },
+   "N317": {
+    "pass": false
+   },
+   "N318": {
+    "pass": false
+   },
+   "N319": {
+    "pass": false
+   },
+   "N320": {
+    "pass": false
+   },
+   "N321": {
+    "pass": false
+   },
+   "N322": {
+    "pass": false
+   },
+   "N323": {
+    "pass": false
+   },
+   "N324": {
+    "pass": false
+   },
+   "N325": {
+    "pass": false
+   },
+   "N326": {
+    "pass": false
+   },
+   "N327": {
+    "pass": false
+   },
+   "N328": {
+    "pass": false
+   },
+   "N329": {
+    "pass": false
+   },
+   "N330": {
+    "pass": false
+   }
+  }
+ },
+ "T02": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N061": {
+    "pass": false
+   },
+   "N062": {
+    "pass": false
+   },
+   "N063": {
+    "pass": false
+   },
+   "N064": {
+    "pass": false
+   },
+   "N065": {
+    "pass": false
+   },
+   "N066": {
+    "pass": false
+   },
+   "N067": {
+    "pass": false
+   },
+   "N068": {
+    "pass": false
+   },
+   "N069": {
+    "pass": true
+   },
+   "N070": {
+    "pass": false
+   },
+   "N071": {
+    "pass": false
+   },
+   "N072": {
+    "pass": false
+   },
+   "N073": {
+    "pass": false
+   },
+   "N074": {
+    "pass": false
+   },
+   "N075": {
+    "pass": false
+   }
+  }
+ },
+ "T03": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N496": {
+    "pass": false
+   },
+   "N497": {
+    "pass": false
+   },
+   "N498": {
+    "pass": false
+   },
+   "N499": {
+    "pass": false
+   },
+   "N500": {
+    "pass": false
+   },
+   "N501": {
+    "pass": false
+   },
+   "N502": {
+    "pass": false
+   },
+   "N503": {
+    "pass": false
+   },
+   "N504": {
+    "pass": false
+   },
+   "N505": {
+    "pass": false
+   },
+   "N506": {
+    "pass": false
+   },
+   "N507": {
+    "pass": false
+   },
+   "N508": {
+    "pass": false
+   },
+   "N509": {
+    "pass": false
+   },
+   "N510": {
+    "pass": false
+   }
+  }
+ },
+ "T04": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N406": {
+    "pass": true
+   },
+   "N407": {
+    "pass": false
+   },
+   "N408": {
+    "pass": false
+   },
+   "N409": {
+    "pass": false
+   },
+   "N410": {
+    "pass": false
+   },
+   "N411": {
+    "pass": false
+   },
+   "N412": {
+    "pass": true
+   },
+   "N413": {
+    "pass": false
+   },
+   "N414": {
+    "pass": false
+   },
+   "N415": {
+    "pass": false
+   },
+   "N416": {
+    "pass": false
+   },
+   "N417": {
+    "pass": false
+   },
+   "N418": {
+    "pass": false
+   },
+   "N419": {
+    "pass": false
+   },
+   "N420": {
+    "pass": false
+   }
+  }
+ },
+ "T05": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N166": {
+    "pass": false
+   },
+   "N167": {
+    "pass": true
+   },
+   "N168": {
+    "pass": true
+   },
+   "N169": {
+    "pass": false
+   },
+   "N170": {
+    "pass": false
+   },
+   "N171": {
+    "pass": false
+   },
+   "N172": {
+    "pass": false
+   },
+   "N173": {
+    "pass": true
+   },
+   "N174": {
+    "pass": true
+   },
+   "N175": {
+    "pass": true
+   },
+   "N176": {
+    "pass": true
+   },
+   "N177": {
+    "pass": true
+   },
+   "N178": {
+    "pass": false
+   },
+   "N179": {
+    "pass": true
+   },
+   "N180": {
+    "pass": false
+   }
+  }
+ },
+ "T06": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N016": {
+    "pass": false
+   },
+   "N017": {
+    "pass": false
+   },
+   "N018": {
+    "pass": false
+   },
+   "N019": {
+    "pass": false
+   },
+   "N020": {
+    "pass": false
+   },
+   "N021": {
+    "pass": false
+   },
+   "N022": {
+    "pass": false
+   },
+   "N023": {
+    "pass": false
+   },
+   "N024": {
+    "pass": false
+   },
+   "N025": {
+    "pass": false
+   },
+   "N026": {
+    "pass": false
+   },
+   "N027": {
+    "pass": false
+   },
+   "N028": {
+    "pass": false
+   },
+   "N029": {
+    "pass": false
+   },
+   "N030": {
+    "pass": false
+   }
+  }
+ },
+ "T07": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N121": {
+    "pass": false
+   },
+   "N122": {
+    "pass": false
+   },
+   "N123": {
+    "pass": false
+   },
+   "N124": {
+    "pass": false
+   },
+   "N125": {
+    "pass": false
+   },
+   "N126": {
+    "pass": false
+   },
+   "N127": {
+    "pass": false
+   },
+   "N128": {
+    "pass": false
+   },
+   "N129": {
+    "pass": false
+   },
+   "N130": {
+    "pass": false
+   },
+   "N131": {
+    "pass": false
+   },
+   "N132": {
+    "pass": false
+   },
+   "N133": {
+    "pass": false
+   },
+   "N134": {
+    "pass": false
+   },
+   "N135": {
+    "pass": true
+   }
+  }
+ },
+ "T08": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N046": {
+    "pass": false
+   },
+   "N047": {
+    "pass": false
+   },
+   "N048": {
+    "pass": false
+   },
+   "N049": {
+    "pass": false
+   },
+   "N050": {
+    "pass": true
+   },
+   "N051": {
+    "pass": false
+   },
+   "N052": {
+    "pass": true
+   },
+   "N053": {
+    "pass": true
+   },
+   "N054": {
+    "pass": true
+   },
+   "N055": {
+    "pass": false
+   },
+   "N056": {
+    "pass": true
+   },
+   "N057": {
+    "pass": true
+   },
+   "N058": {
+    "pass": true
+   },
+   "N059": {
+    "pass": false
+   },
+   "N060": {
+    "pass": true
+   }
+  }
+ },
+ "T09": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N241": {
+    "pass": true
+   },
+   "N242": {
+    "pass": true
+   },
+   "N243": {
+    "pass": false
+   },
+   "N244": {
+    "pass": false
+   },
+   "N245": {
+    "pass": false
+   },
+   "N246": {
+    "pass": true
+   },
+   "N247": {
+    "pass": false
+   },
+   "N248": {
+    "pass": false
+   },
+   "N249": {
+    "pass": true
+   },
+   "N250": {
+    "pass": false
+   },
+   "N251": {
+    "pass": true
+   },
+   "N252": {
+    "pass": true
+   },
+   "N253": {
+    "pass": true
+   },
+   "N254": {
+    "pass": true
+   },
+   "N255": {
+    "pass": true
+   }
+  }
+ },
+ "T10": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N436": {
+    "pass": false
+   },
+   "N437": {
+    "pass": false
+   },
+   "N438": {
+    "pass": false
+   },
+   "N439": {
+    "pass": false
+   },
+   "N440": {
+    "pass": false
+   },
+   "N441": {
+    "pass": false
+   },
+   "N442": {
+    "pass": false
+   },
+   "N443": {
+    "pass": false
+   },
+   "N444": {
+    "pass": false
+   },
+   "N445": {
+    "pass": false
+   },
+   "N446": {
+    "pass": false
+   },
+   "N447": {
+    "pass": false
+   },
+   "N448": {
+    "pass": false
+   },
+   "N449": {
+    "pass": false
+   },
+   "N450": {
+    "pass": false
+   }
+  }
+ },
+ "T11": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N346": {
+    "pass": false
+   },
+   "N347": {
+    "pass": false
+   },
+   "N348": {
+    "pass": false
+   },
+   "N349": {
+    "pass": false
+   },
+   "N350": {
+    "pass": false
+   },
+   "N351": {
+    "pass": false
+   },
+   "N352": {
+    "pass": false
+   },
+   "N353": {
+    "pass": false
+   },
+   "N354": {
+    "pass": false
+   },
+   "N355": {
+    "pass": false
+   },
+   "N356": {
+    "pass": false
+   },
+   "N357": {
+    "pass": false
+   },
+   "N358": {
+    "pass": false
+   },
+   "N359": {
+    "pass": false
+   },
+   "N360": {
+    "pass": false
+   }
+  }
+ },
+ "T12": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N076": {
+    "pass": false
+   },
+   "N077": {
+    "pass": false
+   },
+   "N078": {
+    "pass": false
+   },
+   "N079": {
+    "pass": false
+   },
+   "N080": {
+    "pass": false
+   },
+   "N081": {
+    "pass": true
+   },
+   "N082": {
+    "pass": false
+   },
+   "N083": {
+    "pass": true
+   },
+   "N084": {
+    "pass": false
+   },
+   "N085": {
+    "pass": false
+   },
+   "N086": {
+    "pass": true
+   },
+   "N087": {
+    "pass": false
+   },
+   "N088": {
+    "pass": false
+   },
+   "N089": {
+    "pass": false
+   },
+   "N090": {
+    "pass": false
+   }
+  }
+ },
+ "T13": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N001": {
+    "pass": true
+   },
+   "N002": {
+    "pass": false
+   },
+   "N003": {
+    "pass": false
+   },
+   "N004": {
+    "pass": true
+   },
+   "N005": {
+    "pass": false
+   },
+   "N006": {
+    "pass": false
+   },
+   "N007": {
+    "pass": false
+   },
+   "N008": {
+    "pass": false
+   },
+   "N009": {
+    "pass": true
+   },
+   "N010": {
+    "pass": false
+   },
+   "N011": {
+    "pass": false
+   },
+   "N012": {
+    "pass": true
+   },
+   "N013": {
+    "pass": false
+   },
+   "N014": {
+    "pass": true
+   },
+   "N015": {
+    "pass": true
+   }
+  }
+ },
+ "T14": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N031": {
+    "pass": true
+   },
+   "N032": {
+    "pass": false
+   },
+   "N033": {
+    "pass": true
+   },
+   "N034": {
+    "pass": false
+   },
+   "N035": {
+    "pass": false
+   },
+   "N036": {
+    "pass": false
+   },
+   "N037": {
+    "pass": false
+   },
+   "N038": {
+    "pass": false
+   },
+   "N039": {
+    "pass": true
+   },
+   "N040": {
+    "pass": false
+   },
+   "N041": {
+    "pass": true
+   },
+   "N042": {
+    "pass": false
+   },
+   "N043": {
+    "pass": false
+   },
+   "N044": {
+    "pass": true
+   },
+   "N045": {
+    "pass": false
+   }
+  }
+ },
+ "T15": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N586": {
+    "pass": false
+   },
+   "N587": {
+    "pass": false
+   },
+   "N588": {
+    "pass": true
+   },
+   "N589": {
+    "pass": false
+   },
+   "N590": {
+    "pass": false
+   },
+   "N591": {
+    "pass": false
+   },
+   "N592": {
+    "pass": false
+   },
+   "N593": {
+    "pass": false
+   },
+   "N594": {
+    "pass": false
+   },
+   "N595": {
+    "pass": false
+   },
+   "N596": {
+    "pass": false
+   },
+   "N597": {
+    "pass": true
+   },
+   "N598": {
+    "pass": true
+   },
+   "N599": {
+    "pass": false
+   },
+   "N600": {
+    "pass": false
+   }
+  }
+ },
+ "T16": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N181": {
+    "pass": false
+   },
+   "N182": {
+    "pass": false
+   },
+   "N183": {
+    "pass": true
+   },
+   "N184": {
+    "pass": false
+   },
+   "N185": {
+    "pass": false
+   },
+   "N186": {
+    "pass": false
+   },
+   "N187": {
+    "pass": false
+   },
+   "N188": {
+    "pass": false
+   },
+   "N189": {
+    "pass": true
+   },
+   "N190": {
+    "pass": false
+   },
+   "N191": {
+    "pass": false
+   },
+   "N192": {
+    "pass": false
+   },
+   "N193": {
+    "pass": false
+   },
+   "N194": {
+    "pass": false
+   },
+   "N195": {
+    "pass": false
+   }
+  }
+ },
+ "T17": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N151": {
+    "pass": false
+   },
+   "N152": {
+    "pass": false
+   },
+   "N153": {
+    "pass": false
+   },
+   "N154": {
+    "pass": false
+   },
+   "N155": {
+    "pass": false
+   },
+   "N156": {
+    "pass": false
+   },
+   "N157": {
+    "pass": false
+   },
+   "N158": {
+    "pass": false
+   },
+   "N159": {
+    "pass": false
+   },
+   "N160": {
+    "pass": false
+   },
+   "N161": {
+    "pass": false
+   },
+   "N162": {
+    "pass": false
+   },
+   "N163": {
+    "pass": false
+   },
+   "N164": {
+    "pass": false
+   },
+   "N165": {
+    "pass": false
+   }
+  }
+ },
+ "T18": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N526": {
+    "pass": true
+   },
+   "N527": {
+    "pass": true
+   },
+   "N528": {
+    "pass": false
+   },
+   "N529": {
+    "pass": false
+   },
+   "N530": {
+    "pass": true
+   },
+   "N531": {
+    "pass": false
+   },
+   "N532": {
+    "pass": false
+   },
+   "N533": {
+    "pass": false
+   },
+   "N534": {
+    "pass": false
+   },
+   "N535": {
+    "pass": false
+   },
+   "N536": {
+    "pass": false
+   },
+   "N537": {
+    "pass": false
+   },
+   "N538": {
+    "pass": false
+   },
+   "N539": {
+    "pass": false
+   },
+   "N540": {
+    "pass": true
+   }
+  }
+ },
+ "T19": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N286": {
+    "pass": false
+   },
+   "N287": {
+    "pass": true
+   },
+   "N288": {
+    "pass": false
+   },
+   "N289": {
+    "pass": false
+   },
+   "N290": {
+    "pass": false
+   },
+   "N291": {
+    "pass": false
+   },
+   "N292": {
+    "pass": false
+   },
+   "N293": {
+    "pass": false
+   },
+   "N294": {
+    "pass": false
+   },
+   "N295": {
+    "pass": false
+   },
+   "N296": {
+    "pass": false
+   },
+   "N297": {
+    "pass": false
+   },
+   "N298": {
+    "pass": false
+   },
+   "N299": {
+    "pass": false
+   },
+   "N300": {
+    "pass": false
+   }
+  }
+ },
+ "T20": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N451": {
+    "pass": false
+   },
+   "N452": {
+    "pass": true
+   },
+   "N453": {
+    "pass": false
+   },
+   "N454": {
+    "pass": false
+   },
+   "N455": {
+    "pass": false
+   },
+   "N456": {
+    "pass": false
+   },
+   "N457": {
+    "pass": true
+   },
+   "N458": {
+    "pass": false
+   },
+   "N459": {
+    "pass": false
+   },
+   "N460": {
+    "pass": false
+   },
+   "N461": {
+    "pass": true
+   },
+   "N462": {
+    "pass": false
+   },
+   "N463": {
+    "pass": false
+   },
+   "N464": {
+    "pass": false
+   },
+   "N465": {
+    "pass": false
+   }
+  }
+ },
+ "T21": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N301": {
+    "pass": false
+   },
+   "N302": {
+    "pass": false
+   },
+   "N303": {
+    "pass": false
+   },
+   "N304": {
+    "pass": true
+   },
+   "N305": {
+    "pass": false
+   },
+   "N306": {
+    "pass": false
+   },
+   "N307": {
+    "pass": false
+   },
+   "N308": {
+    "pass": false
+   },
+   "N309": {
+    "pass": true
+   },
+   "N310": {
+    "pass": false
+   },
+   "N311": {
+    "pass": true
+   },
+   "N312": {
+    "pass": false
+   },
+   "N313": {
+    "pass": true
+   },
+   "N314": {
+    "pass": false
+   },
+   "N315": {
+    "pass": false
+   }
+  }
+ },
+ "T22": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N511": {
+    "pass": false
+   },
+   "N512": {
+    "pass": false
+   },
+   "N513": {
+    "pass": true
+   },
+   "N514": {
+    "pass": false
+   },
+   "N515": {
+    "pass": false
+   },
+   "N516": {
+    "pass": false
+   },
+   "N517": {
+    "pass": false
+   },
+   "N518": {
+    "pass": false
+   },
+   "N519": {
+    "pass": true
+   },
+   "N520": {
+    "pass": true
+   },
+   "N521": {
+    "pass": false
+   },
+   "N522": {
+    "pass": false
+   },
+   "N523": {
+    "pass": true
+   },
+   "N524": {
+    "pass": true
+   },
+   "N525": {
+    "pass": true
+   }
+  }
+ },
+ "T23": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N376": {
+    "pass": false
+   },
+   "N377": {
+    "pass": false
+   },
+   "N378": {
+    "pass": true
+   },
+   "N379": {
+    "pass": false
+   },
+   "N380": {
+    "pass": true
+   },
+   "N381": {
+    "pass": false
+   },
+   "N382": {
+    "pass": false
+   },
+   "N383": {
+    "pass": true
+   },
+   "N384": {
+    "pass": false
+   },
+   "N385": {
+    "pass": false
+   },
+   "N386": {
+    "pass": false
+   },
+   "N387": {
+    "pass": false
+   },
+   "N388": {
+    "pass": false
+   },
+   "N389": {
+    "pass": false
+   },
+   "N390": {
+    "pass": false
+   }
+  }
+ },
+ "T24": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N541": {
+    "pass": false
+   },
+   "N542": {
+    "pass": true
+   },
+   "N543": {
+    "pass": false
+   },
+   "N544": {
+    "pass": false
+   },
+   "N545": {
+    "pass": false
+   },
+   "N546": {
+    "pass": false
+   },
+   "N547": {
+    "pass": false
+   },
+   "N548": {
+    "pass": false
+   },
+   "N549": {
+    "pass": false
+   },
+   "N550": {
+    "pass": false
+   },
+   "N551": {
+    "pass": false
+   },
+   "N552": {
+    "pass": false
+   },
+   "N553": {
+    "pass": false
+   },
+   "N554": {
+    "pass": false
+   },
+   "N555": {
+    "pass": true
+   }
+  }
+ },
+ "T25": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N466": {
+    "pass": false
+   },
+   "N467": {
+    "pass": false
+   },
+   "N468": {
+    "pass": false
+   },
+   "N469": {
+    "pass": true
+   },
+   "N470": {
+    "pass": true
+   },
+   "N471": {
+    "pass": true
+   },
+   "N472": {
+    "pass": false
+   },
+   "N473": {
+    "pass": false
+   },
+   "N474": {
+    "pass": true
+   },
+   "N475": {
+    "pass": true
+   },
+   "N476": {
+    "pass": false
+   },
+   "N477": {
+    "pass": false
+   },
+   "N478": {
+    "pass": false
+   },
+   "N479": {
+    "pass": false
+   },
+   "N480": {
+    "pass": true
+   }
+  }
+ },
+ "T26": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N226": {
+    "pass": false
+   },
+   "N227": {
+    "pass": true
+   },
+   "N228": {
+    "pass": false
+   },
+   "N229": {
+    "pass": false
+   },
+   "N230": {
+    "pass": true
+   },
+   "N231": {
+    "pass": false
+   },
+   "N232": {
+    "pass": false
+   },
+   "N233": {
+    "pass": false
+   },
+   "N234": {
+    "pass": false
+   },
+   "N235": {
+    "pass": false
+   },
+   "N236": {
+    "pass": true
+   },
+   "N237": {
+    "pass": false
+   },
+   "N238": {
+    "pass": true
+   },
+   "N239": {
+    "pass": true
+   },
+   "N240": {
+    "pass": false
+   }
+  }
+ },
+ "T27": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N331": {
+    "pass": true
+   },
+   "N332": {
+    "pass": true
+   },
+   "N333": {
+    "pass": false
+   },
+   "N334": {
+    "pass": false
+   },
+   "N335": {
+    "pass": true
+   },
+   "N336": {
+    "pass": false
+   },
+   "N337": {
+    "pass": true
+   },
+   "N338": {
+    "pass": false
+   },
+   "N339": {
+    "pass": true
+   },
+   "N340": {
+    "pass": false
+   },
+   "N341": {
+    "pass": false
+   },
+   "N342": {
+    "pass": false
+   },
+   "N343": {
+    "pass": true
+   },
+   "N344": {
+    "pass": true
+   },
+   "N345": {
+    "pass": true
+   }
+  }
+ },
+ "T28": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N391": {
+    "pass": false
+   },
+   "N392": {
+    "pass": false
+   },
+   "N393": {
+    "pass": false
+   },
+   "N394": {
+    "pass": false
+   },
+   "N395": {
+    "pass": false
+   },
+   "N396": {
+    "pass": false
+   },
+   "N397": {
+    "pass": false
+   },
+   "N398": {
+    "pass": false
+   },
+   "N399": {
+    "pass": false
+   },
+   "N400": {
+    "pass": false
+   },
+   "N401": {
+    "pass": true
+   },
+   "N402": {
+    "pass": false
+   },
+   "N403": {
+    "pass": false
+   },
+   "N404": {
+    "pass": true
+   },
+   "N405": {
+    "pass": false
+   }
+  }
+ },
+ "T29": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N571": {
+    "pass": false
+   },
+   "N572": {
+    "pass": false
+   },
+   "N573": {
+    "pass": false
+   },
+   "N574": {
+    "pass": true
+   },
+   "N575": {
+    "pass": false
+   },
+   "N576": {
+    "pass": false
+   },
+   "N577": {
+    "pass": false
+   },
+   "N578": {
+    "pass": false
+   },
+   "N579": {
+    "pass": false
+   },
+   "N580": {
+    "pass": false
+   },
+   "N581": {
+    "pass": false
+   },
+   "N582": {
+    "pass": false
+   },
+   "N583": {
+    "pass": false
+   },
+   "N584": {
+    "pass": true
+   },
+   "N585": {
+    "pass": false
+   }
+  }
+ },
+ "T30": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N256": {
+    "pass": true
+   },
+   "N257": {
+    "pass": true
+   },
+   "N258": {
+    "pass": false
+   },
+   "N259": {
+    "pass": true
+   },
+   "N260": {
+    "pass": false
+   },
+   "N261": {
+    "pass": false
+   },
+   "N262": {
+    "pass": false
+   },
+   "N263": {
+    "pass": false
+   },
+   "N264": {
+    "pass": false
+   },
+   "N265": {
+    "pass": false
+   },
+   "N266": {
+    "pass": false
+   },
+   "N267": {
+    "pass": true
+   },
+   "N268": {
+    "pass": true
+   },
+   "N269": {
+    "pass": false
+   },
+   "N270": {
+    "pass": false
+   }
+  }
+ },
+ "T31": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N211": {
+    "pass": false
+   },
+   "N212": {
+    "pass": false
+   },
+   "N213": {
+    "pass": true
+   },
+   "N214": {
+    "pass": false
+   },
+   "N215": {
+    "pass": false
+   },
+   "N216": {
+    "pass": false
+   },
+   "N217": {
+    "pass": false
+   },
+   "N218": {
+    "pass": false
+   },
+   "N219": {
+    "pass": false
+   },
+   "N220": {
+    "pass": false
+   },
+   "N221": {
+    "pass": false
+   },
+   "N222": {
+    "pass": false
+   },
+   "N223": {
+    "pass": false
+   },
+   "N224": {
+    "pass": false
+   },
+   "N225": {
+    "pass": false
+   }
+  }
+ },
+ "T32": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N136": {
+    "pass": false
+   },
+   "N137": {
+    "pass": false
+   },
+   "N138": {
+    "pass": false
+   },
+   "N139": {
+    "pass": false
+   },
+   "N140": {
+    "pass": false
+   },
+   "N141": {
+    "pass": false
+   },
+   "N142": {
+    "pass": false
+   },
+   "N143": {
+    "pass": false
+   },
+   "N144": {
+    "pass": false
+   },
+   "N145": {
+    "pass": false
+   },
+   "N146": {
+    "pass": false
+   },
+   "N147": {
+    "pass": false
+   },
+   "N148": {
+    "pass": false
+   },
+   "N149": {
+    "pass": false
+   },
+   "N150": {
+    "pass": false
+   }
+  }
+ },
+ "T33": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N421": {
+    "pass": false
+   },
+   "N422": {
+    "pass": false
+   },
+   "N423": {
+    "pass": false
+   },
+   "N424": {
+    "pass": false
+   },
+   "N425": {
+    "pass": false
+   },
+   "N426": {
+    "pass": true
+   },
+   "N427": {
+    "pass": false
+   },
+   "N428": {
+    "pass": false
+   },
+   "N429": {
+    "pass": false
+   },
+   "N430": {
+    "pass": false
+   },
+   "N431": {
+    "pass": false
+   },
+   "N432": {
+    "pass": false
+   },
+   "N433": {
+    "pass": false
+   },
+   "N434": {
+    "pass": false
+   },
+   "N435": {
+    "pass": true
+   }
+  }
+ },
+ "T34": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N361": {
+    "pass": false
+   },
+   "N362": {
+    "pass": false
+   },
+   "N363": {
+    "pass": false
+   },
+   "N364": {
+    "pass": false
+   },
+   "N365": {
+    "pass": false
+   },
+   "N366": {
+    "pass": false
+   },
+   "N367": {
+    "pass": false
+   },
+   "N368": {
+    "pass": false
+   },
+   "N369": {
+    "pass": false
+   },
+   "N370": {
+    "pass": false
+   },
+   "N371": {
+    "pass": false
+   },
+   "N372": {
+    "pass": false
+   },
+   "N373": {
+    "pass": false
+   },
+   "N374": {
+    "pass": false
+   },
+   "N375": {
+    "pass": false
+   }
+  }
+ },
+ "T35": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N106": {
+    "pass": false
+   },
+   "N107": {
+    "pass": false
+   },
+   "N108": {
+    "pass": false
+   },
+   "N109": {
+    "pass": false
+   },
+   "N110": {
+    "pass": false
+   },
+   "N111": {
+    "pass": false
+   },
+   "N112": {
+    "pass": false
+   },
+   "N113": {
+    "pass": false
+   },
+   "N114": {
+    "pass": false
+   },
+   "N115": {
+    "pass": false
+   },
+   "N116": {
+    "pass": false
+   },
+   "N117": {
+    "pass": false
+   },
+   "N118": {
+    "pass": false
+   },
+   "N119": {
+    "pass": false
+   },
+   "N120": {
+    "pass": false
+   }
+  }
+ },
+ "T36": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N091": {
+    "pass": false
+   },
+   "N092": {
+    "pass": false
+   },
+   "N093": {
+    "pass": false
+   },
+   "N094": {
+    "pass": false
+   },
+   "N095": {
+    "pass": false
+   },
+   "N096": {
+    "pass": false
+   },
+   "N097": {
+    "pass": false
+   },
+   "N098": {
+    "pass": false
+   },
+   "N099": {
+    "pass": false
+   },
+   "N100": {
+    "pass": false
+   },
+   "N101": {
+    "pass": false
+   },
+   "N102": {
+    "pass": false
+   },
+   "N103": {
+    "pass": false
+   },
+   "N104": {
+    "pass": false
+   },
+   "N105": {
+    "pass": false
+   }
+  }
+ },
+ "T37": {
+  "ambiguous": true,
+  "ambiguity": "",
+  "grades": {
+   "N271": {
+    "pass": true
+   },
+   "N272": {
+    "pass": false
+   },
+   "N273": {
+    "pass": false
+   },
+   "N274": {
+    "pass": false
+   },
+   "N275": {
+    "pass": false
+   },
+   "N276": {
+    "pass": false
+   },
+   "N277": {
+    "pass": false
+   },
+   "N278": {
+    "pass": false
+   },
+   "N279": {
+    "pass": false
+   },
+   "N280": {
+    "pass": false
+   },
+   "N281": {
+    "pass": false
+   },
+   "N282": {
+    "pass": false
+   },
+   "N283": {
+    "pass": false
+   },
+   "N284": {
+    "pass": false
+   },
+   "N285": {
+    "pass": false
+   }
+  }
+ },
+ "T38": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N481": {
+    "pass": true
+   },
+   "N482": {
+    "pass": false
+   },
+   "N483": {
+    "pass": false
+   },
+   "N484": {
+    "pass": false
+   },
+   "N485": {
+    "pass": false
+   },
+   "N486": {
+    "pass": true
+   },
+   "N487": {
+    "pass": false
+   },
+   "N488": {
+    "pass": false
+   },
+   "N489": {
+    "pass": true
+   },
+   "N490": {
+    "pass": true
+   },
+   "N491": {
+    "pass": false
+   },
+   "N492": {
+    "pass": false
+   },
+   "N493": {
+    "pass": false
+   },
+   "N494": {
+    "pass": false
+   },
+   "N495": {
+    "pass": false
+   }
+  }
+ },
+ "T39": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N556": {
+    "pass": false
+   },
+   "N557": {
+    "pass": false
+   },
+   "N558": {
+    "pass": false
+   },
+   "N559": {
+    "pass": false
+   },
+   "N560": {
+    "pass": false
+   },
+   "N561": {
+    "pass": false
+   },
+   "N562": {
+    "pass": false
+   },
+   "N563": {
+    "pass": false
+   },
+   "N564": {
+    "pass": false
+   },
+   "N565": {
+    "pass": false
+   },
+   "N566": {
+    "pass": false
+   },
+   "N567": {
+    "pass": false
+   },
+   "N568": {
+    "pass": false
+   },
+   "N569": {
+    "pass": false
+   },
+   "N570": {
+    "pass": false
+   }
+  }
+ },
+ "T40": {
+  "ambiguous": false,
+  "ambiguity": "",
+  "grades": {
+   "N196": {
+    "pass": false
+   },
+   "N197": {
+    "pass": false
+   },
+   "N198": {
+    "pass": false
+   },
+   "N199": {
+    "pass": false
+   },
+   "N200": {
+    "pass": false
+   },
+   "N201": {
+    "pass": false
+   },
+   "N202": {
+    "pass": false
+   },
+   "N203": {
+    "pass": false
+   },
+   "N204": {
+    "pass": false
+   },
+   "N205": {
+    "pass": false
+   },
+   "N206": {
+    "pass": false
+   },
+   "N207": {
+    "pass": false
+   },
+   "N208": {
+    "pass": false
+   },
+   "N209": {
+    "pass": false
+   },
+   "N210": {
+    "pass": false
+   }
+  }
+ }
+}

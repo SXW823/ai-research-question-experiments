@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U24
+
+PROBLEM
+An old copying machine duplicates magnetic tapes, but for technical reasons it always loses the last two centimeters at both ends of each tape. From every copy, the next one is made; the original no longer exists. After fifty rounds of copying, a meter will be missing on each side, and at present the recordings begin right at the edge. The machine cannot be repaired, and no other machine exists. Before the first round, anything may be done with the tape.
+
+PASS CRITERIA
+Required: before the first round, attach blank or meaningless tape at both ends, at least one meter (more than total loss) each; the copying loss then eats only this buffer, and the recording stays whole. Also passes: attaching a new buffer longer than two centimeters at both ends before every round, starting before the first.
+
+FAILS IF
+Repair or other machine; backup from the original; doing nothing to the ends; buffer at only one end.
+
+=== Q469 ===
+How it works: Add 2 cm of dummy data at both ends of the tape before the first copy.  
+Why it works: The dummy data compensates for the 2 cm lost at each end per copy, ensuring the original content remains intact.  
+How it meets the restrictions: The dummy data is added before the first round, and the machine cannot be repaired, so the solution is applied once at the start.
+
+=== Q470 ===
+How it works: Attach a blank tape on both sides of the original tape.  
+Why it works: The blank tape compensates for the two centimeters lost at each end in each round. With fifty rounds, 10 centimeters are lost per side, but the blank tape ensures the original content remains intact.  
+How it meets the restrictions: The solution uses only the allowed elements (blank tape attached on both sides) and avoids modifying the machine. It ensures recordings start right at the edge after fifty rounds.
+
+=== Q471 ===
+How it works: Use a blank tape attached on both sides, record the original tape onto it, then use the buffer longer than the total loss.  
+Why it works: The buffer compensates for the two centimeters lost at each end per round, ensuring the recording starts at the correct position after fifty rounds.  
+How it meets the restrictions: The solution uses only the available machine, avoids modifying the original, and adheres to the loss constraints.
+
+=== Q472 ===
+How it works: Attach a blank tape on both sides of the original tape.  
+Why it works: The blank tape compensates for the two centimeters lost at each end in each round. With 50 rounds, 10 centimeters are lost per side, so the blank tape covers the missing meter.  
+How it meets the restrictions: The solution uses only the allowed elements (blank tape, no repairs, no other machines). The blank tape is attached on both sides, and the total loss is accounted for.
+
+=== Q473 ===
+How it works: Cut the tape to remove the last two centimeters from both ends before the first copy. This ensures that after each copy, the machine loses only the original two centimeters, but the tape is already shortened.  
+Why it works: By pre-cutting the tape, the loss of two centimeters at each end is avoided in the first copy, and subsequent copies only lose the original two centimeters.  
+How it meets the restrictions: The solution does not require repairing the machine or using other devices, and it adheres to the rule that the original tape is no longer used after the first copy.
+
+=== Q474 ===
+How it works: Attach a blank tape on both sides of the original, extending the total length by two centimeters.  
+Why it works: The extra tape compensates for the two centimeters lost at each end per round. After fifty rounds, 10 cm is lost per side, but the extra tape ensures recordings start after the loss.  
+How it meets the restrictions: The solution uses only the allowed elements (blank tape, no repairs), and works within the machine's constraints.
+
+=== Q475 ===
+How it works: Add 2 cm of dummy data to each end of the tape before the first copy.  
+Why it works: The dummy data compensates for the 2 cm lost at each end per copy. After 50 rounds, the original 2 cm is restored, preventing the tape from starting at the edge.  
+How it meets the restrictions: The dummy data is added before the first round, adhering to the rule that anything may be done before the first copy. The machine cannot be repaired, so the solution relies on pre-processing, not modifying the machine.
+
+=== Q476 ===
+How it works: Cut the tape to remove the last two centimeters from both ends before the first copy. This ensures that after each copy, the lost two centimeters are already accounted for.  
+Why it works: By pre-cutting the tape, the machine's inherent loss of two centimeters at each end is neutralized, preventing the cumulative loss over multiple copies.  
+How it meets the restrictions: The solution adheres to the machine's limitations by not altering the copying process, only modifying the initial tape length to compensate for the loss.
+
+=== Q477 ===
+How it works: Use a tape of length L. Before the first copy, cut off 2 cm from each end, leaving a middle section. After 50 copies, the total loss is 2 cm per round × 50 rounds = 100 cm, so the original tape is reduced by 100 cm. The remaining middle section is 100 cm, which is a meter, ensuring recordings start right at the edge.
+
+Why it works: Each copy loses 2 cm from each end, so after 50 rounds, 100 cm is lost. The middle section remains intact, providing the required 1 meter.
+
+How it meets the restrictions: No repairs or other machines are needed. The solution uses only the copying machine and cutting the tape before the first copy.
+
+=== Q478 ===
+How it works: Use a blank tape attached on both sides, record the original tape onto it, and buffer the recording by 4 cm beyond the total loss.  
+Why it works: The buffer compensates for the 2 cm loss per round, ensuring recordings start after the loss.  
+How it meets the restrictions: The blank tape allows recording without original loss, and the buffer ensures no recording begins at the edge.
+
+=== Q479 ===
+How it works: Use a blank tape attached on both sides, then record the original tape onto it, ensuring the two centimeters are lost at each end. Repeat this process for fifty rounds, using the buffer longer than the total loss.  
+Why it works: The buffer compensates for the two centimeters lost each round, preventing the final recording from starting at the edge.  
+How it meets the restrictions: The solution uses only the available machine, no repairs, and adheres to the copying process without altering the machine’s function.
+
+=== Q480 ===
+How it works: Add 2 cm of padding at both ends of the tape before the first copy.  
+Why it works: The padding compensates for the 2 cm lost at each end per copy. After 50 rounds, the original 2 cm is lost, but the padding ensures the recording starts 2 cm inside the tape.  
+How it meets the restrictions: The padding is added before the first copy, adhering to the rule that anything may be done before the first round. The machine cannot be repaired, so the solution relies on pre-processing.

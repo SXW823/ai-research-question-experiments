@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U37
+
+SOURCE TEXT
+Question of a visitor at the tide pool: "Everything here is covered with something, even the crabs. Why is this red weed so clean?" Warden: "Come in a week and look at the water around it. You will see thin skins floating there, like after a sunburn. It throws off its outermost layer, and all that has settled on it goes too. Underneath, the next one is ready. The guests always have to start from the beginning."
+
+PROBLEM
+The window of an underwater camera in a warm harbor becomes overgrown with slime, algae and barnacles within three weeks. Wipers wear out, poison and electric current are forbidden, and nobody can dive down for cleaning. The camera must see clearly for a year. The growth always begins with a thin slime on the outermost surface and holds only to that. There is room for up to a few millimeters of material in front of the window, and a small spring drive is available.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: several thin transparent layers/films (or a supply of film, or slowly dissolving/eroding layer) lie over the window; from time to time the outermost is removed together with all growth, and a clean one appears beneath; number/interval suited to a year (a rough idea is enough).
+
+FAILS IF
+Wipers, poison, electric current, divers; a single permanent layer; only non-stick coating.
+
+KEY ELEMENTS
+1. further clean films in the stack
+2. outermost transparent film
+
+--- LISTS ---
+
+=== Q0691 ===
+1. Slime layer sheds regularly to remove debris and maintain clarity.  
+2. Spring drive pushes material out of the window automatically.  
+3. Surface is designed to allow thin layers to peel off sequentially.  
+4. System prevents accumulation by ensuring new layers replace old ones.
+
+=== Q0692 ===
+1. Replace the window with a shedding surface that exfoliates regularly.  
+2. Use a material that naturally sheds a thin, outer layer periodically.  
+3. Design the spring drive to trigger shedding at intervals matching growth cycles.  
+4. Ensure the shedding process removes all accumulated debris and slime.
+
+=== Q0693 ===
+1. Slime layer sheds periodically to remove debris.  
+2. Spring drive pushes material away from the window.  
+3. Outer surface is replaced with a new, clean layer.  
+4. Growth is restricted to the outermost layer only.
+
+=== Q0694 ===
+1. Replace the window with a self-cleaning, hydrophobic material.  
+2. Install a mechanical scraper to remove accumulated slime.  
+3. Use a timed, automated system to clean the window periodically.  
+4. Apply a biocidal coating to inhibit slime and algae growth.
+
+=== Q0695 ===
+1. A rotating brush with soft bristles to scrub away slime.  
+2. A water jet system to flush away accumulated debris.  
+3. A self-cleaning coating that repels and sheds organisms.  
+4. A timer-controlled mechanism to activate cleaning cycles.
+
+=== Q0696 ===
+1. Replace the window with a self-cleaning, hydrophobic material.  
+2. Install a rotating mechanism to shed accumulated slime periodically.  
+3. Use a low-power ultrasonic cleaner to dislodge buildup without contact.  
+4. Schedule regular maintenance cycles to clean the window manually when possible.
+
+=== Q0697 ===
+1. Filter system to remove slime and algae from the window surface.  
+2. Self-cleaning coating that repels and sheds accumulated debris.  
+3. Mechanical scraper attached to the spring drive for regular cleaning.  
+4. Regular maintenance schedule to ensure the cleaning mechanism functions.
+
+=== Q0698 ===
+1. Replace the window with a self-cleaning, hydrophobic material.  
+2. Install a mechanical scraper to remove accumulated slime.  
+3. Use a timer to automate the scraping process.  
+4. Ensure the scraper is powered by the available spring drive.
+
+=== Q0699 ===
+1. Replace the window with a self-cleaning, hydrophobic material.  
+2. Install a mechanical scraper mechanism to remove buildup.  
+3. Use a timer to activate the scraper at intervals.  
+4. Apply a biocidal coating to inhibit slime and barnacle growth.
+
+=== Q0700 ===
+1. Replace the window with a self-cleaning, hydrophobic material.  
+2. Install a mechanical scraper that removes buildup periodically.  
+3. Use a filtered water flow to wash away debris continuously.  
+4. Schedule regular maintenance intervals to prevent clogging.
+
+=== Q0701 ===
+1. Self-cleaning window coated with hydrophobic material  
+2. Microfluidic system to flush out debris regularly  
+3. Adjustable scraper mechanism to remove buildup  
+4. Timer-controlled cleaning cycle triggered by sensor input
+
+=== Q0702 ===
+1. Filter system to remove slime and debris from the window surface.  
+2. Self-cleaning coating that repels and breaks down organic growth.  
+3. Automated wiper mechanism powered by the spring drive.  
+4. Regular maintenance schedule to check and reset the cleaning system.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0703 ===
+A surface sheds a thin layer to prevent buildup, allowing new layers to form underneath. This continuous renewal keeps the surface clean by removing accumulated debris, ensuring clarity over time.
+
+=== Q0704 ===
+A surface sheds a thin layer to allow new growth, keeping the area clean. This process removes accumulated debris, ensuring clarity by continuously renewing the outer layer.
+
+=== Q0705 ===
+A surface sheds a thin layer to allow new growth, keeping the area clean. This process removes accumulated debris, ensuring clarity by continuously renewing the outer layer.

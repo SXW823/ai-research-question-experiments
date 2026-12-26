@@ -1,0 +1,2306 @@
+[
+ {
+  "id": "NF01",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Read tension on the tape just before the reel and lower motor torque when it is high, raise it when low.",
+   "M": "Read tension on the tape just before the reel and raise motor torque when it is high, lower it when low.",
+   "PF": "Let each increase in reel speed raise the drive voltage further, so that winding quickly builds to full rate.",
+   "RD": "Fit a second take-up motor on the same shaft that can wind the whole roll if the first one stops."
+  },
+  "stemA": "A tape-winding machine drives its take-up reel from a voltage table indexed by elapsed time. Reel diameter grows at a rate that varies with tape thickness, so tension drifts high on some rolls and low on others. Tape thickness cannot be measured before winding. A load cell can be fitted anywhere along the tape path.",
+  "stemB": "The motor voltage of a tape take-up reel follows a schedule based only on elapsed time. Because tape thickness varies from roll to roll and is unknown in advance, the reel grows at different rates and tension ends up too high or too low. There is room for one load cell at any point on the tape path.",
+  "check": {
+   "q": "If a take-up reel pulls the tape with more torque at the same tape speed, what happens to tape tension?",
+   "right": "It rises",
+   "wrong": "It falls"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "NF02",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Use the indoor air temperature to correct the vent angle, opening further when it is too warm and closing when too cool.",
+   "M": "Use the measured vent angle to correct the vent motor, driving further when the angle falls short and back when it overshoots.",
+   "HC": "Have a seasonal planner give each bay its own temperature goal and leave every bay to handle its own vents.",
+   "CI": "Let the vents of neighboring bays push each other toward closing, so that only the most open vent stays open."
+  },
+  "stemA": "A greenhouse vent actuator opens to an angle computed from an outdoor weather forecast. Plants inside release heat and moisture that the forecast does not capture, and indoor temperature is often 6 degrees off. The vent motor itself reaches every commanded angle accurately.",
+  "stemB": "Indoor temperature in a greenhouse is frequently 6 degrees away from the desired value. The vent angle is calculated from a weather forecast, and the vent motor follows the commanded angle precisely. Heat and moisture from the plants are not part of the forecast.",
+  "check": {
+   "q": "In a warm greenhouse on a cooler day, what does opening the vent do to indoor temperature?",
+   "right": "Lowers it",
+   "wrong": "Raises it"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "NF03",
+  "rel": "NF",
+  "difficulty": "H",
+  "others": [
+   "RA",
+   "PF"
+  ],
+  "opt": {
+   "C": "Sense at the nozzle plate and add heater current when it cools, cutting the current back when it warms.",
+   "M": "Sense at the power supply and add heater current when it sags, cutting the current back when it climbs.",
+   "RA": "Cap total heater current and move it between print colors, so that a color printing densely takes current from idle ones.",
+   "PF": "Make warmer ink draw more heater current, so that a small initial warming builds into rapid heating of the head."
+  },
+  "stemA": "An inkjet print head is heated by a fixed current chosen at the factory. Ink viscosity depends on nozzle temperature, and line width changes as ink flow carries away heat during dense printing. Two sensor sites are available: one on the heater's power supply and one at the nozzle plate.",
+  "stemB": "Lines from an inkjet printer become wider or narrower during dense printing because flowing ink cools the nozzles and changes its viscosity. The heater runs on a constant factory-set current. A sensor could be placed either at the heater's power supply or on the nozzle plate.",
+  "check": {
+   "q": "When ink flows faster through a heated nozzle at constant heater power, what happens to nozzle temperature?",
+   "right": "It drops",
+   "wrong": "It rises"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "NF04",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Measure chlorine at the outlet of the contact tank and shorten the pump stroke when it is above target.",
+   "M": "Measure chlorine right at the injection point and shorten the pump stroke when it is above target.",
+   "RD": "Install a second dosing pump able to deliver the full dose whenever the first pump stops working.",
+   "HC": "Let a plant supervisor give every district its own chlorine goal and leave the districts to run their own pumps."
+  },
+  "stemA": "A dosing pump injects chlorine into a water main at a rate proportional to its commanded stroke. Water demand and organic load vary unpredictably, so chlorine at the consumer end swings. The organic matter consumes chlorine during the ten minutes the water spends in the contact tank after the injection point.",
+  "stemB": "Chlorine is injected into a water main by a pump with a preset stroke. Afterwards the water stays ten minutes in a contact tank, where a varying load of organic matter uses chlorine up. Both demand and organic load are unpredictable, and the level reaching consumers swings.",
+  "check": {
+   "q": "If organic matter in the water increases while dosing stays constant, what happens to the chlorine left at the outlet?",
+   "right": "It decreases",
+   "wrong": "It increases"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "NF05",
+  "rel": "NF",
+  "difficulty": "L",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Let the rangefinder height adjust throttle, adding thrust when the drone is below target and removing it when above.",
+   "M": "Let the rangefinder height adjust throttle, adding thrust when the drone is above target and removing it when below.",
+   "CI": "Let each rotor reduce the speed of the others in proportion to its own, until one rotor clearly dominates.",
+   "RA": "Hold total battery power constant and shift it between rotors, giving more to one side by taking from the other."
+  },
+  "stemA": "A drone holds height with a fixed throttle found during calibration. As the battery drains, the same throttle gives less lift and the drone sinks slowly. Payload is constant. A downward rangefinder is already on board but only records data for later analysis.",
+  "stemB": "During calibration, one throttle value was stored for hovering. The drone now sinks slowly in every flight because lift at that throttle fades as the battery drains. Its load never changes, and its downward rangefinder is used only for logging.",
+  "check": {
+   "q": "With the same throttle setting, how does a lower battery voltage affect rotor thrust?",
+   "right": "It reduces thrust",
+   "wrong": "It increases thrust"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "NF06",
+  "rel": "NF",
+  "difficulty": "H",
+  "others": [
+   "PF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Take position from the slide itself and turn the motor back or forward until the slide error vanishes.",
+   "M": "Take position from the motor shaft at higher resolution and turn the motor until the shaft error vanishes.",
+   "PF": "Make slide motion increase motor drive in the same direction, so that each movement speeds itself up.",
+   "HC": "Have a job planner set a tolerance goal for each axis and let each axis decide how to meet it."
+  },
+  "stemA": "A machine-tool slide is driven by a lead screw. An encoder on the motor shaft shows that the motor reaches every commanded angle, yet finished parts have position errors that grow as the screw warms and lengthens during the shift. A linear scale could be mounted along the slide.",
+  "stemB": "Finished parts show position errors that build up over a shift as the lead screw heats and expands. According to its shaft encoder, the motor always arrives at the commanded angle. There is space along the slide for a linear scale.",
+  "check": {
+   "q": "When a lead screw warms and lengthens, what happens to slide position at the same motor angle?",
+   "right": "It shifts",
+   "wrong": "It stays exactly the same"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "NF07",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let the temperature of the ware set the on-time, shortening it as the ware runs hot and lengthening it as it runs cool.",
+   "M": "Let the current of the elements set the on-time, shortening it as current runs high and lengthening it as it runs low.",
+   "RA": "Fix the total on-time and divide it among elements, giving more to the lower ones by taking from the upper ones.",
+   "RD": "Add a spare set of elements that can carry the entire firing if the main set burns out."
+  },
+  "stemA": "An electric kiln fires ceramics by switching its elements on for a preset fraction of each minute. Results depend on how many pieces are loaded: small loads overheat and large loads stay too cool. Load mass is not known to the controller, and all elements are healthy.",
+  "stemB": "In an electric kiln the heating elements are on for a fixed share of each minute. Lightly loaded firings come out too hot, and heavily loaded ones too cool. The elements work properly, but the controller has no information on how much ware is inside.",
+  "check": {
+   "q": "With the same heater on-time, which kiln load ends up cooler?",
+   "right": "A large load",
+   "wrong": "A small load"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "NF08",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "PF"
+  ],
+  "opt": {
+   "C": "Tighten the grip slightly when slip is sensed, and ease it gradually while no slip is sensed.",
+   "M": "Ease the grip slightly when slip is sensed, and tighten it gradually while no slip is sensed.",
+   "CI": "Let each finger weaken the drive of the other fingers, so that the strongest finger alone holds the part.",
+   "PF": "Let contact force increase closing current, so that the grip tightens faster and faster once a part is touched."
+  },
+  "stemA": "A robot gripper closes with a preset motor current. Fragile parts are crushed and slippery parts are dropped, because friction differs from part to part in ways that vision cannot reveal. Tactile pads on the fingers can detect the first tiny slip of a part.",
+  "stemB": "The motor of a robot gripper always closes with the same preset current. Friction varies between parts and cannot be seen by the camera, so some parts slip out while delicate ones are crushed. Finger pads are available that sense the beginning of slip.",
+  "check": {
+   "q": "What usually happens when grip force is raised on a part that has begun to slip?",
+   "right": "Friction rises and slip stops",
+   "wrong": "Friction falls and slip speeds up"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "NF09",
+  "rel": "NF",
+  "difficulty": "H",
+  "others": [
+   "HC",
+   "RA"
+  ],
+  "opt": {
+   "C": "Use the downstream gauge to trim blade pressure slowly, pressing harder when the coat is heavy and lighter when it is thin.",
+   "M": "Use a blade pressure sensor to trim blade pressure quickly, pressing harder when pressure is low and lighter when it is high.",
+   "HC": "Have the production office set a coat goal for each grade and let each line crew choose its own blade recipes.",
+   "RA": "Fix the total coating supply and divide it across the sheet, giving thin zones more by taking from thick zones."
+  },
+  "stemA": "A paper machine sets coating weight with a blade whose pressure follows the recipe. Coating viscosity wanders over hours. A gauge located 40 meters after the blade reads the finished coat weight, but its readings are only printed for quality reports. Blade pressure itself is held accurately at the recipe value.",
+  "stemB": "Coat weight on a paper line drifts over several hours because coating viscosity wanders. The blade pressure is kept exactly at its recipe value. Forty meters downstream, a gauge reads the finished coat weight, and its data go only into the quality report.",
+  "check": {
+   "q": "If blade pressure on a coated sheet is increased, what happens to coat weight?",
+   "right": "It decreases",
+   "wrong": "It increases"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "NF10",
+  "rel": "NF",
+  "difficulty": "L",
+  "others": [
+   "RD",
+   "CI"
+  ],
+  "opt": {
+   "C": "Drive fan speed from module temperature, speeding up as the modules warm and slowing down as they cool.",
+   "M": "Drive fan speed from module temperature, slowing down as the modules warm and speeding up as they cool.",
+   "RD": "Mount a second fan that can cool the cabinet fully on its own if the first fan fails.",
+   "CI": "Let each module cut the switching of its neighbors in proportion to its own activity, until one module remains active."
+  },
+  "stemA": "A cooling fan in an inverter cabinet runs at a speed set by a timer: fast by day, slow by night. On hot nights with heavy load, the power modules overheat, and on cool days the fan wastes energy. The fan, wiring and modules are all in good order.",
+  "stemB": "A timer runs an inverter cabinet's fan fast in the daytime and slow at night. The power modules get too hot on warm nights under heavy load, while energy is wasted on cool days. All of the hardware is healthy.",
+  "check": {
+   "q": "What does higher fan speed do to the temperature of a loaded power module?",
+   "right": "Lowers it",
+   "wrong": "Raises it"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "NF11",
+  "rel": "NF",
+  "difficulty": "H",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Cut the magnet current as the gap narrows and raise it as the gap widens.",
+   "M": "Raise the magnet current as the gap narrows and cut it as the gap widens.",
+   "PF": "Let the voltage induced by rotor motion add to coil current, so that each movement strengthens the next one.",
+   "RD": "Add a second electromagnet with its own supply that can hold the rotor alone if the first loses power."
+  },
+  "stemA": "A magnetic bearing suspends a rotor with an upper electromagnet at a constant current. The attraction grows as the rotor gets closer to the magnet, so any small displacement leads to a crash into the magnet or a fall. A gap sensor under the magnet is available.",
+  "stemB": "An electromagnet above a rotor carries constant current and is meant to keep it suspended. Magnetic pull becomes stronger as the gap shrinks, so the slightest displacement ends with the rotor hitting the magnet or dropping. A sensor for the gap can be used.",
+  "check": {
+   "q": "At constant current, how does an electromagnet's pull on a steel rotor change as the gap shrinks?",
+   "right": "It increases",
+   "wrong": "It decreases"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "NF12",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Place the probe among the roots and water for longer when it reads dry, for less time when it reads wet.",
+   "M": "Place the probe in the supply pipe and water for longer when flow reads low, for less time when flow reads high.",
+   "HC": "Let a regional office set a yearly yield goal for the farm and leave the farm to plan its own watering.",
+   "CI": "Split the field into plots whose valves hold one another shut, so that the driest plot alone gets water."
+  },
+  "stemA": "An irrigation valve opens for 20 minutes every morning. Fields are waterlogged after rain and dry out in hot weeks. Water supply is plentiful, and there is one uniform field with one valve. A moisture probe can be placed in the root zone or in the supply pipe.",
+  "stemB": "One valve waters a single uniform field for 20 minutes each morning, whatever the weather. After rain the soil is waterlogged, and in hot weeks it dries out. Water is abundant. A probe can be placed either in the supply pipe or among the roots.",
+  "check": {
+   "q": "When rain has already soaked a field, what does an unchanged irrigation time do?",
+   "right": "Makes the soil too wet",
+   "wrong": "Makes the soil too dry"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "NF13",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "PF"
+  ],
+  "opt": {
+   "C": "Compare the gyrocompass heading with the desired one and turn the rudder so as to reduce the difference.",
+   "M": "Compare the rudder angle with the trial angle and turn the rudder so as to reduce the difference.",
+   "RA": "Fix total engine power and share it between two propellers, speeding one by slowing the other by the same amount.",
+   "PF": "Let any turning of the bow deflect the rudder further the same way, so that each turn completes itself quickly."
+  },
+  "stemA": "A ship's autopilot holds the rudder at the angle that kept a straight course during sea trials. Currents and wind now push the bow slowly to one side, and the ship ends each leg kilometers off its heading. The rudder actuator positions the rudder accurately. A gyrocompass is on board.",
+  "stemB": "The rudder is held at the angle that gave a straight course in sea trials, and its actuator is accurate. Even so, wind and currents gradually turn the bow, and the ship finishes each leg well off its heading. The ship carries a gyrocompass.",
+  "check": {
+   "q": "If a steady side wind turns the bow while the rudder stays fixed, what happens to the heading over time?",
+   "right": "It keeps drifting",
+   "wrong": "It corrects itself"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "NF14",
+  "rel": "NF",
+  "difficulty": "H",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Reduce laser power when the melt-pool signal says the weld is too deep, and add power when too shallow.",
+   "M": "Reduce laser power when the internal meter says output is too high, and add power when too low.",
+   "RD": "Keep a second laser source ready that can deliver the whole weld by itself if the first source dies.",
+   "HC": "Have a cell supervisor set a quality goal for each seam and let each station choose its own weld program."
+  },
+  "stemA": "A laser welder runs at the power that suited the first batch of steel. Reflectivity varies along each sheet, so weld depth varies although a power meter in the laser shows constant output. A photodiode aimed at the melt pool gives a signal that tracks weld depth.",
+  "stemB": "Weld depth varies along each steel sheet because reflectivity changes, even though the meter inside the laser reports constant output power. The power setting was chosen for the first batch. A photodiode pointed at the melt pool yields a signal that follows depth.",
+  "check": {
+   "q": "If a steel surface reflects more of the beam at the same laser power, what happens to weld depth?",
+   "right": "It decreases",
+   "wrong": "It increases"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "NF15",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Speed the blower up when the grain near the end moves slowly, and slow it when the grain moves fast.",
+   "M": "Speed the blower up when the grain near the end moves fast, and slow it when the grain moves slowly.",
+   "CI": "Fit several blowers that each throttle the others in proportion to their own flow, until one blower prevails.",
+   "RA": "Fix total air flow and divide it among several pipes, giving one pipe more air by taking it from the rest."
+  },
+  "stemA": "A pneumatic conveyor blows grain through a pipe with a blower at fixed speed. When grain is damp it settles and begins to clog, and when dry it flies too fast and breaks. The moisture of incoming grain is unknown. A sensor can measure grain velocity near the pipe's end.",
+  "stemB": "Grain travels through a pipe on air from a constant-speed blower. Damp grain settles and starts to clog, while dry grain moves so fast that it breaks. Nobody knows the moisture in advance, but grain velocity can be measured near the pipe's end.",
+  "check": {
+   "q": "At constant blower speed, how does damp heavy grain move compared with dry grain?",
+   "right": "Slower",
+   "wrong": "Faster"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "NF16",
+  "rel": "NF",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Compare force under the die with the target after each stroke, and tighten the valve when force has fallen short.",
+   "M": "Compare pump speed with its set value after each stroke, and tighten the valve when speed has fallen short.",
+   "PF": "Route leaking oil so that it opens the leak path further, making pressure changes grow quickly by themselves.",
+   "HC": "Have the shift manager set an output goal for each press and leave each press to choose its own settings."
+  },
+  "stemA": "A hydraulic press uses a relief valve set by hand each morning. Oil thins as it warms, leakage grows, and pressing force falls through the day. The pump's motor speed is steady at its set value. A force cell can be fitted under the die.",
+  "stemB": "Force from a hydraulic press falls as the day goes on, since the warming oil becomes thin and leaks more. Its relief valve is adjusted once each morning, and pump speed remains steady. It is possible to put a force cell beneath the die.",
+  "check": {
+   "q": "As hydraulic oil warms and thins, what happens to internal leakage?",
+   "right": "It increases",
+   "wrong": "It decreases"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "PF01",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Shape the magnet and strip so that a wider gap weakens the holding pull, letting opening motion speed itself up.",
+   "M": "Shape the magnet and strip so that hotter air bends the strip faster, letting room temperature speed the opening up.",
+   "NF": "Sense the contact gap and push the strip back toward its set position whenever the gap begins to widen.",
+   "RD": "Wire a second thermostat contact in parallel that can carry the full heater load if the first burns out."
+  },
+  "stemA": "A thermostat contact for a heater opens slowly as its bimetal strip bends. While the contacts are barely apart, an arc burns them, and they fail within weeks. Switching temperature is accurate enough and must not be changed. The designers want the contacts to pass through the barely-open state almost instantly.",
+  "stemB": "Contacts in a heater thermostat burn out within weeks. Their bimetal strip bends slowly, and an arc forms while the gap is still tiny. The switching temperature is fine. What is wanted is that, once opening starts, the contacts race through the small-gap state.",
+  "check": {
+   "q": "Why does an arc damage slowly opening contacts more than fast ones?",
+   "right": "The small gap lasts longer",
+   "wrong": "The current is lower"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "PF02",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Hinge the shoe so that friction drags it into the drum, where the added pressure creates still more friction.",
+   "M": "Hinge the shoe so that friction drags it off the drum, where the lost pressure creates still less friction.",
+   "HC": "Have a fleet controller set a stopping distance for each cart and let each cart work out its own braking.",
+   "CI": "Let each wheel's brake release the brakes of the other wheels, so that the strongest brake alone stops the cart."
+  },
+  "stemA": "A drum brake on a cargo cart needs more pedal force than the operator can supply. There is no hydraulic or electric power on the cart. The shoe can be hinged at either end, so that friction from the turning drum either drags it away from the drum or drags it into the drum.",
+  "stemB": "Operators cannot press hard enough on the pedal of a cargo cart's drum brake, and no hydraulic or electric assistance is available. Depending on which end the shoe is hinged, drum friction will either pull the shoe tighter in or push it off.",
+  "check": {
+   "q": "If a brake shoe is pressed harder against the drum, what happens to the friction force?",
+   "right": "It increases",
+   "wrong": "It decreases"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "PF03",
+  "rel": "PF",
+  "difficulty": "H",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Connect the output to the field coil so that its current strengthens the leftover field and thus the output.",
+   "M": "Connect the output to the field coil so that its current cancels the leftover field and thus frees the output.",
+   "RA": "Fix the total output and divide it among the site's loads, giving one load more by taking from the others.",
+   "NF": "Measure output voltage and reduce engine speed whenever the voltage climbs above its trace level."
+  },
+  "stemA": "A self-starting DC generator on a remote site has no battery and no magnets, only a trace of leftover magnetism in its iron. When spun, it produces a fraction of a volt and stays there. The field coil is currently connected to nothing, and the site has no other source of electricity.",
+  "stemB": "A generator at a remote site is spun by an engine but delivers only a fraction of a volt, which comes from slight leftover magnetism in the iron. Its field coil is unconnected. The site has no battery, magnet or other electrical source.",
+  "check": {
+   "q": "What happens to a generator's voltage when its magnetic field becomes stronger at the same speed?",
+   "right": "It rises",
+   "wrong": "It falls"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "PF04",
+  "rel": "PF",
+  "difficulty": "H",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Wire the spare contact across the start button, so that the energized coil keeps feeding itself.",
+   "M": "Wire the spare contact across the coil terminals, so that the energized coil keeps bypassing itself.",
+   "RD": "Add a second start button in another room that can start the motor fully if the first one breaks.",
+   "HC": "Have a line controller choose which motors should run and let each panel handle its own starting sequence."
+  },
+  "stemA": "A one-bit memory element is needed in a relay panel. Pressing a start button briefly should leave the motor contactor energized after the finger is lifted. At present the contactor drops out as soon as the button is released. The contactor has a spare contact that closes whenever its own coil is energized.",
+  "stemB": "The motor contactor in a relay panel drops out the moment the start button is released, but a short press ought to be enough to keep it on. Whenever its coil is energized, a spare contact on this contactor closes. No timers are allowed.",
+  "check": {
+   "q": "What happens to a contactor when current to its coil is interrupted?",
+   "right": "It drops out",
+   "wrong": "It stays closed"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "PF05",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Return the amplifier output through the resonator to its input in phase, so each pass enlarges the resonant part.",
+   "M": "Return the amplifier output through the resonator to its input out of phase, so each pass shrinks the resonant part.",
+   "CI": "Use several resonators that each damp the others in proportion to their own amplitude, until one frequency remains.",
+   "RA": "Fix the supply current and share it between amplifier stages, boosting one stage by starving another equally."
+  },
+  "stemA": "A crystal clock circuit contains an amplifier and a resonator. When powered, it shows only microvolts of noise and never begins to oscillate. The noise contains a small component at the resonator's frequency. No external signal source may be added, and steady oscillation of about one volt is needed.",
+  "stemB": "After power-up, a clock circuit made of an amplifier and a crystal resonator never starts oscillating and shows just microvolts of noise, part of it at the resonant frequency. About one volt of steady oscillation is required, without adding any outside signal source.",
+  "check": {
+   "q": "What happens when a delayed copy of a wave is added to the wave exactly in phase?",
+   "right": "The amplitude grows",
+   "wrong": "The amplitude cancels"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "PF06",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Face the magnet toward the latch plate, so that the closer the plate comes, the harder it is pulled in.",
+   "M": "Place the magnet beside the hinge, so that the closer the plate comes, the more steadily the hinge is held.",
+   "NF": "Sense the panel angle and push against its motion in proportion, so that it stays near its starting position.",
+   "HC": "Have the flight computer choose which panels to close and let each panel time its own closing sequence."
+  },
+  "stemA": "A latch on a spacecraft panel must close firmly from a very weak starting push, since the spring that starts it is tiny. Partway closing is the worst case, as vibration may shake the panel loose. A permanent magnet can be placed on the frame, either facing the steel latch plate or beside the hinge.",
+  "stemB": "The spring that begins closing a spacecraft panel is tiny, yet the latch must end up firmly shut. A half-closed panel could be shaken loose. Designers may mount a permanent magnet on the frame, facing the steel latch plate or near the hinge.",
+  "check": {
+   "q": "How does a magnet's pull on a steel plate change as the plate approaches?",
+   "right": "It gets stronger",
+   "wrong": "It gets weaker"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "PF07",
+  "rel": "PF",
+  "difficulty": "L",
+  "others": [
+   "RA",
+   "RD"
+  ],
+  "opt": {
+   "C": "Shape the pipe so that outflow drags air out of the bend, which strengthens the suction and draws more outflow.",
+   "M": "Shape the pipe so that outflow lets air into the bend, which weakens the suction and draws less outflow.",
+   "RA": "Fix the total outflow and divide it among several drains, giving one drain more by taking it from the others.",
+   "RD": "Add a second overflow pipe that can carry the entire inflow by itself if the first pipe is blocked."
+  },
+  "stemA": "A siphon drain for a tank must empty it completely in one rush once the water reaches a certain height, in order to flush out sediment. The present drain is a plain overflow pipe: water trickles out as fast as it trickles in, and sediment stays. No powered valve is allowed.",
+  "stemB": "Water should leave a tank in one complete rush after it reaches a set height, flushing sediment away. At present a simple overflow pipe lets it trickle out at the rate it comes in, and sediment remains. Powered valves are ruled out.",
+  "check": {
+   "q": "What happens to a siphon's flow when air is removed from its bend?",
+   "right": "It strengthens",
+   "wrong": "It stops"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "PF08",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "NF"
+  ],
+  "opt": {
+   "C": "Feed part of the output to the input so that switching on pushes the input further past the threshold.",
+   "M": "Feed part of the output to the input so that switching on pulls the input back toward the threshold.",
+   "CI": "Let each lamp's circuit hold off its neighbors, so that the lamp seeing least light is the only one lit.",
+   "NF": "Measure lamp brightness and reduce lamp current as brightness rises, so that light on the street stays constant."
+  },
+  "stemA": "A comparator turns a slow light-sensor voltage into an on/off signal for street lamps. At dusk the voltage hovers around the threshold with small noise, and the lamps flicker dozens of times. The signal level at which lamps first switch on is acceptable. The comparator output can be wired back to its inputs.",
+  "stemB": "Street lamps flicker dozens of times at dusk. A comparator converts the slowly changing light-sensor voltage into on or off, and slight noise makes that voltage cross the threshold repeatedly. The first switching level is fine. A wire may be added from the comparator output to either input.",
+  "check": {
+   "q": "Why does a noisy signal near a single threshold make a comparator chatter?",
+   "right": "It crosses the threshold many times",
+   "wrong": "It never reaches the threshold"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "PF09",
+  "rel": "PF",
+  "difficulty": "H",
+  "others": [
+   "HC",
+   "RA"
+  ],
+  "opt": {
+   "C": "Hold the voltage at a level where narrowing of the gap adds pull faster than spring force, so closing runs away.",
+   "M": "Hold the voltage at a level where narrowing of the gap adds spring force faster than pull, so closing settles down.",
+   "HC": "Have a chip controller decide which switches should close and let each switch time its own movement.",
+   "RA": "Fix the total charge and split it among the switches, giving one switch more by taking from the others."
+  },
+  "stemA": "A microscopic switch uses voltage between a beam and a plate to pull the beam down. In the middle of its travel, the beam tends to hover, giving an uncertain contact. The pull grows sharply as the gap shrinks, while the restoring spring grows only in proportion to travel. Supply voltage is adjustable but limited.",
+  "stemB": "Voltage between a beam and a plate closes a microscopic switch, but the beam sometimes hovers in mid-travel and contact is uncertain. Its spring force rises in proportion to travel, whereas electrical pull climbs steeply as the gap narrows. Supply voltage can be adjusted within a limit.",
+  "check": {
+   "q": "At constant voltage, how does the electrical pull between beam and plate change as the gap shrinks?",
+   "right": "It rises steeply",
+   "wrong": "It stays constant"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "PF10",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "CI"
+  ],
+  "opt": {
+   "C": "Lead exhaust past the incoming mixture, so that burning warms the mixture and the warmer mixture burns faster.",
+   "M": "Lead exhaust into the incoming mixture, so that burning dilutes the oxygen and the diluted mixture burns slower.",
+   "RD": "Add a second pilot flame able to light the whole burner by itself if the first pilot goes out.",
+   "CI": "Let each burner nozzle cut fuel to its neighbors in proportion to its own flame, until one nozzle remains lit."
+  },
+  "stemA": "A pilot flame must grow into a full burner flame within a second when fuel is opened. In the current burner, incoming fuel and air are cold, combustion near the pilot is weak, and the flame spreads sluggishly. Exhaust ducts can be routed either past the incoming mixture or straight to the chimney.",
+  "stemB": "When fuel is opened, the main flame of a burner spreads sluggishly from the pilot, although it should be complete within a second. The cold incoming mixture burns weakly. The designer is free to lead the exhaust ducts past the incoming mixture or directly to the chimney.",
+  "check": {
+   "q": "How does preheating a fuel-air mixture affect its burning rate?",
+   "right": "It speeds it up",
+   "wrong": "It slows it down"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "PF11",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Use a thin lip that slight vacuum presses onto the box, closing leaks so that the vacuum deepens further.",
+   "M": "Use a thin lip that slight vacuum lifts from the box, opening leaks so that the vacuum fades further.",
+   "NF": "Measure cup vacuum and slow the pump as vacuum rises, so that suction stays at its first-contact level.",
+   "RD": "Fit a second cup with its own pump that can lift the box alone if the first cup is torn."
+  },
+  "stemA": "A vacuum gripper lifts porous cardboard with a flexible cup. At first contact the cup's lip leaks, and the pump cannot build enough vacuum to seal it, so boxes are not picked up. The lip can be made stiff, or thin enough to be moved by small pressure differences. Pump size is fixed.",
+  "stemB": "A pump of fixed size feeds a vacuum gripper for cardboard boxes. The cup's lip leaks on first contact, so vacuum never builds and boxes stay on the pallet. The lip could be manufactured stiff, or so thin that small pressure differences move it.",
+  "check": {
+   "q": "In a vacuum cup, what does a smaller leak allow the same pump to reach?",
+   "right": "A deeper vacuum",
+   "wrong": "A weaker vacuum"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "PF12",
+  "rel": "PF",
+  "difficulty": "H",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Connect the winding to the base so that rising collector current adds base drive and turns the transistor on faster.",
+   "M": "Connect the winding to the base so that rising collector current removes base drive and turns the transistor on gently.",
+   "HC": "Have a pulse planner set the energy for each pulse and let each stage choose its own switching moments.",
+   "CI": "Let parallel transistors each cut the base drive of the others, until the fastest one carries the whole pulse."
+  },
+  "stemA": "A power transistor in a pulse circuit takes several microseconds to turn on, and it overheats in the half-on state. Its drive signal is weak and cannot be increased. A transformer in the collector line has a spare winding that produces a voltage as soon as collector current begins to rise.",
+  "stemB": "Because its drive signal is weak, a power transistor lingers half-on for several microseconds during each pulse and overheats. The drive cannot be made stronger. In the collector line sits a transformer with an unused winding, whose voltage appears as soon as collector current starts to rise.",
+  "check": {
+   "q": "In which state does a switching transistor produce the most heat?",
+   "right": "Half-on",
+   "wrong": "Fully off"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "PF13",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Use material whose resistance falls when warm, so that heating draws more current and thus more heating.",
+   "M": "Use material whose resistance rises when warm, so that heating draws less current and thus less heating.",
+   "RA": "Fix the total power and split it among mats, warming one mat faster by taking power from the others.",
+   "NF": "Measure mat temperature and lower the voltage as it climbs, so that the mat stays near its set point."
+  },
+  "stemA": "Snow-melting mats on a ramp use a material whose resistance can be made to rise or fall with temperature. The mats are fed at constant voltage and must go from frozen to hot as fast as possible in short bursts, with a separate cutout ending each burst. At present, warm-up takes far too long.",
+  "stemB": "Mats fed at constant voltage melt snow from a ramp in short bursts, each ended by a separate cutout. Warm-up from frozen is far too slow. The mat material can be made with a resistance that either rises or falls as it gets warmer.",
+  "check": {
+   "q": "At constant voltage, what happens to heating power when resistance falls?",
+   "right": "It increases",
+   "wrong": "It decreases"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "PF14",
+  "rel": "PF",
+  "difficulty": "H",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Give the impulse with the waste gate shut, so more boost makes more exhaust, which spins the turbine faster still.",
+   "M": "Give the impulse with the waste gate open, so more boost makes more exhaust, which leaves by the bypass at once.",
+   "RD": "Mount a second turbocharger that can supply full boost by itself if the first one seizes.",
+   "HC": "Have a vehicle controller choose the torque goal and let the engine unit arrange its own fuel and air."
+  },
+  "stemA": "A turbocharged engine responds late: at low speed there is little exhaust, the turbine turns slowly, and boost stays low. An electric motor on the turbo shaft can deliver only one short impulse per launch. The waste gate decides whether exhaust passes through the turbine or around it.",
+  "stemB": "At low speed a turbocharged engine makes little exhaust, so its turbine is slow and boost arrives late. A small motor on the turbo shaft can give a single brief impulse at launch. A waste gate directs exhaust either through the turbine or around it.",
+  "check": {
+   "q": "What happens to a turbine's speed when more exhaust passes through it?",
+   "right": "It increases",
+   "wrong": "It decreases"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "PF15",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Point the wedge so that load drags the jaws tighter, and the tighter grip lets the load drag them further in.",
+   "M": "Point the wedge so that load drags the jaws looser, and the looser grip lets the load drag them further out.",
+   "CI": "Use several clamps that each loosen the others in proportion to their own grip, until one clamp holds alone.",
+   "RA": "Fix the total clamping force and share it between ropes, holding one rope tighter by loosening the others."
+  },
+  "stemA": "A rope hoist needs a clamp that never lets a load slip, even if the load is far heavier than the rated value. A clamp with constant spring force slips when overloaded. The jaws can slide on wedge surfaces, and the wedge can be pointed either along the direction of the load or against it.",
+  "stemB": "Under overload, a rope clamp with a constant spring force lets the load slip. It should hold even loads far above the rating. The clamp jaws may ride on wedge surfaces, which can be oriented along the load direction or the opposite way.",
+  "check": {
+   "q": "What happens to the friction on a rope when the jaws squeeze it harder?",
+   "right": "It increases",
+   "wrong": "It decreases"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "PF16",
+  "rel": "PF",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Raise the bias so that freed electrons free more electrons, which in turn do the same until the pulse is large.",
+   "M": "Raise the bias in step with light level so that brighter light frees more electrons, until the pulse is large.",
+   "NF": "Measure the pulse current and lower the bias as soon as it rises, so that the current stays at its initial size.",
+   "HC": "Have a central unit choose which pixels should be active and let each pixel handle its own readout."
+  },
+  "stemA": "An avalanche photodetector must turn a single photon into a pulse large enough to count. With low bias voltage, one photon frees one electron, far too little to register. The bias can be raised to a value at which a moving electron gains enough energy to knock out other electrons.",
+  "stemB": "One photon frees only a single electron in a detector at low bias, which is much too small a signal to count. At a higher bias, moving electrons gain enough energy to knock further electrons loose. Every single photon should yield a countable pulse.",
+  "check": {
+   "q": "What can an electron do in a detector if a strong field gives it enough energy?",
+   "right": "Knock other electrons free",
+   "wrong": "Absorb other photons"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RD01",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Add an electric pitch drive with its own battery that can feather all three blades by itself.",
+   "M": "Add a second hydraulic cylinder on the same oil supply that can feather all three blades by itself.",
+   "NF": "Measure rotor speed continuously and turn the blades slightly outward whenever it exceeds the target speed.",
+   "PF": "Let rising rotor speed twist the blades so that they catch more wind and the rotor speeds up further."
+  },
+  "stemA": "An offshore wind turbine turns its blades out of the wind with one hydraulic unit in an emergency. Inspection is possible only twice a year. Last winter the unit failed in a storm and the rotor oversped. The unit works correctly until the moment it fails, and failures give no warning.",
+  "stemB": "In emergencies a single hydraulic unit turns the blades of an offshore turbine out of the wind. It performs correctly until it fails, always without warning, and technicians can visit only twice a year. In a storm last winter it failed and the rotor oversped.",
+  "check": {
+   "q": "What does turning the blades out of the wind do to rotor speed?",
+   "right": "Reduces it",
+   "wrong": "Increases it"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "RD02",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Give one encoder its own board and regulator, so that either encoder alone can report the angle.",
+   "M": "Give both encoders finer resolution and shielding, so that either encoder alone can report the angle.",
+   "HC": "Let a surgical planner set motion limits for each joint and leave each joint to follow its own path.",
+   "CI": "Let each encoder suppress the signal of the other, so that only the stronger of the two readings is used."
+  },
+  "stemA": "A surgical robot reads each joint angle from two encoders. Both encoders are mounted on the same small circuit board, powered by one regulator. During an operation the regulator failed and both readings vanished together. The robot must keep working safely through any single electrical fault.",
+  "stemB": "Two encoders report every joint angle of a surgical robot, but they sit on one circuit board and draw power from one regulator. When that regulator failed in mid-operation, both readings disappeared. Any single electrical fault must be survivable.",
+  "check": {
+   "q": "What happens to two sensors powered by one regulator when that regulator fails?",
+   "right": "Both stop working",
+   "wrong": "Only one stops working"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "RD03",
+  "rel": "RD",
+  "difficulty": "H",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Add a fifth pump of the same size, so that any four of the five supply the full flow.",
+   "M": "Add a standby pump of half that size, so that it starts when any of the four stops.",
+   "RA": "Keep total flow fixed and steer it between server rows, so that hot rows gain what cool rows lose.",
+   "NF": "Measure server temperature and raise the speed of the pumps when it climbs, lowering it when it drops."
+  },
+  "stemA": "Four pumps cool a data center, each carrying one quarter of the required flow. When any one stops, servers overheat within minutes, faster than technicians can arrive. Flow control on the healthy pumps is precise. Every pump already runs at its maximum speed.",
+  "stemB": "A data center needs the full flow of its four cooling pumps, each running at maximum speed and supplying a quarter. If one pump stops, the servers overheat before a technician can come. The remaining pumps keep regulating their flow precisely.",
+  "check": {
+   "q": "If four pumps each supply a quarter of the needed flow, what is left when one fails?",
+   "right": "Three quarters of the flow",
+   "wrong": "The full flow"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "RD04",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Add coded marks in the shaft with their own sensor, so that position can be read at any time.",
+   "M": "Add a second counter in the same electronics, so that position can be read from either of them.",
+   "PF": "Let every counted turn raise motor speed, so that the cabin gains speed in proportion to its own motion.",
+   "HC": "Have a building controller assign floors to each cabin and let each cabin plan its own speed profile."
+  },
+  "stemA": "An elevator's position is known only from a counter of motor turns. A single electrical glitch wipes the counter, after which the cabin must crawl to the ground floor to find its position. Glitches affect only the counter electronics. Building managers want service to continue normally after any glitch.",
+  "stemB": "The controller of an elevator knows the cabin position solely by counting motor turns. Whenever an electrical glitch erases the counter, the cabin has to creep down to the ground floor. Only counter electronics are vulnerable. Normal service should continue after a glitch.",
+  "check": {
+   "q": "What does an elevator that relies only on a turn counter lose when the counter is erased?",
+   "right": "Its position",
+   "wrong": "Its motor power"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RD05",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Add a second brake that grips the cable itself and is strong enough to stop the cabin alone.",
+   "M": "Add a second brake that grips the drive wheel and is strong enough to stop the cabin alone.",
+   "CI": "Let two brakes release each other in proportion to their own force, until one of them does all the work.",
+   "RA": "Fix the total braking force and divide it between uphill and downhill cabins, one gaining what the other loses."
+  },
+  "stemA": "A mountain cable car is slowed by one disc brake on the drive wheel. The drive wheel is linked to the cable by a gearbox. Engineers worry about a gearbox fracture, because the cabin would then run free. Brake force is ample and brake control has been precise in all tests.",
+  "stemB": "One disc brake, mounted on the drive wheel, slows a mountain cable car. Between that wheel and the cable is a gearbox, and if it broke the cabin would run away. In tests, brake force was ample and its control was precise.",
+  "check": {
+   "q": "If the gearbox between drive wheel and cable breaks, what does braking the drive wheel do to the cabin?",
+   "right": "Nothing useful",
+   "wrong": "Stops it as usual"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "RD06",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Mount the extra wheel at an angle to all three axes, so that it can replace a stopped wheel.",
+   "M": "Mount the extra wheel parallel to the busiest axis, so that it can replace a stopped wheel.",
+   "NF": "Compare antenna angle with its target and turn the wheels so as to shrink the difference at every moment.",
+   "HC": "Have ground control set daily pointing goals and let the satellite arrange its own wheel motions."
+  },
+  "stemA": "A satellite points its antenna using three reaction wheels, one per axis. After four years, bearing wear is expected to stop one of the wheels at random, and then one axis is lost. Launch mass allows one more wheel, mounted in any orientation. Pointing accuracy is excellent while all wheels run.",
+  "stemB": "Each axis of a satellite is turned by one of three reaction wheels, and pointing is excellent. After about four years a worn bearing will probably stop one wheel, no one knows which, leaving an axis without control. There is mass for a single extra wheel in any orientation.",
+  "check": {
+   "q": "What can a reaction wheel mounted along one axis turn the satellite about?",
+   "right": "That axis only",
+   "wrong": "All three axes"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RD07",
+  "rel": "RD",
+  "difficulty": "L",
+  "others": [
+   "RA",
+   "PF"
+  ],
+  "opt": {
+   "C": "Add a battery large enough to raise and lower the barrier through several hours of operation.",
+   "M": "Add a second motor strong enough to raise and lower the barrier through several hours of operation.",
+   "RA": "Fix the total power for the crossing and divide it between lamps and barrier, one gaining what the other loses.",
+   "PF": "Let barrier movement feed extra current to its own motor, so that lowering becomes faster as it proceeds."
+  },
+  "stemA": "A railway crossing barrier is driven by one motor on mains power. During a village blackout the barrier stayed up while trains passed. The motor and gears were undamaged. Blackouts occur several times a year and may last hours, and barrier movement needs little energy.",
+  "stemB": "During a power cut in a village, a railway crossing barrier remained up as trains went by. Its single motor, which is undamaged, runs on mains electricity. Such cuts happen several times a year, sometimes for hours. Moving the barrier takes little energy.",
+  "check": {
+   "q": "What does a mains-powered motor do in a blackout if it has no other supply?",
+   "right": "Stops",
+   "wrong": "Runs slowly"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "RD08",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "NF"
+  ],
+  "opt": {
+   "C": "Add a hard-wired trip with its own temperature sensor that can shut down the reactor by itself.",
+   "M": "Add to the controller a second shutdown routine with its own temperature sensor that can act by itself.",
+   "CI": "Let regulation and shutdown routines block each other, so that only the more urgent one is ever active.",
+   "NF": "Measure reactor temperature more often and adjust the cooling valve against every deviation from the set point."
+  },
+  "stemA": "A chemical reactor is shut down by software in the same controller that runs normal temperature regulation. In an incident, a software crash froze the controller: regulation stopped, and the shutdown never triggered. Before the crash, regulation was accurate and stable.",
+  "stemB": "One controller handles both normal temperature regulation and emergency shutdown of a chemical reactor. When its software crashed, it froze, so regulation ended and shutdown was not triggered. Until then temperature had been regulated accurately and stably.",
+  "check": {
+   "q": "What happens to all routines inside a controller that has frozen?",
+   "right": "They all stop",
+   "wrong": "Only the oldest stops"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "RD09",
+  "rel": "RD",
+  "difficulty": "H",
+  "others": [
+   "HC",
+   "RA"
+  ],
+  "opt": {
+   "C": "Add a hand lever with which the crew can drop the ballast directly at any time.",
+   "M": "Add a second battery with which the magnet can hold the ballast directly at any time.",
+   "HC": "Have the mother ship set depth goals and let the vehicle manage its own ballast and thrusters.",
+   "RA": "Fix the total ballast and shift it between bow and stern, one end gaining what the other end loses."
+  },
+  "stemA": "A deep-sea vehicle releases its ballast to surface in an emergency. An electromagnet holds the ballast and lets go when a command is sent by the main computer. In one test the computer flooded, but the vehicle's battery stayed alive, so the magnet kept holding. Crew safety depends on release.",
+  "stemB": "To surface in an emergency, a deep-sea vehicle drops ballast that an electromagnet holds until the main computer commands release. In a test the computer was flooded while the battery kept running, and the magnet went on holding. The crew's safety depends on this release.",
+  "check": {
+   "q": "What does an electromagnet do while its battery still supplies current?",
+   "right": "Keeps holding",
+   "wrong": "Lets go"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "RD10",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "CI"
+  ],
+  "opt": {
+   "C": "Link neighboring zones by belt and choose motors that can each move the rollers of two zones.",
+   "M": "Link neighboring zones by belt and choose motors that can each move the rollers of one zone.",
+   "PF": "Let bag motion increase motor current, so that a moving bag is driven faster and faster along the line.",
+   "CI": "Let each zone slow the neighboring zones in proportion to its own speed, until one zone alone is running."
+  },
+  "stemA": "An airport baggage belt is stopped by any broken roller motor, since each zone has one motor and bags cannot skip zones. Motors break at random about once a week. Speed regulation is good. Neighboring zones are close enough for a drive belt to link their rollers.",
+  "stemB": "Every zone of an airport baggage belt has one roller motor. A motor fails at random about once a week, and because bags cannot skip a zone, the entire line stops. Speed is well regulated. Rollers in adjacent zones are close enough to be joined by a drive belt.",
+  "check": {
+   "q": "On a line where bags cannot skip zones, what does one stopped zone do?",
+   "right": "Blocks the line",
+   "wrong": "Affects only its own bags"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RD11",
+  "rel": "RD",
+  "difficulty": "H",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Move one of the fans to the far portal and keep it able to clear the smoke alone.",
+   "M": "Add one more fan at the present portal and keep it able to clear the smoke alone.",
+   "NF": "Measure smoke density and raise fan speed when it climbs, lowering it again once the air becomes clear.",
+   "PF": "Let hot smoke drive the fans harder, so that more air feeds the fire and the flow grows by itself."
+  },
+  "stemA": "A tunnel's ventilation has two fans at the same portal, either of which can clear the smoke by itself. A fire simulation shows that a vehicle fire at that portal would destroy both. Fires can happen at any point. The far portal has space, power and its own duct.",
+  "stemB": "Either of two fans, both installed at one end of a tunnel, can clear the smoke alone. According to simulations, a vehicle fire at that end would destroy them both. Fire may break out anywhere. At the other end there are power, a duct and free space.",
+  "check": {
+   "q": "What happens to two fans standing side by side when a fire engulfs that spot?",
+   "right": "Both are lost",
+   "wrong": "One surely survives"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "RD12",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Run a second lead to the other port, so that the pulses can also be read from there.",
+   "M": "Run a better shielded lead to the present port, so that the pulses can always be read from there.",
+   "HC": "Have a test manager set the beat program and let each rig arrange its own sensing and logging.",
+   "CI": "Let each sensing port mute the other in proportion to its signal, so that only the stronger port is heard."
+  },
+  "stemA": "A pacemaker-testing rig senses pulses through one thin lead that flexes with every beat. After millions of cycles, leads crack without warning, and the test must be restarted from zero. Signal quality is perfect until the crack. The device under test offers two separate sensing ports.",
+  "stemB": "In a rig for testing pacemakers, pulses are sensed through a single thin lead. It bends at every beat, and after millions of cycles it cracks without warning, which ruins the whole test. Until then the signal is perfect. The device has two separate sensing ports.",
+  "check": {
+   "q": "What happens to a signal path made of two leads in series if one cracks?",
+   "right": "It is interrupted",
+   "wrong": "It continues normally"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RD13",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Add wheel encoders and rail markers, from which the crane can work out its position at any time.",
+   "M": "Add a third receiver and better cables, from which the crane can work out its position at any time.",
+   "RA": "Fix the total number of crane moves and divide them between ships, one ship gaining what another loses.",
+   "NF": "Compare crane position with the target and drive the wheels so as to reduce the remaining distance."
+  },
+  "stemA": "A port crane's position is found by satellite navigation. When the crane works beside tall ships, the signal is blocked for minutes and it must stop. In open sky the accuracy is excellent. A second identical satellite receiver was tried on the same mast and lost signal at the same moments.",
+  "stemB": "Satellite navigation gives a port crane its position with excellent accuracy in open sky. Next to tall ships the signal is blocked for minutes and work halts. Adding an identical receiver on the mast did not help, since both lost the signal together.",
+  "check": {
+   "q": "Why do two satellite receivers on the same mast lose signal together near a tall ship?",
+   "right": "The same obstacle blocks both",
+   "wrong": "They interfere with each other"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "RD14",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Fit a locking pawl on the ladle frame that is strong enough to carry the full ladle.",
+   "M": "Fit a second cylinder on the supply hose that is strong enough to carry the full ladle.",
+   "PF": "Let downward motion open the supply valve further, so that the ladle moves faster the more it has moved.",
+   "HC": "Have the melt shop set a pouring goal and let each ladle station manage its own tilt and speed."
+  },
+  "stemA": "A steel mill's ladle is held by one hydraulic cylinder during pouring. If a hose bursts, pressure vanishes and the ladle drops. The cylinder is oversized and its pressure is well regulated. A valve maker offers a check valve, and a rigging firm offers a mechanical locking pawl.",
+  "stemB": "During pouring, one hydraulic cylinder holds a ladle in a steel mill. The cylinder is oversized and well regulated, yet a burst hose would remove all pressure and drop the ladle. On offer are a check valve from one firm and a mechanical locking pawl from another.",
+  "check": {
+   "q": "What happens to the force of a hydraulic cylinder when its pressure vanishes?",
+   "right": "It disappears",
+   "wrong": "It stays the same"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RD15",
+  "rel": "RD",
+  "difficulty": "H",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Replace two of the sensors by models from other makers and keep using the median of three.",
+   "M": "Add two more sensors of this model on the same start date and use the median of five.",
+   "CI": "Let each sensor lower the output of the others by its own reading, so that the highest reading prevails.",
+   "RA": "Fix the total oxygen supply and divide it among wards, one ward gaining what the others give up."
+  },
+  "stemA": "A hospital's oxygen is monitored by three sensors whose median is used. All three are of one model, and a firmware fault makes that model read high after 497 days of running. They were switched on together. In every other respect, the monitor has been reliable.",
+  "stemB": "A hospital oxygen monitor uses the median of three sensors, all of the same model and all switched on the same day. A firmware fault causes this model to read too high after 497 days of operation. Otherwise the monitor has proved reliable.",
+  "check": {
+   "q": "If three identical sensors share a fault that appears after a fixed running time, when will it appear in units started together?",
+   "right": "At the same time",
+   "wrong": "At unrelated times"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "RD16",
+  "rel": "RD",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Add a clutch that releases the shutter from the motor and lets it slide shut by itself.",
+   "M": "Add a second rain sensor that signals the motor early and lets it close the shutter by itself.",
+   "NF": "Measure shutter position and adjust motor current so that the remaining opening shrinks steadily to zero.",
+   "HC": "Have the observatory manager set nightly goals and let each dome decide its own opening schedule."
+  },
+  "stemA": "A telescope dome is closed by one motor when rain begins. The rain sensor and controller have never failed. The motor has jammed twice, both times exposing the mirror to rain. The dome's shutter could also slide shut under its own weight if it were released from the motor.",
+  "stemB": "Rain has reached a telescope mirror twice because the one motor that closes the dome jammed. The rain sensor and the controller have always worked. If it were uncoupled from the motor, the shutter could slide shut by its own weight.",
+  "check": {
+   "q": "If a dome's motor is jammed, what does a further rain sensor change?",
+   "right": "Nothing about closing",
+   "wrong": "It frees the motor"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "HC01",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Let the center send each robot its route and deadline, and let the robot work out its wheel motion.",
+   "M": "Let the center send each robot its speed limit, and let the robot work out its route and wheel motion.",
+   "NF": "Measure message delay in the network and slow the whole fleet when it rises, speeding up when it falls.",
+   "PF": "Let robots that move faster be sent more commands, so that quick robots become quicker still over time."
+  },
+  "stemA": "A warehouse has 200 mobile robots. One central computer calculates every wheel command for all of them 50 times per second. As the fleet grew, messages began to arrive late and robots swerve around obstacles too slowly. Overall traffic planning by the center has worked well. Each robot has a capable processor.",
+  "stemB": "The wheel commands of 200 warehouse robots are all computed 50 times a second by a central computer. With the larger fleet, messages arrive late and robots avoid obstacles too slowly. The center's traffic planning is good, and every robot carries a capable processor.",
+  "check": {
+   "q": "What happens to a robot's obstacle avoidance if its wheel commands arrive late?",
+   "right": "It reacts too slowly",
+   "wrong": "It reacts sooner"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "HC02",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "CI"
+  ],
+  "opt": {
+   "C": "Let the planner issue joint position targets, and let fast joint units adjust the currents to meet them.",
+   "M": "Let the planner issue joint current targets, and let fast joint units adjust the voltages to meet them.",
+   "RD": "Run the same program on a second computer that can take over all six axes if the first one crashes.",
+   "CI": "Let each joint reduce the current of the other joints as its own rises, until one joint does the motion."
+  },
+  "stemA": "A six-axis robot arm polishes curved parts. A single program outputs all six motor currents at 100 updates per second, too slow to reject vibration in the joints, which needs about 5000 updates. The path planning part of the program needs heavy computation and cannot run faster.",
+  "stemB": "One program computes the six motor currents of a polishing robot 100 times per second. Joint vibration can only be rejected at about 5000 updates per second, but the path planning inside the program is too heavy to run any faster.",
+  "check": {
+   "q": "If joint vibration changes much faster than the control program updates, can the program cancel it?",
+   "right": "No",
+   "wrong": "Yes, fully"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "HC03",
+  "rel": "HC",
+  "difficulty": "H",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Add a city scheduler that sets each tower's level target by the hour and leaves pumping to the tower.",
+   "M": "Add a city scheduler that sets one constant level target for all and leaves pumping to the tower.",
+   "RA": "Fix the total water stored and move it among towers, so that one tower gains what the others lose.",
+   "NF": "Give every tower a finer level sensor and correct its pump more strongly for each small deviation."
+  },
+  "stemA": "Ten water towers serve a city. Each tower's pump controller keeps its own level constant, and does so very well. Yet in the evening all pumps start together and overload the grid, because no controller knows the citywide situation. Levels may safely vary between 60 and 90 percent.",
+  "stemB": "Every one of a city's ten water towers has a pump controller that holds its level constant with great precision. In the evening, though, the pumps all start at once and overload the grid, as none of them knows the state of the whole city. Any level from 60 to 90 percent is safe.",
+  "check": {
+   "q": "If ten pumps start at the same moment, what happens to the electrical load?",
+   "right": "It jumps",
+   "wrong": "It stays flat"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "HC04",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let the assistant request a total acceleration, and let a fast unit at each wheel find a torque without spin.",
+   "M": "Let the assistant request a torque for each wheel, and let a fast unit at each wheel deliver it exactly.",
+   "PF": "Let wheel spin add torque to the same wheel, so that a spinning wheel clears the ice by spinning faster.",
+   "RD": "Fit a second motor at each wheel that can drive it fully if the first motor burns out."
+  },
+  "stemA": "In an electric bus, the driver assistant decides torque for all four wheels directly from the traffic situation, ten times a second. On ice, a wheel starts spinning within 20 milliseconds, long before the assistant's next decision. Its judgment of how strongly the bus should accelerate is sound.",
+  "stemB": "Ten times a second, the driver assistant of an electric bus sets the torque of all four wheels from the traffic situation. Its judgment about acceleration is sound, but on ice a wheel begins to spin within 20 milliseconds, well before the next decision.",
+  "check": {
+   "q": "How long is it between decisions if a controller decides ten times per second?",
+   "right": "100 milliseconds",
+   "wrong": "10 milliseconds"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "HC05",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Have staff send the desired formation once per orbit, and let each satellite fire its thrusters to hold its place.",
+   "M": "Have staff send a fuel limit once per orbit, and let each satellite fire its thrusters to choose its place.",
+   "CI": "Let each satellite push its neighbors out of position by its own thrust, until one satellite holds the center.",
+   "RA": "Fix the total fuel of the swarm and assign it by satellite, one gaining firings that the others give up."
+  },
+  "stemA": "A satellite swarm takes images. Ground staff currently send each satellite a list of individual thruster firings once per orbit. Small disturbances in between are not corrected, so formation errors build up. Staff know best which formation is needed for the next image, and satellites can sense their neighbors.",
+  "stemB": "Once per orbit, ground staff send every satellite of an imaging swarm a list of single thruster firings. Between contacts, small disturbances go uncorrected and the formation degrades. The staff know which formation the next image needs, and satellites are able to sense their neighbors.",
+  "check": {
+   "q": "What happens to a formation if small disturbances go uncorrected for a whole orbit?",
+   "right": "Errors build up",
+   "wrong": "Errors cancel completely"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "HC06",
+  "rel": "HC",
+  "difficulty": "H",
+  "others": [
+   "NF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Add a coordinator that gives each stand a gap target for the grade and leaves gap control to the stand.",
+   "M": "Add a coordinator that gives each stand a speed limit for the grade and leaves gap targets to the stand.",
+   "NF": "Give each stand a faster gap sensor and correct the rolls more strongly for each deviation from its typed value.",
+   "RD": "Add a sixth stand that can take over the work of any one stand that breaks down."
+  },
+  "stemA": "A rolling mill has five stands in a row. Each stand's fast controller holds its own roll gap to a value typed in years ago, and does so perfectly. Finished thickness is right for the old steel grade but wrong for a new grade, for which the best split of reduction among stands is different.",
+  "stemB": "The five stands of a rolling mill each have a fast controller that holds the roll gap perfectly at a value entered years ago. For the old steel grade the final thickness is right, but a new grade needs another split of reduction among the stands and comes out wrong.",
+  "check": {
+   "q": "If a controller perfectly holds a value that is wrong for the product, what is the result?",
+   "right": "A consistent error",
+   "wrong": "A correct product"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "HC07",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "PF"
+  ],
+  "opt": {
+   "C": "Let the software set each room's temperature target, and let the valve chip hold the room at that target.",
+   "M": "Let the software set each valve's opening target, and let the valve chip hold the valve at that target.",
+   "RA": "Fix the building's total heat and divide it among rooms, one room gaining what the other rooms lose.",
+   "PF": "Let warmer rooms open their valves wider, so that a room which begins to warm heats up ever faster."
+  },
+  "stemA": "A smart building has 300 rooms. The building manager's software opens and closes each radiator valve itself, based on energy prices, and ignores that sun, people and windows alter each room within minutes. Occupants complain, but the price strategy saves money. Each valve has a small thermostat chip that is not in use.",
+  "stemB": "Software in a building of 300 rooms operates every radiator valve directly according to energy prices, which saves money. It overlooks that sunshine, people and open windows change each room within minutes, so occupants complain. Every valve contains a small unused thermostat chip.",
+  "check": {
+   "q": "What does an unregulated radiator do to a room when strong sun comes in?",
+   "right": "Overheats it",
+   "wrong": "Cools it"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "HC08",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "NF"
+  ],
+  "opt": {
+   "C": "Let the brain set direction and step rhythm, and let each leg adapt its joint angles to the ground.",
+   "M": "Let the brain set all the joint angles, and let each leg adapt its motor currents to reach them.",
+   "CI": "Let each leg hold back all other legs in proportion to its load, until a single leg carries the motion.",
+   "NF": "Compare the robot's place on the map with its goal and turn the body so as to reduce the distance."
+  },
+  "stemA": "A hexapod robot walks over rubble. A central brain computes the exact angle of all 18 joints for each step from a map. The map is coarse, and feet often land on stones that are not in it, so the robot stumbles. Direction and speed chosen by the brain are good. Each leg has contact sensors.",
+  "stemB": "The central brain of a six-legged robot uses a coarse map to compute exact angles for all 18 joints at every step. It selects good directions and speeds, but feet hit stones missing from the map and the robot stumbles. All legs have contact sensors.",
+  "check": {
+   "q": "If a foot meets a stone that is not on the map, what is wrong with the precomputed joint angles?",
+   "right": "They no longer fit the ground",
+   "wrong": "They become more accurate"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "HC09",
+  "rel": "HC",
+  "difficulty": "H",
+  "others": [
+   "RD",
+   "RA"
+  ],
+  "opt": {
+   "C": "Let the optimizer set pressure and flow targets, and let the fast controllers move the valves to hold them.",
+   "M": "Let the optimizer set valve position targets, and let the fast controllers move the valves to hold them.",
+   "RD": "Install a second optimizer that can write all twelve positions if the first optimizer goes down.",
+   "RA": "Fix the total flow through the twelve valves, so that opening one of them closes the others by as much."
+  },
+  "stemA": "A chemical plant has a slow optimizer that knows prices and a fast controller at each of twelve valves. To raise profit, engineers let the optimizer write valve positions directly, bypassing the fast controllers. Profit rose on calm days, but now every pressure disturbance runs through the plant uncorrected for ten minutes.",
+  "stemB": "Engineers raised a chemical plant's profit by letting a slow, price-aware optimizer write the positions of twelve valves directly, bypassing the fast controller at each valve. Calm days are now more profitable, but any pressure disturbance passes through the plant uncorrected for ten minutes.",
+  "check": {
+   "q": "What happens to pressure disturbances if the fast valve controllers are bypassed?",
+   "right": "They pass uncorrected",
+   "wrong": "They vanish sooner"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "HC10",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "CI"
+  ],
+  "opt": {
+   "C": "Let the dispatcher assign parts and destinations, and let each cart find its own turns and stops.",
+   "M": "Let the dispatcher assign turns and stops, and let each cart find its own speed between them.",
+   "PF": "Let every delivery bring a cart further deliveries, so that busy carts become busier as the day goes on.",
+   "CI": "Let each cart block nearby carts in proportion to its own speed, until only the fastest keeps moving."
+  },
+  "stemA": "An airline maintenance shop uses 40 automated carts. A dispatcher program tells each cart every single turn and stop. When a corridor is blocked, carts wait for the dispatcher to rewrite all instructions, which takes minutes. The dispatcher's choice of which part goes where first is excellent. Carts can see obstacles.",
+  "stemB": "Forty automated carts in a maintenance shop receive each turn and stop from a dispatcher program. If a corridor is blocked they wait minutes while every instruction is rewritten. The program is excellent at deciding which part goes where first. The carts themselves can see obstacles.",
+  "check": {
+   "q": "What must carts do if only the dispatcher can change their turns and a corridor is blocked?",
+   "right": "Wait for new instructions",
+   "wrong": "Drive around at once"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "HC11",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let the comfort model set how soft each wheel should be, and let damper chips vary the force accordingly.",
+   "M": "Let the comfort model set how much force each wheel should get, and let damper chips hold that force.",
+   "NF": "Measure seat vibration over the trip and reduce the car's speed when it is high, raising it when low.",
+   "RD": "Fit a second damper at each wheel that can carry the full load if the first one leaks."
+  },
+  "stemA": "An active car suspension has one computer that sets damper force at each wheel from a comfort model, 20 times per second. Potholes load a wheel for only 10 milliseconds. The comfort model correctly decides whether a ride should be soft or firm. Local chips at the dampers could react in 1 millisecond.",
+  "stemB": "One computer sets the damper force at every wheel of a car 20 times per second using a comfort model, which rightly decides between a soft and a firm ride. A pothole, however, loads a wheel for just 10 milliseconds. Chips at the dampers could react within 1 millisecond.",
+  "check": {
+   "q": "Can a controller that updates every 50 milliseconds shape its response within a 10 millisecond pothole hit?",
+   "right": "No",
+   "wrong": "Yes"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "HC12",
+  "rel": "HC",
+  "difficulty": "H",
+  "others": [
+   "CI",
+   "RA"
+  ],
+  "opt": {
+   "C": "Let the office give each crane its next container and deadline, and let the crane control its own motion.",
+   "M": "Let the office give each crane its number of moves per hour, and let the crane choose its next container.",
+   "CI": "Let cranes hold each other back in proportion to their activity, until just one of the cranes is working.",
+   "RA": "Fix the total number of crane hours and split them by ship, one ship gaining what the others lose."
+  },
+  "stemA": "Three container cranes each choose their own next job, always the closest container. Each crane moves quickly and precisely. Yet ships leave late, since cranes often fetch containers that are not needed for hours. Only the harbor office knows the ship schedule. It has no knowledge of crane swing or rope dynamics.",
+  "stemB": "Ships leave a harbor late although its three container cranes move fast and precisely. Every crane picks the nearest container next, which is often one not needed for hours. The ship schedule is known only to the harbor office, which knows nothing about crane swing or ropes.",
+  "check": {
+   "q": "What do fast crane movements achieve if the wrong containers are fetched?",
+   "right": "Ships still leave late",
+   "wrong": "Ships leave on time"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "HC13",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Let the user choose the grasp and firmness, and let finger circuits adjust each force to realize it.",
+   "M": "Let the user choose the force of each finger, and let finger circuits adjust each motor to realize it.",
+   "NF": "Measure the user's fatigue and lower the hand's motor speed when it rises, raising it when it falls.",
+   "PF": "Let finger force increase the muscle signal gain, so that each grip tightens itself more and more."
+  },
+  "stemA": "A prosthetic hand is run by signals from the user's muscles. The user must consciously control the force of every finger all the time, which is exhausting, and eggs get broken. Users have no trouble signaling which kind of grasp they want. Fingertips contain force sensors that are not yet used.",
+  "stemB": "Users of a prosthetic hand have to control each finger's force consciously through muscle signals. This tires them and eggs break. They can easily signal which type of grasp they want, though. The fingertips already have force sensors, so far unused.",
+  "check": {
+   "q": "Which is easier for a user with few muscle signals: naming a grasp, or steering each finger's force?",
+   "right": "Naming a grasp",
+   "wrong": "Steering each finger's force"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "HC14",
+  "rel": "HC",
+  "difficulty": "H",
+  "others": [
+   "RD",
+   "CI"
+  ],
+  "opt": {
+   "C": "Let the operator set each unit's base output, and let the unit react to frequency around that value.",
+   "M": "Let the operator set each unit's exact output, and let the unit hold that value against every change.",
+   "RD": "Build a second control room that can direct all 60 generators if the first control room fails.",
+   "CI": "Let each generator push down the output of the others as its own grows, until one supplies the grid."
+  },
+  "stemA": "A power grid operator directly sets the output of 60 small generators every five minutes. Frequency deviations arise within seconds when a factory starts. Someone proposes that each generator should simply run as it likes. But then nobody would ensure that cheap units run most, which the operator does well.",
+  "stemB": "Every five minutes an operator sets the output of 60 small generators and does well at running cheap units most. When a factory starts, frequency deviates within seconds. Letting every generator run as it likes has been suggested, but the cost advantage would be lost.",
+  "check": {
+   "q": "Can commands sent every five minutes correct a deviation that arises within seconds?",
+   "right": "No, they come too late",
+   "wrong": "Yes, in time"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "HC15",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Let the assistant set goals for loss and quality, and let each unit adjust its height or speed to meet them.",
+   "M": "Let the assistant set the height and speed for each field, and let each unit adjust its motor to hold them.",
+   "RA": "Fix total engine power and divide it among drum, fan and header, one gaining what the others lose.",
+   "NF": "Measure the harvester's distance from the row and steer the wheels so as to reduce the deviation."
+  },
+  "stemA": "A combine harvester's assistant looks at the crop ahead and sets header height, drum speed and fan speed as fixed numbers for each field. Within a field, bumps and moisture change every second, so grain is lost. The assistant's judgment on whether to favor speed or grain quality is right.",
+  "stemB": "For each field, a combine harvester's assistant fixes the header height, drum speed and fan speed. It judges correctly whether speed or grain quality matters more. Inside the field, however, bumps and moisture vary from second to second and grain is lost.",
+  "check": {
+   "q": "Do settings fixed once per field follow bumps that change every second?",
+   "right": "No",
+   "wrong": "Yes"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "HC16",
+  "rel": "HC",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let the master send density targets when a job changes, and let each unit operate its own ink valve.",
+   "M": "Let the master send valve positions at every moment, and let each unit operate its own ink motor.",
+   "PF": "Let denser ink open its valve further, so that colors reach full strength faster by reinforcing themselves.",
+   "RD": "Lay a second cable that can carry all the valve commands alone if the first cable is cut."
+  },
+  "stemA": "A printing press line has eight print units. A master computer commands the ink valve of each unit 1000 times a second over one shared cable. Adding units has saturated the cable, and colors flicker. Job settings such as target color density change only a few times per hour. Each unit has a density sensor.",
+  "stemB": "Through one shared cable, a master computer commands the ink valves of eight print units 1000 times per second. With the added units the cable is saturated and colors flicker. Targets for color density change only a few times an hour, and each unit has its own density sensor.",
+  "check": {
+   "q": "What reduces traffic on a saturated control cable?",
+   "right": "Sending fewer messages",
+   "wrong": "Adding more units"
+  },
+  "source": "economics",
+  "split": "dev"
+ },
+ {
+  "id": "CI01",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Let each arm's urge signal lower the other arm's urge, so that the nearer arm soon acts alone.",
+   "M": "Let each arm's urge signal lower its own urge, so that both arms soon act more gently.",
+   "NF": "Measure the distance between hand and object and drive each arm so as to shrink that distance.",
+   "PF": "Let each arm's motion raise its own urge, so that both arms reach faster once they have started."
+  },
+  "stemA": "A robot with two arms has a reflex for each arm: grab the nearest falling object. When one object falls between the arms, both reach for it and collide. No central planner can respond in time. Each arm's reflex circuit produces an urge signal that is larger when its hand is closer to the object.",
+  "stemB": "Each arm of a two-armed robot has a fast reflex that grabs falling objects, driven by an urge signal that grows as the hand is nearer. When an object falls between them, both arms reach and collide. There is no time for a central planner to decide.",
+  "check": {
+   "q": "What happens if two arms reach for the same small object at once?",
+   "right": "They collide",
+   "wrong": "They finish sooner without risk"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "CI02",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Let every module weaken the rivals in proportion to its own demand, so that a single module steers.",
+   "M": "Let every module weaken itself in proportion to its own demand, so that all modules steer equally.",
+   "RD": "Give the robot a second set of modules that can steer it completely if the first set crashes.",
+   "HC": "Add a planner above the modules that gives each one a goal and lets it work out wheel speeds."
+  },
+  "stemA": "A cleaning robot has separate modules for charging, cleaning and avoiding people. Each module sends wheel speeds, and the robot averages them. When charging and cleaning are both fairly strong, the averaged motion leads it to neither the charger nor the dirt. Modules must stay equal, without a boss module.",
+  "stemB": "Modules for charging, cleaning and avoiding people each send wheel speeds to a cleaning robot, which averages them. With strong demands from charging and cleaning at once, it drives somewhere between charger and dirt. The company insists that no module be placed above the others.",
+  "check": {
+   "q": "What does averaging two different target directions give?",
+   "right": "A direction toward neither",
+   "wrong": "A direction toward both"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "CI03",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Let each score push the other scores down repeatedly, so that a slight lead grows until one is left.",
+   "M": "Let each score push the gate motor back repeatedly, so that a slight jitter shrinks until it is still.",
+   "RA": "Fix the total computing time and share it among detectors, one gaining the time that others give up.",
+   "NF": "Measure gate position and drive the gate motor so as to reduce its distance from the commanded chute."
+  },
+  "stemA": "A camera system for sorting fruit runs detectors for apple, pear and quince side by side. On ambiguous fruit, two detectors report almost equal scores, and the sorting gate jitters between chutes. Scores may be 0.52 against 0.48. The gate needs one clear winner within 50 milliseconds, without a fixed ranking of fruits.",
+  "stemB": "Detectors for apple, pear and quince work in parallel in a fruit-sorting camera. When a fruit is ambiguous, two scores are nearly equal, such as 0.52 and 0.48, and the sorting gate jitters between chutes. Within 50 milliseconds one clear winner is needed, and no fruit may be ranked above others in advance.",
+  "check": {
+   "q": "Why does a gate jitter if two detector scores are nearly equal?",
+   "right": "Noise keeps changing which is higher",
+   "wrong": "Both scores are zero"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "CI04",
+  "rel": "CI",
+  "difficulty": "H",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let each controller send a signal that holds the others back, stronger the higher its own flow reading.",
+   "M": "Let each controller send a signal that holds the others back, stronger the lower its own flow reading.",
+   "PF": "Let each thruster's own thrust raise its flow reading, so that its response keeps building up by itself.",
+   "RD": "Add a fifth thruster with its own battery that can cancel the push if any of the four fails."
+  },
+  "stemA": "Four swiveling thrusters on a small underwater vehicle can each cancel a sideways push. When a current hits, all four local controllers respond at once, and the total thrust overshoots badly. Any one thruster is strong enough. The best one is the one facing the current, whose flow sensor reads highest. No central unit exists.",
+  "stemB": "A small underwater vehicle has four swiveling thrusters, each with a local controller and flow sensor, and each strong enough to cancel a sideways push. A current triggers all of them and total thrust overshoots. The most suitable is the thruster facing the current, where the sensor reads highest. There is no central unit.",
+  "check": {
+   "q": "If four thrusters each fully cancel the same push, what is the total effect?",
+   "right": "Overshoot",
+   "wrong": "Exact balance"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "CI05",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "RA"
+  ],
+  "opt": {
+   "C": "Let each sensor emit a tone that silences the others, sooner and louder the stronger its own detection.",
+   "M": "Let each sensor emit a tone that silences itself, sooner and louder the stronger its own detection.",
+   "HC": "Have a plant server set an alarm policy for each sensor and leave each sensor to time its messages.",
+   "RA": "Fix the total number of messages per hour and divide it among the sensors, one gaining what others lose."
+  },
+  "stemA": "Several wireless sensors on a rotating machine want to send alarms over the same channel. During a fault, all of them detect it and transmit together, so messages collide and none gets through. One alarm from the sensor nearest to the fault is sufficient. Sensors can hear each other's short tones.",
+  "stemB": "When a rotating machine develops a fault, all its wireless sensors transmit an alarm on one channel at the same moment. The messages collide and nothing gets through, although one alarm from the sensor nearest the fault would do. The sensors are able to hear short tones from each other.",
+  "check": {
+   "q": "What happens when several radios transmit on the same channel at the same time?",
+   "right": "Messages collide",
+   "wrong": "Messages arrive faster"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "CI06",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let each cell subtract a share of its reading from its neighbors, so that the central cell stands out.",
+   "M": "Let each cell add a share of its reading to its neighbors, so that the central patch evens out.",
+   "NF": "Measure average panel reading and lower the panel's supply voltage when it rises, raising it when it falls.",
+   "RD": "Place a second panel layer beneath that can read all touches if the top layer cracks."
+  },
+  "stemA": "A touch panel reports a finger as a blurred patch covering a dozen cells, all with raised readings, and nearby buttons are pressed by mistake. The cell under the fingertip has the highest reading, but only slightly. Pressure varies among users, so a fixed cutoff fails. Each cell can be wired to its neighbors.",
+  "stemB": "On a touch panel, a finger raises the readings of about a dozen cells, and wrong buttons nearby are triggered. The cell right under the fingertip reads only slightly higher than the others. A fixed cutoff does not work because users press differently. Wiring between neighboring cells is possible.",
+  "check": {
+   "q": "Why does a fixed cutoff fail when users press with different force?",
+   "right": "Readings scale with pressure",
+   "wrong": "Readings ignore pressure"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "CI07",
+  "rel": "CI",
+  "difficulty": "H",
+  "others": [
+   "PF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Let each drive circuit shut off the opposite one in proportion to its own activity during movement.",
+   "M": "Let each drive circuit shut off its own output in proportion to its own activity during movement.",
+   "PF": "Let each drive circuit boost its own output in proportion to its activity, so that motions grow stronger.",
+   "HC": "Let a gait planner set the leg's speed goal and leave each motor to choose its own current."
+  },
+  "stemA": "A legged robot's hip has a flexor motor and an extensor motor. Because of slow signal decay, both are partly active at each reversal. They fight each other, wasting energy and heating the joint. Each motor has its own drive circuit, and commands themselves alternate correctly. No spare sensors are available.",
+  "stemB": "At every reversal of a robot's hip, the flexor and the extensor motor are both partly active because signals decay slowly. They work against one another, waste energy and heat the joint. Their commands alternate properly, each motor has its own drive circuit, and no extra sensors are available.",
+  "check": {
+   "q": "What happens in a joint if flexor and extensor motors pull at the same time?",
+   "right": "They oppose each other",
+   "wrong": "They double the speed"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "CI08",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let each cabin send a hold-back signal to the rest that is stronger the closer it is to the call.",
+   "M": "Let each cabin send a hold-back signal to the rest that is stronger the farther it is from the call.",
+   "RA": "Fix the total trips per hour and divide them among cabins, one gaining the trips that others give up.",
+   "RD": "Add a sixth cabin that can answer all calls on its own if any other cabin breaks down."
+  },
+  "stemA": "Five elevators in a tower each hear every hall call. When a call comes, all free cabins start toward it, and four trips are wasted. The nearest cabin should go. The owner rejects a central dispatcher because its failure would stop everything. Cabins can exchange signals along a common wire.",
+  "stemB": "Whenever someone calls an elevator in a tower, all free cabins among the five set off and most trips are wasted. The closest cabin should answer alone. A central dispatcher is rejected, as its failure would stop everything, but cabins can signal each other over a common wire.",
+  "check": {
+   "q": "If five cabins answer a call that needs one, how many trips are wasted?",
+   "right": "Four",
+   "wrong": "None"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "CI09",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "NF"
+  ],
+  "opt": {
+   "C": "Let each listener broadcast its loudness and quiet the others by that amount, so that the loudest one answers.",
+   "M": "Let each listener broadcast its loudness and quiet itself by that amount, so that the faintest one answers.",
+   "HC": "Let a home server set the listening goals and leave every listener to decide its own replies.",
+   "NF": "Measure room noise and raise microphone gain when speech is faint, lowering it when speech is loud."
+  },
+  "stemA": "A speech interface runs four wake-word listeners in different rooms. A loud command is heard by several, and all of them answer at once. The listener in the speaker's room hears it loudest. Rooms are equal in rank, and the maker wants no master device. The listeners share a local network.",
+  "stemB": "Four listeners in different rooms wait for a wake word. A loud command reaches several of them and they all answer together, though only the one in the speaker's room, which hears it loudest, should. They share a local network. No device may act as master.",
+  "check": {
+   "q": "Which microphone receives the loudest speech?",
+   "right": "The one nearest the speaker",
+   "wrong": "The one farthest away"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "CI10",
+  "rel": "CI",
+  "difficulty": "H",
+  "others": [
+   "PF",
+   "RA"
+  ],
+  "opt": {
+   "C": "Let each track's confidence subtract from the other tracks at every frame, so that a small edge adds up.",
+   "M": "Let each track's confidence subtract from itself at every frame, so that all tracks level off together.",
+   "PF": "Let each track's confidence add to itself at every frame, so that all tracks soon rise to the maximum.",
+   "RA": "Fix the total camera time and split it among the tracks, one gaining viewing time that others lose."
+  },
+  "stemA": "An optical tracker follows one drone among birds. It holds eight candidate tracks, each with a confidence that rises with new evidence. Confidence values all creep upward over time, and soon several are high together, so the camera swings among them. Evidence for the true drone is only a little better on each frame.",
+  "stemB": "To follow a drone among birds, an optical tracker maintains eight candidate tracks whose confidence rises with evidence. All values creep upward until several are high at once, and the camera swings among them. In each frame the evidence for the real drone is just slightly better.",
+  "check": {
+   "q": "If all candidates have high confidence, can the camera tell which one to follow?",
+   "right": "No",
+   "wrong": "Yes"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "CI11",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Use each clutch's contact to cut current to the other clutch, so that one engaging forces the other out.",
+   "M": "Use each clutch's contact to cut current to its own coil, so that one engaging forces itself out.",
+   "NF": "Measure output shaft speed and vary engine throttle so as to reduce its difference from the target.",
+   "HC": "Have a trip computer choose the gear goal and let each clutch work out its own engagement curve."
+  },
+  "stemA": "A gearbox has two electric clutches, for first and second gear. If both are partly engaged, the gears bind and break. Worn springs now let the outgoing clutch linger as the other engages. Each clutch has an auxiliary contact showing its engagement. The shift logic already sends correct commands at the right time.",
+  "stemB": "First and second gear of a gearbox are each engaged by an electric clutch. Because of worn springs, the outgoing clutch lingers while the other one engages, and the gears bind. The shift commands are correct and well timed. An auxiliary contact on each clutch shows how far it is engaged.",
+  "check": {
+   "q": "What happens when two different gears are engaged on the same shafts at once?",
+   "right": "They bind",
+   "wrong": "They run smoother"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "CI12",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "RA"
+  ],
+  "opt": {
+   "C": "Let supporters of each site send stop signals to supporters of the other, more often the stronger their clue.",
+   "M": "Let supporters of each site send stop signals to members of their own group, more often the stronger their clue.",
+   "RD": "Add a second swarm that can search all of the rubble if the first swarm runs out of battery.",
+   "RA": "Fix the number of robots per site by quota, one site gaining exactly the robots that the other loses."
+  },
+  "stemA": "A swarm of rescue robots searches rubble. When one robot finds a survivor, its strong signal attracts all the others, but when two robots find different faint clues, the swarm splits and neither group can lift the debris. The swarm must settle on one site by itself, preferring the one with the stronger clue.",
+  "stemB": "Rescue robots in rubble split into two groups when two of them find different faint clues, and neither group is large enough to lift the debris. Without outside help, the swarm has to settle on a single site, preferably the one with the stronger clue.",
+  "check": {
+   "q": "If lifting debris takes the whole swarm, what happens when it splits in half?",
+   "right": "Neither half can lift it",
+   "wrong": "Both halves can lift it"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "CI13",
+  "rel": "CI",
+  "difficulty": "H",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Let each converter throttle the other two in proportion to its own efficiency, until one remains on.",
+   "M": "Let each converter throttle the other two in proportion to its own losses, until one remains on.",
+   "NF": "Measure output voltage and trim every converter so that the difference from the set voltage shrinks.",
+   "PF": "Let each converter's output current raise its own drive, so that all three rapidly climb to full current."
+  },
+  "stemA": "A power supply has three converters in parallel. At light load all three stay on and waste energy, although one could carry the load efficiently. The most efficient converter differs with temperature, and each can estimate its own efficiency. Voltage is regulated well. Engineers want the group to choose one unit without a supervisor.",
+  "stemB": "Three parallel converters all stay on at light load and waste energy, though a single one could carry it efficiently. Each can estimate its own efficiency, and the best one changes with temperature. Voltage regulation is good. The group should pick one unit without any supervisor.",
+  "check": {
+   "q": "At light load, which arrangement usually wastes less energy?",
+   "right": "One converter on",
+   "wrong": "Three converters on"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "CI14",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Let each band reduce the gain of its neighbors as its own level rises, sharpening the momentary peaks.",
+   "M": "Let each band reduce its own gain as its own level rises, flattening the momentary peaks.",
+   "RD": "Add a second amplifier chip that can process all 20 bands if the first chip stops working.",
+   "HC": "Let a phone app set a listening goal and leave each band to select its own long-term gain."
+  },
+  "stemA": "A hearing aid splits sound into 20 bands and amplifies all of them. In a caf\u00e9, speech bands and noise bands are all boosted, and the wearer hears a blur. The momentary speech peaks stand slightly above their neighboring bands. Which bands hold speech changes from instant to instant, so no fixed filter works.",
+  "stemB": "All 20 frequency bands of a hearing aid are amplified, so in a caf\u00e9 speech and noise merge into a blur. Speech peaks rise slightly above neighboring bands, but the bands that hold speech change every instant. For this reason a fixed filter is of no use.",
+  "check": {
+   "q": "What does amplifying speech and noise equally do to their contrast?",
+   "right": "Leaves it unchanged",
+   "wrong": "Increases it"
+  },
+  "source": "immunology",
+  "split": "dev"
+ },
+ {
+  "id": "CI15",
+  "rel": "CI",
+  "difficulty": "M",
+  "others": [
+   "RA",
+   "NF"
+  ],
+  "opt": {
+   "C": "Wire each solenoid circuit to disable the other as soon as it is active, so the first press locks out the second.",
+   "M": "Wire each solenoid circuit to disable itself as soon as it is active, so the first press gives way to the second.",
+   "RA": "Fix the total number of products per minute and share it between buttons, one gaining what the other loses.",
+   "NF": "Measure the chute's fill level and slow the release as it rises, speeding up again as it falls."
+  },
+  "stemA": "In a vending machine two solenoids can release a product into one chute. When buttons are pressed almost together, both release, and the products jam. The two buttons are equal in priority. Whichever is pressed first, even by a millisecond, should win. The solenoid circuits sit side by side and can be cross-wired.",
+  "stemB": "Pressing two buttons of a vending machine almost at once makes both solenoids release a product, and the shared chute jams. The first press should win, even if only by a millisecond, and neither button has priority. The solenoid circuits lie next to each other and can be cross-wired.",
+  "check": {
+   "q": "What happens if two products drop into one narrow chute together?",
+   "right": "They can jam",
+   "wrong": "They fall faster"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "CI16",
+  "rel": "CI",
+  "difficulty": "H",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Let each antenna channel turn down the other channels according to its strength before the outputs are summed.",
+   "M": "Let each antenna channel turn down the summed output according to its strength after the channels are added.",
+   "PF": "Let each antenna channel turn itself up according to its strength, so every channel climbs to full level.",
+   "RD": "Add a second set of six antennas that can receive the whole signal if the first set is damaged."
+  },
+  "stemA": "A radio receiver array has six antennas pointed in different directions. The signal comes from one unknown direction, with weaker echoes in the others. All six outputs are summed, so echoes blur the message. Echoes are always weaker than the direct signal, but the overall level varies a thousandfold. A fixed cutoff is therefore useless.",
+  "stemB": "Six antennas of a receiver point in different directions, and their outputs are summed. The signal arrives directly from one unknown direction and as weaker echoes from the others, which blur the message. As the overall level varies a thousandfold, no fixed cutoff can separate them.",
+  "check": {
+   "q": "What do weaker echoes do when added to the direct signal?",
+   "right": "Blur it",
+   "wrong": "Sharpen it"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RA01",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Keep one daily energy account and give night measurements more by cutting what the camera and pump receive.",
+   "M": "Keep one energy account per device and give night measurements more without changing what the others receive.",
+   "NF": "Measure battery voltage and tilt the solar panel so that its error from the best angle keeps shrinking.",
+   "PF": "Let each device's use of energy raise its own next share, so that the busiest device grows busier."
+  },
+  "stemA": "A solar-powered weather buoy has a fixed daily energy budget. Radio, pump and camera each run on their own schedule, and by evening the battery is empty before the critical night measurements. No bigger battery or panel is possible. All three devices work well, and the day's tasks differ in importance.",
+  "stemB": "Every day a solar weather buoy can use only a fixed amount of energy. Its radio, pump and camera follow separate schedules, and the battery is empty before the important night measurements. The devices are healthy, their tasks differ in importance, and battery and panel cannot be enlarged.",
+  "check": {
+   "q": "If the daily energy is fixed and the camera uses more, what is left for other devices?",
+   "right": "Less",
+   "wrong": "More"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "RA02",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Limit the sum to 150 kilowatts and take the missing power for the motors out of the cabin heater's share.",
+   "M": "Limit the sum to 150 kilowatts and take the missing power for the cabin heater out of the motors' share.",
+   "RD": "Add a second drive motor that can move the car up the hill alone if the first motor fails.",
+   "HC": "Have the navigation system set a comfort goal for each device and let each device choose its own power."
+  },
+  "stemA": "An electric car's battery can deliver 150 kilowatts at most. On a cold hill climb, drive motors, cabin heater and battery heater together request 180 kilowatts, and the battery protection cuts everything off. Every device works as designed. Drivers can tolerate a cooler cabin for a few minutes, but not a loss of drive.",
+  "stemB": "On a cold climb, an electric car's motors, cabin heater and battery heater ask for 180 kilowatts in total, but the battery can give only 150. Its protection then shuts everything off. All devices are fine. A cooler cabin is tolerable for minutes, a loss of drive is not.",
+  "check": {
+   "q": "What happens if devices ask for more power than a protected battery can deliver?",
+   "right": "The protection cuts off",
+   "wrong": "The battery supplies more"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RA03",
+  "rel": "RA",
+  "difficulty": "H",
+  "others": [
+   "CI",
+   "NF"
+  ],
+  "opt": {
+   "C": "Make all limits add up to 100, reserving a part for safety and lowering others whenever cameras get more.",
+   "M": "Make each limit follow its own demand, reserving a part for safety and raising others whenever cameras get more.",
+   "CI": "Let each data stream block the other streams in proportion to its own traffic, until one stream is left.",
+   "NF": "Measure camera picture quality and raise the compression when quality is above target, lowering it when below."
+  },
+  "stemA": "A network link carries data for 30 machines at 100 megabits per second. Camera traffic on some machines has grown, and safety messages now arrive late. The operator raised the camera limit without changing any other limit, and the link became congested. Safety messages need little, but they need it always. The link cannot be upgraded.",
+  "stemB": "Safety messages arrive late on a link that carries 100 megabits per second for 30 machines and cannot be upgraded. As camera traffic grew, the operator raised its limit and left every other limit as it was, which congested the link. Safety messages need a small amount, but at all times.",
+  "check": {
+   "q": "What happens if the limits of all streams add up to more than the link can carry?",
+   "right": "Congestion",
+   "wrong": "Unused capacity"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "RA04",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Divide the available air by job importance, giving door robots enough by reducing the flow to floor robots.",
+   "M": "Divide the available air by robot number, giving each robot an eighth whether it paints doors or floors.",
+   "PF": "Let each robot's air use open its own valve further, so that a spraying robot draws more and more air.",
+   "HC": "Let a line manager set a quality goal per robot and leave each robot to set its own spray pressure."
+  },
+  "stemA": "A compressor supplies air to eight paint robots and always runs at full output. When several robots spray at once, all of them get weak pressure and the paint is uneven. The jobs differ: door panels are visible, while floor panels are hidden. A larger compressor is out of the question.",
+  "stemB": "Eight paint robots share a compressor that already runs at full output and cannot be replaced by a larger one. If several spray together, pressure sags for all and paint becomes uneven. Some panels, such as doors, are visible, whereas floor panels are hidden.",
+  "check": {
+   "q": "If the compressor is at full output and one robot uses more air, what remains for the others?",
+   "right": "Less air",
+   "wrong": "The same air"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RA05",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "CI"
+  ],
+  "opt": {
+   "C": "Hold the cycle at 10 milliseconds and pay for vision by drawing the map in fewer cycles.",
+   "M": "Hold the cycle at 10 milliseconds and pay for vision by running attitude in fewer cycles.",
+   "RD": "Add a second processor board that can run all tasks if the first processor board fails.",
+   "CI": "Let each task shorten the others in proportion to its own run time, until a single task fills the cycle."
+  },
+  "stemA": "A processor in a flight controller has 10 milliseconds per cycle for all tasks. A new vision task takes 4 milliseconds, and now the cycle overruns so that the attitude task is sometimes skipped. The hardware is certified and cannot be changed. Map drawing uses 3 milliseconds and may be done less often.",
+  "stemB": "All tasks of a flight controller must fit into a 10 millisecond cycle on certified hardware that cannot be changed. A new 4 millisecond vision task makes the cycle overrun, and attitude control is sometimes skipped. Drawing the map takes 3 milliseconds and could be done less often.",
+  "check": {
+   "q": "If a cycle is fixed at 10 milliseconds and tasks need 12, what happens?",
+   "right": "Some task is late or skipped",
+   "wrong": "All tasks finish on time"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "RA06",
+  "rel": "RA",
+  "difficulty": "H",
+  "others": [
+   "NF",
+   "HC"
+  ],
+  "opt": {
+   "C": "Treat plant output as one sum and trim the near buildings' flow by the amount the far buildings lack.",
+   "M": "Treat each building as its own case and raise the far buildings' flow without trimming the near ones.",
+   "NF": "Measure each building's room temperature more precisely and correct its own valve more strongly for any deviation.",
+   "HC": "Have the city set a comfort goal per building and leave each building to reach it with its own valve."
+  },
+  "stemA": "A district heating plant is at full capacity on the coldest days. Buildings near the plant open their valves wide and are overheated, while buildings at the far end stay cold. Total heat would be just enough for all. Each building's own regulator works, but it reacts only to its own rooms.",
+  "stemB": "On the coldest days a district heating plant runs at full capacity, and its heat would be just enough for every building. Yet buildings close to the plant open their valves wide and overheat while the far ones stay cold. Every building has a working regulator that looks only at its own rooms.",
+  "check": {
+   "q": "With plant output at its maximum, what does extra flow to near buildings do to the far ones?",
+   "right": "Leaves them less heat",
+   "wrong": "Gives them more heat"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RA07",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "CI",
+   "PF"
+  ],
+  "opt": {
+   "C": "Share generator power by the current maneuver, moving part of the winch's share to the thruster while turning.",
+   "M": "Share generator power by the current maneuver, moving part of the thruster's share to the winch while turning.",
+   "CI": "Let winch and thruster each cut the other in proportion to its own power, until one is fully off.",
+   "PF": "Let thruster load raise the thruster's own power demand, so that its thrust builds up faster and faster."
+  },
+  "stemA": "A tugboat has one diesel generator for its winch and its bow thruster. In harbor maneuvers, both demand full power and the generator stalls. The captain needs thrust when turning and winch pull when towing, seldom both at once. The generator cannot be enlarged, and both machines must stay partly available at all times.",
+  "stemB": "One diesel generator feeds both the winch and the bow thruster of a tugboat, and it stalls if both demand full power. Thrust matters when turning, and winch pull matters when towing. The generator cannot be enlarged, and neither machine may ever be completely without power.",
+  "check": {
+   "q": "Which machine does a tug need most when turning in harbor?",
+   "right": "The bow thruster",
+   "wrong": "The winch"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "RA08",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "NF"
+  ],
+  "opt": {
+   "C": "Keep the total at 3 kilowatts, giving emptier modules a larger share and fuller modules a smaller one.",
+   "M": "Keep the total at 3 kilowatts, giving fuller modules a larger share and emptier modules a smaller one.",
+   "RD": "Add a spare module that can replace the whole output of any module that stops working.",
+   "NF": "Measure charger temperature and lower its power when it runs hot, raising it again when it cools."
+  },
+  "stemA": "A battery pack of 16 modules is charged by one 3-kilowatt charger split equally. Some modules are nearly full, others nearly empty, and charging must end when the first module is full. The charger is at its limit, and the time window is one hour. The modules are healthy but were discharged unequally.",
+  "stemB": "One 3-kilowatt charger, already at its limit, splits its power equally among 16 healthy battery modules. The modules start from different charge levels, and charging has to stop as soon as the first one is full. Only one hour is available for charging.",
+  "check": {
+   "q": "If modules with unequal charge receive equal power, which becomes full first?",
+   "right": "The one that started fullest",
+   "wrong": "The one that started emptiest"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RA09",
+  "rel": "RA",
+  "difficulty": "H",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Widen the titanium nozzle and narrow the plastic nozzles by as much, so that the other metal spindles keep theirs.",
+   "M": "Widen the titanium nozzle and leave the plastic nozzles as they are, so that the other metal spindles widen theirs.",
+   "HC": "Let a cell manager set a tool-life goal for each spindle and leave spindles to choose their own nozzle.",
+   "CI": "Let each spindle choke the coolant of the others as its own flow grows, until one spindle gets it all."
+  },
+  "stemA": "A machining cell has one coolant pump at maximum flow feeding five spindles. A spindle cutting titanium burned its tool. Technicians opened that spindle's nozzle wider, and soon two other spindles burned theirs. Two of the five spindles cut soft plastic, which needs hardly any coolant. The pump cannot be replaced.",
+  "stemB": "Five spindles are fed by one coolant pump running at maximum flow, which cannot be replaced. After a tool cutting titanium burned, its nozzle was opened wider, and then the tools of two other spindles burned. Two of the five cut soft plastic and need hardly any coolant.",
+  "check": {
+   "q": "If a pump is at maximum flow and one nozzle is opened wider, what happens at the other nozzles?",
+   "right": "Their flow drops",
+   "wrong": "Their flow is unchanged"
+  },
+  "source": "neuroscience",
+  "split": "test"
+ },
+ {
+  "id": "RA10",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "NF"
+  ],
+  "opt": {
+   "C": "Split the daily 200 megabytes by importance, shrinking the routine image share when discoveries need more.",
+   "M": "Split the daily 200 megabytes by recording time, shrinking the late recordings' share when images need more.",
+   "PF": "Let each type of data sent earn itself more of the link, so that frequent types become more frequent.",
+   "NF": "Measure antenna pointing error and turn the antenna so as to reduce it throughout each transmission."
+  },
+  "stemA": "A planetary rover can send 200 megabytes per day to Earth. It sends data in order of recording, so routine images fill the link and rare discoveries wait for days. The antenna is at its physical limit. Scientists agree on which kinds of data matter most on each day.",
+  "stemB": "Only 200 megabytes a day can be sent to Earth by a planetary rover, whose antenna is at its physical limit. Data go out in order of recording, so routine images use up the link and rare discoveries wait for days. The scientists agree on what matters most each day.",
+  "check": {
+   "q": "What happens to rare discoveries if a full link sends everything in order of recording?",
+   "right": "They wait",
+   "wrong": "They go first"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RA11",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "RD",
+   "HC"
+  ],
+  "opt": {
+   "C": "Cap the group at 80 megawatts and, when a melt needs more, withdraw that amount from holding furnaces.",
+   "M": "Cap each furnace at 80 megawatts and, when a melt needs more, leave the draw of holding furnaces unchanged.",
+   "RD": "Build a fourth furnace that can take over the full output of any furnace that breaks down.",
+   "HC": "Have the sales office set a tonnage goal for each furnace and let each crew choose its own power."
+  },
+  "stemA": "A steel furnace group has a contract limit of 80 megawatts, with heavy fines above it. Three furnaces melt, hold and preheat at varying times, and peaks coincide. Melting cannot be interrupted, while holding tolerates 15 minutes without power. All furnaces are reliable, and the contract cannot be renegotiated.",
+  "stemB": "Three steel furnaces melt, hold and preheat at different times, and when peaks coincide they exceed the contract limit of 80 megawatts and heavy fines follow. The contract is fixed. Melting must not be interrupted, but holding tolerates 15 minutes without power. The furnaces are reliable.",
+  "check": {
+   "q": "If three furnaces may each draw up to 80 megawatts, can the group exceed 80 in total?",
+   "right": "Yes",
+   "wrong": "No"
+  },
+  "source": "ecology",
+  "split": "test"
+ },
+ {
+  "id": "RA12",
+  "rel": "RA",
+  "difficulty": "H",
+  "others": [
+   "CI",
+   "NF"
+  ],
+  "opt": {
+   "C": "During a lift, keep the legs' share and cover the arms' extra current from the head and hand motors.",
+   "M": "During a lift, keep the head and hand share and cover the arms' extra current from the leg motors.",
+   "CI": "During a lift, let each motor group cut the others by its own current until only the arms are active.",
+   "NF": "During a lift, measure the box height and raise arm current when it is low, reducing it when high."
+  },
+  "stemA": "A humanoid robot has a limited total motor current. When it lifts a heavy box, the arm motors take current, the leg motors sag, and it falls. Limiting the arms permanently makes it too weak to lift. Head and hand motors take a notable amount but matter little during a lift. The supply cannot grow.",
+  "stemB": "The total motor current of a humanoid robot is limited and cannot be increased. Lifting a heavy box, its arms draw so much that the leg motors sag and it falls, but a permanent arm limit makes it too weak. During a lift, the head and hand motors matter little although they use a notable amount.",
+  "check": {
+   "q": "If total current is limited and leg motors get too little while lifting, what may happen?",
+   "right": "The robot falls",
+   "wrong": "The robot lifts more"
+  },
+  "source": "economics",
+  "split": "test"
+ },
+ {
+  "id": "RA13",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "PF",
+   "RD"
+  ],
+  "opt": {
+   "C": "Divide each day's tank by need, reducing the old trees' portion by what the young trees must have.",
+   "M": "Divide each day's tank by position, reducing the young trees' portion by what the old trees can take.",
+   "PF": "Let each block's water use open its own valve wider, so that growing trees draw ever more water.",
+   "RD": "Dig a second pipe that can carry water to all four blocks if the first pipe breaks."
+  },
+  "stemA": "A drip system irrigates four orchard blocks from a tank refilled once a day. The first block takes what it wants, and the last receives nothing by afternoon. Young trees in the last block suffer most from thirst, while old trees in the first can manage on less. The tank cannot be made larger.",
+  "stemB": "Four orchard blocks draw water from a tank that is refilled once a day and cannot be enlarged. By afternoon nothing is left for the last block, because the first takes all it wants. The last block has young trees, which suffer most, while the old trees in the first cope with less.",
+  "check": {
+   "q": "If a fixed tank serves four blocks in sequence and the first takes much more, what does the last get?",
+   "right": "Less",
+   "wrong": "More"
+  },
+  "source": "neuroscience",
+  "split": "dev"
+ },
+ {
+  "id": "RA14",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "HC",
+   "CI"
+  ],
+  "opt": {
+   "C": "Raise the edge lamps and dim the middle lamps by the same current, keeping the sum at 40 amperes.",
+   "M": "Raise the middle lamps and dim the edge lamps by the same current, keeping the sum at 40 amperes.",
+   "HC": "Have the shift leader set a cure goal for each film and let each lamp find its own brightness.",
+   "CI": "Let each lamp dim its neighbors in proportion to its own brightness, until a few lamps outshine the rest."
+  },
+  "stemA": "A film-coating line cures with ten lamps on a circuit limited to 40 amperes, already fully used. Wide films cure poorly at the edges and are overcured in the middle. Someone raised the edge lamps, and the breaker tripped. The lamps can be dimmed one by one, and each is in perfect condition.",
+  "stemB": "Ten lamps cure film on a circuit whose 40 amperes are already fully used. On wide films the edges cure poorly and the middle is overcured. When the edge lamps were turned up, the breaker tripped. Every lamp is in perfect condition and can be dimmed individually.",
+  "check": {
+   "q": "Why does the breaker trip if edge lamps are turned up on a fully used circuit?",
+   "right": "Total current exceeds the limit",
+   "wrong": "The lamps get too cold"
+  },
+  "source": "immunology",
+  "split": "test"
+ },
+ {
+  "id": "RA15",
+  "rel": "RA",
+  "difficulty": "M",
+  "others": [
+   "NF",
+   "PF"
+  ],
+  "opt": {
+   "C": "Set each table's part by specimen weight, moving unused power from light tables to heavy ones within the total.",
+   "M": "Set each table's part by booking order, moving unused power from late tables to early ones within the total.",
+   "NF": "Measure each table's vibration and turn its own amplifier up when it is weak, down when it is strong.",
+   "PF": "Let each table's vibration raise its own drive, so that shaking grows stronger from cycle to cycle."
+  },
+  "stemA": "A test lab has six vibration tables and one amplifier rack of fixed total power. Engineers book tables one by one, and each table gets a fixed sixth of the power. Heavy specimens cannot reach the required vibration, while tables with light specimens use a small part of theirs. New amplifiers are not affordable.",
+  "stemB": "Six vibration tables share an amplifier rack whose total power is fixed, each receiving exactly one sixth. Tables with light specimens use little of their part, but heavy specimens never reach the required vibration. The lab cannot afford any new amplifiers.",
+  "check": {
+   "q": "Which specimen needs more power for the same vibration?",
+   "right": "A heavy one",
+   "wrong": "A light one"
+  },
+  "source": "ecology",
+  "split": "dev"
+ },
+ {
+  "id": "RA16",
+  "rel": "RA",
+  "difficulty": "H",
+  "others": [
+   "RD",
+   "CI"
+  ],
+  "opt": {
+   "C": "Let the two limits move in opposite steps with workload, always summing to 15 watts, and never reaching zero.",
+   "M": "Let the two limits move in equal steps with workload, both rising in busy times, and never reaching zero.",
+   "RD": "Add a second graphics block that can take over all video work if the first block is defective.",
+   "CI": "Let the busier block force down the other block's activity in proportion to its own, until the other is off."
+  },
+  "stemA": "A chip has a heat budget of 15 watts, shared by a processor core block and a graphics block. Each block's limit is fixed at 7.5 watts. During video work graphics is starved while the core is nearly idle, and during compiling the reverse is true. The cooler is final, and both blocks are always needed to some degree.",
+  "stemB": "The processor cores and the graphics block of a chip share a heat budget of 15 watts, with a fixed limit of 7.5 watts each. Video work starves graphics while the cores are almost idle, and compiling does the opposite. The cooler cannot be changed, and each block is always needed to some extent.",
+  "check": {
+   "q": "If two blocks share a 15 watt budget and one uses 11, how much is left for the other?",
+   "right": "4 watts",
+   "wrong": "7.5 watts"
+  },
+  "source": "economics",
+  "split": "dev"
+ }
+]

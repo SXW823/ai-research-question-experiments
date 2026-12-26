@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U68
+
+PROBLEM
+Hard dried grains must be ground to fine flour in a closed, soft rubber container, which can only be squeezed and kneaded from outside by two weak motors. Blades, rollers, millstones and any firmly installed hard parts would damage the rubber or need bearings and are not permitted. The kneading alone only pushes the grains around. Loose things may be put in, provided they can be separated from the flour easily afterward.
+
+PASS CRITERIA
+Required: put loose hard bodies (pebbles, steel or ceramic balls) together with the grains in the container; the kneading makes them rub and press against each other, crushing the grains between them; then separate them from the flour by sieving (separation may be mentioned briefly).
+
+FAILS IF
+Blades, rollers, millstones, fixed hard parts; stronger kneading only; soaking the grains so there is no flour.
+
+=== Q637 ===
+How it works: A rotating drum with soft, flexible internal walls gently grinds grains into flour. The drum is driven by two weak motors, which rotate the drum without using hard parts.  
+Why it works: The flexible walls allow grains to be crushed without damaging the container, while the rotation ensures even grinding. The soft material prevents wear and tear.  
+How it works: The drum's rotation and soft walls meet all restrictions, including no hard parts, no bearings, and easy separation of loose materials.
+
+=== Q638 ===
+How it works: A series of flexible, soft rubber paddles rotate within a closed container, agitating the grains without direct contact.  
+Why it works: The paddles create gentle, continuous motion that separates and mixes the grains, allowing them to pass through the rubber walls.  
+How it meets the restrictions: No blades or hard parts are used; the rubber container is only squeezed and kneaded from the outside, ensuring safety and compliance with the design constraints.
+
+=== Q639 ===
+How it works: A series of flexible, mesh-like rollers rotate gently inside a sealed rubber container, pushing grains through the mesh to separate loose particles.  
+Why it works: The mesh allows loose particles to pass through while retaining grains, and gentle motion prevents damage to the rubber.  
+How it meets the restrictions: No hard parts are used; mesh is soft, and motion is external, avoiding damage to the rubber container.
+
+=== Q640 ===
+How it works: Use pebbles from the goose to act as hard bodies during kneading. The rubber container is squeezed and kneaded by motors, pushing grains and pebbles together. The pebbles help break down the hard grains through friction and pressure.
+
+Why it works: The pebbles, being hard and smooth, assist in breaking down the grains without damaging the rubber. Kneading with pebbles increases the effectiveness of the mechanical action, aiding in grinding the grains into flour.
+
+How it meets the restrictions: Pebbles are loose and can be separated from flour afterward. No blades or hard installations are used, avoiding damage to the rubber container. The process relies solely on external kneading and soft materials.
+
+=== Q641 ===
+How it works: A rubber container is kneaded from outside to push grains, with loose hard balls added to help break up the grains.  
+Why it works: The hard balls fragment the grains, while kneading moves them, allowing fine flour to form without damaging the rubber.  
+How it meets the restrictions: No blades or hard parts are used, avoiding rubber damage. Hard balls are removable, ensuring separation of flour from loose materials.
+
+=== Q642 ===
+How it works: Use pebbles from the goose to act as loose hard balls among the grains. The rubber container is kneaded by the motors, causing the pebbles to roll and break up the hard grains.  
+Why it works: The pebbles help grind the hard grains through friction and rolling, similar to how a millstone works, but without damaging the rubber.  
+How it meets the restrictions: Pebbles are loose and can be separated from the flour, no blades or hard parts are used, and the rubber container is only squeezed and kneaded from outside.
+
+=== Q643 ===
+How it works: A rubber container is kneaded from outside, incorporating loose hard balls that break apart during kneading to help grind the grains.  
+Why it works: The hard balls act as grinding agents, breaking down the grains as the rubber container is squeezed and kneaded, facilitating fine flour production without internal hard parts.  
+How it meets the restrictions: The rubber container remains intact, no internal hard parts are used, and loose hard balls can be separated from the flour after processing.
+
+=== Q644 ===
+How it works: A rubber container is kneaded from outside to push grains, with loose hard balls added to help break up the grains.  
+Why it works: The hard balls break up the grains, allowing kneading to mix and separate them into flour.  
+How it meets the restrictions: No blades or hard parts, uses only rubber, and allows separation of loose materials after kneading.
+
+=== Q645 ===
+How it works: A rotating drum with soft, flexible paddles grinds grains into flour. The drum is sealed and made of soft rubber, allowing it to flex under pressure.  
+Why it works: The flexible paddles move the grains without hard surfaces, reducing friction and damage to the rubber. The rotation ensures even grinding and separation of loose materials.  
+How it meets the restrictions: No hard parts are used. The rubber container is squeezed and kneaded externally, and loose materials can be separated after grinding.
+
+=== Q646 ===
+How it works: A series of soft, flexible paddles rotate inside a closed rubber container, gently moving grains without direct contact.  
+Why it works: The paddles create a tumbling motion that separates and mixes grains, allowing them to be ground by friction without sharp edges.  
+How it meets the restrictions: Paddles are soft and flexible, avoiding hard parts. The container is closed and rubber, allowing external squeezing and kneading without damage. Loose materials can be separated after grinding.
+
+=== Q647 ===
+How it works: A rotating drum with soft, flexible paddles inside gently moves the grains. The drum is sealed with a soft rubber liner that allows movement but resists damage.  
+Why it works: The flexible paddles move the grains without hard surfaces, reducing friction and preventing damage to the rubber. The sealed drum ensures no dust escapes.  
+How it meets the restrictions: No hard parts are used. The rubber liner allows squeezing and kneading from the outside, and loose materials can be separated after grinding.
+
+=== Q648 ===
+How it works: Use pebbles from the goose's stomach to act as grinding agents during kneading. The pebbles, being hard but not firmly installed, move within the rubber container as it is squeezed and kneaded, helping to break down the hard grains.  
+Why it works: The pebbles grind the grains through friction and mechanical action, similar to how stones are used in traditional grinding. The rubber container remains intact as the pebbles are loose and can be separated from the flour.  
+How it meets the restrictions: Pebbles are loose and can be removed after use, avoiding damage to the rubber. No blades or fixed hard parts are used, adhering to the closed, soft container and external kneading constraints.

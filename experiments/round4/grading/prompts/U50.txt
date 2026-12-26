@@ -1,0 +1,92 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U50
+
+PROBLEM
+A stream with plenty of water falls two meters on its way past a farm. The farm lies twenty meters above the stream and needs a small part of that water. Electricity, fuel, animals, water wheels and people at work are ruled out. Pipes, simple valves which open or close by the flow of water, and a sturdy closed vessel are available. A pipe laid directly from the stream to the farm naturally stays empty.
+
+PASS CRITERIA
+Required: let water run fast down a sloping pipe; a valve closes suddenly (by the flow itself), the moving water produces a short pressure surge; the surge pushes a small part through a one-way valve into the vessel/riser pipe up to the farm; then the first valve opens again and the cycle repeats; the greater part of the water flows away.
+
+FAILS IF
+Pump with motor, water wheel, people; siphon or pipe claimed to lift water above the source without a surge; one-time surge with no one-way valve or repetition.
+
+=== Q733 ===
+How it works: A pipe is installed from the stream to the farm, with a check valve at the farm end. When the stream flows, it pushes water through the pipe and over the check valve, which opens to allow water to reach the farm. When the stream stops, the check valve closes, trapping water in the pipe.
+
+Why it works: The check valve allows water to flow only one way, ensuring that water is stored in the pipe when the stream is flowing. The valve opens as the water flows, allowing the farm to use the water when needed.
+
+How it meets the restrictions: The solution uses pipes and a check valve, which are allowed. It does not require electricity or fuel, and the water is directed through a closed system, staying in the pipe when not in use.
+
+=== Q734 ===
+How it works: A closed vessel is filled with water from the stream and sealed. The vessel is placed at the farm level, and as the stream flows past, it fills the vessel. When the vessel is full, water is released through a valve into a pipe leading to the farm.
+
+Why it works: The vessel acts as a reservoir, storing water from the stream. As the stream flows, it fills the vessel, and once full, the stored water is released to the farm, utilizing the natural flow without external power.
+
+How it meets the restrictions: Uses only a closed vessel and simple valves, no electricity or external fuel. The pipe from the stream to the farm remains empty, as required.
+
+=== Q735 ===
+How it works: A siphon is built from the stream to the farm, using the elevation difference to create a continuous flow. A closed vessel is placed at the farm to collect the water.  
+Why it works: The siphon uses the gravitational pull of the stream to move water through the pipe, and the closed vessel ensures the water is captured without leaks.  
+How it meets the restrictions: It uses only pipes and a closed vessel, no electricity or external power, and the siphon naturally directs the water without requiring valves or additional energy.
+
+=== Q736 ===
+How it works: A closed vessel is placed at the stream's edge, filled with water, and connected to a pipe that leads to the farm. A simple valve opens when water flows into the vessel, allowing a small part of the water to pass through the pipe to the farm.  
+Why it works: The vessel acts as a reservoir, and the valve opens only when water flows into it, creating a pressure surge that drives a small amount of water through the pipe to the farm.  
+How it meets the restrictions: The solution uses pipes and valves, no electricity or fuel, and a closed vessel, fitting all constraints.
+
+=== Q737 ===
+How it works: A valve is installed at the stream's edge to allow a small portion of the water to flow into a sturdy closed vessel above the stream. The vessel is connected to a pipe that slopes downward to the farm. When the water flows into the vessel, it pushes the valve open, sending water through the pipe to the farm.
+
+Why it works: The vessel acts as a pressure accumulator, storing water until the flow is needed. The slope of the pipe ensures gravity-driven flow to the farm, and the valve opens only when water is flowing, preventing unnecessary water loss.
+
+How it meets the restrictions: The solution uses pipes and valves, no electricity or fuel, and the vessel is closed and sturdy. The pipe from the stream to the farm remains empty when not in use, as required.
+
+=== Q738 ===
+How it works: A closed vessel is filled with water from the stream and sealed. The vessel is placed at the farm level, and a pipe is connected to it. As the stream flows, it fills the vessel, which is then sealed. When the vessel is full, water is released through a valve into the farm.
+
+Why it works: The vessel stores water from the stream, allowing it to be released when needed. The sealed vessel prevents water from escaping, and the pipe ensures water is directed to the farm.
+
+How it meets the restrictions: It uses a closed vessel and pipes, no electricity or fuel, and works with the natural flow of the stream.
+
+=== Q739 ===
+How it works: A closed vessel is filled with water from the stream and placed at the farm level. A pipe connects the vessel to the stream, and a valve controls the flow. When the valve is opened, water flows into the vessel, and when it reaches the farm, the valve is closed, trapping the water.  
+
+Why it works: The vessel stores water at the farm level, using the stream's height to create pressure. The valve regulates the flow, ensuring water is available when needed.  
+
+How it meets the restrictions: It uses only pipes, valves, and a closed vessel. No electricity, fuel, or external power is required. Water is stored and released naturally, meeting all constraints.
+
+=== Q740 ===
+How it works: A valve is installed at the stream's edge to allow water to flow into a closed vessel above the farm. When the valve opens, water fills the vessel, creating pressure. The vessel's outlet is connected to a sloping pipe leading to the farm.
+
+Why it works: The vessel stores water, increasing pressure as it fills. When the valve closes, the stored water is released through the sloping pipe, creating a fast flow that meets the farm's needs.
+
+How it meets the restrictions: Uses only pipes, valves, and a closed vessel. No electricity or external power, and the pipe from the stream remains empty.
+
+=== Q741 ===
+How it works: A siphon is built from the stream to the farm, using the elevation difference. Water is drawn into the siphon at the higher elevation, flows through a closed vessel, and exits at the lower elevation.
+
+Why it works: The siphon uses the potential energy of the water at 20 meters to create a continuous flow, pushing water through the vessel and into the farm.
+
+How it meets the restrictions: It uses only pipes, a closed vessel, and simple valves. No electricity or external power is needed, and it operates naturally with the water's motion.
+
+=== Q742 ===
+How it works: A pipe is installed from the stream to the farm, with a closed vessel at the farm end. When the stream flows, it fills the vessel, and a simple valve opens to release a small part of the water to the farm.  
+Why it works: The vessel acts as a reservoir, storing water until the stream's flow is sufficient to fill it. The valve opens only when the vessel is full, ensuring a small, controlled amount of water is released.  
+How it meets the restrictions: The solution uses pipes and valves, no electricity or fuel, and the vessel is sturdy and closed, meeting all specified requirements.
+
+=== Q743 ===
+How it works: A valve is installed at the stream's edge to allow water to flow into a closed vessel above the farm. The vessel is positioned so that water flows into it as it falls, then exits through a pipe to the farm.  
+Why it works: The vessel acts as a reservoir, storing water as it falls. When the valve opens, water flows into the vessel, creating pressure. This pressure pushes water through the pipe to the farm.  
+How it meets the restrictions: The vessel and pipe comply with the allowed materials. The system uses only water flow, not electricity or fuel, and the valve operates via flow, meeting all constraints.
+
+=== Q744 ===
+How it works: A closed vessel is filled with water from the stream and sealed. A pipe connects the vessel to the farm, with a valve at the bottom to release water. When the valve is opened, water flows from the vessel to the farm.  
+Why it works: The vessel stores water at a higher elevation, allowing gravity to pull it down to the farm. The valve controls the flow, ensuring only a small part is released at a time.  
+How it meets the restrictions: No electricity or fuel is used. Valves and a closed vessel are used, adhering to the given constraints.

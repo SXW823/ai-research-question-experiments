@@ -1,0 +1,80 @@
+U01 drone|injured animal|what a drone does over an animal it has found|drones too far away to see the animal
+U02 cheese maker|the wheels of one maker|forger|getting rid of false wheels in the evening
+U03 part to be designed|part to be designed|what the air pump does|tool while it holds the object
+U04 part to be designed|fog drifting over the hills|water still to be collected|drinking water for the village
+U05 tank beside the stable|thin trickle of water|part to be designed|100 liters rushing through the gutter
+U06 part of the net to be redesigned|the box in the middle|what happens when something falls into the net|telling the direction of the object
+U07 storage of the chemicals for ten years|part to be designed|the occupant pressing the button|strong heat within two seconds
+U08 straight line along which the rock must split|part to be designed|a gentle step that takes days|splitting without vibration
+U09 enzyme|harmless substance to be added|state of the enzyme during the year in the village|clean water before use
+U10 part of the leg to be designed|landing|takeoff|motors
+U11 front half and rear half|panels folded against the body|panels extended|step to be worked out
+U12 foot with slanted hairs|step in which the foot must hold|step in which the foot must come off|coming off with almost no force
+U13 housing of the anchor|movement of the two halves|sand around the anchor|anchor getting deeper
+U14 long parts of the needle|part to be designed|force that the light lander cannot supply|order of the movements to be worked out
+U15 sheet metal|liquid in the circuit|hot afternoon|icy night
+U16 part to be designed|waves|fine mud in the water|land that is to be won back
+U17 light specks|the night of time|what the camera's images show|point on the axis of rotation
+U18 shape of a nozzle|how well a nozzle sprays|the next hundred nozzles|way of choosing new shapes, to be designed
+U19 gas detector|change to the loudspeaker, to be designed|broken detector|workers in the tunnel
+U20 harmful program|what is kept in the small memory|stopping the program when it returns|controllers copied from the old one
+U21 what identifies the group|meeting of two robots at close range|the fact that no secret can be kept for long|stranger at the depot
+U22 original book|change to be designed|fresh copy|correcting the book that is wrong
+U23 clip|test plate with a gate|clip letting go|clips that are finally picked out
+U24 recording|part to be added before the first round|two centimeters lost in each round|recording still whole after fifty rounds
+U25 small solid objects|inside of the housing with its pads|pole starting to lean|reporting the direction
+U26 arm while the position of the post is unknown|signal from a contact pad|bending of the arm|arm holding on in the wind
+U27 chamber with springy walls|weak pump working for half an hour|small door|shrimp being caught
+U28 part to be designed|damp nights and dry days|surface to be designed|stick getting deeper into the soil
+U29 segment that is short and thick|segment that is long and thin|order of the movements to be worked out|slippery pipe
+U30 part to be designed|oxygen used by the burning fuel|boundary to the lake water|oxygen dissolved in the lake
+U31 measuring rod|shape to be designed|rod without trembling|rod as it is now
+U32 blade as it is now|rear edge to be designed|blade of the fan|streams of air from the upper and lower side meeting
+U33 rudder|front edge to be designed|water that should follow the rear side|flow breaking away in a tight curve
+U34 surface of the glass|way of working the surface, to be designed|step from air to glass|no glare for any color
+U35 underside of the platform|bright sky|light sensor|birds looking up
+U36 message|faulty device near the receiver|way of sending, to be designed|sensor sending at a random time
+U37 window of the camera|material in front of the window|slime, algae and barnacles|view after months under water
+U38 bars of the bridge|strain in a bar|work of the robot|other work of the robot
+U39 rope of the mooring line|way of arranging the rope, to be designed|part to be designed|violent jerk
+U40 tube that kinks|part to be added inside the tube|arrangement of the added parts|round cross-section
+U41 part of the pane to be treated|other part of the pane|tiny scratches in the surface|load that bends the pane
+U42 vegetables|cloth, sand and water|use of the dry air and light wind|vegetables staying fresh
+U43 water in trays|clear, windless night|boards and straw|air that never gets colder than 4 degrees
+U44 damp leaves and grass|thermometer|weather getting warmer|weather getting colder
+U45 pond|substance to be added|hot water at the bottom|water near the surface
+U46 plate while it hums|household material to be chosen|places that move|places that do not move
+U47 hard lumps|fine powder|moving the drum from outside|lumps within reach of the lid
+U48 glass particles|place of the drop on a surface to be chosen|the hour of time|narrow line that can be seen
+U49 pipe through the dike|part to be designed|low tide|high tide
+U50 water of the stream in a pipe|simple valve|force to be made use of|water arriving at the farm
+U51 two sirens|what the assistant hears|turning the screw|difference that is small enough
+U52 two transparent plates|pattern to be designed|crack widening|change that can be seen from three meters
+U53 part to be designed|white paper|shape of the partly covered sun|detail that does not matter
+U54 small accurate movement of the robot|near branch in the image|far branch in the image|deciding whether the arm can reach
+U55 transparent light-sensitive layers|image on one of the layers|insect close to the camera|estimated distance
+U56 sound in the steel|sound in the air|measurement to be designed|distance of the impact
+U57 the two records|way of comparing, to be designed|readings of air pressure|clock error found
+U58 one robot|dividing the field|the other robot|field
+U59 rule for transmitting, to be designed|known order of the devices|device with almost nothing to say|device with much to say
+U60 loaded robots|rule for loaded robots, to be designed|rule for empty robots, to be designed|traffic in both directions at the same time
+U61 robots hooked onto each other|robots walking over|bridge that is no longer used|rule to be designed
+U62 the many robots|charging station|energy given off per hour|surplus robots
+U63 image points in one section|image points over the entire square|something happening in the square|turning the camera
+U64 additional sensor|way from the sensor to the motorized joint|movement of the camera|correction that no longer comes too late
+U65 camera|cart|camera during the half second of exposure|motor pushing the camera on the rail
+U66 parts built into the channel|most of the water|plastic grains|collecting basin
+U67 sticky liquid on the wall|small quiet drives|supply of sticky liquid|dust on the wall
+U68 rubber container|loose things to be put in|no blades or millstones|grains only being pushed around
+U69 soft foot|substance to be chosen|strips of the foot that are moving|strips of the foot that are not moving
+U70 roof of the greenhouse|sun and dry wind|thin tubes|water from the underground tank
+U71 inside of the glass|harmless edible liquid|sauce|jar that empties completely
+U72 water coming in through a hole|arrangement of the inside, to be designed|part of the barge that was hit|barge that brings its load to port
+U73 snow on the slope|closed road and small charges|way of using the charges, to be designed|huge avalanche
+U74 slow air close to the water|part of the flight path to be worked out|fast air twenty meters higher|glider without a motor
+U75 six hours of current upstream|probe near the surface|probe at the bottom|forty kilometers up the river mouth
+U76 the single new case|order of the waiting robots|cases that robots leave behind|case that nobody needs at the end
+U77 gate|small motor|way of pushing, to be worked out|gate swinging as far as the buffer
+U78 way of attaching the load, to be designed|body going up and down|load|load fastened rigidly as it is now
+U79 surface of the panel|way of working the surface, to be designed|drops landing anywhere|outlet in the middle
+U80 hardest material|another material|sand in the stalks|edge of the knife after months

@@ -1,0 +1,83 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U80
+
+PROBLEM
+A knife in a harvesting machine cuts stalks that contain sand. After one day its edge is round, and the machine must be stopped for grinding. The knife may not be made completely of the hardest material, since this breaks as soon as a stone hits it. Automatic grinding devices, coolants, replaceable blades and lower speed are ruled out. It does not matter if the knife loses some material over the months. The blade may be made up of several materials.
+
+PASS CRITERIA
+Required: build the blade in layers: a thin very hard layer (on one side or in the middle) and a tougher, softer material beside it; in use the softer material wears away faster, so the thin hard layer constantly protrudes as a sharp edge; the tough part protects from breaking.
+
+FAILS IF
+Blade completely of hard material; grinding device, exchange, coolant, slower; coating both sides equally hard with no difference in wear at the edge; soft blade only.
+
+=== Q0205 ===
+How it works: The knife is made of a composite material with a hard, wear-resistant outer layer and a softer, more ductile inner core. The hard layer wears down faster against the sand, while the soft core resists shattering on impact with stones.  
+Why it works: The hard layer wears away uniformly, allowing for predictable maintenance, while the soft core absorbs shock, preventing breakage. The composite design balances durability and impact resistance.  
+How it works: The composite structure meets all restrictions: it doesn’t require grinding, doesn’t break on stone impact, and allows for material loss over time.
+
+=== Q0206 ===
+How it works: A layered blade with a hard outer layer and a soft inner core. The hard layer resists sand wear, while the soft core absorbs impact.  
+Why it works: The hard layer wears down slower than the soft core, preventing the edge from rounding. The soft core prevents shattering on stone impacts.  
+How it meets the restrictions: Uses layered structure, no grinding, no replaceable parts, and allows material loss over time.
+
+=== Q0207 ===
+How it works: The knife is made of a layered material, with a hard outer layer for cutting and a softer inner layer for wear resistance.  
+Why it works: The hard layer wears down faster, maintaining a sharp edge, while the softer layer absorbs impact and prevents breakage from stones.  
+How it works: The layered design allows the hard surface to stay sharp while the softer layer protects against damage from sand and stones.  
+How it meets the restrictions: It avoids using the hardest material, prevents breakage, and allows for gradual material loss without requiring frequent replacement.
+
+=== Q0208 ===
+How it works: The knife has a hard outer layer protecting a softer inner core. With each cut, the soft core wears slowly, maintaining edge sharpness, while the hard layer resists sand abrasion.  
+Why it works: The layered structure ensures the hardest part remains at the cutting edge, preventing breakage from stones. The soft core recedes, revealing the hard layer, which continues to cut effectively.  
+How it meets the restrictions: The blade uses multiple materials, avoiding complete hardness that would break. Sand wear is managed by the layered structure, and the knife can lose material over time without failure.
+
+=== Q0209 ===
+How it works: The knife is made with a thin, hard layer on the edge, with a softer material behind it. Sand removes the soft material faster, wearing it down more quickly than the hard layer.  
+Why it works: The hard layer resists sand abrasion, while the softer material is worn away, maintaining a sharp edge. The soft material is replaced gradually, preventing sudden damage.  
+How it meets the restrictions: The knife isn’t entirely hard, avoiding breakage from stones. Sand removes the soft part, and the blade can be made of multiple materials as allowed.
+
+=== Q0210 ===
+How it works: The knife has a hard outer layer protecting a softer inner core. The hard layer wears faster, exposing the softer core, which wears slower, maintaining the edge.  
+Why it works: The soft core resists rapid wear, keeping the edge sharp. The hard layer wears down first, allowing the softer material to stay exposed, preventing the edge from rounding.  
+How it meets the restrictions: The blade uses multiple materials, avoiding complete hardness. It doesn’t require grinding, cooling, or replacement, and is durable over months.
+
+=== Q0211 ===
+How it works: The knife is made of a layered composite, with a hard, wear-resistant outer layer and a softer, tougher inner layer. The hard layer wears down faster against the sand, while the softer layer resists chipping.  
+Why it works: The hard layer wears away first, allowing the softer layer to take over, reducing damage from stones. The layered structure balances durability and wear resistance.  
+How it meets the restrictions: The composite avoids using the hardest material, preventing breakage from stones. It doesn’t require grinding, coolants, or speed changes, and material loss is acceptable.
+
+=== Q0212 ===
+How it works: A composite blade with a hard outer layer and soft inner core is used. The hard layer resists wear from sand, while the soft core absorbs impact to prevent shattering.  
+Why it works: The hard layer wears slower than the soft core, maintaining a sharp edge. The soft core reduces stress from impacts, preventing breakage.  
+How it works: The composite design meets restrictions by avoiding hard materials that break on impact, not requiring automatic grinding or coolants, and allowing material loss over time.
+
+=== Q0213 ===
+How it works: A layered blade with a hard outer layer and soft inner core. The hard outer layer resists sand abrasion, while the soft inner layer absorbs impact.  
+Why it works: The hard layer wears faster than the soft layer, maintaining a sharp edge. The soft layer protects the blade from damage from stones.  
+How it meets the restrictions: The blade uses multiple materials, avoiding complete hardness. No grinding, coolants, or replacements are needed. Sand wear is tolerated over time.
+
+=== Q0214 ===
+How it works: The knife is made with a hard outer layer and a soft inner core. The hard layer wears faster than the soft core, allowing the soft core to wear slower and maintain the edge.  
+Why it works: The hard outer layer protects the softer inner core from damage, while the balanced wear ensures the edge remains effective without requiring frequent grinding.  
+How it meets the restrictions: The blade uses multiple materials, avoiding the need for regular maintenance or automatic grinding. The soft core prevents breakage from stones, and the design allows for gradual material loss over time.
+
+=== Q0215 ===
+How it works: The blade has a thin hard layer on the edge, with a softer material behind it. Sand removes the soft material faster, wearing it down more quickly. The hard layer resists wear but is not as hard as the hardest material, preventing breakage from stones.  
+Why it works: The hard layer resists sand abrasion, while the softer material wears down faster, allowing the hard layer to maintain the edge. The softer material’s faster wear ensures the hard layer remains effective.  
+How it meets the restrictions: The blade uses multiple materials, avoiding complete use of the hardest material. It doesn’t require grinding, coolants, or replaceable parts, and allows gradual material loss.
+
+=== Q0216 ===
+How it works: The knife is made with a thin hard layer on the edge, similar to the beaver's tooth, with a softer material behind it. Sand removes the softer material faster, wearing it down more quickly than the hard layer.  
+
+Why it works: The hard layer resists sand abrasion, while the softer layer is worn away faster, maintaining a sharp edge. The hard layer protects the softer material from direct contact with sand.  
+
+How it meets the restrictions: The knife is not made entirely of the hardest material, preventing breakage from stones. Sand removes the softer material, which is acceptable as the knife can lose material over time.

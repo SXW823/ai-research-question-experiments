@@ -1,0 +1,34 @@
+{
+ "U41": {
+  "problem": "wrong/leak（轻）：把铁箍和木轮说成玻璃的“要处理的部分”和“另一部分”，既暗示了内外两部分作用不同，又会误导人只处理一部分。",
+  "fix": "iron hoop that wants to be small=treatment of the pane, to be designed; wooden rim=glass pane; cracks pressed shut=tiny scratches in the surface; load having to beat the iron first=load that bends the pane"
+ },
+ "U43": {
+  "problem": "wrong：梨树是挡住上方的东西，配成 boards and straw 会让人把木板和稻草盖在水盘上面，这正是不过关的做法。",
+  "fix": "thin leaves standing free=water in trays; giving warmth away upward=clear, windless night; pear tree=place of the trays, to be chosen; wind=air that never gets colder than 4 degrees"
+ },
+ "U44": {
+  "problem": "wrong（轻）：扒沙和加盖是动作，却配成了天气；应写成待想出的做法。",
+  "fix": "rotting leaves=damp leaves and grass; beak in the heap=thermometer; scraping off sand=what the gardener does when it gets too warm, to be worked out; piling on a layer=what the gardener does when it gets too cold, to be worked out"
+ },
+ "U48": {
+  "problem": "wrong：流向边缘是颗粒的移动，配成 the hour of time 不成对应。",
+  "fix": "coffee crumbs=glass particles; edge clinging to the table=place of the drop on a surface to be chosen; flowing to the outside=way of moving the particles, to be worked out; dark border=narrow line that can be seen"
+ },
+ "U64": {
+  "problem": "leak：右边说出了传感器直接通到电机关节，这是必需项里的关键做法，题面没有。",
+  "fix": "rings behind the ear=additional sensor; shortest wire=way of using the sensor, to be designed; eye turning back=movement of the camera; before you have seen anything=correction that no longer comes too late"
+ },
+ "U67": {
+  "problem": "leak（轻）：supply of sticky liquid 可读成持续补充新液体，这是必需项，题面只说有这种液体可用。",
+  "fix": "carpet=sticky coating on the wall; tiny brushes=small quiet drives; new carpet made below=thick, sticky liquid that is available; being swallowed=dust on the wall"
+ },
+ "U76": {
+  "problem": "leak：cases that robots leave behind 说出了旧壳腾出来给别人用这一关键步骤，另外两项也点出了排队次序和最后剩一个，题面都没有。",
+  "fix": "empty shell=the single new case; line from biggest to smallest=robots that see each other's sizes and wait; click down the line=way of handing out cases, to be worked out; tiny shell left lying=situation at the end"
+ },
+ "U77": {
+  "problem": "wrong：顺势拉绳是小推力，却配成了结果（门摆到缓冲器）。",
+  "fix": "bell=gate; boy=small motor; listening to what it wants=way of pushing, to be worked out; pulling when it goes=motor pushing with the force of one hand"
+ }
+}

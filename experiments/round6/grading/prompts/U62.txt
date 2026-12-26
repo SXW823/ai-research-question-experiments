@@ -1,0 +1,90 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U62
+
+PROBLEM
+Charging stations of unknown and different size are distributed over a large area. A swarm of simple robots should be distributed among them so that each station has about as many robots as it can supply. Stations and robots cannot count, calculate or send messages, and there is no plan. There are many more robots than needed, and surplus robots may switch themselves off for good. Each station gives off a certain amount of energy per hour, a large one more, a small one less.
+
+PASS CRITERIA
+Required: send out a surplus of robots, which connect to stations (at random or nearest); all robots at one station share/compete for its limited energy; a robot that gets less than it needs over a time switches off (or leaves); those that get enough stay; so the number adjusts to the size of the station.
+
+FAILS IF
+Counting, central allocation, messages; the same number for each station; robots that stay regardless of supply.
+
+=== Q865 ===
+How it works: Robots are equipped with sensors to detect station energy output and move toward it. They aggregate at stations, with more robots attracted to larger stations. Surplus robots leave the station area, turning off autonomously.
+
+Why it works: Larger stations emit more energy, attracting more robots. Robots naturally cluster where energy is higher, balancing robot distribution without communication or planning.
+
+How it meets the restrictions: No counting, messaging, or planning required. Robots autonomously decide to stay or leave based on energy levels. Surplus robots turn off, meeting the surplus requirement.
+
+=== Q866 ===
+How it works: Robots use the energy from charging stations to charge themselves. They stay at stations with higher energy output to stay charged longer, moving to smaller stations only when they are too low on energy.  
+Why it works: Higher energy stations keep robots charged, allowing them to remain there longer. Lower energy stations cause robots to leave when they run out, balancing the load.  
+How it meets the restrictions: No counting or communication, robots self-regulate by leaving when low on energy. Surplus robots switch off when unneeded.
+
+=== Q867 ===
+How it works: Robots sense station energy output and cluster around larger stations. They use simple rules to move toward higher energy stations, forming groups proportional to station capacity.  
+Why it works: Larger stations attract more robots due to higher energy, leading to natural aggregation. Robots self-organize without communication, matching robot numbers to station needs.  
+How it meets the restrictions: No counting or messaging; robots switch off when surplus. Stations and robots act autonomously, adapting to varying sizes and energy outputs.
+
+=== Q868 ===
+How it works: Robots are equipped with sensors to detect station energy output and move toward it. They aggregate at stations, with more robots attracted to larger stations. Surplus robots leave the station, turning off autonomously.
+
+Why it works: Larger stations emit more energy, attracting more robots. Robots naturally cluster where energy is stronger, balancing the load without communication or planning.
+
+How it meets the restrictions: No counting, messaging, or planning required. Robots self-organize based on energy signals. Surplus robots autonomously shut down, leaving only needed ones at each station.
+
+=== Q869 ===
+How it works: Robots gather at charging stations, using the energy from the station to stay active. Stations with more energy per hour sustain more robots. Robots that receive enough energy stay; those that get too little switch off.  
+Why it works: The system mimics natural selection, where robots "die" when not adequately supplied, ensuring only those at sufficient stations remain.  
+How it meets the restrictions: No counting or messaging, no pre-planning. Surplus robots self-destruct when underpowered. Stations vary in size and energy output, matching robot distribution naturally.
+
+=== Q870 ===
+How it works: Robots are equipped with sensors to detect station energy output and move toward higher energy stations. They cluster around stations, with more robots gathering at larger stations due to their higher energy. Surplus robots leave the station area, turning off autonomously.
+
+Why it works: Larger stations attract more robots due to higher energy, balancing robot distribution. Robots self-organize without central control, adapting to station sizes and energy levels.
+
+How it meets the restrictions: No counting, messaging, or planning. Robots autonomously decide to stay or leave. Surplus robots turn off, meeting the surplus requirement.
+
+=== Q871 ===
+How it works: Robots move toward stations based on energy output, attracted by stronger signals. They cluster around larger stations, where more survive due to higher energy supply. Smaller stations attract fewer robots, which die off naturally.  
+Why it works: Larger stations provide more energy, sustaining more robots, while smaller ones sustain fewer. This mimics the chick's nerve cell pruning, where only sufficient cells survive.  
+How it meets the restrictions: No counting or messaging, no pre-planning. Robots self-regulate, with surplus dying off, matching the problem's constraints.
+
+=== Q872 ===
+How it works: Robots self-organize near charging stations, attracted by the energy output. Robots with excess energy switch off, reducing surplus.  
+Why it works: Stations with more energy attract more robots, which stay; those with less energy have fewer robots, matching supply.  
+How it meets the restrictions: No counting or messaging; robots switch off when energy is low; surplus robots disappear, matching the wasteful builder metaphor.
+
+=== Q873 ===
+How it works: Robots move toward stations based on energy output, attracted by stronger signals. They cluster around larger stations, where more robots survive due to higher energy supply. Smaller stations attract fewer robots, which die off naturally. Extra robots at larger stations self-destruct.
+
+Why it works: Mimics the biological process where surplus cells die, ensuring optimal robot distribution. Larger stations sustain more robots, while smaller ones have fewer, aligning with energy supply.
+
+How it meets the restrictions: No counting, messaging, or planning. Robots self-destruct when surplus, and stations emit signals without calculation.
+
+=== Q874 ===
+How it works: Robots are attracted to charging stations based on energy output. Those near larger stations stay, while those near smaller stations may switch off if they receive too little energy.  
+Why it works: Larger stations provide more energy, keeping more robots active, while smaller ones naturally lose robots due to insufficient energy, balancing the swarm.  
+How it meets the restrictions: No counting or messaging, robots self-regulate, surplus robots switch off, and stations vary in size.
+
+=== Q875 ===
+How it works: Robots use the energy from charging stations to navigate and gather. They follow the energy output to move toward larger stations, where they stay to be used. Smaller stations have fewer robots, and surplus robots switch off.
+
+Why it works: Robots are attracted to higher energy stations, ensuring larger stations have more robots. This balances the load based on station size and energy output.
+
+How it meets the restrictions: No counting, calculating, or messaging. Robots self-regulate by switching off when surplus. Charging stations vary in size and energy, and robots adapt without prior planning.
+
+=== Q876 ===
+How it works: Robots use the energy from charging stations to navigate and gather. They stay at stations until energy is low, then move to others. Surplus robots switch off when energy is insufficient.
+
+Why it works: Stations with more energy attract more robots, balancing distribution. Robots self-regulate by switching off when energy is low, ensuring efficient use.
+
+How it meets the restrictions: No counting or messaging; robots act based on energy levels. Charging stations vary in size, and robots adapt without prior planning. Surplus robots self-destruct, meeting the surplus condition.

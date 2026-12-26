@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T29
+
+PROBLEM
+Water-filled glass columns stand in the open in winter. In still nights the water often cools far below zero without freezing and then turns to ice suddenly all over, and the columns burst. Heating, emptying, insulating and substances that dissolve or float in the water are ruled out. Slow freezing that begins just below zero has turned out to be harmless. Compressible inserts have been tried without success. Small solid objects may be fixed in the columns.
+
+PASS CRITERIA
+Required: an object or surface in the column on which ice forms early (e.g. rough mineral, a piece coated with silver iodide, a rod reaching into the cold air), AND the statement that freezing therefore starts early, near zero, instead of suddenly after deep cooling. For the second part, "prevents supercooling", "freezing starts before the water is deeply cooled" or "ice grows gradually from the object instead of suddenly everywhere" is enough; a temperature need not be given.
+
+FAILS IF
+Objects placed for another purpose (dividing the water, absorbing expansion, slowing cooling); heating, insulation, antifreeze, emptying; preventing ice; loose particles in the water.
+
+=== Q586 ===
+How it works: Insert small, non-reactive solid particles into the water to act as nucleation sites.  
+Why it works: These particles provide sites for ice crystals to form, promoting controlled freezing instead of sudden, catastrophic freezing.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and chemical additives, and uses small solids as allowed.
+
+=== Q587 ===
+How it works: Insert small, non-reactive solid particles into the water.  
+Why it works: These particles act as nucleating sites, promoting slow, controlled ice formation starting just below zero. This prevents sudden freezing and bursting.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only solid particles to trigger gradual freezing.
+
+=== Q588 ===
+How it works: Use particles that promote ice formation, similar to those in the wood frog, inside the water-filled glass columns.  
+Why it works: These particles encourage ice to form early and slowly, just below zero, giving the water time to adjust and preventing sudden, damaging freezing.  
+How it meets the restrictions: It avoids heating, emptying, insulating, or adding substances, and uses only physical particles to control freezing, complying with all given constraints.
+
+=== Q589 ===
+How it works: Insert fine, non-toxic, hydrophilic particles into the water.  
+Why it works: These particles promote early ice nucleation, initiating freezing just below zero. This slow, controlled freezing allows the water to adjust gradually, preventing sudden expansion and bursting.  
+How it meets the restrictions: The solution does not involve heating, emptying, insulation, or additives. It uses physical particles to achieve controlled freezing, complying with all constraints.
+
+=== Q590 ===
+How it works: Introduce small, non-reactive solid particles into the water in the glass columns to act as nucleation sites. These particles encourage ice to form early and gradually, similar to the wood frog's strategy.  
+Why it works: Early and controlled ice formation prevents sudden, catastrophic freezing by allowing the water to freeze slowly, giving the glass columns time to adjust and reducing stress.  
+How it meets the restrictions: The solution avoids heating, emptying, insulation, and additives that change water properties, using only physical particles to initiate controlled freezing.
+
+=== Q591 ===
+How it works: Insert fine, non-reactive ceramic particles into the water.  
+Why it works: The particles provide nucleation sites for ice formation, initiating freezing gradually from the top down.  
+How it meets the restrictions: Ceramic particles are inert, non-toxic, and do not affect water's ability to freeze slowly, avoiding sudden expansion and bursting.
+
+=== Q592 ===
+How it works: Insert small solid particles into the water-filled glass columns to promote nucleation sites for ice formation.  
+Why it works: The particles encourage ice to form at multiple points, leading to slow, controlled freezing rather than sudden, catastrophic expansion.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only physical modification to manage freezing behavior.
+
+=== Q593 ===
+How it works: Install small, non-reactive solid objects (like ceramic beads) inside the water-filled glass columns to act as nucleation sites.  
+Why it works: These objects promote controlled ice formation, starting at specific points and growing slowly, similar to the wood frog's strategy.  
+How it meets the restrictions: The solution avoids heating, emptying, insulation, or adding dissolved substances, and uses physical objects that do not alter the water's chemical composition.
+
+=== Q594 ===
+How it works: Insert fine, non-reactive ceramic particles into the water.  
+Why it works: The particles provide nucleation sites for ice formation, initiating freezing gradually from the top down.  
+How it meets the restrictions: Ceramic particles are inert, non-corrosive, and do not affect water purity or structural integrity, complying with all given constraints.
+
+=== Q595 ===
+How it works: Insert small solid objects into the water-filled glass columns to provide nucleation sites for ice formation.  
+Why it works: These objects promote controlled ice formation starting at specific locations, similar to how the wood frog's skin and gut particles initiate ice formation. This allows slow, gradual freezing rather than sudden freezing that can cause damage.  
+How it meets the restrictions: It does not require heating, emptying, insulating, or adding dissolved substances, and it avoids compressible inserts or external temperature changes.
+
+=== Q596 ===
+How it works: Insert small, non-soluble, inert particles into the water to act as nucleation sites.  
+Why it works: These particles provide sites for ice crystals to form, promoting controlled, gradual freezing instead of sudden supercooled freezing.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only physical modification of the water itself.
+
+=== Q597 ===
+How it works: Use fine particles that promote early ice nucleation, evenly distributed throughout the water.  
+Why it works: These particles initiate ice formation at controlled sites, allowing slow, uniform freezing rather than sudden expansion.  
+How it meets the restrictions: The solution avoids heating, emptying, or insulation, and uses non-invasive methods to manage freezing without structural damage.
+
+=== Q598 ===
+How it works: Insert small, non-toxic, ice-nucleating particles into the water.  
+Why it works: These particles act as nucleating objects, promoting slow, controlled ice formation starting just below zero. This allows the water to adapt gradually, preventing sudden freezing and bursting.  
+How it meets the restrictions: It doesn’t require heating, emptying, insulating, or adding soluble substances. It avoids sudden freezing by encouraging controlled ice growth.
+
+=== Q599 ===
+How it works: Insert fine particles that act as nucleating agents into the water.  
+Why it works: These particles promote ice formation at slightly below zero, allowing slow, controlled freezing instead of sudden supercooled freezing.  
+How it meets the restrictions: It avoids heating, emptying, insulation, and additives, using only physical modifications to guide freezing safely.
+
+=== Q600 ===
+How it works: Insert fine, non-reactive ceramic particles into the water.  
+Why it works: The particles act as nucleation sites, promoting controlled ice formation from the bottom up.  
+How it meets the restrictions: Ceramic particles are inert, do not affect water composition, and are compatible with the column's structure.

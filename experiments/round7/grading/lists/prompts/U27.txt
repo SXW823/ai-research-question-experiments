@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U27
+
+SOURCE TEXT
+Pond plant, description for the school garden. On the thin threads under water hang little bubbles, flat as if someone had sucked them empty. That is just what has happened: for half an hour the plant pumps water out through the walls, which are pulled inward. A tight door keeps the water outside. If a water flea touches one of the bristles, the door gives way. In a flash the walls spring back, water rushes in, and with it the flea. Then the door is shut.
+
+PROBLEM
+A small underwater device is to catch single tiny shrimps that dart away within a hundredth of a second when anything approaches. The pump of the device is very weak and needs half an hour to move a spoonful of water. Nets, poison, light and fast motors are ruled out. A chamber with springy walls and a small door can be built, and the device may wait as long as it likes.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: the weak pump slowly removes water from the closed chamber, so that its springy walls are pulled in/underpressure is stored; when a shrimp touches or triggers a sensor at the door, the door opens suddenly; water rushes in and pulls the shrimp along; the door closes, and the cycle starts again (closing required, reset optional).
+
+FAILS IF
+Pump that sucks directly at the moment of capture; nets, light, poison; chasing the shrimp; door that opens without stored underpressure.
+
+KEY ELEMENTS
+1. sudden inflow that carries the shrimp along
+2. slow storing of underpressure by the weak pump
+3. trigger at the door
+
+--- LISTS ---
+
+=== Q0316 ===
+1. Chamber with springy walls to trap shrimps temporarily.  
+2. Small door that opens slowly to avoid startling shrimps.  
+3. Timer to control when the door opens and closes.  
+4. Weak pump to circulate water slowly and steadily.
+
+=== Q0317 ===
+1. Chamber with springy walls to compress and release water.  
+2. Small door that opens when touched by a shrimp.  
+3. Mechanism to pump water slowly over half an hour.  
+4. Waiting period to allow the shrimp to approach the chamber.
+
+=== Q0318 ===
+1. Spring-loaded chamber with flexible walls  
+2. Small door that opens when touched  
+3. Slow water-pumping mechanism  
+4. Waiting period of half an hour
+
+=== Q0319 ===
+1. Chamber with springy walls to expand and contract  
+2. Small door that opens when touched by a shrimp  
+3. Mechanism to pump water slowly over half an hour  
+4. Waiting period to allow the shrimp to approach and trigger the door
+
+=== Q0320 ===
+1. Weak pump that slowly removes water from a chamber.  
+2. Tight door sealed by suction to keep water out.  
+3. Springy walls that rapidly expand when the door opens.  
+4. Sensor that triggers the door to open when a shrimp touches it.
+
+=== Q0321 ===
+1. Pump that slowly draws water through porous walls over half an hour.  
+2. Spring-loaded door that snaps shut when touched by a shrimp.  
+3. Chamber with thin, flexible walls that expand and contract.  
+4. Mechanism to keep the door open until contact with a shrimp occurs.
+
+=== Q0322 ===
+1. Chamber with springy walls to trap and hold shrimps temporarily.  
+2. Small door that opens slowly to avoid startling the shrimps.  
+3. Timer to control when the door opens and closes.  
+4. Weak pump to gradually circulate water through the chamber.
+
+=== Q0323 ===
+1. Weak pump that slowly removes water from a chamber over half an hour.  
+2. Springy walls that return to original shape when water is released.  
+3. Small door that opens when touched by a tiny shrimp or creature.  
+4. Mechanism to refill the chamber rapidly with water when the door opens.
+
+=== Q0324 ===
+1. Weak pump that slowly removes water from a chamber over half an hour.  
+2. Springy walls that expand when the pump stops and water is drawn back in.  
+3. Small door that opens when touched by a tiny shrimp or creature.  
+4. Mechanism to close the door rapidly after water rushes in to trap the shrimp.
+
+=== Q0325 ===
+1. Chamber with springy walls to compress and release water.  
+2. Small door that opens when touched by a shrimp.  
+3. Mechanism to pump water slowly over half an hour.  
+4. Waiting period to allow the shrimp to approach the chamber.
+
+=== Q0326 ===
+1. A chamber with springy walls to trap shrimps upon contact.  
+2. A small door that opens slowly to avoid startling shrimps.  
+3. A slow, continuous flow of water to lure shrimps into the chamber.  
+4. A mechanism to close the door quickly after shrimps enter.
+
+=== Q0327 ===
+1. Spring-loaded walls that contract slowly to pump water.  
+2. A small, sensitive door triggered by touch.  
+3. A chamber filled with water to create pressure differences.  
+4. A mechanism to hold the door closed after capture.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0328 ===
+A device uses a slow, controlled release of water to trap small creatures. It creates a vacuum that pulls water out, making a tight seal. When a creature touches the trap, it triggers a rapid release of water, capturing the creature. This works because the quick influx of water snatches the creature in.
+
+=== Q0329 ===
+A device uses a slow, controlled release of water to trap small creatures. It creates a vacuum that pulls water out, making the chamber empty. When an organism touches the chamber, it triggers a rapid refill, drawing the creature in. This works because the quick influx of water captures the creature instantly.
+
+=== Q0330 ===
+A device uses a slow, controlled release of water to trap small creatures. It creates a vacuum that pulls water out, making the chamber dry. When an organism touches the chamber, it triggers a rapid refill, drawing the creature in. This works because the quick refill captures the creature before it can escape.

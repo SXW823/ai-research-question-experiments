@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U30
+
+PROBLEM
+A small measuring device on the bottom of a clear lake burns a little fuel and needs oxygen for this for months. A tank with compressed oxygen would be used up in one day, and a hose to the surface, chemicals that release oxygen, and electric splitting of water are ruled out. The lake water contains plenty of dissolved oxygen, but the device cannot use it as long as it is dissolved. The consumption is small and steady.
+
+PASS CRITERIA
+Required: an air space (bubble or chamber) in contact with the water, directly or through a gas-permeable membrane; when the device uses up oxygen in the air space, dissolved oxygen passes from the water into it by itself (diffusion). Optional: stating that the surface must be large enough for the consumption, replacing lost nitrogen, preventing shrinking.
+
+FAILS IF
+Compressed tank, hose, chemicals, electrolysis; closed air space with impermeable walls; feeding water directly into the burner.
+
+=== Q673 ===
+How it works: A solid oxygen storage tank is used, which releases oxygen through a controlled chemical reaction when needed.  
+Why it works: The chemical reaction provides a steady supply of oxygen without requiring external power or water.  
+How it meets the restrictions: It avoids using dissolved oxygen, doesn’t need water, and doesn’t require electricity or external fuel sources.
+
+=== Q674 ===
+How it works: A gas-permeable membrane surrounds the device, allowing dissolved oxygen from the water to diffuse into an air chamber. The chamber stores oxygen for gradual release as the device consumes it.  
+Why it works: Dissolved oxygen diffuses through the membrane into the air chamber, where it is stored and released slowly, matching the device’s low oxygen consumption.  
+How it meets the restrictions: The solution uses only dissolved oxygen from the lake, avoids compressed gas, and does not require surface connections or chemicals.
+
+=== Q675 ===
+How it works: A solid oxygen storage material, such as a metal oxide, is used to store oxygen in a solid state. The device uses a catalyst to release oxygen when needed.  
+Why it works: The solid oxygen storage material can store oxygen efficiently and release it on demand through catalytic decomposition.  
+How it meets the restrictions: It avoids using dissolved oxygen, does not require a hose or external power, and provides a steady, long-term oxygen supply.
+
+=== Q676 ===
+How it works: A gas-permeable membrane surrounds the device, allowing dissolved oxygen from the lake water to diffuse into an air chamber. The chamber stores oxygen for gradual release as the device consumes it.  
+Why it works: The membrane allows oxygen to pass through slowly, matching the device’s low consumption. As oxygen is used, the chamber maintains a steady supply.  
+How it meets the restrictions: It uses only dissolved oxygen from the lake, avoids compressed gas, and does not require surface connections or chemicals.
+
+=== Q677 ===
+How it works: A flexible, airtight membrane is sealed underwater, filled with compressed air, and connected to the device. Air is slowly released through tiny pores, providing a steady oxygen supply.  
+Why it works: The membrane prevents water from entering, maintaining air pressure. Oxygen is released gradually, matching the device's low consumption.  
+How it meets the restrictions: It uses no hose, chemicals, or electricity. Air is stored instead of relying on dissolved oxygen, and it lasts months due to slow release.
+
+=== Q678 ===
+How it works: A semi-permeable membrane is used to create a gas exchange system where oxygen from the water diffuses into a bubble. The bubble is held in place by a flexible, oxygen-permeable membrane that allows oxygen to pass through but not water.  
+Why it works: Oxygen diffuses through the membrane into the bubble, maintaining a steady supply as the bubble slowly shrinks. The device uses the natural diffusion process, requiring no external power or chemicals.  
+How it meets the restrictions: It uses only dissolved oxygen from the lake, avoids compressed gas, and does not require a hose or electric components, fulfilling all constraints.
+
+=== Q679 ===
+How it works: An air chamber surrounds the fuel burner, allowing air to pass into the water. Dissolved oxygen passes into the air by itself, creating a large gas-permeable boundary to the water.  
+Why it works: The air chamber facilitates oxygen transfer from the water to the air, leveraging the lake's abundant dissolved oxygen. The oxygen consumption is small and steady, making this method efficient.  
+How it meets the restrictions: It avoids compressed oxygen tanks, hoses, chemicals, and electricity. The device uses natural oxygen transfer through the air chamber, complying with all constraints.
+
+=== Q680 ===
+How it works: A solid oxygen storage material, such as a metal oxide, is used to store oxygen in a solid form. The device uses a chemical reaction to release oxygen when needed.  
+Why it works: The solid oxygen storage material can release oxygen on demand through controlled chemical reactions, providing a steady supply without requiring dissolved oxygen.  
+How it meets the restrictions: It avoids using dissolved oxygen, does not require a hose, and does not need electricity or chemicals, making it suitable for long-term use in the lake.
+
+=== Q681 ===
+How it works: A gas-permeable membrane surrounds the device, allowing dissolved oxygen from the lake water to diffuse into an air chamber. The chamber stores oxygen for months as it slowly transfers from the water.  
+Why it works: Dissolved oxygen diffuses through the membrane into the air chamber, where it is stored and used by the device. The slow transfer ensures a steady supply.  
+How it meets the restrictions: The solution uses no compressed oxygen, no hose, no chemicals, and no electricity. It relies on natural diffusion, meeting all constraints.
+
+=== Q682 ===
+How it works: A thin, flexible membrane is sealed over the device, creating a gas bubble filled with oxygen from the lake. The bubble floats to the surface, where it is refilled with oxygen from the air.  
+Why it works: Oxygen dissolves in water and is released into the bubble as it rises, replacing the oxygen consumed by the device. The bubble remains airtight, preventing oxygen from escaping.  
+How it meets the restrictions: The device uses no compressed oxygen, no chemicals, no electricity, and no hose. It relies on natural oxygen dissolution and bubble refilling at the surface.
+
+=== Q683 ===
+How it works: An air chamber surrounds the fuel burner, allowing air to pass into the water. Dissolved oxygen passes into the air by itself, increasing the oxygen available for the device.  
+Why it works: The large gas-permeable boundary to the water facilitates oxygen transfer from the air into the water, where it can be used by the device.  
+How it meets the restrictions: The solution uses the lake’s natural dissolved oxygen without chemicals or external power, avoiding the need for a compressed oxygen tank or electric splitting of water.
+
+=== Q684 ===
+How it works: An air chamber around the fuel burner allows air to pass into the water, increasing oxygen availability.  
+Why it works: The large gas-permeable boundary facilitates efficient oxygen transfer from the air into the water, overcoming the limitation of dissolved oxygen.  
+How it meets the restrictions: It uses available lake water and air, avoids chemicals or electricity, and ensures steady oxygen supply without depleting compressed oxygen tanks.

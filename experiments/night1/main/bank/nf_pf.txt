@@ -1,0 +1,256 @@
+#NF01|M|PF,RD
+A: A tape-winding machine drives its take-up reel from a voltage table indexed by elapsed time. Reel diameter grows at a rate that varies with tape thickness, so tension drifts high on some rolls and low on others. Tape thickness cannot be measured before winding. A load cell can be fitted anywhere along the tape path.
+B: The motor voltage of a tape take-up reel follows a schedule based only on elapsed time. Because tape thickness varies from roll to roll and is unknown in advance, the reel grows at different rates and tension ends up too high or too low. There is room for one load cell at any point on the tape path.
+C: Read tension on the tape just before the reel and lower motor torque when it is high, raise it when low.
+M: Read tension on the tape just before the reel and raise motor torque when it is high, lower it when low.
+PF: Let each increase in reel speed raise the drive voltage further, so that winding quickly builds to full rate.
+RD: Fit a second take-up motor on the same shaft that can wind the whole roll if the first one stops.
+K: If a take-up reel pulls the tape with more torque at the same tape speed, what happens to tape tension?|It rises|It falls
+#NF02|M|HC,CI
+A: A greenhouse vent actuator opens to an angle computed from an outdoor weather forecast. Plants inside release heat and moisture that the forecast does not capture, and indoor temperature is often 6 degrees off. The vent motor itself reaches every commanded angle accurately.
+B: Indoor temperature in a greenhouse is frequently 6 degrees away from the desired value. The vent angle is calculated from a weather forecast, and the vent motor follows the commanded angle precisely. Heat and moisture from the plants are not part of the forecast.
+C: Use the indoor air temperature to correct the vent angle, opening further when it is too warm and closing when too cool.
+M: Use the measured vent angle to correct the vent motor, driving further when the angle falls short and back when it overshoots.
+HC: Have a seasonal planner give each bay its own temperature goal and leave every bay to handle its own vents.
+CI: Let the vents of neighboring bays push each other toward closing, so that only the most open vent stays open.
+K: In a warm greenhouse on a cooler day, what does opening the vent do to indoor temperature?|Lowers it|Raises it
+#NF03|H|RA,PF
+A: An inkjet print head is heated by a fixed current chosen at the factory. Ink viscosity depends on nozzle temperature, and line width changes as ink flow carries away heat during dense printing. Two sensor sites are available: one on the heater's power supply and one at the nozzle plate.
+B: Lines from an inkjet printer become wider or narrower during dense printing because flowing ink cools the nozzles and changes its viscosity. The heater runs on a constant factory-set current. A sensor could be placed either at the heater's power supply or on the nozzle plate.
+C: Sense at the nozzle plate and add heater current when it cools, cutting the current back when it warms.
+M: Sense at the power supply and add heater current when it sags, cutting the current back when it climbs.
+RA: Cap total heater current and move it between print colors, so that a color printing densely takes current from idle ones.
+PF: Make warmer ink draw more heater current, so that a small initial warming builds into rapid heating of the head.
+K: When ink flows faster through a heated nozzle at constant heater power, what happens to nozzle temperature?|It drops|It rises
+#NF04|M|RD,HC
+A: A dosing pump injects chlorine into a water main at a rate proportional to its commanded stroke. Water demand and organic load vary unpredictably, so chlorine at the consumer end swings. The organic matter consumes chlorine during the ten minutes the water spends in the contact tank after the injection point.
+B: Chlorine is injected into a water main by a pump with a preset stroke. Afterwards the water stays ten minutes in a contact tank, where a varying load of organic matter uses chlorine up. Both demand and organic load are unpredictable, and the level reaching consumers swings.
+C: Measure chlorine at the outlet of the contact tank and shorten the pump stroke when it is above target.
+M: Measure chlorine right at the injection point and shorten the pump stroke when it is above target.
+RD: Install a second dosing pump able to deliver the full dose whenever the first pump stops working.
+HC: Let a plant supervisor give every district its own chlorine goal and leave the districts to run their own pumps.
+K: If organic matter in the water increases while dosing stays constant, what happens to the chlorine left at the outlet?|It decreases|It increases
+#NF05|L|CI,RA
+A: A drone holds height with a fixed throttle found during calibration. As the battery drains, the same throttle gives less lift and the drone sinks slowly. Payload is constant. A downward rangefinder is already on board but only records data for later analysis.
+B: During calibration, one throttle value was stored for hovering. The drone now sinks slowly in every flight because lift at that throttle fades as the battery drains. Its load never changes, and its downward rangefinder is used only for logging.
+C: Let the rangefinder height adjust throttle, adding thrust when the drone is below target and removing it when above.
+M: Let the rangefinder height adjust throttle, adding thrust when the drone is above target and removing it when below.
+CI: Let each rotor reduce the speed of the others in proportion to its own, until one rotor clearly dominates.
+RA: Hold total battery power constant and shift it between rotors, giving more to one side by taking from the other.
+K: With the same throttle setting, how does a lower battery voltage affect rotor thrust?|It reduces thrust|It increases thrust
+#NF06|H|PF,HC
+A: A machine-tool slide is driven by a lead screw. An encoder on the motor shaft shows that the motor reaches every commanded angle, yet finished parts have position errors that grow as the screw warms and lengthens during the shift. A linear scale could be mounted along the slide.
+B: Finished parts show position errors that build up over a shift as the lead screw heats and expands. According to its shaft encoder, the motor always arrives at the commanded angle. There is space along the slide for a linear scale.
+C: Take position from the slide itself and turn the motor back or forward until the slide error vanishes.
+M: Take position from the motor shaft at higher resolution and turn the motor until the shaft error vanishes.
+PF: Make slide motion increase motor drive in the same direction, so that each movement speeds itself up.
+HC: Have a job planner set a tolerance goal for each axis and let each axis decide how to meet it.
+K: When a lead screw warms and lengthens, what happens to slide position at the same motor angle?|It shifts|It stays exactly the same
+#NF07|M|RA,RD
+A: An electric kiln fires ceramics by switching its elements on for a preset fraction of each minute. Results depend on how many pieces are loaded: small loads overheat and large loads stay too cool. Load mass is not known to the controller, and all elements are healthy.
+B: In an electric kiln the heating elements are on for a fixed share of each minute. Lightly loaded firings come out too hot, and heavily loaded ones too cool. The elements work properly, but the controller has no information on how much ware is inside.
+C: Let the temperature of the ware set the on-time, shortening it as the ware runs hot and lengthening it as it runs cool.
+M: Let the current of the elements set the on-time, shortening it as current runs high and lengthening it as it runs low.
+RA: Fix the total on-time and divide it among elements, giving more to the lower ones by taking from the upper ones.
+RD: Add a spare set of elements that can carry the entire firing if the main set burns out.
+K: With the same heater on-time, which kiln load ends up cooler?|A large load|A small load
+#NF08|M|CI,PF
+A: A robot gripper closes with a preset motor current. Fragile parts are crushed and slippery parts are dropped, because friction differs from part to part in ways that vision cannot reveal. Tactile pads on the fingers can detect the first tiny slip of a part.
+B: The motor of a robot gripper always closes with the same preset current. Friction varies between parts and cannot be seen by the camera, so some parts slip out while delicate ones are crushed. Finger pads are available that sense the beginning of slip.
+C: Tighten the grip slightly when slip is sensed, and ease it gradually while no slip is sensed.
+M: Ease the grip slightly when slip is sensed, and tighten it gradually while no slip is sensed.
+CI: Let each finger weaken the drive of the other fingers, so that the strongest finger alone holds the part.
+PF: Let contact force increase closing current, so that the grip tightens faster and faster once a part is touched.
+K: What usually happens when grip force is raised on a part that has begun to slip?|Friction rises and slip stops|Friction falls and slip speeds up
+#NF09|H|HC,RA
+A: A paper machine sets coating weight with a blade whose pressure follows the recipe. Coating viscosity wanders over hours. A gauge located 40 meters after the blade reads the finished coat weight, but its readings are only printed for quality reports. Blade pressure itself is held accurately at the recipe value.
+B: Coat weight on a paper line drifts over several hours because coating viscosity wanders. The blade pressure is kept exactly at its recipe value. Forty meters downstream, a gauge reads the finished coat weight, and its data go only into the quality report.
+C: Use the downstream gauge to trim blade pressure slowly, pressing harder when the coat is heavy and lighter when it is thin.
+M: Use a blade pressure sensor to trim blade pressure quickly, pressing harder when pressure is low and lighter when it is high.
+HC: Have the production office set a coat goal for each grade and let each line crew choose its own blade recipes.
+RA: Fix the total coating supply and divide it across the sheet, giving thin zones more by taking from thick zones.
+K: If blade pressure on a coated sheet is increased, what happens to coat weight?|It decreases|It increases
+#NF10|L|RD,CI
+A: A cooling fan in an inverter cabinet runs at a speed set by a timer: fast by day, slow by night. On hot nights with heavy load, the power modules overheat, and on cool days the fan wastes energy. The fan, wiring and modules are all in good order.
+B: A timer runs an inverter cabinet's fan fast in the daytime and slow at night. The power modules get too hot on warm nights under heavy load, while energy is wasted on cool days. All of the hardware is healthy.
+C: Drive fan speed from module temperature, speeding up as the modules warm and slowing down as they cool.
+M: Drive fan speed from module temperature, slowing down as the modules warm and speeding up as they cool.
+RD: Mount a second fan that can cool the cabinet fully on its own if the first fan fails.
+CI: Let each module cut the switching of its neighbors in proportion to its own activity, until one module remains active.
+K: What does higher fan speed do to the temperature of a loaded power module?|Lowers it|Raises it
+#NF11|H|PF,RD
+A: A magnetic bearing suspends a rotor with an upper electromagnet at a constant current. The attraction grows as the rotor gets closer to the magnet, so any small displacement leads to a crash into the magnet or a fall. A gap sensor under the magnet is available.
+B: An electromagnet above a rotor carries constant current and is meant to keep it suspended. Magnetic pull becomes stronger as the gap shrinks, so the slightest displacement ends with the rotor hitting the magnet or dropping. A sensor for the gap can be used.
+C: Cut the magnet current as the gap narrows and raise it as the gap widens.
+M: Raise the magnet current as the gap narrows and cut it as the gap widens.
+PF: Let the voltage induced by rotor motion add to coil current, so that each movement strengthens the next one.
+RD: Add a second electromagnet with its own supply that can hold the rotor alone if the first loses power.
+K: At constant current, how does an electromagnet's pull on a steel rotor change as the gap shrinks?|It increases|It decreases
+#NF12|M|HC,CI
+A: An irrigation valve opens for 20 minutes every morning. Fields are waterlogged after rain and dry out in hot weeks. Water supply is plentiful, and there is one uniform field with one valve. A moisture probe can be placed in the root zone or in the supply pipe.
+B: One valve waters a single uniform field for 20 minutes each morning, whatever the weather. After rain the soil is waterlogged, and in hot weeks it dries out. Water is abundant. A probe can be placed either in the supply pipe or among the roots.
+C: Place the probe among the roots and water for longer when it reads dry, for less time when it reads wet.
+M: Place the probe in the supply pipe and water for longer when flow reads low, for less time when flow reads high.
+HC: Let a regional office set a yearly yield goal for the farm and leave the farm to plan its own watering.
+CI: Split the field into plots whose valves hold one another shut, so that the driest plot alone gets water.
+K: When rain has already soaked a field, what does an unchanged irrigation time do?|Makes the soil too wet|Makes the soil too dry
+#NF13|M|RA,PF
+A: A ship's autopilot holds the rudder at the angle that kept a straight course during sea trials. Currents and wind now push the bow slowly to one side, and the ship ends each leg kilometers off its heading. The rudder actuator positions the rudder accurately. A gyrocompass is on board.
+B: The rudder is held at the angle that gave a straight course in sea trials, and its actuator is accurate. Even so, wind and currents gradually turn the bow, and the ship finishes each leg well off its heading. The ship carries a gyrocompass.
+C: Compare the gyrocompass heading with the desired one and turn the rudder so as to reduce the difference.
+M: Compare the rudder angle with the trial angle and turn the rudder so as to reduce the difference.
+RA: Fix total engine power and share it between two propellers, speeding one by slowing the other by the same amount.
+PF: Let any turning of the bow deflect the rudder further the same way, so that each turn completes itself quickly.
+K: If a steady side wind turns the bow while the rudder stays fixed, what happens to the heading over time?|It keeps drifting|It corrects itself
+#NF14|H|RD,HC
+A: A laser welder runs at the power that suited the first batch of steel. Reflectivity varies along each sheet, so weld depth varies although a power meter in the laser shows constant output. A photodiode aimed at the melt pool gives a signal that tracks weld depth.
+B: Weld depth varies along each steel sheet because reflectivity changes, even though the meter inside the laser reports constant output power. The power setting was chosen for the first batch. A photodiode pointed at the melt pool yields a signal that follows depth.
+C: Reduce laser power when the melt-pool signal says the weld is too deep, and add power when too shallow.
+M: Reduce laser power when the internal meter says output is too high, and add power when too low.
+RD: Keep a second laser source ready that can deliver the whole weld by itself if the first source dies.
+HC: Have a cell supervisor set a quality goal for each seam and let each station choose its own weld program.
+K: If a steel surface reflects more of the beam at the same laser power, what happens to weld depth?|It decreases|It increases
+#NF15|M|CI,RA
+A: A pneumatic conveyor blows grain through a pipe with a blower at fixed speed. When grain is damp it settles and begins to clog, and when dry it flies too fast and breaks. The moisture of incoming grain is unknown. A sensor can measure grain velocity near the pipe's end.
+B: Grain travels through a pipe on air from a constant-speed blower. Damp grain settles and starts to clog, while dry grain moves so fast that it breaks. Nobody knows the moisture in advance, but grain velocity can be measured near the pipe's end.
+C: Speed the blower up when the grain near the end moves slowly, and slow it when the grain moves fast.
+M: Speed the blower up when the grain near the end moves fast, and slow it when the grain moves slowly.
+CI: Fit several blowers that each throttle the others in proportion to their own flow, until one blower prevails.
+RA: Fix total air flow and divide it among several pipes, giving one pipe more air by taking it from the rest.
+K: At constant blower speed, how does damp heavy grain move compared with dry grain?|Slower|Faster
+#NF16|M|PF,HC
+A: A hydraulic press uses a relief valve set by hand each morning. Oil thins as it warms, leakage grows, and pressing force falls through the day. The pump's motor speed is steady at its set value. A force cell can be fitted under the die.
+B: Force from a hydraulic press falls as the day goes on, since the warming oil becomes thin and leaks more. Its relief valve is adjusted once each morning, and pump speed remains steady. It is possible to put a force cell beneath the die.
+C: Compare force under the die with the target after each stroke, and tighten the valve when force has fallen short.
+M: Compare pump speed with its set value after each stroke, and tighten the valve when speed has fallen short.
+PF: Route leaking oil so that it opens the leak path further, making pressure changes grow quickly by themselves.
+HC: Have the shift manager set an output goal for each press and leave each press to choose its own settings.
+K: As hydraulic oil warms and thins, what happens to internal leakage?|It increases|It decreases
+#PF01|M|NF,RD
+A: A thermostat contact for a heater opens slowly as its bimetal strip bends. While the contacts are barely apart, an arc burns them, and they fail within weeks. Switching temperature is accurate enough and must not be changed. The designers want the contacts to pass through the barely-open state almost instantly.
+B: Contacts in a heater thermostat burn out within weeks. Their bimetal strip bends slowly, and an arc forms while the gap is still tiny. The switching temperature is fine. What is wanted is that, once opening starts, the contacts race through the small-gap state.
+C: Shape the magnet and strip so that a wider gap weakens the holding pull, letting opening motion speed itself up.
+M: Shape the magnet and strip so that hotter air bends the strip faster, letting room temperature speed the opening up.
+NF: Sense the contact gap and push the strip back toward its set position whenever the gap begins to widen.
+RD: Wire a second thermostat contact in parallel that can carry the full heater load if the first burns out.
+K: Why does an arc damage slowly opening contacts more than fast ones?|The small gap lasts longer|The current is lower
+#PF02|M|HC,CI
+A: A drum brake on a cargo cart needs more pedal force than the operator can supply. There is no hydraulic or electric power on the cart. The shoe can be hinged at either end, so that friction from the turning drum either drags it away from the drum or drags it into the drum.
+B: Operators cannot press hard enough on the pedal of a cargo cart's drum brake, and no hydraulic or electric assistance is available. Depending on which end the shoe is hinged, drum friction will either pull the shoe tighter in or push it off.
+C: Hinge the shoe so that friction drags it into the drum, where the added pressure creates still more friction.
+M: Hinge the shoe so that friction drags it off the drum, where the lost pressure creates still less friction.
+HC: Have a fleet controller set a stopping distance for each cart and let each cart work out its own braking.
+CI: Let each wheel's brake release the brakes of the other wheels, so that the strongest brake alone stops the cart.
+K: If a brake shoe is pressed harder against the drum, what happens to the friction force?|It increases|It decreases
+#PF03|H|RA,NF
+A: A self-starting DC generator on a remote site has no battery and no magnets, only a trace of leftover magnetism in its iron. When spun, it produces a fraction of a volt and stays there. The field coil is currently connected to nothing, and the site has no other source of electricity.
+B: A generator at a remote site is spun by an engine but delivers only a fraction of a volt, which comes from slight leftover magnetism in the iron. Its field coil is unconnected. The site has no battery, magnet or other electrical source.
+C: Connect the output to the field coil so that its current strengthens the leftover field and thus the output.
+M: Connect the output to the field coil so that its current cancels the leftover field and thus frees the output.
+RA: Fix the total output and divide it among the site's loads, giving one load more by taking from the others.
+NF: Measure output voltage and reduce engine speed whenever the voltage climbs above its trace level.
+K: What happens to a generator's voltage when its magnetic field becomes stronger at the same speed?|It rises|It falls
+#PF04|H|RD,HC
+A: A one-bit memory element is needed in a relay panel. Pressing a start button briefly should leave the motor contactor energized after the finger is lifted. At present the contactor drops out as soon as the button is released. The contactor has a spare contact that closes whenever its own coil is energized.
+B: The motor contactor in a relay panel drops out the moment the start button is released, but a short press ought to be enough to keep it on. Whenever its coil is energized, a spare contact on this contactor closes. No timers are allowed.
+C: Wire the spare contact across the start button, so that the energized coil keeps feeding itself.
+M: Wire the spare contact across the coil terminals, so that the energized coil keeps bypassing itself.
+RD: Add a second start button in another room that can start the motor fully if the first one breaks.
+HC: Have a line controller choose which motors should run and let each panel handle its own starting sequence.
+K: What happens to a contactor when current to its coil is interrupted?|It drops out|It stays closed
+#PF05|M|CI,RA
+A: A crystal clock circuit contains an amplifier and a resonator. When powered, it shows only microvolts of noise and never begins to oscillate. The noise contains a small component at the resonator's frequency. No external signal source may be added, and steady oscillation of about one volt is needed.
+B: After power-up, a clock circuit made of an amplifier and a crystal resonator never starts oscillating and shows just microvolts of noise, part of it at the resonant frequency. About one volt of steady oscillation is required, without adding any outside signal source.
+C: Return the amplifier output through the resonator to its input in phase, so each pass enlarges the resonant part.
+M: Return the amplifier output through the resonator to its input out of phase, so each pass shrinks the resonant part.
+CI: Use several resonators that each damp the others in proportion to their own amplitude, until one frequency remains.
+RA: Fix the supply current and share it between amplifier stages, boosting one stage by starving another equally.
+K: What happens when a delayed copy of a wave is added to the wave exactly in phase?|The amplitude grows|The amplitude cancels
+#PF06|M|NF,HC
+A: A latch on a spacecraft panel must close firmly from a very weak starting push, since the spring that starts it is tiny. Partway closing is the worst case, as vibration may shake the panel loose. A permanent magnet can be placed on the frame, either facing the steel latch plate or beside the hinge.
+B: The spring that begins closing a spacecraft panel is tiny, yet the latch must end up firmly shut. A half-closed panel could be shaken loose. Designers may mount a permanent magnet on the frame, facing the steel latch plate or near the hinge.
+C: Face the magnet toward the latch plate, so that the closer the plate comes, the harder it is pulled in.
+M: Place the magnet beside the hinge, so that the closer the plate comes, the more steadily the hinge is held.
+NF: Sense the panel angle and push against its motion in proportion, so that it stays near its starting position.
+HC: Have the flight computer choose which panels to close and let each panel time its own closing sequence.
+K: How does a magnet's pull on a steel plate change as the plate approaches?|It gets stronger|It gets weaker
+#PF07|L|RA,RD
+A: A siphon drain for a tank must empty it completely in one rush once the water reaches a certain height, in order to flush out sediment. The present drain is a plain overflow pipe: water trickles out as fast as it trickles in, and sediment stays. No powered valve is allowed.
+B: Water should leave a tank in one complete rush after it reaches a set height, flushing sediment away. At present a simple overflow pipe lets it trickle out at the rate it comes in, and sediment remains. Powered valves are ruled out.
+C: Shape the pipe so that outflow drags air out of the bend, which strengthens the suction and draws more outflow.
+M: Shape the pipe so that outflow lets air into the bend, which weakens the suction and draws less outflow.
+RA: Fix the total outflow and divide it among several drains, giving one drain more by taking it from the others.
+RD: Add a second overflow pipe that can carry the entire inflow by itself if the first pipe is blocked.
+K: What happens to a siphon's flow when air is removed from its bend?|It strengthens|It stops
+#PF08|M|CI,NF
+A: A comparator turns a slow light-sensor voltage into an on/off signal for street lamps. At dusk the voltage hovers around the threshold with small noise, and the lamps flicker dozens of times. The signal level at which lamps first switch on is acceptable. The comparator output can be wired back to its inputs.
+B: Street lamps flicker dozens of times at dusk. A comparator converts the slowly changing light-sensor voltage into on or off, and slight noise makes that voltage cross the threshold repeatedly. The first switching level is fine. A wire may be added from the comparator output to either input.
+C: Feed part of the output to the input so that switching on pushes the input further past the threshold.
+M: Feed part of the output to the input so that switching on pulls the input back toward the threshold.
+CI: Let each lamp's circuit hold off its neighbors, so that the lamp seeing least light is the only one lit.
+NF: Measure lamp brightness and reduce lamp current as brightness rises, so that light on the street stays constant.
+K: Why does a noisy signal near a single threshold make a comparator chatter?|It crosses the threshold many times|It never reaches the threshold
+#PF09|H|HC,RA
+A: A microscopic switch uses voltage between a beam and a plate to pull the beam down. In the middle of its travel, the beam tends to hover, giving an uncertain contact. The pull grows sharply as the gap shrinks, while the restoring spring grows only in proportion to travel. Supply voltage is adjustable but limited.
+B: Voltage between a beam and a plate closes a microscopic switch, but the beam sometimes hovers in mid-travel and contact is uncertain. Its spring force rises in proportion to travel, whereas electrical pull climbs steeply as the gap narrows. Supply voltage can be adjusted within a limit.
+C: Hold the voltage at a level where narrowing of the gap adds pull faster than spring force, so closing runs away.
+M: Hold the voltage at a level where narrowing of the gap adds spring force faster than pull, so closing settles down.
+HC: Have a chip controller decide which switches should close and let each switch time its own movement.
+RA: Fix the total charge and split it among the switches, giving one switch more by taking from the others.
+K: At constant voltage, how does the electrical pull between beam and plate change as the gap shrinks?|It rises steeply|It stays constant
+#PF10|M|RD,CI
+A: A pilot flame must grow into a full burner flame within a second when fuel is opened. In the current burner, incoming fuel and air are cold, combustion near the pilot is weak, and the flame spreads sluggishly. Exhaust ducts can be routed either past the incoming mixture or straight to the chimney.
+B: When fuel is opened, the main flame of a burner spreads sluggishly from the pilot, although it should be complete within a second. The cold incoming mixture burns weakly. The designer is free to lead the exhaust ducts past the incoming mixture or directly to the chimney.
+C: Lead exhaust past the incoming mixture, so that burning warms the mixture and the warmer mixture burns faster.
+M: Lead exhaust into the incoming mixture, so that burning dilutes the oxygen and the diluted mixture burns slower.
+RD: Add a second pilot flame able to light the whole burner by itself if the first pilot goes out.
+CI: Let each burner nozzle cut fuel to its neighbors in proportion to its own flame, until one nozzle remains lit.
+K: How does preheating a fuel-air mixture affect its burning rate?|It speeds it up|It slows it down
+#PF11|M|NF,RD
+A: A vacuum gripper lifts porous cardboard with a flexible cup. At first contact the cup's lip leaks, and the pump cannot build enough vacuum to seal it, so boxes are not picked up. The lip can be made stiff, or thin enough to be moved by small pressure differences. Pump size is fixed.
+B: A pump of fixed size feeds a vacuum gripper for cardboard boxes. The cup's lip leaks on first contact, so vacuum never builds and boxes stay on the pallet. The lip could be manufactured stiff, or so thin that small pressure differences move it.
+C: Use a thin lip that slight vacuum presses onto the box, closing leaks so that the vacuum deepens further.
+M: Use a thin lip that slight vacuum lifts from the box, opening leaks so that the vacuum fades further.
+NF: Measure cup vacuum and slow the pump as vacuum rises, so that suction stays at its first-contact level.
+RD: Fit a second cup with its own pump that can lift the box alone if the first cup is torn.
+K: In a vacuum cup, what does a smaller leak allow the same pump to reach?|A deeper vacuum|A weaker vacuum
+#PF12|H|HC,CI
+A: A power transistor in a pulse circuit takes several microseconds to turn on, and it overheats in the half-on state. Its drive signal is weak and cannot be increased. A transformer in the collector line has a spare winding that produces a voltage as soon as collector current begins to rise.
+B: Because its drive signal is weak, a power transistor lingers half-on for several microseconds during each pulse and overheats. The drive cannot be made stronger. In the collector line sits a transformer with an unused winding, whose voltage appears as soon as collector current starts to rise.
+C: Connect the winding to the base so that rising collector current adds base drive and turns the transistor on faster.
+M: Connect the winding to the base so that rising collector current removes base drive and turns the transistor on gently.
+HC: Have a pulse planner set the energy for each pulse and let each stage choose its own switching moments.
+CI: Let parallel transistors each cut the base drive of the others, until the fastest one carries the whole pulse.
+K: In which state does a switching transistor produce the most heat?|Half-on|Fully off
+#PF13|M|RA,NF
+A: Snow-melting mats on a ramp use a material whose resistance can be made to rise or fall with temperature. The mats are fed at constant voltage and must go from frozen to hot as fast as possible in short bursts, with a separate cutout ending each burst. At present, warm-up takes far too long.
+B: Mats fed at constant voltage melt snow from a ramp in short bursts, each ended by a separate cutout. Warm-up from frozen is far too slow. The mat material can be made with a resistance that either rises or falls as it gets warmer.
+C: Use material whose resistance falls when warm, so that heating draws more current and thus more heating.
+M: Use material whose resistance rises when warm, so that heating draws less current and thus less heating.
+RA: Fix the total power and split it among mats, warming one mat faster by taking power from the others.
+NF: Measure mat temperature and lower the voltage as it climbs, so that the mat stays near its set point.
+K: At constant voltage, what happens to heating power when resistance falls?|It increases|It decreases
+#PF14|H|RD,HC
+A: A turbocharged engine responds late: at low speed there is little exhaust, the turbine turns slowly, and boost stays low. An electric motor on the turbo shaft can deliver only one short impulse per launch. The waste gate decides whether exhaust passes through the turbine or around it.
+B: At low speed a turbocharged engine makes little exhaust, so its turbine is slow and boost arrives late. A small motor on the turbo shaft can give a single brief impulse at launch. A waste gate directs exhaust either through the turbine or around it.
+C: Give the impulse with the waste gate shut, so more boost makes more exhaust, which spins the turbine faster still.
+M: Give the impulse with the waste gate open, so more boost makes more exhaust, which leaves by the bypass at once.
+RD: Mount a second turbocharger that can supply full boost by itself if the first one seizes.
+HC: Have a vehicle controller choose the torque goal and let the engine unit arrange its own fuel and air.
+K: What happens to a turbine's speed when more exhaust passes through it?|It increases|It decreases
+#PF15|M|CI,RA
+A: A rope hoist needs a clamp that never lets a load slip, even if the load is far heavier than the rated value. A clamp with constant spring force slips when overloaded. The jaws can slide on wedge surfaces, and the wedge can be pointed either along the direction of the load or against it.
+B: Under overload, a rope clamp with a constant spring force lets the load slip. It should hold even loads far above the rating. The clamp jaws may ride on wedge surfaces, which can be oriented along the load direction or the opposite way.
+C: Point the wedge so that load drags the jaws tighter, and the tighter grip lets the load drag them further in.
+M: Point the wedge so that load drags the jaws looser, and the looser grip lets the load drag them further out.
+CI: Use several clamps that each loosen the others in proportion to their own grip, until one clamp holds alone.
+RA: Fix the total clamping force and share it between ropes, holding one rope tighter by loosening the others.
+K: What happens to the friction on a rope when the jaws squeeze it harder?|It increases|It decreases
+#PF16|M|NF,HC
+A: An avalanche photodetector must turn a single photon into a pulse large enough to count. With low bias voltage, one photon frees one electron, far too little to register. The bias can be raised to a value at which a moving electron gains enough energy to knock out other electrons.
+B: One photon frees only a single electron in a detector at low bias, which is much too small a signal to count. At a higher bias, moving electrons gain enough energy to knock further electrons loose. Every single photon should yield a countable pulse.
+C: Raise the bias so that freed electrons free more electrons, which in turn do the same until the pulse is large.
+M: Raise the bias in step with light level so that brighter light frees more electrons, until the pulse is large.
+NF: Measure the pulse current and lower the bias as soon as it rises, so that the current stays at its initial size.
+HC: Have a central unit choose which pixels should be active and let each pixel handle its own readout.
+K: What can an electron do in a detector if a strong field gives it enough energy?|Knock other electrons free|Absorb other photons

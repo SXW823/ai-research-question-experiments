@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U70
+
+SOURCE TEXT
+Experiment of a priest in 1727, retold. Hales sawed off a branch, sealed it tightly to a glass pipe full of water, and set the pipe in a bowl of quicksilver. The branch stood in the sun. As the leaves gave off their moisture, the quicksilver climbed up in the pipe after the water. At night it stopped. No heart was beating in the branch. "The water hangs together like a rope," he might have said, "and at the top the sun is pulling on it."
+
+PROBLEM
+In a dry valley, water is to be raised by a few meters from a closed underground tank to the roof of a greenhouse, where it is to be released as vapor to moisten the air. Pumps, electricity, moving parts and people are ruled out. Sun and dry wind are plentiful at the roof. Thin tubes, tight joints, and porous ceramic with extremely fine pores are available. A tube simply placed in the tank fills itself only by a few centimeters.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: airtight tubes that are completely filled with water (an unbroken water column) run from the tank to porous ceramic with fine pores at the roof; sun and wind evaporate water from the pores; the fine pores hold the water by capillary force, and evaporated water is replaced by pulling up the water column; so there is a flow with no moving parts. That the tubes are filled at the start must be stated or clearly follow, e.g. from "continuous water column". A continuous fine-pored ceramic or wick reaching all the way from the tank to the roof, with evaporation at the top, also passes.
+
+FAILS IF
+Pump, moving parts; empty tubes, thin or wide, that are supposed to fill themselves up to the roof by capillary rise; siphon to a higher place; tubes with air in them/open to the air at the top.
+
+KEY ELEMENTS
+1. evaporation by sun and wind
+2. unbroken water column in airtight tubes
+3. porous ceramic at the roof
+
+--- LISTS ---
+
+=== Q0721 ===
+1. Porous ceramic tubes submerged in the tank to draw water by capillary action.  
+2. Thin tubes arranged vertically to raise water several meters by capillary pull.  
+3. Tight joints between tubes to prevent water leakage and ensure continuous flow.  
+4. Dry wind directed over the top of tubes to evaporate water and release vapor.
+
+=== Q0722 ===
+1. Porous ceramic tubes submerged in the tank to draw water by capillary action.  
+2. Narrow tubes arranged vertically to raise water against gravity slowly.  
+3. Wind-driven air flow through the tubes to evaporate water into the greenhouse.  
+4. Tight joints and sealed connections to prevent water leakage and evaporation loss.
+
+=== Q0723 ===
+1. Porous ceramic tubes absorb water from the tank through capillary action.  
+2. Sunlight heats the tubes, causing water to evaporate and rise via vapor pressure.  
+3. Tight joints seal the system to prevent water loss and ensure efficiency.  
+4. Dry wind carries vapor to the greenhouse roof for air moistening.
+
+=== Q0724 ===
+1. Solar-heated ceramic tubes to draw water by capillary action.  
+2. Porous ceramic wicks to absorb and release water slowly.  
+3. Sealed glass tubes to prevent evaporation and leakage.  
+4. Wind-driven vents to create pressure differences and lift water.
+
+=== Q0725 ===
+1. Use porous ceramic tubes to draw water from the tank.  
+2. Seal tubes tightly to prevent water loss.  
+3. Place tubes in sunlight to evaporate and lift water.  
+4. Direct dry wind to assist in water movement.
+
+=== Q0726 ===
+1. Porous ceramic tubes submerged in the tank to draw water by capillary action.  
+2. Thin tubes elevated to the roof to channel water upward against gravity.  
+3. Tight joints between tubes to prevent water leakage and ensure flow continuity.  
+4. Wind-driven mechanism to create suction and enhance water ascent.
+
+=== Q0727 ===
+1. Seal the tank with porous ceramic to allow water to rise slowly.  
+2. Use thin tubes with tight joints to channel water upward.  
+3. Place tubes in direct sunlight to heat and vaporize water.  
+4. Allow dry wind to carry vapor from the roof to moisten air.
+
+=== Q0728 ===
+1. Porous ceramic tubes submerged in the tank to draw water through capillary action.  
+2. Tight joints between tubes and glass to prevent leakage and ensure water flow.  
+3. Tubes placed in sunlight to heat water and enhance evaporation.  
+4. Wind-driven system to assist in moving vapor from the roof to the tank.
+
+=== Q0729 ===
+1. Porous ceramic tubes submerged in the tank to draw water through capillary action.  
+2. Tight joints sealing the tubes to the tank to prevent leakage.  
+3. Sunlight heating the water to create vapor pressure for upward movement.  
+4. Dry wind directing vapor along tubes to the greenhouse roof for release.
+
+=== Q0730 ===
+1. Porous ceramic tube sealed to a water source.  
+2. Tube placed in a sun-exposed position.  
+3. Tight joints to prevent water leakage.  
+4. Use of quicksilver to indicate water movement.
+
+=== Q0731 ===
+1. Glass pipe sealed to a branch to contain water.  
+2. Branch in sun to evaporate moisture and pull water up.  
+3. Tight joints to prevent water loss and maintain pressure.  
+4. Quicksilver indicator to show water movement and level.
+
+=== Q0732 ===
+1. Glass pipe sealed to a branch with tight joints.  
+2. Branch exposed to sunlight to evaporate moisture.  
+3. Water rises in the pipe as vapor creates suction.  
+4. Suction lifts water to the roof through porous ceramic tubes.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0733 ===
+The key mechanism involves using a temperature difference to move water upward. As one side heats, moisture rises, creating a pressure difference that lifts water through a tube. This works because heat causes evaporation, which pulls water up due to vapor pressure.
+
+=== Q0734 ===
+The key mechanism involves using a source of energy (sunlight) to drive a process where moisture is drawn upward through a confined system, creating a pressure difference that lifts water. This works because the sun causes evaporation, which pulls water up through narrow channels or porous materials.
+
+=== Q0735 ===
+The key mechanism involves using a source of energy (sunlight) to create a pressure difference that lifts water through a confined system. As moisture evaporates, it creates a suction effect, drawing water up through a tube until the energy source stops. This works because evaporation reduces the air pressure above the water, allowing atmospheric pressure to push the water upward.

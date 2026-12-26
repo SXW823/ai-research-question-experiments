@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T07
+
+PROBLEM
+A sonar device transmits extremely loud clicks and listens for echoes that are a million times weaker. Transmitter and receiver share one small housing. Every click overloads the highly sensitive receiver, which then needs half a second to recover, so all near echoes are lost. The loudness of the click and the sensitivity for echoes may not be reduced. Separate housings and better sound insulation are impossible. The moment of each click is set by the device itself.
+
+PASS REQUIRES
+Use the known click time to mute, disconnect or strongly attenuate the receiver (electrically or mechanically) just before and during the click and restore full sensitivity immediately afterwards.
+
+FAILS IF
+Quieter clicks, permanently lower sensitivity, insulation or separation; only digital filtering after the receiver has been overloaded.
+
+=== N121 ===
+How it works: Use a delay circuit to shift the receiver's sensitivity to a different frequency after each click.  
+Why it works: The receiver can detect weaker echoes at a different frequency, avoiding overlap with the loud click.  
+How it meets the restrictions: No hardware changes, maintains loudness and sensitivity, and uses internal timing to avoid external modifications.
+
+=== N122 ===
+How it works: Use a delay circuit to shift the receiver's sensitivity window by half a second after each click.  
+Why it works: The delay allows the receiver to recover between clicks, avoiding overload while maintaining sensitivity to weak echoes.  
+How it meets the restrictions: No hardware changes or sound insulation, adhering to the single housing requirement and maintaining loudness and sensitivity.
+
+=== N123 ===
+How it works: Use a mechanical switch to briefly interrupt the receiver's power during each click, allowing it to reset before the next click.  
+Why it works: The switch isolates the receiver from the loud click signal, giving it time to recover without affecting the transmission.  
+How it meets the restrictions: No changes to loudness or sensitivity; uses existing housing and avoids external modifications.
+
+=== N124 ===
+How it works: Use a delay circuit to shift the receiver's processing window by half a second after each click.  
+Why it works: The delay allows the receiver to recover from overload before detecting echoes, avoiding loss of near echoes.  
+How it meets the restrictions: No changes to transmitter loudness or receiver sensitivity; no separate housings or insulation needed.
+
+=== N125 ===
+How it works: Use a delay circuit to timestamp each click and store the echo data in a buffer.  
+Why it works: The buffer captures echoes from previous clicks, allowing the system to process them before the receiver is overloaded.  
+How it meets the restrictions: No changes to click loudness or receiver sensitivity; buffer handles timing without additional housing or insulation.
+
+=== N126 ===
+How it works: Use a mechanical switch to delay the receiver's recovery after each click until the next click is triggered.  
+Why it works: The switch ensures the receiver only recovers between clicks, preventing overlap and loss of echoes.  
+How it meets the restrictions: No changes to loudness or sensitivity; uses existing hardware with a delay mechanism.
+
+=== N127 ===
+How it works: Use a delay circuit to shift the receiver's processing time slightly after each click.  
+Why it works: The delay allows the receiver to recover before the next click, preventing overload.  
+How it meets the restrictions: No hardware changes, maintains loudness, and keeps components together.
+
+=== N128 ===
+How it works: Use a delay buffer to store echoes from previous clicks and replay them after the receiver has recovered.  
+Why it works: The buffer captures and plays back echoes from earlier clicks, allowing the system to detect echoes from multiple clicks without overlapping.  
+How it meets the restrictions: No changes to loudness or sensitivity, and no separate housings or insulation, as the buffer handles timing and recovery internally.
+
+=== N129 ===
+How it works: Use a mechanical switch to disconnect the receiver from the transmitter immediately after each click, allowing it to recover before the next click.  
+Why it works: The switch physically isolates the receiver during the loud click, preventing overload, and reconnects it once the click has finished, ensuring it is ready for the next echo.  
+How it meets the restrictions: The switch is built into the shared housing, no additional housings or insulation are needed, and the timing is controlled by the device itself.
+
+=== N130 ===
+How it works: Use a delay circuit to shift the receiver's processing time slightly after each click.  
+Why it works: The delay allows the receiver to recover between clicks, preventing overload and retaining weak echoes.  
+How it meets the restrictions: No modifications to loudness or sensitivity; maintains self-timing of clicks and uses single housing.
+
+=== N131 ===
+How it works: Use a delay circuit to shift the receiver's recovery time to after the echo is detected.  
+Why it works: The delay ensures the receiver is ready to capture the weak echo before the next click.  
+How it meets the restrictions: No changes to loudness or sensitivity; uses existing hardware with no external modifications.
+
+=== N132 ===
+How it works: Use a mechanical switch to disconnect the receiver from the transmitter immediately after each click, similar to the bat's muscle.  
+Why it works: The switch physically isolates the receiver during the loud click, preventing overload, and reconnects it quickly to capture weak echoes.  
+How it meets the restrictions: The switch is built into the shared housing, no external components are added, and the timing is controlled by the device's internal clock.
+
+=== N133 ===
+How it works: Use a mechanical switch to trigger the sonar click only when the receiver is not overloaded.  
+Why it works: The switch ensures the click is fired only during the receiver's non-overloaded state, avoiding damage and losing echoes.  
+How it meets the restrictions: No changes to loudness or sensitivity; uses existing hardware, no separate housings or insulation.
+
+=== N134 ===
+How it works: Use a delay buffer to store echoes from previous clicks and replay them after the receiver has recovered.  
+Why it works: The buffer captures and plays back echoes from earlier clicks, allowing the system to detect echoes from multiple clicks without overlapping.  
+How it meets the restrictions: No changes to click loudness or receiver sensitivity, and no separate housings or insulation, as the buffer handles echo timing internally.
+
+=== N135 ===
+How it works: Use a mechanical switch to temporarily disconnect the receiver from the transmitter during each click.  
+Why it works: The switch disconnects the receiver during the loud click, preventing overload, and reconnects it immediately after the click ends, allowing the receiver to resume sensing weak echoes.  
+How it meets the restrictions: The switch is built into the shared housing, no external housings or insulation are needed, and the click timing is controlled by the device itself.

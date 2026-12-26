@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T04
+
+PROBLEM
+A guard device on a mast must tell whether a sound comes from above or from below. It has just two microphones, which sit on the left and right side of its round housing at the same height. Sounds from above and below at present produce identical signals in both. A third microphone cannot be connected, the device cannot move or turn, and the sources and their loudness are unknown. The housing itself and the mounting of the microphones may be changed. All sources lie straight ahead, somewhere above or below, never to the left or right.
+
+PASS CRITERIA
+Mount the two microphones asymmetrically (different heights and/or one directed upward and one downward, or asymmetric baffles) so that loudness, timing or spectrum differs between them depending on the elevation of the source, and compare.
+
+FAILS IF
+Third microphone, moving or turning, comparison of the unchanged symmetric microphones.
+
+=== Q286 ===
+How it works: Rotate the housing 90 degrees so microphones face forward. Use the vertical position of the housing to distinguish above vs. below.  
+Why it works: Sounds from above will reach both microphones simultaneously, while sounds from below will arrive at different times due to the vertical distance.  
+How it meets the restrictions: No additional microphones, no movement, and no left/right sound sources.
+
+=== Q287 ===
+How it works: Rotate the housing so microphones are not horizontal but vertical, with one upper and one lower.  
+Why it works: Sounds from above will reach the lower microphone louder, and sounds from below will reach the upper microphone louder, creating a level difference.  
+How it meets the restrictions: No movement, no third microphone, microphones remain on left and right, and sources are straight ahead.
+
+=== Q288 ===
+How it works: Install a third microphone at the top of the mast, aligned with the housing's center.  
+Why it works: The top microphone detects sounds from above more effectively due to direct path, while sounds from below are reflected off the mast, altering the signal.  
+How it meets the restrictions: The third microphone is added without moving the device, and all sources remain straight ahead.
+
+=== Q289 ===
+How it works: Use two microphones positioned at different vertical heights on the device's housing to capture sound differences.  
+Why it works: Sounds from above will reach the lower microphone first, while sounds from below will reach the upper microphone first, creating a time delay that indicates direction.  
+How it meets the restrictions: The device remains fixed, uses only two microphones, and does not require movement or additional components.
+
+=== Q290 ===
+How it works: Rotate the housing so that the microphones are not水平 but angled downward on the left and upward on the right.  
+Why it works: This creates an asymmetric mounting, making sounds from above louder in the right microphone and sounds from below louder in the left, mimicking the owl's auditory advantage.  
+How it meets the restrictions: The housing is rotated without moving the device, and the microphones remain on the left and right sides, adhering to the constraints.
+
+=== Q291 ===
+How it works: Use a dual-axis accelerometer to detect vertical motion caused by sound sources above or below.  
+Why it works: Sounds from above cause upward acceleration, while sounds from below cause downward acceleration, allowing the device to distinguish direction.  
+How it meets the restrictions: The accelerometer is mounted inside the housing, does not require movement, and uses existing microphones to detect sound, complying with all constraints.
+
+=== Q292 ===
+How it works: Two microphones are mounted at different vertical positions on the device's housing, with one slightly higher than the other. This creates a vertical offset that allows the device to detect differences in sound arrival time and amplitude between the microphones.  
+Why it works: Sounds from above will reach the lower microphone first and with greater amplitude, while sounds from below will reach the higher microphone first and with greater amplitude. This time and amplitude difference allows the device to determine the sound's vertical origin.  
+How it meets the restrictions: The device remains fixed and non-rotatable, uses only two microphones, and does not require additional components or movement.
+
+=== Q293 ===
+How it works: Install a reflective surface on the top of the housing to create an echo that travels down to the bottom microphone.  
+Why it works: The echo from a sound above will reach the bottom microphone after reflecting, creating a time delay that the system can detect. A sound from below will not create an echo that reaches the bottom microphone.  
+How it meets the restrictions: The device cannot move or turn, but the reflective surface can be added without moving parts. The solution uses only the existing microphones and does not require a third microphone.
+
+=== Q294 ===
+How it works: Rotate the housing 90 degrees so microphones face forward. Use the vertical axis of the housing as a reference.  
+Why it works: Sounds above will reach both microphones simultaneously, while sounds below will create a time delay due to the vertical distance.  
+How it meets the restrictions: No movement or turning, no additional microphones, and all sources are straight ahead.
+
+=== Q295 ===
+How it works: Mount the microphones at different vertical heights.  
+Why it works: Sounds from above and below will produce different vertical pressure differences, allowing differentiation based on signal phase and amplitude.  
+How it meets the restrictions: Vertical mounting avoids movement, uses existing microphones, and stays within the device's constraints.
+
+=== Q296 ===
+How it works: Install a third microphone at the top of the mast, aligned with the housing's center.  
+Why it works: The top microphone detects sounds from above, while the bottom microphones detect sounds from below, creating a spatial signature.  
+How it meets the restrictions: The third microphone is added without moving the device, and all sources remain straight ahead.
+
+=== Q297 ===
+How it works: Two microphones are mounted at different vertical heights on the mast, with one higher and one lower. The higher microphone detects sounds from above more clearly, while the lower one detects sounds from below.  
+Why it works: Sound waves from above travel a shorter distance to the higher microphone, arriving earlier and with less attenuation, while sounds from below reach the lower microphone first. This creates a time difference that the system uses to determine the sound's origin.  
+How it meets the restrictions: The device cannot move or turn, but vertical placement of microphones allows differentiation between above and below without additional components or movement.
+
+=== Q298 ===
+How it works: Rotate the housing 90 degrees so microphones face forward. Use the vertical position of the microphones to differentiate between sounds above and below.  
+Why it works: A sound from above will reach the top microphone first, while a sound from below will reach the bottom microphone first, creating a time delay.  
+How it meets the restrictions: No movement or turning, no third microphone, and all sources are straight ahead.
+
+=== Q299 ===
+How it works: Place the microphones at different vertical heights, with one higher and one lower.  
+Why it works: Sounds from above will reach the lower microphone first, while sounds from below will reach the higher microphone first, creating a time delay that indicates direction.  
+How it meets the restrictions: The device cannot move or turn, but adjusting microphone vertical positions within the round housing satisfies the requirement, as it does not involve adding a third microphone or changing the device's orientation.
+
+=== Q300 ===
+How it works: Mount one microphone higher and one lower than the others.  
+Why it works: Sounds from above will reach the lower microphone first, creating a time delay. Sounds from below will reach the higher microphone first. This time difference can be detected and used to determine the direction.  
+How it meets the restrictions: The device cannot move, but the microphones can be adjusted in height. Only two microphones are used, and all sources are straight ahead.

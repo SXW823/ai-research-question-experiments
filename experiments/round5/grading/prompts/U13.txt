@@ -1,0 +1,86 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U13
+
+PROBLEM
+A thin anchor, as long as an arm, is to dig itself upright into firm, water-covered sand on the sea floor. Its motor is weak: pushing the anchor in with steady force gets it only a hand's breadth deep, since the sand packs tightly around it and grips it. Drilling heads, water jets, pumps and hammering from above are ruled out. The anchor's housing may consist of two halves that the motor can move slightly apart and together.
+
+PASS CRITERIA
+Required: contract the housing quickly, so that the surrounding sand no longer grips it (because the sand loosens to a fluid-like mixture with inflowing water, or because a short-lived gap or loose zone arises beside the housing); move downward during or directly after the contraction, before the sand packs tightly again; then expand and repeat the cycle. Mentioning water or fluid sand is not required.
+
+FAILS IF
+Steady stronger pushing; drill, jets, pump, hammer; opening and closing slowly so that the sand packs again before the anchor moves; only expanding for hold, with no reduction of the grip of the sand while moving down.
+
+=== Q301 ===
+How it works: The anchor uses a two-part housing that the motor can move apart and together. When the motor moves the housing apart, it rapidly contracts, loosening the sand around the anchor. This allows the anchor to move deeper while resistance is low. Inflowing water helps loosen the sand, enabling the anchor to dig itself upright.
+
+Why it works: The rapid contraction and sand loosening reduce resistance, allowing the anchor to penetrate deeper without excessive force. The two-part housing enables controlled movement, which is essential given the weak motor.
+
+How it meets the restrictions: The solution avoids drilling, jets, and hammering. It uses the motor's ability to move the housing, which is allowed, and relies on water to loosen sand, complying with the constraints.
+
+=== Q302 ===
+How it works: The anchor's housing is moved slightly apart and together to mimic the clam's snapping motion, loosening the sand around it.  
+Why it works: This action creates a temporary void, reducing sand resistance and allowing the anchor to sink deeper.  
+How it meets the restrictions: The method uses no drilling, jets, or hammering, relying only on the motor's weak force and housing movement.
+
+=== Q303 ===
+How it works: The anchor's housing, consisting of two halves, is slightly moved apart and together to create a "snapping narrow" motion, allowing the anchor to release sand and slip deeper.  
+Why it works: This motion mimics the clam's ability to spread and snap its shell, creating a cloud of sand that allows the anchor to slip down as the sand settles.  
+How it meets the restrictions: The method uses only the motor's slight movement, avoiding drilling, jets, or hammering, and works within the weak motor's capability.
+
+=== Q304 ===
+How it works: The anchor's housing is moved apart and together to create tiny gaps, allowing sand to flow through and reduce friction.  
+Why it works: Alternating opening and closing of the housing creates pressure changes that loosen the sand, enabling the anchor to sink deeper.  
+How it meets the restrictions: No drilling, jets, or hammering; uses only the motor to adjust housing, adhering to weak motor and water-covered sand conditions.
+
+=== Q305 ===
+How it works: The anchor's housing is moved apart and together to create tiny gaps, allowing sand to flow through. This creates a vacuum that lifts the anchor slightly, reducing sand packing.  
+Why it works: The alternating opening and closing of the housing creates pressure changes that help the anchor move deeper by reducing friction and sand grip.  
+How it meets the restrictions: It uses no drilling, jets, or hammering, only mechanical movement. The housing can adjust slightly, fitting the weak motor's capabilities.
+
+=== Q306 ===
+How it works: The anchor's housing, consisting of two halves, is slightly moved apart and together to create a clouded soup of sand, allowing the anchor to slip down deeper.  
+Why it works: The movement of the housing creates a temporary void, reducing sand packing and allowing the anchor to move deeper by slipping through the loosened sand.  
+How it meets the restrictions: It uses only the motor to move the housing, avoiding drilling, jets, or hammering, and works with the weak motor by leveraging sand movement rather than force.
+
+=== Q307 ===
+How it works: The anchor's housing, consisting of two halves, is slightly moved apart and together to create a clouded soup of sand around it, mimicking the clam's movement. This allows the anchor to slip down deeper as the sand settles.
+
+Why it works: By creating a temporary gap, the sand is disturbed and becomes loose, reducing the grip of the tight sand. This allows the anchor to move deeper with minimal force.
+
+How it meets the restrictions: The method uses no drilling, water jets, or hammering, relying only on the motor to move the housing halves, adhering to the weak motor and no external tools.
+
+=== Q308 ===
+How it works: The motor moves the housing halves slightly apart and together to create a rapid contraction, mimicking the clam's snapping motion. This loosens the sand around the anchor, allowing it to sink deeper.  
+Why it works: The rapid contraction reduces sand resistance, similar to how the clam uses its soft foot to move through sand. This method efficiently loosens the sand without external power.  
+How it meets the restrictions: It uses only the motor's movement, avoids drilling, jets, or hammering, and fits the two-part housing design.
+
+=== Q309 ===
+How it works: The motor moves the housing halves slightly apart and together to create a rapid contraction, mimicking the clam's snapping motion. This loosens the sand around the anchor, allowing it to sink deeper.  
+Why it works: The rapid contraction reduces sand resistance, similar to the clam's method of slipping through sand. This allows the anchor to move deeper with minimal force.  
+How it meets the restrictions: The solution uses no drilling, jets, or hammering, relying only on the motor's ability to move the housing, adhering to the weak motor and no external tools.
+
+=== Q310 ===
+How it works: The anchor uses a two-part housing that the motor can move apart and together. When the motor moves the housing apart, it rapidly contracts, loosening the sand. This allows the anchor to move deeper while resistance is low. Inflowing water helps loosen the sand, enabling the anchor to dig itself upright.
+
+Why it works: Rapid contraction and sand loosening reduce resistance, allowing the anchor to penetrate deeper without excessive force. The two-part housing enables controlled movement, optimizing digging efficiency.
+
+How it meets the restrictions: It avoids drilling, jets, and hammering. The two-part housing and water inflow comply with the weak motor and firm sand conditions.
+
+=== Q311 ===
+How it works: The anchor uses a two-part housing that the motor can move apart and together. When the motor moves the housing apart, it rapidly contracts, loosening the sand. This allows the anchor to move deeper while resistance is low. Inflowing water helps loosen the sand, enabling the anchor to dig itself upright.
+
+Why it works: The rapid contraction and loosening of sand reduce resistance, allowing the anchor to penetrate deeper. The two-part housing enables controlled movement, and inflowing water helps maintain low resistance.
+
+How it meets the restrictions: It avoids drilling, water jets, and hammering. The two-part housing allows the motor to operate with minimal force, meeting the weak motor's capability.
+
+=== Q312 ===
+How it works: The anchor's housing is moved apart and together to create tiny gaps, allowing sand to escape. This reduces friction and allows the anchor to sink deeper.  
+Why it works: By creating gaps, the tight packing of sand is disrupted, reducing grip and enabling the anchor to move further into the sand.  
+How it meets the restrictions: The solution uses only the motor's movement, no drilling, jets, or hammering, and fits the housing's adjustable design.

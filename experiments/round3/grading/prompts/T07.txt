@@ -1,0 +1,95 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T07
+
+PROBLEM
+A sonar device transmits extremely loud clicks and listens for echoes that are a million times weaker. Transmitter and receiver share one small housing. Every click overloads the highly sensitive receiver, which then needs half a second to recover, so all near echoes are lost. The loudness of the click and the sensitivity for echoes may not be reduced. Separate housings and better sound insulation are impossible. The moment of each click is set by the device itself.
+
+PASS CRITERIA
+Use the known click time to mute, disconnect or strongly attenuate the receiver (electrically or mechanically) just before and during the click and restore full sensitivity immediately afterwards.
+
+FAILS IF
+Quieter clicks, permanently lower sensitivity, insulation or separation; only digital filtering after the receiver has been overloaded.
+
+=== Q376 ===
+How it works: The device uses a mechanical shutter that rapidly closes and opens to block the loud click from reaching the sensitive receiver.  
+Why it works: The shutter blocks the sound during the click's peak loudness, preventing overload, and opens quickly to allow the receiver to recover before the next click.  
+How it meets the restrictions: The shutter operates within the device's housing, avoiding the need for separate housings or better insulation, and is controlled by the device's timing system.
+
+=== Q377 ===
+How it works: A mechanical shutter or damping system is activated immediately before each click, temporarily blocking the sound from reaching the receiver. After the click ends, the system automatically resets to allow the receiver to regain full sensitivity.  
+
+Why it works: The mechanism mimics the bat's muscle system, suppressing sound during the loud click and restoring sensitivity quickly, preventing overload and ensuring weak echoes are detected.  
+
+How it meets the restrictions: The solution uses no separate housings or insulation, operates within the device's housing, and is controlled by the device's internal timing system.
+
+=== Q378 ===
+How it works: Use a mechanical switch to disconnect the receiver from the transmitter immediately after a click, keeping it isolated for half a second.  
+Why it works: The switch physically separates the receiver from the loud click, preventing overload and allowing it to recover without interference.  
+How it meets the restrictions: The switch is integrated into the shared housing, avoiding the need for separate units or better insulation.
+
+=== Q379 ===
+How it works: Use a delay circuit to shift the receiver's recovery time to after the echo is detected.  
+Why it works: The delay ensures the receiver is ready to capture the weak echo before the next click.  
+How it meets the restrictions: No changes to loudness or sensitivity; uses existing hardware with no external modifications.
+
+=== Q380 ===
+How it works: A mechanical shutter or attenuator is triggered immediately after each click to block the sound from reaching the receiver for half a second.  
+Why it works: The shutter physically prevents the loud click from overloading the receiver during the critical recovery period.  
+How it meets the restrictions: The shutter is activated by the device’s internal timing, ensuring no external modifications are needed and maintaining the loudness and sensitivity levels.
+
+=== Q381 ===
+How it works: The device uses a mechanical shutter that rapidly closes and opens to block the loud click from reaching the sensitive receiver.  
+Why it works: The shutter blocks the loud click during transmission, preventing overload, and opens quickly to allow the receiver to recover before the next click.  
+How it meets the restrictions: The shutter operates without altering the click's loudness or echo sensitivity, and it fits within the single housing without additional insulation.
+
+=== Q382 ===
+How it works: The device uses a mechanical shutter that blocks the receiver during each click, similar to a camera shutter, to prevent overload.  
+Why it works: The shutter blocks the receiver during the loud click, allowing it to recover before the next click, preventing damage from repeated overloads.  
+How it meets the restrictions: The shutter is integrated into the housing, avoiding the need for separate housings or better insulation, and operates automatically at the moment of each click.
+
+=== Q383 ===
+How it works: Use a mechanical switch that disconnects the receiver from the transmitter immediately after a click, allowing it to cool down for half a second before reconnection.  
+Why it works: The switch physically isolates the receiver during overload, preventing damage and ensuring it recovers fully before the next click.  
+How it meets the restrictions: The switch is integrated into the shared housing without requiring separate units or improved insulation, adhering to all constraints.
+
+=== Q384 ===
+How it works: Use a mechanical switch to disconnect the receiver from the transmitter immediately after each click, similar to the bat's muscle.  
+Why it works: The switch physically isolates the receiver during the loud click, preventing overload, and reconnects it quickly to capture weak echoes.  
+How it meets the restrictions: The switch is built into the shared housing, no external components are added, and the timing is controlled by the device's internal clock.
+
+=== Q385 ===
+How it works: Use a delay circuit to shift the receiver's processing time slightly after each click.  
+Why it works: The delay allows the receiver to recover between clicks, preventing overload and retaining weak echoes.  
+How it meets the restrictions: No modifications to loudness or sensitivity; maintains self-timing of clicks and uses single housing.
+
+=== Q386 ===
+How it works: Use a mechanical switch that disconnects the receiver from the transmitter immediately after a click, allowing it to cool down for half a second before reconnecting.  
+Why it works: The switch physically isolates the receiver during overload, preventing damage and ensuring it can recover fully before the next click.  
+How it meets the restrictions: The switch is built into the shared housing, avoiding the need for separate units or better insulation, and operates automatically as per the device's timing.
+
+=== Q387 ===
+How it works: A mechanical damper is integrated into the receiver that physically blocks the signal path immediately after each click, preventing overload. The damper remains engaged for half a second, then resets automatically.  
+Why it works: The damper physically isolates the receiver from the loud click, preventing it from receiving the overwhelming signal. After the half-second cooldown, it resets, allowing the receiver to function again.  
+How it meets the restrictions: The solution uses no separate housings or better insulation, and the damper is controlled by the device's internal timing, ensuring precise synchronization with each click.
+
+=== Q388 ===
+How it works: Use a mechanical switch to disconnect the receiver from the transmitter immediately after each click, allowing it to recover before the next click.  
+Why it works: The switch physically isolates the receiver during the loud click, preventing overload, and reconnects it once the click has finished, ensuring it is ready for the next echo.  
+How it meets the restrictions: The switch is built into the shared housing, no additional housings or insulation are needed, and the timing is controlled by the device itself.
+
+=== Q389 ===
+How it works: Use a mechanical switch to temporarily disconnect the receiver from the transmitter during each click.  
+Why it works: The switch disconnects the receiver during the loud click, preventing overload, and reconnects it immediately after the click ends, allowing the receiver to resume sensing weak echoes.  
+How it meets the restrictions: The switch is built into the shared housing, no external housings or insulation are needed, and the click timing is controlled by the device itself.
+
+=== Q390 ===
+How it works: Use a delay circuit to shift the receiver's processing time slightly after each click.  
+Why it works: The delay allows the receiver to recover before the next click, preventing overload.  
+How it meets the restrictions: No hardware changes, maintains loudness, and keeps components together.

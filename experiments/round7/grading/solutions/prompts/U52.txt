@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U52
+
+PROBLEM
+A crack in the wall of an old church widens by perhaps a tenth of a millimeter in a year. The sacristan should be able to see this with the naked eye from three meters away. Electronics, lenses, levers, gears, liquids, and brittle glass strips are ruled out, as nothing may wear out or need maintenance. Two transparent plates may be fixed, one to the left side and one to the right side of the crack, so that they overlap. Anything can be printed on them, as fine as you like.
+
+PASS CRITERIA
+Required: print fine regular line patterns on both plates, so that a tiny shift of one plate causes a large change visible from afar. This passes in either of two forms: (a) the patterns have slightly different spacing or are at a slight angle, so that overlapping they make broad dark bands which move a much greater distance than the plate; or (b) the patterns are the same, and the answer says that the whole overlapping area changes clearly between light and dark when the lines shift against each other. An answer that only says that a moire pattern will show the movement, with neither (a) nor (b), does not pass. A scale or mark for reading is optional.
+
+FAILS IF
+Electronics, lens, lever; a normal ruler or two single marks only; a vernier that must be read at close range.
+
+=== Q0913 ===
+How it works: Two transparent plates are placed on either side of the crack, aligned to overlap. Fine lines are printed on the plates, creating a pattern that changes as the crack widens.  
+Why it works: The change in the pattern becomes visible when the crack widens, as the alignment of the lines shifts.  
+How it works: The solution uses only physical alignment and does not require electronics, lenses, or maintenance.
+
+=== Q0914 ===
+How it works: Two transparent plates are placed over the crack, each with a fine line of ink that aligns with the crack. As the crack widens, the ink lines shift relative to each other.  
+Why it works: The shift in ink lines creates a visible difference that the sacristan can see from three meters away, indicating the crack's expansion.  
+How it works: No moving parts, no electronics, and no materials that wear out, meeting all restrictions.
+
+=== Q0915 ===
+How it works: Two transparent plates are placed over the crack, one on each side, overlapping. Fine lines are printed on the plates to mark the initial position of the crack. As the crack widens, the lines shift relative to each other, creating a visible contrast.
+
+Why it works: The shift in lines becomes visible to the naked eye from three meters away, indicating the crack's widening. The precision of the lines allows detection of a tenth of a millimeter change.
+
+How it meets the restrictions: No electronics, lenses, or wear-prone materials are used. Plates are fixed securely, ensuring no movement or maintenance is needed.
+
+=== Q0916 ===
+How it works: Two transparent plates are fixed on either side of the crack, overlapping to create a narrow gap. Light passes through the gap, highlighting the crack's movement. Visual contrast reveals minute changes in the crack's width.  
+Why it works: The narrow gap and light create a clear visual contrast, making even tiny movements visible from a distance.  
+How it works: No electronics, lenses, or moving parts are used, ensuring no wear or maintenance is required.
+
+=== Q0917 ===
+How it works: Two transparent plates with fine line patterns are fixed over the crack. The patterns are designed to create a coarse, overlapping pattern visible from a distance.  
+Why it works: The overlapping lines produce a coarse pattern that becomes more apparent as the crack widens, making the change visible to the naked eye.  
+How it meets the restrictions: No electronics, lenses, or moving parts are used. The plates are durable and do not wear out, meeting all specified constraints.
+
+=== Q0918 ===
+How it works: Two transparent plates are fixed to either side of the crack, overlapping. They are printed with fine lines that create a contrast when the crack widens.  
+Why it works: The fine lines create a visible pattern that changes as the crack widens, making the movement detectable with the naked eye.  
+How it meets the restrictions: No electronics, lenses, or moving parts are used. The plates are durable and require no maintenance.
+
+=== Q0919 ===
+How it works: Two transparent plates are placed over the crack, one on each side. A fine pattern of lines is printed on each plate, aligned to create a grid when viewed from a distance.  
+Why it works: The grid creates a reference that becomes visible as the crack widens, making the change noticeable through alignment shifts.  
+How it works: No moving parts, no electronics, and no wear, meeting all restrictions.
+
+=== Q0920 ===
+How it works: Two transparent plates with fine line patterns are fixed on either side of the crack. The patterns overlap, creating a coarse pattern visible from three meters away.  
+Why it works: The overlapping lines create a contrast that becomes more pronounced as the crack widens, making the change visible to the naked eye.  
+How it meets the restrictions: No electronics, lenses, or moving parts are used. The plates are durable and do not wear out, meeting all constraints.
+
+=== Q0921 ===
+How it works: Two transparent plates with fine line patterns are placed on either side of the crack. The patterns overlap, creating a coarse pattern visible from three meters away.  
+Why it works: The overlapping lines create a contrast that makes the crack visible even when it widens by a tenth of a millimeter. The pattern's coarseness ensures the crack is noticeable.  
+How it meets the restrictions: No electronics, lenses, or moving parts are used. The plates are durable and do not wear out, meeting all constraints.
+
+=== Q0922 ===
+How it works: Two transparent plates are installed on either side of the crack, overlapping to create a visible contrast. Fine lines are printed on the plates to highlight the crack's width.  
+Why it works: The lines create a reference that becomes more or less visible as the crack widens, allowing the sacristan to see the change with the naked eye.  
+How it meets the restrictions: No electronics, lenses, or moving parts. Plates are fixed securely and require no maintenance, ensuring long-term reliability.
+
+=== Q0923 ===
+How it works: Two transparent plates are fixed to the left and right of the crack, overlapping to create a contrast. Fine lines are printed on both plates to enhance visibility.  
+Why it works: The fine lines create a visual reference that becomes more or less visible as the crack widens, allowing the sacristan to detect minute changes through visual comparison.  
+How it meets the restrictions: No electronics, lenses, or moving parts are used. The plates are fixed and durable, ensuring no wear or maintenance is required.
+
+=== Q0924 ===
+How it works: Two transparent plates are placed over the crack, one on each side, overlapping. Fine lines are printed on the plates to mark the initial position of the crack. As the crack widens, the lines appear to move relative to each other.  
+Why it works: The widening of the crack causes the printed lines to shift, creating a visible difference that the sacristan can see from three meters away.  
+How it meets the restrictions: No electronics, lenses, or moving parts are used. The plates are fixed securely, and no materials are prone to wear or failure.

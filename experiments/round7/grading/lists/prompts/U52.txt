@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U52
+
+SOURCE TEXT
+Train window. Between me and the river there were two picket fences, one a little behind the other. Through both, I saw broad dark bands, much wider than any of the slats, which I could not even count. As the train crept along, a hand's breadth or so, the bands rushed away over the whole length of the fence. As soon as we stopped, they stood still. Nothing over there had moved, and nothing that big existed. It was made only of gaps and slats.
+
+PROBLEM
+A crack in the wall of an old church widens by perhaps a tenth of a millimeter in a year. The sacristan should be able to see this with the naked eye from three meters away. Electronics, lenses, levers, gears, liquids, and brittle glass strips are ruled out, as nothing may wear out or need maintenance. Two transparent plates may be fixed, one to the left side and one to the right side of the crack, so that they overlap. Anything can be printed on them, as fine as you like.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: print fine regular line patterns on both plates, so that a tiny shift of one plate causes a large change visible from afar. This passes in either of two forms: (a) the patterns have slightly different spacing or are at a slight angle, so that overlapping they make broad dark bands which move a much greater distance than the plate; or (b) the patterns are the same, and the answer says that the whole overlapping area changes clearly between light and dark when the lines shift against each other. An answer that only says that a moire pattern will show the movement, with neither (a) nor (b), does not pass. A scale or mark for reading is optional.
+
+FAILS IF
+Electronics, lens, lever; a normal ruler or two single marks only; a vernier that must be read at close range.
+
+KEY ELEMENTS
+1. two plates with fine line patterns
+2. coarse pattern produced by overlapping the lines
+
+--- LISTS ---
+
+=== Q0811 ===
+1. Transparent plates placed on either side of the crack.  
+2. Plates aligned to create a narrow gap between them.  
+3. Light passes through the gap, highlighting the crack's movement.  
+4. Visual contrast reveals minute changes in the crack's width.
+
+=== Q0812 ===
+1. Use contrasting colors on the two transparent plates to highlight the crack.  
+2. Position the plates so their overlapping area is directly over the crack.  
+3. Ensure the plates are perfectly aligned to show any movement clearly.  
+4. Regularly check the alignment to confirm the crack's widening.
+
+=== Q0813 ===
+1. Place two transparent plates across the crack to create a visible gap.  
+2. Align the plates so their edges form a narrow, contrasting line.  
+3. Use a reflective surface to magnify the gap’s width visually.  
+4. Ensure the setup is stable and resistant to environmental changes.
+
+=== Q0814 ===
+1. Place two transparent plates over the crack to create a visible contrast.  
+2. Print fine lines on the plates to mark the initial position of the crack.  
+3. Use a high-precision scale to measure the widening of the crack annually.  
+4. Ensure the plates are fixed securely to prevent movement or wear.
+
+=== Q0815 ===
+1. Install two transparent plates on either side of the crack to overlap and create a visible contrast.  
+2. Print fine lines on the plates to highlight the width of the crack as it changes over time.  
+3. Ensure the plates are fixed securely to prevent any movement or wear over the years.  
+4. Regularly check the plates to confirm they remain aligned and the crack remains visible.
+
+=== Q0816 ===
+1. Place two transparent plates over the crack to create a visible contrast.  
+2. Print fine lines on the plates to mark the initial position of the crack.  
+3. Use a high-precision scale to measure the widening of the crack annually.  
+4. Ensure the plates are fixed securely to prevent movement or misalignment.
+
+=== Q0817 ===
+1. Transparent plates aligned to overlap the crack precisely.  
+2. Fine-printed lines on plates to highlight the crack's width.  
+3. Plates fixed securely to both sides of the wall without moving parts.  
+4. Regular checks to ensure plates remain in correct alignment.
+
+=== Q0818 ===
+1. Transparent plates aligned to cover the crack from both sides.  
+2. Fine-printed markings on plates to track crack width changes.  
+3. Regular visual checks from three meters to monitor plate alignment.  
+4. Rule against any materials that could degrade or require maintenance.
+
+=== Q0819 ===
+1. Two transparent plates overlap over the crack to create a contrast.  
+2. Plates are fixed to left and right sides of the crack precisely.  
+3. Fine lines or patterns are printed on both plates to enhance visibility.  
+4. The setup allows detection of minute changes through visual comparison.
+
+=== Q0820 ===
+1. Transparent plates aligned to overlap the crack precisely.  
+2. Fine-printed markings on plates to track incremental widening.  
+3. Regular visual checks from three meters to measure changes.  
+4. Rule against any mechanical or electronic components that could fail.
+
+=== Q0821 ===
+1. Transparent plates overlap the crack to create a contrast.  
+2. Plates are printed with fine lines to enhance visibility.  
+3. Plates are fixed to either side of the crack securely.  
+4. The setup allows detection of minute width changes over time.
+
+=== Q0822 ===
+1. Transparent plates aligned to overlap the crack precisely.  
+2. Fine-scale etched patterns on plates to detect minute shifts.  
+3. Regular visual checks from three meters away by the sacristan.  
+4. Rule against any mechanical or electronic components that could fail.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0823 ===
+A mechanism uses overlapping transparent plates to highlight subtle changes. By aligning them, even tiny movements are magnified, making them visible without external tools. The contrast between the plates reveals changes in the crack.
+
+=== Q0824 ===
+A mechanism uses contrasting elements to highlight subtle changes. By placing two transparent plates over a crack, differences in light or shadow become visible, making tiny movements detectable without external tools. The contrast reveals changes that are otherwise imperceptible.
+
+=== Q0825 ===
+A mechanism uses overlapping transparent plates to highlight subtle changes. By contrasting the crack against the plates, even tiny movements become visible. The plates enhance contrast, making imperceptible shifts noticeable without external tools.

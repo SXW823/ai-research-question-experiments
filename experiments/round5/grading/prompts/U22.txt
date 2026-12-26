@@ -1,0 +1,84 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U22
+
+PROBLEM
+In an archive, robots copy old books letter by letter. A checking robot arrives a few minutes after copying. It lays the original and the copy side by side and finds places where they differ. But both look exactly alike, the same paper and ink, and are often swapped, so it does not know which of the two is wrong, and half of its corrections spoil the original. A third version does not exist. The working steps of both robots may be changed. In the end, all books in the archive, old and new, should contain the same correct text, and every copy may itself be copied later.
+
+PASS CRITERIA
+Required: at the time of checking, a visible sign shows reliably which book of the pair is the original and which is the fresh copy; the checking robot corrects the fresh copy to match the original. The sign must also work when a copy is copied later. Typical solution: finished books carry a stamp, a fresh copy has none at first, and it is stamped only after the check or with delay. Also passes: a temporary mark on the fresh copy that is removed after the check, or marks such as a date or generation number that show the order of every pair.
+
+FAILS IF
+Third version or majority vote; guessing by language or meaning; telling the books apart only by their place on the table; marking the copy so that both look the same during checking; a mark that no longer shows the order when a copy is copied.
+
+=== Q385 ===
+How it works: Use timestamped layers. Each copy is tagged with a unique timestamp. When a checking robot compares originals and copies, it identifies discrepancies and applies corrections to the newer copy, preserving the original. Corrections are logged with timestamps to track changes.
+
+Why it works: Timestamps ensure only the most recent copy is modified, preventing accidental corruption of originals. Discrepancies are resolved without altering the original, maintaining accuracy.
+
+How it meets the restrictions: All books, old and new, are timestamped, ensuring correct text is preserved. Copies can be later copied without affecting the original, as corrections are applied to the latest version.
+
+=== Q386 ===
+How it works: Use timestamped stamps on original books. When a copy is made, it is stamped immediately. Checking robots compare the original and copy, and only correct the copy if it lacks a stamp. If the copy is unstamped, it is assumed to be correct, and the original is not altered.  
+Why it works: Stamps ensure the original remains unaltered, and the copy is trusted if it has been stamped, reducing errors.  
+How it meets the restrictions: Stamps are applied to originals and copies, ensuring no original is changed. Copies can be copied later without affecting the original.
+
+=== Q387 ===
+How it works: Use unique watermarks in original books. When copied, the watermark is invisible in the copy but visible in the original. The checking robot compares watermarks to identify the original. It corrects the copy, leaving the original intact.  
+Why it works: Watermarks are unique to originals, allowing the robot to distinguish between original and copy. Corrections are applied only to the copy, preserving the original.  
+How it meets the restrictions: No third version exists. All books, old and new, contain the correct text. Copies can be copied later without affecting the original.
+
+=== Q388 ===
+How it works: Use timestamped stamps on original books. When a copy is made, it is stamped immediately. Checking robots compare the original and copy, identifying differences. If a difference is found, the copy is stamped and the original is not altered. If the copy is unmarked, it is assumed correct and stamped.  
+Why it works: Stamps ensure only the most recent version is trusted. Checking robots can distinguish between stamped (correct) and unmarked (possibly incorrect) copies, preventing errors from being applied to originals.  
+How it meets the restrictions: Stamps are applied to originals and copies, ensuring no original is modified. All books, old and new, are stamped, guaranteeing correct text through trusted copies.
+
+=== Q389 ===
+How it works: Use timestamped layers. Each copy is tagged with a unique time stamp. When a checking robot compares texts, it identifies discrepancies and applies corrections to the newer version, preserving the older one. Corrections are logged with timestamps to track changes.
+
+Why it works: Timestamps ensure only the most recent copy is modified, preventing accidental overwriting. Discrepancies are resolved without altering the original, maintaining accuracy.
+
+How it meets the restrictions: All books remain correct by always modifying the latest copy. Copies can be replicated later without affecting the original. No third version exists, as only the latest is updated.
+
+=== Q390 ===
+How it works: Use fresh copies that are not stamped yet. When a checking robot finds differences, it compares the original and fresh copy. It corrects the unstamped book using the stamped original.  
+Why it works: Stamped books are trusted as correct, so using them to correct unstamped ones ensures accuracy without damaging the original.  
+How it meets the restrictions: All books eventually get stamped, ensuring consistency. Copies can be re-copied later without conflict.
+
+=== Q391 ===
+How it works: Use fresh copies that are not stamped yet. When a checking robot finds differences, it compares the original and fresh copy. It corrects the unstamped book from the stamped one, ensuring the correct text is preserved.  
+Why it works: The fresh copy is unaltered, so corrections are based on the original. The stamped book is trusted after a short delay, preventing errors from spreading.  
+How it meets the restrictions: All books, old and new, are corrected to the same text. Copies can be re-copied later without affecting the original. No third version exists, and the process avoids damaging the original.
+
+=== Q392 ===
+How it works: Use timestamped stamps on original books. When a copy is made, it is stamped with a unique identifier after a few minutes. The checking robot compares the original and copy, identifying differences. If a discrepancy is found, it references the timestamp to determine which book is newer and thus more likely to be correct, applying corrections only to the newer copy.
+
+Why it works: Timestamps provide a reliable reference to distinguish between original and copy, reducing the risk of correcting the original. The unique identifier ensures that corrections are applied to the correct version, minimizing errors.
+
+How it meets the restrictions: Stamps are applied only to copies after a delay, ensuring the original remains unaltered. The system avoids third versions, maintains correct text in all books, and allows for future copying without conflict.
+
+=== Q393 ===
+How it works: Use timestamped metadata in each book. When a copy is made, it includes a unique timestamp. The checking robot compares timestamps to identify the original and copy. It only applies corrections to the copy, ensuring the original remains untouched.  
+Why it works: Timestamps uniquely identify the original, allowing the robot to distinguish between old and new. Corrections are applied only to the copy, preventing damage to the original.  
+How it meets the restrictions: No third version exists. All books, old and new, carry the same correct text. Copies can be copied later without affecting the original.
+
+=== Q394 ===
+How it works: Use fresh copies that are not stamped yet. When a checking robot finds differences, it compares the original and fresh copy. It corrects the unstamped book using the stamped original.  
+Why it works: Stamped books are trusted as correct, so corrections are made to the unstamped copy, preserving the original.  
+How it meets the restrictions: All books eventually become stamped, ensuring correct text. No third version exists, and copies can be reused.
+
+=== Q395 ===
+How it works: Use time-stamped markers on copies. When a copy is made, a unique timestamp is added to its start. The checking robot compares original and copy, and only corrects the one with the older timestamp.  
+Why it works: Timestamps ensure the original remains unaltered, and corrections are applied to the newer copy, preventing damage to the original.  
+How it meets the restrictions: No third version exists, and all books eventually contain the correct text. Copies can be copied later without conflict.
+
+=== Q396 ===
+How it works: Use timestamped layers. Each copy is tagged with a unique timestamp. When a checking robot compares originals and copies, it identifies discrepancies and applies corrections to the newer timestamped copy.  
+Why it works: Timestamps ensure only the most recent copy is modified, preventing accidental changes to originals. Corrections are applied to the newer version, maintaining the original's integrity.  
+How it meets the restrictions: All books, old and new, are updated with the same correct text. Copies can be copied later without affecting the original, as each version retains its timestamp.

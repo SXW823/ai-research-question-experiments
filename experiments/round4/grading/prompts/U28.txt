@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U28
+
+PROBLEM
+Thin measuring sticks are dropped on dry, loose soil and lie on it or stand in small cracks. In the course of weeks, each should work its way a few centimeters down into the ground. It may contain no motor, battery, or electronics, and nobody can press it in. The only thing that changes at the site is the air: the nights are damp, the days are dry. The sticks can be made of any material with any surface.
+
+PASS CRITERIA
+Required: parts that change shape (bend, spread, lengthen) as humidity changes, driven by day and night; barbs or slanted hairs which let the stick slide downward but not back; so each daily cycle pushes it a little deeper.
+
+FAILS IF
+Motor, battery, pressing from outside, weight alone; movement to and fro with no one-way grip; barbs with no source of movement.
+
+=== Q133 ===
+How it works: Use a flexible, bristled material that mimics the wheat grain's bristles. The material spreads apart during the day and curls together at night, creating a gripping action.  
+Why it works: The daily cycle of dry days and damp nights causes the bristles to expand and contract, allowing the stick to grip the soil and move downward. The bristles' texture changes with humidity, enabling downward movement without external force.  
+How it works: The material is designed to bend and grip soil during the day, and stick together at night, using the moisture cycle to drive downward motion. No motors or batteries are needed.
+
+=== Q134 ===
+How it works: Use a flexible, bristled material that spreads bristles during the day and curls them at night, mimicking the wheat grain's behavior.  
+Why it works: The bristles slide downward during the day when dry and grip during the night when damp, creating a self-driving mechanism.  
+How it meets the restrictions: No motors or electronics; relies on natural humidity cycles; material is flexible and can be made from any surface.
+
+=== Q135 ===
+How it works: Use biodegradable polymer sticks with hydrophilic coatings.  
+Why it works: The hydrophilic coating absorbs moisture at night, creating capillary action that pulls the stick downward during the day as it dries.  
+How it meets the restrictions: No motors, batteries, or electronics. The material is biodegradable, and the process is passive, relying on natural moisture cycles.
+
+=== Q136 ===
+How it works: Use biodegradable sticks with a textured surface that mimics the bristles of wild wheat grains. These sticks are placed in the soil, where they sink gradually due to the texture interacting with the soil's moisture and dryness.  
+
+Why it works: The texture allows the sticks to grip the soil during dry periods and release slightly during damp nights, facilitating slow sinking into the ground.  
+
+How it meets the restrictions: The sticks contain no motor, battery, or electronics. They are made of biodegradable material and rely on environmental conditions (damp nights, dry days) for movement.
+
+=== Q137 ===
+How it works: Use a material with bristles that spread apart in dry conditions and close in damp nights, mimicking the wild wheat grain.  
+Why it works: The bristles' behavior with humidity changes creates a self-propelling mechanism, allowing the stick to slide downward.  
+How it meets the restrictions: No motors or electronics; relies on natural humidity cycles; works in loose soil without external force.
+
+=== Q138 ===
+How it works: Use biodegradable sticks with a fibrous, bristle-like surface that absorbs moisture at night and repels it during the day, causing the sticks to sink gradually into the soil.  
+Why it works: The moisture absorption and release cycle mimics the movement of wild wheat grains, using natural material properties to drive the sticks downward.  
+How it meets the restrictions: The sticks have no motors or electronics, use natural materials, and rely on environmental conditions to function without external input.
+
+=== Q139 ===
+How it works: Use biodegradable sticks with a rough, bristle-like surface that mimics the texture of the wheat grains. These sticks are placed in the soil, where they settle gradually into the ground over weeks due to the moisture and dryness cycles.  
+Why it works: The rough surface increases friction with the soil, allowing the sticks to sink into the ground as the soil's moisture level changes, similar to how the wheat grains move.  
+How it meets the restrictions: The sticks have no motors, batteries, or electronics, and they are made from biodegradable materials, ensuring they meet all the problem constraints.
+
+=== Q140 ===
+How it works: Use biodegradable polymer sticks coated with a hydrophilic material.  
+Why it works: The hydrophilic coating absorbs moisture at night, creating capillary action that pulls the stick downward during the day as it dries.  
+How it meets the restrictions: No motors, batteries, or electronics. The material is inert and degrades naturally, complying with all conditions.
+
+=== Q141 ===
+How it works: Use a flexible, bristle-like material that spreads apart during the day and curls together at night, mimicking the wheat grain's bristles.  
+Why it works: The material's behavior aligns with the environmental cycle—spreading in dry days and curling in damp nights, creating a self-driving mechanism that pushes the stick downward.  
+How it meets the restrictions: No motors or electronics; relies on natural humidity changes. Material is flexible and can be made from any substance, meeting all constraints.
+
+=== Q142 ===
+How it works: Use a hydrophilic material for the sticks, with microfibers that absorb moisture at night and release it during the day. The fibers contract when wet and expand when dry, creating a self-propelling motion downward.  
+Why it works: The moisture absorption and release cycle causes the sticks to contract and expand, generating a force that pushes them into the soil. The bristles mimic the behavior of wild wheat grains, moving only downward.  
+How it works: The material is hydrophilic, allowing it to absorb dampness at night and release it during the day, creating a self-driven motion. It meets all restrictions by using no motors, batteries, or external pressure, relying solely on environmental changes.
+
+=== Q143 ===
+How it works: Use biodegradable polymer sticks with capillary action and hydrophilic surfaces.  
+Why it works: Capillary action draws moisture at night, causing the sticks to absorb water and swell, while dry days allow water to evaporate, creating a suction effect that pulls the sticks downward.  
+How it meets the restrictions: No motors, batteries, or electronics. Material is biodegradable, and the process is passive, relying on natural moisture cycles.
+
+=== Q144 ===
+How it works: Use a material with bristles that spread apart in dry conditions and close in damp nights, mimicking the wheat grain's behavior.  
+Why it works: The bristles' movement creates friction and a sliding action that pushes the stick downward due to humidity changes.  
+How it meets the restrictions: No motors or batteries are needed; the stick relies on natural humidity cycles to move, adhering to all constraints.

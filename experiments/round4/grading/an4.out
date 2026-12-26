@@ -1,0 +1,53 @@
+claude agree 0.9677 disputed 31 unresolved 0
+claude-neon agree 0.8729166666666667 kappa 0.7048149044277764 C+N- 108 C-N+ 14 ambiguous []
+
+claude 80 {'source': 20.4, 'map': 60.8, 'shuffled': 41.7, 'selfmap': 19.6}
+  map-source: +40.4 [+30.8,+49.6] p=0.00001
+  map-shuffled: +19.2 [+10.8,+27.5] p=0.00004
+  map-selfmap: +41.2 [+31.7,+50.4] p=0.00001
+  shuffled-source: +21.2 [+12.5,+30.4] p=0.00004
+  selfmap-source: -0.8 [-8.3,+6.7] p=0.91705
+  selfmap-shuffled: -22.1 [-31.7,-12.5] p=0.00004
+
+claude famous 49 {'source': 19.0, 'map': 60.5, 'shuffled': 46.9, 'selfmap': 20.4}
+  map-source: +41.5 [+29.9,+53.1] p=0.00001
+  map-shuffled: +13.6 [+4.1,+23.1] p=0.01127
+  map-selfmap: +40.1 [+27.9,+52.4] p=0.00001
+  shuffled-source: +27.9 [+17.0,+39.5] p=0.00002
+  selfmap-source: +1.4 [-8.8,+11.6] p=0.89659
+  selfmap-shuffled: -26.5 [-38.1,-15.0] p=0.00003
+
+claude obscure 31 {'source': 22.6, 'map': 61.3, 'shuffled': 33.3, 'selfmap': 18.3}
+  map-source: +38.7 [+22.6,+54.8] p=0.00020
+  map-shuffled: +28.0 [+12.9,+43.0] p=0.00175
+  map-selfmap: +43.0 [+28.0,+58.1] p=0.00002
+  shuffled-source: +10.8 [-3.2,+24.7] p=0.19872
+  selfmap-source: -4.3 [-16.1,+7.5] p=0.61091
+  selfmap-shuffled: -15.1 [-31.2,+1.1] p=0.10454
+
+neon 80 {'source': 15.8, 'map': 45.4, 'shuffled': 28.7, 'selfmap': 13.3}
+  map-source: +29.6 [+19.6,+39.6] p=0.00001
+  map-shuffled: +16.7 [+10.0,+23.8] p=0.00002
+  map-selfmap: +32.1 [+22.9,+41.2] p=0.00001
+  shuffled-source: +12.9 [+4.6,+21.2] p=0.00503
+  selfmap-source: -2.5 [-10.0,+4.6] p=0.58366
+  selfmap-shuffled: -15.4 [-23.8,-7.1] p=0.00058
+
+neon famous 49 {'source': 17.0, 'map': 49.0, 'shuffled': 32.0, 'selfmap': 12.9}
+  map-source: +32.0 [+19.0,+44.9] p=0.00001
+  map-shuffled: +17.0 [+7.5,+27.2] p=0.00144
+  map-selfmap: +36.1 [+24.5,+48.3] p=0.00001
+  shuffled-source: +15.0 [+3.4,+27.2] p=0.02243
+  selfmap-source: -4.1 [-12.9,+4.1] p=0.44429
+  selfmap-shuffled: -19.0 [-29.9,-8.8] p=0.00145
+
+neon obscure 31 {'source': 14.0, 'map': 39.8, 'shuffled': 23.7, 'selfmap': 14.0}
+  map-source: +25.8 [+9.7,+41.9] p=0.00649
+  map-shuffled: +16.1 [+7.5,+24.7] p=0.00289
+  map-selfmap: +25.8 [+12.9,+39.8] p=0.00150
+  shuffled-source: +9.7 [-1.1,+21.5] p=0.15279
+  selfmap-source: -0.0 [-14.0,+12.9] p=1.00000
+  selfmap-shuffled: -9.7 [-22.6,+3.2] p=0.20744
+claude PRIMARY True SECONDARY True
+neon PRIMARY True SECONDARY True
+CONFIRMED True

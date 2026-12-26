@@ -1,0 +1,115 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U25
+
+SOURCE TEXT
+The bean that always knew. We laid the pot on its side, and by the evening the root had bent downward. Then the teacher showed us the tip under the microscope. In some cells there were grains, dark and heavy like marbles in a box. We turned the slide, and they rolled slowly to the other wall and lay there. "The cell feels where they are lying," she said. "That side is down." Without the tip, the root grew on straight and stupid.
+
+PROBLEM
+A pole in deep mud must report to which of eight directions it is leaning and roughly how much. The sensor has to sit in a closed housing the size of a walnut and work for decades. Gyroscopes, liquids, magnets, cameras and pendulums on joints are ruled out. Available are simple contacts or pads that react to pressure and may be fixed to the inside of the housing, and any small solid objects.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: a heavy solid object (loose ball, grains, or a block resting against the pads) is pulled by gravity toward the lowest side; pressure pads or contacts around the wall/floor in at least eight directions (or combination) register where it rests or presses most; this shows the direction. For amount: shape of floor (bowl, graded rings) or pressure distribution/strength, or number of contacts reached - some usable indication required.
+
+FAILS IF
+Gyroscope, liquid, magnet, camera, jointed pendulum; objects fastened to the housing so that their weight does not act on the pads; only one contact with no direction.
+
+KEY ELEMENTS
+1. balls moving to the lowest side
+2. pad that is pressed showing the direction of the lean
+3. loose balls in the housing
+
+--- LISTS ---
+
+=== Q0286 ===
+1. Pressure-sensitive pads track movement inside the housing.  
+2. Solid objects align with the direction of lean for reference.  
+3. Contacts record pressure changes over time for data storage.  
+4. Regular calibration ensures accuracy as the pole shifts.
+
+=== Q0287 ===
+1. Heavy particles in a fluid medium settle under gravity.  
+2. Container with openings to allow particle movement.  
+3. Pressure-sensitive pads detect particle position.  
+4. Housing protects system from environmental damage.
+
+=== Q0288 ===
+1. Pressure pads detect where objects settle under gravity.  
+2. Objects are placed on the inside of the housing.  
+3. Gravity causes objects to align with the direction of the tilt.  
+4. Sensor reads pressure changes to determine lean direction.
+
+=== Q0289 ===
+1. Pressure pads detect weight distribution inside the housing.  
+2. Solid objects settle toward gravity to indicate direction.  
+3. Pads record where objects settle relative to the housing.  
+4. Data is used to determine lean direction and angle.
+
+=== Q0290 ===
+1. Embed small weights in the housing to detect tilt direction.  
+2. Use pressure pads to sense gravitational pull on the weights.  
+3. Arrange weights so they shift when the housing tilts.  
+4. Record weight movement to determine lean angle and direction.
+
+=== Q0291 ===
+1. Pressure-sensitive pads detect tilt changes inside the housing.  
+2. Conductive gel transfers signals between pads and a central circuit.  
+3. Encased microcontroller processes tilt data and stores it.  
+4. Waterproof seal protects internal components from moisture.
+
+=== Q0292 ===
+1. Embed small objects in the housing to mark the direction of gravity.  
+2. Use pressure-sensitive pads to detect movement of the objects.  
+3. Align the housing so that objects settle toward the bottom when tilted.  
+4. Record the position of the objects to determine the tilt direction and angle.
+
+=== Q0293 ===
+1. Embed pressure pads in the housing to detect weight distribution.  
+2. Use small solid objects that roll toward the heavier side.  
+3. Measure the distance traveled by the objects to calculate angle.  
+4. Record direction based on where the objects settle.
+
+=== Q0294 ===
+1. Embed small objects in the housing to mark the direction of gravity.  
+2. Use pressure-sensitive pads to detect movement of the objects.  
+3. Arrange objects so they roll toward the bottom of the housing.  
+4. Record the positions of the objects to determine the tilt direction.
+
+=== Q0295 ===
+1. Embed small weighted objects in the housing to detect tilt direction.  
+2. Use pressure-sensitive pads to measure force distribution changes.  
+3. Arrange contacts to trigger signals when pressure shifts.  
+4. Fix sensors to a stable base inside the housing to maintain reference.
+
+=== Q0296 ===
+1. Embed small objects in the housing to mark the direction of gravity.  
+2. Use pressure-sensitive pads to detect movement of the objects.  
+3. Arrange objects so they align with cardinal directions when gravity acts.  
+4. Record the positions of objects to determine the lean direction and angle.
+
+=== Q0297 ===
+1. Pressure-sensitive pads track movement inside the housing.  
+2. Embedded balls roll with tilt to indicate direction.  
+3. Fixed contacts record pressure changes over time.  
+4. Encased components resist corrosion for long-term use.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0298 ===
+The key mechanism uses a structure that detects direction through the movement of heavy particles in response to gravity, allowing the root to sense and adjust its growth direction. This works because the particles settle in response to gravitational force, indicating the direction of gravity.
+
+=== Q0299 ===
+The key mechanism involves using pressure-sensitive points to detect direction by observing where weight shifts, similar to how roots sense gravity through cell behavior. This works because objects settle in response to gravity, indicating direction.
+
+=== Q0300 ===
+The key mechanism involves using pressure-sensitive points to detect direction by observing where objects settle under gravity. This works because objects align with gravity, indicating direction through their position.

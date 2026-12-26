@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U48
+
+PROBLEM
+A drop of water contains several hundred thousand tiny glass particles, each far too small to be seen, spread evenly. For a test, as many of them as possible are to be collected in a narrow line, where they lie so close together that they can be seen. Centrifuges, filters, magnets, electric fields and microscopes are ruled out. The drop may be placed on any surface, and there is an hour of time. Particles are not sticky and do not sink noticeably in a few minutes.
+
+PASS CRITERIA
+Required: put the drop on a clean flat surface on which its edge sticks/stays fixed (wettable, not water-repellent) and let it dry; evaporation at the edge draws liquid outward, carrying particles to the edge, where they collect in a narrow ring/line.
+
+FAILS IF
+Centrifuge, filter, magnets, field; water-repellent surface on which the edge draws back given as the way to form a ring; just letting the particles sink. (A surface where the drop shrinks to one point passes only if it plausibly yields a narrow, dense visible deposit; a line is preferred but not demanded.)
+
+=== Q517 ===
+How it works: Place the drop on a wettable surface with a fixed edge. The edge dries faster, creating a current that pushes glass particles toward the edge.  
+Why it works: Faster drying at the edge causes the liquid to flow from the center to the edge, collecting particles in a narrow line.  
+How it meets the restrictions: No centrifuges, filters, or external fields are used. The solution uses natural drying and surface properties, adhering to time and method constraints.
+
+=== Q518 ===
+How it works: Use a thin, hydrophobic tape to collect the glass particles by placing the drop on the tape and allowing surface tension to draw the particles onto the tape.  
+Why it works: The hydrophobic surface repels water but attracts the glass particles, which are non-polar and may interact with the tape.  
+How it works: The tape is placed on a flat surface, and the drop is allowed to spread, drawing the particles onto the tape due to capillary action and surface tension.
+
+=== Q519 ===
+How it works: Place the drop on a textured surface with microscopic grooves. As the water evaporates, the glass particles are drawn into the grooves by capillary action.  
+Why it works: The grooves guide the particles into a narrow line as the water dries, leveraging surface tension and evaporation to concentrate them.  
+How it meets the restrictions: No centrifuges, filters, or external fields are used. The process is passive, and the particles remain non-sticky and non-sinking.
+
+=== Q520 ===
+How it works: Use a thin, electrically conductive membrane stretched over a container with the water drop. Apply a voltage to create an electric field that aligns the glass particles. The aligned particles form a visible line.  
+Why it works: The electric field induces polarization in the glass particles, causing them to align along the field direction, creating a visible line when viewed under light.  
+How it works: The method uses only electric fields, avoiding centrifuges, filters, and other methods. It does not require physical contact or time-consuming processes, meeting all restrictions.
+
+=== Q521 ===
+How it works: Place the drop on a wettable surface with a fixed edge. The edge dries faster, creating a current that pushes glass particles toward the edge.  
+Why it works: Faster drying at the edge causes the liquid to flow from the center to the edge, collecting particles in a narrow line.  
+How it meets the restrictions: No centrifuges, filters, or external fields are used. The solution relies on surface properties and natural drying, adhering to time and method constraints.
+
+=== Q522 ===
+How it works: Place the drop on a wettable surface with a fixed edge. The edge dries faster, creating a current that pushes glass particles toward the edge.  
+Why it works: Faster drying at the edge causes the liquid to flow from the center to the edge, collecting particles in a narrow line.  
+How it meets the restrictions: No centrifuges, filters, or magnets are used. The solution uses natural drying and surface properties, adhering to time and method constraints.
+
+=== Q523 ===
+How it works: Place the drop on a textured surface with microscopic grooves. As the water evaporates, the glass particles are drawn into the grooves by capillary action.  
+Why it works: The grooves create channels that guide the particles into a narrow line as the water dries. The particles are evenly spaced due to the structured surface.  
+How it works: The method uses only physical forces (capillary action and evaporation), avoiding centrifuges, filters, and external fields. The particles remain visible and non-sticky, meeting all constraints.
+
+=== Q524 ===
+How it works: Place the drop on a wettable surface with a fixed edge. As the water dries, the edge dries faster, creating a current that moves the glass particles toward the narrow visible line.  
+Why it works: The drying current concentrates particles at the edge, where they align in a narrow line due to surface tension and particle interactions.  
+How it works: The method uses natural drying, avoiding centrifuges, filters, and external fields, and works within the time limit and surface constraints.
+
+=== Q525 ===
+How it works: Use a thin, electrically conductive film coated with a hydrophobic layer. Place the water drop on the film, causing the particles to migrate toward the hydrophobic area due to surface tension. The particles align in a line as they cluster at the edge.
+
+Why it works: Surface tension directs the particles to the hydrophobic region, where they gather and align. The electrically conductive film allows for controlled movement without external forces like centrifuges or magnets.
+
+How it works: The method uses only surface tension and does not require external forces or equipment, meeting all restrictions.
+
+=== Q526 ===
+How it works: Place the drop on a textured surface with microscopic grooves. The glass particles, being tiny and non-sticky, will align along the grooves due to capillary action and surface tension.  
+Why it works: The grooves guide the particles into a narrow line as the drop dries, leveraging natural forces without external devices.  
+How it meets the restrictions: No centrifuges, filters, or electric fields are used. The method is passive, non-invasive, and allows for visible alignment within an hour.
+
+=== Q527 ===
+How it works: Place the drop on a wettable surface with a fixed edge. As the drop dries, current is caused by faster drying at the edge, creating a narrow visible line of collected glass particles.  
+Why it works: The drying process concentrates particles at the edge due to evaporation rates, leading to close packing and visibility.  
+How it works: The method uses natural drying, avoiding centrifuges, filters, and external fields, meeting all restrictions.
+
+=== Q528 ===
+How it works: Place the drop on a wettable surface with a fixed edge. As the drop dries, current is caused by faster drying at the edge, creating a narrow visible line of collected glass particles.  
+Why it works: The drying process concentrates particles at the edge due to evaporation rates, while the wettable surface ensures controlled drying. The narrow line allows particles to lie close together, making them visible.  
+How it meets the restrictions: No centrifuges, filters, or electric fields are used. The method relies on natural drying and surface properties, avoiding sticky particles and ensuring particles do not sink.

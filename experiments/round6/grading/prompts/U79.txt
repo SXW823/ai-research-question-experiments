@@ -1,0 +1,80 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U79
+
+PROBLEM
+In a zero-gravity laboratory, thin watery fluid lies as scattered drops on a flat panel. It should move by itself to a small outlet in the middle of the panel, no matter where a drop lands. Pumps, suction, electricity, moving parts and wiping are ruled out. The surface of the panel may be worked or coated as you wish. On the present smooth, water-repellent panel the drops simply stay where they are.
+
+PASS CRITERIA
+Required: cover the panel with a connected network of very narrow, water-attracting (wettable) grooves/channels or a porous wick layer which leads to the outlet; capillary force draws in drops where they land and carries them along to the outlet. It is enough that the channels or the wick lead into the outlet; details of how the outlet takes up the liquid (narrowing channels, wick, reservoir) are optional. Also passes: a surface on which wettability increases toward the outlet from every side, or water-attracting wedge-shaped tracks that widen toward the outlet and cover the whole panel, so that surface tension pulls the drops there. A surface that is water-attracting to the same degree everywhere, with no channels, wick, gradient or wedges, does not pass.
+
+FAILS IF
+Pump, suction, wiping, gravity/tilt; water-repellent surface only; grooves which are not connected to the outlet.
+
+=== Q505 ===
+How it works: A series of microchannels are etched into the panel's surface to create capillary action. Water drops are drawn into the channels by surface tension.  
+Why it works: Capillary action uses the panel's water-repellent surface and the contact angle of water to pull the drops along the channels toward the outlet.  
+How it works: The microchannels are designed to guide the drops without mechanical parts, using only surface tension and the panel's properties.
+
+=== Q506 ===
+How it works: Fine wettable channels are etched into the panel surface to guide water drops toward the central outlet. Connected network from everywhere on the panel ensures all areas can direct fluid to the outlet.  
+Why it works: The wettable channels create capillary action, naturally drawing water toward the outlet due to surface tension. The panel’s surface is modified to be wettable where needed, allowing fluid to flow without external power.  
+How it works: No pumps, electricity, or moving parts are used. The design relies on capillary forces and a carefully structured network to move fluid to the outlet regardless of initial drop location.
+
+=== Q507 ===
+How it works: Fine wettable channels are etched into the panel surface, forming a connected network that draws liquid toward the center.  
+Why it works: The channels create capillary action, using the natural flow of water in narrow spaces to move drops toward the outlet.  
+How it meets the restrictions: No pumps, electricity, or moving parts are used. The panel is modified with wettable channels, allowing fluid to move by itself via capillary forces in microgravity.
+
+=== Q508 ===
+How it works: A series of microchannels are etched into the panel's surface to create capillary action. Water drops are drawn into the channels by the difference in surface tension between the water and the panel.
+
+Why it works: Capillary action uses the panel's hydrophobic properties and the water's surface tension to move the drops without external energy or mechanical parts.
+
+How it meets the restrictions: No pumps, electricity, or moving parts are used. The panel remains smooth and water-repellent, adhering to all constraints.
+
+=== Q509 ===
+How it works: Fine wettable channels are etched into the panel surface, forming a connected network that draws liquid toward the center.  
+Why it works: The channels create capillary action, using the panel's water-repellent surface to guide liquid via surface tension.  
+How it meets the restrictions: No pumps, electricity, or moving parts are used. The channels are permanent, and the solution works in zero gravity.
+
+=== Q510 ===
+How it works: Microchannels are etched into the panel to guide the fluid.  
+Why it works: The channels create a path for the fluid to flow due to capillary action.  
+How it meets the restrictions: No moving parts, electricity, or pumps are used; the panel is modified to allow fluid movement via natural capillary forces.
+
+=== Q511 ===
+How it works: Microchannels are etched into the panel to guide the fluid.  
+Why it works: The channels create a path for the fluid to flow due to capillary action.  
+How it meets the restrictions: No moving parts, pumps, or electricity are used; the panel is modified to allow fluid movement via surface texture.
+
+=== Q512 ===
+How it works: Fine wettable channels are etched into the panel surface to guide water drops toward the central outlet. Connected network from everywhere on the panel ensures all areas can direct fluid to the outlet.  
+Why it works: The wettable channels create capillary action, drawing water toward the outlet due to surface tension. The central outlet captures the fluid regardless of initial drop location.  
+How it works: No pumps, electricity, or moving parts are used. The panel surface is modified but remains smooth and water-repellent overall, meeting all restrictions.
+
+=== Q513 ===
+How it works: A pattern of microchannels is etched into the panel's surface, creating capillary action that draws water toward the center.  
+Why it works: Capillary action uses the adhesive forces between water and the microchannel walls to pull water toward the outlet.  
+How it meets the restrictions: No moving parts, electricity, or pumps are used; the panel remains smooth and water-repellent, ensuring only capillary forces act on the drops.
+
+=== Q514 ===
+How it works: Microchannels are etched into the panel to guide the fluid.  
+Why it works: The channels create a path for the fluid to flow due to capillary action.  
+How it meets the restrictions: No moving parts, pumps, or electricity are used; the panel is modified to allow fluid movement via surface texture.
+
+=== Q515 ===
+How it works: Fine wettable channels are etched into the panel surface to guide water drops toward the central outlet. Connected network from everywhere on the panel ensures all areas can direct fluid to the outlet.  
+Why it works: The wettable channels create capillary action, drawing water toward the outlet due to surface tension. The panel’s surface is modified to be wettable where needed, allowing controlled fluid movement.  
+How it works: No pumps, electricity, or moving parts are used. The design relies on capillary forces and a carefully engineered network to move fluid naturally.
+
+=== Q516 ===
+How it works: Fine wettable channels are etched into the panel surface, forming a connected network that draws liquid toward the center.  
+Why it works: The channels create capillary action, using the natural flow of water in narrow spaces to move drops toward the outlet.  
+How it meets the restrictions: No pumps, electricity, or moving parts are used. The channels are etched into the panel, allowing liquid to flow by itself via capillary action.

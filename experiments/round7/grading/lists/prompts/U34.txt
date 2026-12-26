@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U34
+
+SOURCE TEXT
+Moth lamp, two in the morning. Every insect that comes to my sheet has shining eyes, the flies like rubies. But the eyes of the hawk moth are black holes. No glint could give it away to a bat. In the picture from the electron microscope, I understood it. The surface is covered with tiny cones, much finer than the waves of light. At the tips there is almost only air, at the base almost only eye, and between them no border where the light could notice something.
+
+PROBLEM
+The glass cover of an instrument reflects four percent of the light at each surface, and this glare disturbs the reading. The cause is the abrupt step from air to glass. Reflection should almost disappear for all colors and many directions of view at once. An additional thin coating of a single thickness helps only with one color, and coatings of any kind, also in several layers, peel off at the place of use and are ruled out. Tinted glass, polarizing filters and tilting are ruled out. The surface of the glass itself may be worked as finely as desired.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: cover the surface with closely spaced tiny cones/bumps smaller than the wavelength of light, narrowing outward; thus the material changes gradually from air to glass; without an abrupt step there is hardly any reflection for all colors and angles. (A porous zone with gradually changing density made in the glass itself also passes.)
+
+FAILS IF
+Any added coating, with one or several layers; tint, polarizer, tilting; coarse roughening (matt glass) that only scatters the light.
+
+KEY ELEMENTS
+1. structures finer than the wavelength of light
+2. gradual change from air to glass
+
+--- LISTS ---
+
+=== Q1036 ===
+1. Use a smooth, finely ground glass surface to minimize light reflection.  
+2. Apply a multi-layer anti-reflective coating to reduce surface glare.  
+3. Install a polarizing filter to block reflected light waves.  
+4. Adjust the viewing angle to avoid direct reflection paths.
+
+=== Q1037 ===
+1. Use a smooth, fine-textured glass surface to minimize light reflection.  
+2. Apply a multi-layer anti-reflective coating to reduce surface glare.  
+3. Install a polarizing filter to block reflected light waves.  
+4. Position the instrument at an optimal angle to avoid direct reflection.
+
+=== Q1038 ===
+1. Use a glass with a microstructured surface to reduce light reflection.  
+2. Apply a nanoscale textured layer to the glass surface for uniform light scattering.  
+3. Design the surface to have a gradual refractive index transition from air to glass.  
+4. Ensure the surface treatment is durable and resistant to peeling or degradation.
+
+=== Q1039 ===
+1. Smoothly tapered glass surface to reduce abrupt material transition.  
+2. Gradual curvature to minimize light reflection at the air-glass interface.  
+3. Fine-textured coating to scatter light and prevent direct reflection.  
+4. Uniformly applied layer to ensure consistent light transmission.
+
+=== Q1040 ===
+1. Smooth glass surface with microfine texture to eliminate abrupt material transitions.  
+2. Gradual refractive index change across the glass surface.  
+3. Uniform layer of transparent material with matching refractive index.  
+4. Surface treatment to ensure consistent optical properties under use.
+
+=== Q1041 ===
+1. Use a smooth, polished glass surface to minimize light reflection.  
+2. Apply a multi-layer anti-reflective coating to reduce surface glare.  
+3. Install a polarizing filter to block reflected light waves.  
+4. Ensure proper alignment of the instrument to avoid direct light reflection.
+
+=== Q1042 ===
+1. Use a nanostructured surface to gradually transition from air to glass.  
+2. Apply a thin, durable anti-reflective coating with controlled thickness.  
+3. Incorporate a microtextured layer to scatter and absorb reflected light.  
+4. Ensure the surface is chemically stable to prevent coating degradation.
+
+=== Q1043 ===
+1. Use a gradient index layer between air and glass to smooth the refractive step.  
+2. Apply a nanoscale textured surface to disrupt light reflection patterns.  
+3. Incorporate a multi-layer anti-reflective coating with tunable properties.  
+4. Implement a periodic surface structure to scatter light across all angles.
+
+=== Q1044 ===
+1. Use a glass with a microstructured surface to reduce light reflection.  
+2. Apply a nanoscale texture to the glass surface for anti-reflective properties.  
+3. Design the surface to have a gradual transition from air to glass.  
+4. Ensure the surface is polished to minimize any abrupt changes in refractive index.
+
+=== Q1045 ===
+1. Use a graded index coating to smoothly transition light through the glass.  
+2. Apply a nanoscale antireflective layer with continuous refractive index change.  
+3. Design the coating to match the optical properties of the surrounding medium.  
+4. Ensure the coating is chemically stable and adheres permanently to the glass.
+
+=== Q1046 ===
+1. Use a glass with a microstructured surface to reduce light reflection.  
+2. Apply a nanoscale textured layer to the glass surface for anti-reflective properties.  
+3. Design the surface to have a gradual transition from air to glass.  
+4. Ensure the surface is smooth and free of imperfections for optimal light transmission.
+
+=== Q1047 ===
+1. Fine-grained surface texture to smooth light interaction.  
+2. Gradual material transition to reduce reflection.  
+3. Uniform layer of transparent material over glass.  
+4. Avoidance of sharp boundaries between air and glass.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1048 ===
+The key mechanism involves reducing light reflection by modifying the surface to eliminate abrupt transitions between materials, allowing light to pass more smoothly and reducing glare. This works by minimizing the step between air and glass, which causes reflection.
+
+=== Q1049 ===
+The key mechanism involves reducing light reflection by modifying the surface to eliminate abrupt transitions between materials, allowing light to pass smoothly and minimizing glare. This works by smoothing the interface, so light doesn't reflect sharply, thus reducing unwanted reflections.
+
+=== Q1050 ===
+The key mechanism involves reducing light reflection by modifying the surface to eliminate abrupt transitions between materials, allowing light to pass smoothly and minimizing glare. This works by preventing light from reflecting off the surface, thus improving visibility.

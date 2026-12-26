@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U55
+
+SOURCE TEXT
+Dissection protocol, principal eye of a jumping spider. Behind the lens, not one retina, as expected, but four, stacked like sheets in a pad. The second sheet from the bottom gets a blurred picture of green objects, always. We thought of a mistake in our measurements. Then came the experiment in red light: the spiders jumped, and all of them fell short. So the animal uses the blur. A fly that is close is very smeared there, a fly far off only slightly.
+
+PROBLEM
+A camera is firmly mounted in a wall and must estimate the distance to a small insect in front of it. Neither the camera nor its lens may move, and the insect may sit completely still. The size of the insect is unknown. A second viewpoint, sonar, laser, and special lighting patterns are ruled out. However, the camera may contain several transparent light-sensitive layers one behind the other instead of a single one. The lens gives a sharp image of an object at a given distance only at one depth.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: use two or more layers at different depths behind the lens; compare how sharp/blurred the same insect is in the layers (or in one known layer relative to the sharp one); the amount of blur or the layer with the sharpest picture shows the distance (after calibration).
+
+FAILS IF
+Moving camera or lens, second viewpoint, sonar, laser; estimate by size; several layers used only for color or brightness.
+
+KEY ELEMENTS
+1. amount of blur that depends on the distance
+2. layer on which the image is out of focus
+
+--- LISTS ---
+
+=== Q0466 ===
+1. Stack multiple light-sensitive layers behind the camera lens.  
+2. Capture blurred images of the insect at different depths.  
+3. Analyze blur patterns to determine insect distance.  
+4. Use known blur characteristics to calculate depth from blur amount.
+
+=== Q0467 ===
+1. Use multiple stacked retinal layers to capture different depth-of-field images.  
+2. Capture images at varying focus distances simultaneously with the lens.  
+3. Analyze blur patterns in each layer to determine insect distance.  
+4. Process images to identify which layer shows the sharpest insect detail.
+
+=== Q0468 ===
+1. Stack multiple light-sensitive layers behind the camera lens to capture depth information.  
+2. Use different wavelengths for each layer to differentiate object distances.  
+3. Align layers to focus on distinct depths for sharp imaging.  
+4. Process layer data to calculate insect distance based on focus and wavelength.
+
+=== Q0469 ===
+1. Multiple light-sensitive layers stacked behind the lens.  
+2. Each layer focuses on a different depth range.  
+3. The camera detects which layer shows a sharp image.  
+4. The distance is calculated based on the sharp layer's depth.
+
+=== Q0470 ===
+1. Stack multiple light-sensitive layers behind the camera lens.  
+2. Capture images at different depths using layered sensors.  
+3. Analyze blur patterns in each layer to estimate distance.  
+4. Use known insect size to calculate distance from image scale.
+
+=== Q0471 ===
+1. Multiple light-sensitive layers stacked behind the lens.  
+2. Each layer focuses on a different depth range.  
+3. Insect appears sharp in the layer corresponding to its distance.  
+4. Distance is calculated by identifying the sharp layer.
+
+=== Q0472 ===
+1. Use multiple stacked image sensors to capture depth information.  
+2. Calibrate each sensor layer for different focal depths.  
+3. Compare sensor outputs to calculate insect distance.  
+4. Apply a depth-variant focus algorithm to determine position.
+
+=== Q0473 ===
+1. Multiple light-sensitive layers stacked behind the lens.  
+2. Each layer focuses on a different depth range.  
+3. Objects at different distances appear blurred in different layers.  
+4. Distance is calculated by analyzing blur patterns across layers.
+
+=== Q0474 ===
+1. Use multiple stacked light-sensitive layers behind the camera lens.  
+2. Capture images at different depths with each layer.  
+3. Analyze blur patterns to determine insect distance.  
+4. Compare blur levels across layers to calculate depth.
+
+=== Q0475 ===
+1. Use multiple stacked light-sensitive layers behind the camera lens.  
+2. Capture images at different depths with each layer.  
+3. Analyze blur patterns to determine insect distance.  
+4. Compare blur levels across layers to calculate depth.
+
+=== Q0476 ===
+1. Use multiple light-sensitive layers to capture different depth information.  
+2. Arrange layers to focus on distinct depths for sharp imaging.  
+3. Capture images at varying distances to determine depth ranges.  
+4. Process images to calculate insect distance based on layer activation.
+
+=== Q0477 ===
+1. Stack multiple light-sensitive layers behind the camera lens.  
+2. Capture blurred images at different depths using stacked layers.  
+3. Analyze blur intensity to determine object distance from the camera.  
+4. Use consistent lighting to ensure predictable blur patterns.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0478 ===
+The camera uses multiple light-sensitive layers to capture different depth perspectives. Each layer focuses on a different depth, allowing it to estimate distance by analyzing where the insect appears sharp in each layer. This works because objects at different distances appear sharp in different layers, enabling distance calculation without moving parts.
+
+=== Q0479 ===
+The camera uses multiple light-sensitive layers to capture different depth perspectives. Each layer focuses on a different depth, allowing it to estimate distance based on how blurred or sharp an object appears across layers. This works because objects at different distances appear differently in each layer, enabling distance calculation without moving parts.
+
+=== Q0480 ===
+The camera uses multiple light-sensitive layers to capture different depth perspectives. Each layer focuses on a different distance, allowing it to estimate the insect's distance based on which layer receives a sharp image. This mimics the jumping spider's retinal layers, enabling depth estimation without moving parts.

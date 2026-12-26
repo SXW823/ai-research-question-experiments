@@ -1,0 +1,90 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U50
+
+PROBLEM
+A stream with plenty of water falls two meters on its way past a farm. The farm lies twenty meters above the stream and needs a small part of that water. Electricity, fuel, animals, water wheels and people at work are ruled out. Pipes, simple valves which open or close by the flow of water, and a sturdy closed vessel are available. A pipe laid directly from the stream to the farm naturally stays empty.
+
+PASS CRITERIA
+Required: let water run fast down a sloping pipe; a valve closes suddenly (by the flow itself), the moving water produces a short pressure surge; the surge pushes a small part through a one-way valve into the vessel/riser pipe up to the farm; then the first valve opens again and the cycle repeats; the greater part of the water flows away.
+
+FAILS IF
+Pump with motor, water wheel, people; siphon or pipe claimed to lift water above the source without a surge; one-time surge with no one-way valve or repetition.
+
+=== Q301 ===
+How it works: A siphon is built from the stream to the farm, using the elevation difference. Water is drawn into the siphon at the higher elevation, flows through a closed vessel, and exits at the lower elevation.
+
+Why it works: The siphon uses the potential energy of the water at 20 meters to create a continuous flow, pushing water through the vessel and into the farm.
+
+How it meets the restrictions: It uses only pipes, a closed vessel, and simple valves. No electricity or external power is needed, and it operates naturally with the water's motion.
+
+=== Q302 ===
+How it works: A closed vessel is filled with water from the stream, then sealed and transported to the farm. Water is released through a pipe to the farm, using the height difference to generate pressure.  
+Why it works: The potential energy from the 20-meter elevation difference is converted to pressure, driving water through the pipe.  
+How it meets the restrictions: No electricity or fuel is used. Pipes and valves are used, and the vessel is closed and sturdy, keeping the pipe empty when not in use.
+
+=== Q303 ===
+How it works: A sloping drive pipe channels water from the stream to a closed vessel. A one-way valve allows water to flow into the vessel. A valve closes suddenly when flow stops, creating a pressure surge that forces a small part of the water through a second one-way valve to the farm.  
+
+Why it works: The pressure surge from the sudden closure of the valve uses the potential energy of the two-meter drop to push water through the system.  
+
+How it meets the restrictions: Uses pipes, valves, and a closed vessel. No electricity or external fuel. Water is directed through a one-way valve, ensuring only the needed small part reaches the farm.
+
+=== Q304 ===
+How it works: A closed vessel is filled with water from the stream, then sealed and transported to the farm. Water is released through a valve into a pipe that leads to the farm.  
+Why it works: The vessel stores potential energy from the height difference, allowing water to be delivered when needed without continuous flow.  
+How it meets the restrictions: No electricity or fuel is used. Pipes and valves are used as specified. The vessel is closed and sturdy, and the pipe remains empty when not in use.
+
+=== Q305 ===
+How it works: A closed vessel is filled with water from the stream, then sealed and transported to the farm. The vessel is connected to a pipe that leads to the farm, where the water is released under pressure.  
+Why it works: The vessel stores potential energy from the water's height, converting it to kinetic energy as the water flows through the pipe.  
+How it meets the restrictions: No electricity or fuel is used. Pipes and valves are used to control flow. The vessel is closed and sturdy, and the pipe remains empty when not in use.
+
+=== Q306 ===
+How it works: A pipe is sloped from the stream to the farm, with a one-way valve at the farm. When water flows down, it pushes the valve open, allowing a small part to reach the farm. The valve closes when the flow stops, preventing backflow.
+
+Why it works: The slope creates a fast flow, generating pressure that opens the valve. The one-way valve ensures only the needed water reaches the farm, and the closed vessel maintains pressure without leaks.
+
+How it meets the restrictions: Uses pipes and valves, no electricity or fuel. The system relies on natural water flow, and the closed vessel prevents water from escaping. The pipe stays empty when not in use, as required.
+
+=== Q307 ===
+How it works: A pipe is sloped to allow fast flow from the stream to the farm. A one-way valve directs a small part of the water to a closed vessel above the stream. When the vessel fills, it creates pressure that pushes water through a valve to the farm.  
+Why it works: The fast flow in the sloping pipe creates pressure, which forces water into the vessel. The vessel's pressure then drives water through the valve to the farm.  
+How it meets the restrictions: Uses pipes, valves, and a closed vessel. No electricity or external power, and the pipe stays empty when not in use.
+
+=== Q308 ===
+How it works: A sloping drive pipe channels water from the stream to a closed vessel. A one-way valve allows water to flow into the vessel. A valve closes suddenly when water flows, creating a pressure surge that forces a small part of the water through a second one-way valve to the farm.  
+Why it works: The pressure surge from the suddenly closed valve drives water through the second valve, utilizing the potential energy of the two-meter drop.  
+How it meets the restrictions: Uses pipes, valves, and a closed vessel; no electricity or fuel; water is directed through a one-way valve, ensuring only a small part reaches the farm.
+
+=== Q309 ===
+How it works: A closed vessel is filled with water from the stream and sealed. The vessel is placed at the farm level, and as the stream flows past, it fills the vessel. When the vessel is full, water is released through a valve into a pipe leading to the farm.
+
+Why it works: The vessel acts as a reservoir, storing water from the stream. As the stream flows, it fills the vessel, and once full, the stored water is released to the farm, utilizing the natural flow without external power.
+
+How it meets the restrictions: Uses only a closed vessel and simple valves, no electricity or external fuel. The pipe from the stream to the farm remains empty, as required.
+
+=== Q310 ===
+How it works: A pipe is sloped from the stream to the farm, with a one-way valve at the farm. When water flows down, it pushes the valve open, allowing a small part to reach the farm. The remaining water continues down the pipe.
+
+Why it works: The slope creates a fast flow, and the one-way valve ensures only a small part is directed to the farm. The valve opens as water flows, allowing controlled delivery.
+
+How it meets the restrictions: Uses pipes and valves, no electricity or fuel. The vessel is not needed as the pipe stays empty when not in use. The solution is simple and relies on gravity and water flow.
+
+=== Q311 ===
+How it works: A sloping drive pipe channels water from the stream to a closed vessel. A one-way valve allows water to flow into the vessel. A valve closes suddenly, creating a pressure surge that forces a small part of the water through a second one-way valve to the farm.  
+Why it works: The pressure surge from the sudden closure pushes water through the second valve, overcoming the elevation difference.  
+How it meets the restrictions: Uses pipes, valves, and a closed vessel. No electricity or external power, and the pipe stays empty when not in use.
+
+=== Q312 ===
+How it works: A closed vessel is filled with water from the stream and sealed. The vessel is placed at the farm level, and a pipe is connected to it. As the stream flows, it fills the vessel, which is then sealed. When the vessel is full, water is released through a valve into the farm.
+
+Why it works: The vessel stores water from the stream, allowing it to be released when needed. The sealed vessel prevents water from escaping, and the pipe ensures water is directed to the farm.
+
+How it meets the restrictions: It uses a closed vessel and pipes, no electricity or fuel, and works with the natural flow of the stream.

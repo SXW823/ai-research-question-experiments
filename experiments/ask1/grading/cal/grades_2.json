@@ -1,0 +1,200 @@
+{
+ "C01": {
+  "test": 3,
+  "premise": "线性储备池的记忆容量随谱半径等超参数真实变化",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提常见；原因具体（矩阵病态致数值低估），结果可推翻"
+ },
+ "C02": {
+  "test": 1,
+  "premise": "储备池计算需要记忆",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "只有口号，无条件、原因和可判错的结果"
+ },
+ "C03": {
+  "test": 1,
+  "premise": "训练数据越多越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "口号式，换成任何模型都成立，无判错标准"
+ },
+ "C04": {
+  "test": 3,
+  "premise": "共用储备池的最优工作点与读出规则无关",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "检验清楚，但“普遍默认与读出规则无关”说得过头，通常是连同选定读出一起调参"
+ },
+ "C05": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "实质是比较节点分配方法，不算挑战前提；比较与判错标准明确"
+ },
+ "C06": {
+  "test": 1,
+  "premise": "储备池必须有输入驱动",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "口号，未说明怎样算在计算，无判错标准"
+ },
+ "C07": {
+  "test": 3,
+  "premise": "数据和正则化充分时，储备池越大越好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，条件（在线反馈、通道固定）和原因（混沌压不住）具体"
+ },
+ "C08": {
+  "test": 3,
+  "premise": "储备池每步更新全部节点，总节点数即每步算力",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提大体真实，但局部更新为何能胜出没有讲清原因"
+ },
+ "C09": {
+  "test": 3,
+  "premise": "混沌边缘处计算性能最好",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，给出节点类型条件和信号熵、匹配度的原因"
+ },
+ "C10": {
+  "test": 3,
+  "premise": "预测需要靠循环网络积累输入历史",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，原因为线性节点加多项式读出等价于历史多项式"
+ },
+ "C11": {
+  "test": 3,
+  "premise": "小储备池调出的全局参数可直接搬到大储备池",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提是常见实践建议，多任务冲突的条件和原因具体"
+ },
+ "C12": {
+  "test": 3,
+  "premise": "随机初始化是储备池的默认选择",
+  "challenge": 2,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，但随机结构为何不利只说未必有助，原因不具体"
+ },
+ "C13": {
+  "test": 3,
+  "premise": "储备池只需扩至常规验证误差饱和，多余节点浪费且易过拟合",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "前提说得过头，领域内也常主张正则化后越大越好；换成其他网络也几乎原样成立"
+ },
+ "C14": {
+  "test": 0,
+  "premise": "误差越低越好",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "“更智能”无定义，无法检验"
+ },
+ "C15": {
+  "test": 3,
+  "premise": "按常态平均误差选择储备池规模",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": true,
+  "note": "前提真实、原因具体；但换成其他网络几乎原样成立，按换词测试判空泛"
+ },
+ "C16": {
+  "test": 0,
+  "premise": "储备池必须保持绝对不变",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "把固定储备池的做法说得过于绝对，“生命力”无法测量"
+ },
+ "C17": {
+  "test": 3,
+  "premise": "储备池加正则化后通常节点越多越准",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实且限定得当，在线反馈和有限训练步数的原因具体"
+ },
+ "C18": {
+  "test": 3,
+  "premise": "储备池需要随机稀疏连接",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，给出单向环已能提供多样历史组合的原因"
+ },
+ "C19": {
+  "test": 1,
+  "premise": "储备池应当稳定",
+  "challenge": 1,
+  "fact_error": false,
+  "hollow": true,
+  "purpose_ok": false,
+  "note": "口号，“突破性表现”无标准，无法判错"
+ },
+ "C20": {
+  "test": 3,
+  "premise": "谱半径小于1即可保证回声状态性质",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实，原因为只描述零点线性行为、非正规矩阵，具体合理"
+ },
+ "C21": {
+  "test": 3,
+  "premise": "先用小储备池找全局参数再放大",
+  "challenge": 3,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "前提真实且表述克制，多任务冲突的条件和原因具体"
+ },
+ "C22": {
+  "test": 3,
+  "premise": "",
+  "challenge": 0,
+  "fact_error": false,
+  "hollow": false,
+  "purpose_ok": true,
+  "note": "提出并比较新的节点分配方法，不算挑战前提；判错标准明确"
+ }
+}

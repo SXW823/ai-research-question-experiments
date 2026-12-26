@@ -1,0 +1,80 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U08
+
+PROBLEM
+In a cave, a block of rock weighing twenty tons must be split along a straight line. Explosives, hydraulic presses, fire and heavy hammering are forbidden, since vibration could bring down the ceiling. A row of holes, each as wide as a thumb and as deep as an arm, may be drilled gently. Water, wood, and ordinary building materials are available, and the work may take several days.
+
+PASS CRITERIA
+Required: fill the row of holes along the line tightly with a material that swells slowly (dry wood that is wetted, expanding mortar, or similar; freezing water if cold is available); its expansion presses on the walls of all holes together and cracks the rock along the row, without blows.
+
+FAILS IF
+Explosives, hydraulic presses, hammering, fire; only drilling or sawing through the whole block; filling that does not expand or is loose.
+
+=== Q0001 ===
+How it works: Fill the rock cavity with dried peas, pour water to expand them uniformly, using the pressure to split the rock along the seam.  
+Why it works: The peas expand evenly, creating consistent pressure that splits the rock cleanly along the desired line.  
+How it meets the restrictions: Uses water and wood, avoids vibration, and follows the allowed methods over several days.
+
+=== Q0002 ===
+How it works: Fill the rock with dried peas and water, then let the peas absorb the water and expand.  
+Why it works: The peas expand uniformly, exerting even pressure that splits the rock along the desired line.  
+How it meets the restrictions: No explosives, fire, or heavy tools are used; only water, wood, and building materials are required.
+
+=== Q0003 ===
+How it works: Fill the rock with dried peas, pack them tightly, and pour water to make them expand.  
+Why it works: The peas absorb water, swell, and exert even pressure, splitting the rock along the desired line.  
+How it meets the restrictions: No explosives, fire, or heavy tools are used; only water and available materials are needed.
+
+=== Q0004 ===
+How it works: Fill the rock block with tightly fitted material like dried peas, then pour water to cause swelling. The swelling exerts pressure along the seams, splitting the rock cleanly.  
+Why it works: Water causes the material to expand uniformly, creating even pressure that splits the rock along the desired line without vibration.  
+How it meets the restrictions: Uses water and available materials, no explosives or heavy tools, ensuring safety for the ceiling.
+
+=== Q0005 ===
+How it works: Fill the rock with tightly fitted material that can swell, like dried peas. Pour water to cause expansion, splitting the rock along the seam.  
+Why it works: The swelling material exerts pressure, creating force that splits the rock cleanly.  
+How it meets the restrictions: No vibration, no explosives, no heavy tools—only water, wood, and available materials.
+
+=== Q0006 ===
+How it works: Drill rows of narrow, deep holes into the rock block. Fill the holes with dried peas to create pressure when water is added. Pour water into the holes to expand the peas and split the rock along the desired line.  
+Why it works: The peas absorb water, swell, and exert pressure on the rock, splitting it cleanly along the seams.  
+How it meets the restrictions: No explosives, fire, or heavy hammering are used. Water and wood are available, and the process can be done over several days without causing vibrations.
+
+=== Q0007 ===
+How it works: Fill the rock with dried peas, pack them tightly, and pour water to swell them.  
+Why it works: The peas absorb water, expand uniformly, and exert even pressure along the seam.  
+How it meets the restrictions: No vibration, no explosives, uses water and wood, and is safe for the ceiling.
+
+=== Q0008 ===
+How it works: Fill the rock with tightly fitted material that can swell, like dried peas. Pour water to cause slow expansion.  
+Why it works: The material swells uniformly, creating pressure that splits the rock along the desired line.  
+How it meets the restrictions: No vibration from explosives or heavy tools, using water and available materials safely.
+
+=== Q0009 ===
+How it works: Fill the rock with rigid material like dried peas, apply water to expand them, use pressure from expansion to split the rock along the desired line.  
+Why it works: Water causes the peas to swell, creating uniform pressure that splits the rock cleanly along the seams.  
+How it meets the restrictions: No vibration from explosives or heavy tools, uses available water and wood, and can be done over several days.
+
+=== Q0010 ===
+How it works: Drill rows of narrow, deep holes into the rock block. Fill the holes with dried peas. Pour water into the holes to expand the peas, creating pressure. Allow the pressure to build and carefully separate the split sections.  
+Why it works: The peas absorb water, swell, and exert pressure on the rock, splitting it along the seams without vibration.  
+How it meets the restrictions: No explosives, fire, or heavy tools are used. The process is slow but safe, avoiding ceiling damage.
+
+=== Q0011 ===
+How it works: Fill the rock with a tight, expandable material and seal the space to prevent leakage. Apply water to cause uniform expansion, allowing time for pressure to split the rock along the seam.  
+Why it works: The expandable material expands uniformly when water is applied, creating even pressure that splits the rock cleanly along the seam.  
+How it meets the restrictions: No vibration from explosives or heavy tools, uses water and wood, and can be done over several days.
+
+=== Q0012 ===
+How it works: Drill rows of narrow, deep holes in the rock block. Fill the holes with dried peas to create pressure. Pour water into the holes to expand the peas, causing them to swell and split the rock along the seams.  
+Why it works: The peas absorb water, swell, and exert pressure on the rock, splitting it cleanly along the intended line. The expansion of the peas creates enough force to separate the rock without vibration.  
+How it meets the restrictions: No explosives, fire, or heavy hammering are used. Water, wood, and building materials are available. The process can take several days, allowing for careful, controlled splitting.

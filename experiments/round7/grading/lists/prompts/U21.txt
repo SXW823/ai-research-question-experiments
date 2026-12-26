@@ -1,0 +1,116 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U21
+
+SOURCE TEXT
+Stolen pupae and other tales. An ant smells its sister not because it knows her. It knows only the smell of the house. When two sisters meet, they lick each other and pass on wax from their coats, and so each carries a bit of all the others. The mixture drifts, in spring it is not what it was in winter, but it drifts for all of them together. An ant that I kept apart for three weeks was bitten at the door.
+
+PROBLEM
+Three hundred robots work in a harbor among robots of other firms and should let only members of their own group into the depot. A fixed password was stolen within days. There is no central computer, no internet, and no fixed secret can be kept for long. The robots of the group meet each other in pairs dozens of times a day and can then exchange a few numbers at close range. Strangers meet them only rarely.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: each robot carries a code/set of numbers; at meetings, members exchange and mix or average them, so that all have nearly the same code; the code changes gradually (drift/small random changes) and stays common through constant mixing; at the depot, it is compared, and only a sufficiently similar code is admitted. Handing on a regularly renewed code from robot to robot at meetings, only to robots that show the current or a recent code, also counts as exchange and mixing. Excluding robots with an outdated code is a consequence, optional.
+
+FAILS IF
+Fixed password; central server; individual lists of all members only; code that changes separately in each robot without mixing or handing on; a new code that has to come from a central place.
+
+KEY ELEMENTS
+1. code that changes slowly for all members
+2. common code of the group
+3. exchange and mixing of numbers at meetings
+4. refusing robots whose code differs too much
+
+--- LISTS ---
+
+=== Q0121 ===
+1. Use a rotating password schedule for the robots.  
+2. Implement a decentralized authentication network.  
+3. Require mutual recognition between robots before entry.  
+4. Establish a shared signal pattern for group identification.
+
+=== Q0122 ===
+1. Robots exchange unique numerical codes during pairwise interactions.  
+2. Codes are updated regularly through repeated meetings.  
+3. Access to the depot is granted only based on verified code matches.  
+4. A decentralized system ensures no single point of failure for the password.
+
+=== Q0123 ===
+1. Use unique, time-sensitive codes for each robot.  
+2. Implement random password generation on each robot.  
+3. Require pair-based password verification between robots.  
+4. Limit depot access to robots with verified communication logs.
+
+=== Q0124 ===
+1. Robots exchange unique numerical codes during daily meetings.  
+2. Codes are updated frequently to prevent memorization or theft.  
+3. Access is granted only after verifying matching codes between robots.  
+4. A decentralized system tracks and validates code exchanges.
+
+=== Q0125 ===
+1. Dynamic password generation based on pairwise interactions  
+2. Secure, short-range communication between robots  
+3. Regular rotation of shared cryptographic keys  
+4. Distributed verification of identity through repeated encounters
+
+=== Q0126 ===
+1. Robots exchange unique numeric codes during pair meetings.  
+2. Codes are updated regularly through repeated interactions.  
+3. Access to the depot is granted only based on recognized codes.  
+4. Strangers cannot obtain or match the evolving code patterns.
+
+=== Q0127 ===
+1. Robots exchange unique numerical codes during pairwise interactions.  
+2. Codes are updated regularly through repeated meetings.  
+3. Codes are stored in a shared, decentralized memory network.  
+4. Robots use codes to verify identity before granting access.
+
+=== Q0128 ===
+1. Dynamic password generators for each robot  
+2. Encrypted number exchanges between paired robots  
+3. Regular rotation of shared secret keys among groups  
+4. Biometric identification based on unique robot signatures
+
+=== Q0129 ===
+1. Radio frequency identification tags for secure access  
+2. Biometric verification at depot entry points  
+3. Encrypted communication between paired robots  
+4. Rotating shift schedules for password updates
+
+=== Q0130 ===
+1. Use of temporary, one-time-use password generators for each robot.  
+2. Secure, short-range communication channels for password exchange.  
+3. Regular rotation of passwords among paired robot groups.  
+4. Verification of robot identity through physical key fobs or tags.
+
+=== Q0131 ===
+1. Dynamic password generation based on pairwise interactions between robots.  
+2. Secure, short-range communication channels for exchanging numbers.  
+3. Regular rotation of passwords to prevent long-term fixed secrets.  
+4. Verification of robot identity through repeated pairwise exchanges.
+
+=== Q0132 ===
+1. Secure password tokens distributed to robots for one-time use.  
+2. Pair-based password verification between robots during meetings.  
+3. Encrypted communication channels for password exchange.  
+4. Regular rotation of passwords to prevent long-term compromise.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q0133 ===
+The key mechanism involves sharing a unique identifier through repeated interaction, allowing group members to recognize each other. This works because the shared identifier evolves with each encounter, ensuring only group members can access restricted areas.
+
+=== Q0134 ===
+A group identifies members by shared, evolving traits passed between individuals. These traits change over time but remain consistent within the group, allowing recognition through repeated interaction. This mechanism works because continuous exchange ensures shared characteristics, enabling group members to recognize each other despite external interference.
+
+=== Q0135 ===
+The key mechanism involves sharing a unique identifier through repeated interaction, allowing group members to recognize each other. This works because the shared identifier evolves with each interaction, ensuring only group members can access restricted areas.

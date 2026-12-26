@@ -1,0 +1,88 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U67
+
+PROBLEM
+An air duct leads to a clean room. Dust of all sizes should stick to its walls and not come loose again. A sticky coating works well, but after two weeks it is covered with dust, and nothing more sticks. The duct may not be opened, and filter mats, which would hinder the air, water sprays and electric fields are ruled out. A thick, sticky, harmless liquid and small quiet drives inside the wall are available.
+
+PASS CRITERIA
+Required: the sticky layer on the walls is kept moving slowly (by belt, small brushes, gravity/drives) and carries the caught dust away to a collecting point outside the airflow; fresh sticky liquid is constantly supplied at the other end, so the surface always stays sticky.
+
+FAILS IF
+Fixed coating, replaced by hand; filter mat; water spray; electric field; moving without removal of the dust or without fresh sticky surface.
+
+=== Q049 ===
+How it works: A thick, sticky liquid is continuously applied to the duct walls using small drives inside the wall, replacing the old coating as it becomes covered with dust. The sticky layer traps dust particles, preventing them from becoming airborne.
+
+Why it works: The continuous application ensures the sticky layer remains effective by constantly renewing it, preventing dust from settling and reducing the risk of particles becoming loose. The small drives operate quietly and do not interfere with airflow.
+
+How it meets the restrictions: The solution does not require opening the duct, uses no filters, sprays, or electric fields, and employs available materials and mechanisms.
+
+=== Q050 ===
+How it works: A sticky liquid is continuously applied to the duct wall using small drives inside the wall, replacing the old coating as it becomes dust-covered. The liquid adheres to the duct surface, trapping dust particles.  
+Why it works: The sticky liquid forms a new, effective coating that prevents dust from loosening. The continuous application ensures the coating remains fresh and functional.  
+How it meets the restrictions: No opening is needed, no filters or sprays are used, and the system is quiet and harmless.
+
+=== Q051 ===
+How it works: A thin, sticky, harmless liquid is sprayed inside the duct walls to create a continuous, sticky coating. Small quiet drives (pumps or injectors) periodically apply the liquid to maintain the coating.  
+Why it works: The sticky liquid traps dust particles on the walls, preventing them from becoming airborne. The periodic application ensures the coating remains effective over time.  
+How it meets the restrictions: The solution does not require opening the duct, uses no filters or mechanical components that could interfere with air flow, and avoids water or electric fields.
+
+=== Q052 ===
+How it works: A thin, sticky, harmless liquid is sprayed inside the duct walls to create a continuous sticky coating. Small quiet drives move the liquid along the walls to renew the coating and prevent dust from settling.  
+Why it works: The sticky liquid traps dust particles, and the movement ensures even coverage, preventing dust from accumulating and becoming ineffective. The continuous renewal keeps the coating active.  
+How it meets the restrictions: The solution does not open the duct, uses no filters or sprays that would interfere with air, and operates quietly without electrical components.
+
+=== Q053 ===
+How it works: A sticky liquid is continuously supplied to the duct wall, forming a new coating every two weeks. Small drives inside the wall move the liquid layer, ensuring it stays fresh and sticky. Dust is carried by air and sticks to the wall, accumulating without loosening.
+
+Why it works: The continuous supply and movement of the sticky liquid prevent dust from settling and maintain adhesion. The movement ensures the coating is refreshed, keeping it effective.
+
+How it meets the restrictions: No duct opening is needed. No filters, sprays, or electric fields are used. The solution uses available resources and maintains air quality.
+
+=== Q054 ===
+How it works: A sticky liquid is continuously supplied to the duct wall, forming a fresh coating. Small drives inside the wall move the liquid layer, ensuring it stays fresh and covers any accumulated dust. Dust is carried by air to the wall, where it sticks to the sticky layer.
+
+Why it works: The continuous supply and movement of the sticky liquid prevent dust from settling and ensure the coating remains effective. The movement keeps the layer active, preventing dust from becoming a barrier.
+
+How it meets the restrictions: No opening is needed, no filters or sprays are used, and the solution is quiet and harmless. The sticky liquid and drives are available, meeting all constraints.
+
+=== Q055 ===
+How it works: A thick, sticky liquid is applied to the duct walls to create a coating that traps dust. Small quiet drives inside the wall continuously move the liquid upward, replenishing the coating and keeping it effective.  
+Why it works: The sticky liquid adheres dust particles, preventing them from becoming airborne. The drives ensure the coating is refreshed, maintaining its effectiveness over time.  
+How it meets the restrictions: The solution uses available materials, doesn’t require opening the duct, and avoids filters, sprays, or electric fields.
+
+=== Q056 ===
+How it works: A thin, sticky, harmless liquid is sprayed inside the duct walls to create a continuous sticky coating. Small quiet drives inside the wall continuously move the liquid to renew the coating, preventing dust from settling and ensuring it remains sticky.  
+Why it works: The sticky liquid traps dust particles, and the renewal process keeps the coating effective by preventing dust from making it non-sticky.  
+How it meets the restrictions: The solution does not require opening the duct, uses no filters or mats, and avoids water or electric fields.
+
+=== Q057 ===
+How it works: A sticky liquid is continuously supplied to the duct wall, forming a new coating every two weeks. Small drives inside the wall move the liquid layer, ensuring it remains fresh and sticky. Dust is carried by air and sticks to the wall, accumulating without loosening.
+
+Why it works: The continuous supply and movement of the sticky liquid prevent dust from settling and maintain adhesion. The liquid's stickiness ensures dust sticks permanently, while the movement prevents it from becoming too thick or dirty.
+
+How it meets the restrictions: No duct opening is needed. No filters, sprays, or electric fields are used. The solution uses available resources and maintains air quality.
+
+=== Q058 ===
+How it works: A thick, sticky liquid is continuously applied to the duct walls using small quiet drives, replacing the old coating every two weeks. The liquid ensures dust sticks permanently.  
+Why it works: The sticky liquid creates a durable, dust-adhesive layer that prevents dust from loosening. The small drives ensure even application without noise or interference.  
+How it meets the restrictions: No opening is needed, no filters or sprays are used, and the solution is harmless. The liquid is applied internally, avoiding air, water, and electric field issues.
+
+=== Q059 ===
+How it works: A sticky liquid is continuously applied to the duct walls using small drives inside the wall, replacing the old coating as it becomes dust-covered. The liquid ensures dust sticks to the wall, preventing it from becoming airborne.
+
+Why it works: The sticky liquid adheres to dust particles, keeping them fixed. Continuous application ensures the coating remains effective, and the small drives maintain the layer without disrupting airflow.
+
+How it meets the restrictions: No opening is required, no filters or sprays are used, and the solution is quiet and harmless. The system operates continuously, maintaining a clean environment.
+
+=== Q060 ===
+How it works: A thick, sticky liquid is continuously applied to the duct walls using small quiet drives, replacing the old coating. The liquid forms a new sticky layer that traps dust particles.  
+Why it works: The sticky liquid effectively adheres dust, preventing it from loosening. The small drives ensure even application without noise or disruption.  
+How it meets the restrictions: The method doesn’t open the duct, avoids filters or sprays, and uses available resources efficiently.

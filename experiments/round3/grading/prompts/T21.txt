@@ -1,0 +1,93 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: what could make competent graders disagree>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T21
+
+PROBLEM
+A cheap camera chip reports only those pixels whose brightness is changing at the moment. It was developed for moving objects, and there it works superbly. Now it is to find parked cars in a car park, in front of an equally motionless background. With the camera firmly mounted, the image stays empty. A different chip is not affordable, and neither the cars nor the lighting may be influenced. A few cheap mechanical parts may be added.
+
+PASS CRITERIA
+Move the camera (or a mirror, prism or lens in front of it) slightly and repeatedly, so edges of stationary objects shift over pixels and create brightness changes.
+
+FAILS IF
+Different chip, moving cars, flashing or altered lighting; only software amplification. (A shutter/chopper interrupting the light in front of the camera passes, since it does not change the lighting of the scene.)
+
+=== Q511 ===
+How it works: Use a mechanical shutter that periodically captures images at intervals.  
+Why it works: Movement of parked cars, though small, will cause slight changes in pixel brightness over time, revealing their presence.  
+How it meets the restrictions: Shutter is mechanical, affordable, and does not require changing the camera chip or altering the environment.
+
+=== Q512 ===
+How it works: Add a small, motorized platform that slightly oscillates the camera lens.  
+Why it works: The oscillation mimics the eye's natural tremble, keeping the image from becoming static. This prevents the camera chip from detecting nothing, as it continuously receives changes in brightness from the slight movement.  
+How it meets the restrictions: No additional chips are needed, no external power sources, and no changes to the cars or lighting. The solution uses only cheap mechanical parts.
+
+=== Q513 ===
+How it works: A small motor rotates a lens or moves a mirror to create slight, controlled movement, simulating eye trembles. This movement ensures the camera chip detects changes in brightness, even when the car and background are stationary.  
+Why it works: The mechanical movement mimics the eye's natural trembles, keeping the camera chip active and preventing it from losing sensitivity to subtle changes.  
+How it meets the restrictions: No additional chips or external influences are needed. The solution uses only cheap mechanical parts and maintains the camera's fixed position.
+
+=== Q514 ===
+How it works: A small motor is attached to the camera to introduce slight, controlled movement, mimicking eye trembles. This movement ensures that the camera chip continuously detects changes in brightness, even when the car and background are stationary.  
+Why it works: The movement keeps the focus point shifting, preventing the camera chip from losing sensitivity to static scenes. The chip remains active, detecting any subtle changes that might indicate a parked car.  
+How it meets the restrictions: The solution uses only cheap mechanical parts, no additional chips, and does not alter the cars or lighting. It relies on the camera’s existing capabilities with minimal modifications.
+
+=== Q515 ===
+How it works: Add a small, motorized shutter that rapidly opens and closes to create a flicker effect, simulating motion.  
+Why it works: The camera chip detects changes in brightness, so the flicker causes the parked car to appear moving, triggering the chip to register it.  
+How it meets the restrictions: No expensive chips or external influences are needed; the solution uses only cheap mechanical parts and relies on the camera's existing functionality.
+
+=== Q516 ===
+How it works: Add a small motorized pan-tilt mechanism to the camera. The camera slowly moves in small, imperceptible motions.  
+Why it works: The motion causes the camera to "stir" the image, preventing the eye-like cells from getting tired of static. This keeps the moving pixels (cars) from fading, making them visible.  
+How it meets the restrictions: No additional chips, no changes to cars or lighting, and only cheap mechanical parts are added.
+
+=== Q517 ===
+How it works: Use a mechanical shaker to slightly move the camera chip's sensor, simulating eye trembles.  
+Why it works: The movement keeps the image from becoming static, ensuring the camera detects changes in brightness caused by parked cars.  
+How it meets the restrictions: The shaker is cheap, mechanical, and doesn't alter the environment or lighting, fulfilling all constraints.
+
+=== Q518 ===
+How it works: Add a small vibration motor to the camera mount, causing slight, controlled movement.  
+Why it works: The vibration simulates the eye's natural tremble, keeping the image from becoming static. This prevents the camera chip from detecting nothing, as it continuously receives changing pixel data from the motion.  
+How it meets the restrictions: No additional chips or external influences are needed. The solution uses only mechanical parts and remains affordable.
+
+=== Q519 ===
+How it works: Use a mechanical shutter that periodically captures images of the parking lot.  
+Why it works: The shutter creates brief intervals where the image is captured, allowing the camera chip to detect changes in brightness that indicate a parked car.  
+How it meets the restrictions: The shutter is a cheap mechanical part, does not require additional power, and does not alter the environment or lighting.
+
+=== Q520 ===
+How it works: Add a mechanical shutter that opens and closes at a fixed interval, allowing only changing pixels to be captured.  
+Why it works: When the camera is stationary and the background is motionless, only moving objects (like parked cars) will have changing pixels. The shutter captures these changes, creating a non-empty image.  
+How it meets the restrictions: No additional chip is needed, no external influences on cars or lighting, and only cheap mechanical parts are added.
+
+=== Q521 ===
+How it works: A mechanical shutter is added to the camera to periodically capture still images.  
+Why it works: The shutter captures images at intervals, allowing the camera to detect changes in pixel brightness over time, even if the scene appears static.  
+How it works: The shutter operates without affecting the camera's mounting or the environment, meeting all restrictions.
+
+=== Q522 ===
+How it works: A small motor-driven gimbal mounts the camera, slowly rotating it in small, controlled movements. This simulates the eye's tremble, ensuring the camera continuously shifts focus.  
+Why it works: The movement keeps the camera from detecting static areas, allowing it to pick up subtle changes in parked cars' brightness.  
+How it meets the restrictions: No additional chips or external influences are needed. The solution uses only cheap mechanical parts and maintains a fixed camera position.
+
+=== Q523 ===
+How it works: Add a small, fixed mirror at a 45-degree angle to reflect the camera's view onto a second, hidden sensor. The mirror ensures that only moving objects reflect light onto the second sensor.  
+Why it works: Moving objects create motion that changes the reflected light pattern, triggering the second sensor. Static objects and background do not move, so they do not activate the second sensor.  
+How it meets the restrictions: No additional chips or external influences are needed. Mechanical parts are used, and the solution works with the existing camera.
+
+=== Q524 ===
+How it works: A mechanical shaker is attached to the camera to create slight vibrations. These vibrations cause the image to shift slightly, keeping the camera's sensor engaged with changing light patterns.  
+Why it works: The camera detects changes in brightness caused by the shifting image, allowing it to identify parked cars even when they are stationary.  
+How it meets the restrictions: The shaker is cheap, doesn't require additional power, and doesn't alter the cars or lighting, adhering to all constraints.
+
+=== Q525 ===
+How it works: Add a mechanical shutter that opens and closes at a fixed interval, allowing only changing pixels to be recorded.  
+Why it works: When the camera is parked, the background is motionless, so only moving objects (parked cars) will have changing pixels. The shutter captures these changes, creating a non-empty image.  
+How it meets the restrictions: No additional chip is needed, no external influences on cars or lighting, and only cheap mechanical parts are added.

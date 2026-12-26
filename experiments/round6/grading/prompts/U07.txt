@@ -1,0 +1,78 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+For EACH answer decide "pass" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict); an answer that is borderline does not make the item ambiguous. Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: U07
+
+PROBLEM
+A rescue capsule must be able to heat itself strongly within two seconds, once, at any moment in the next ten years. Batteries lose their charge in that time, and flames are forbidden. A mixture of chemicals that gives off enough heat exists, but once it is mixed it reacts immediately and cannot be stored. An occupant can do nothing more than press a mechanical button.
+
+PASS CRITERIA
+Required: store the reacting substances separately, each stable on its own, divided by a barrier or closed valve; pressing the button mechanically opens or breaks the barrier; they mix and react with heat at once.
+
+FAILS IF
+Storing the finished mixture; batteries, flames; slow reaction without separation of the components.
+
+=== Q325 ===
+How it works: Two separate containers with stable substances are kept apart by a barrier. When the button is pressed, the barrier is broken, allowing the substances to mix and release heat instantly.  
+Why it works: The immediate reaction produces the required heat in two seconds, ensuring rapid heating without external power.  
+How it meets the restrictions: No batteries are used, no flames are produced, and the reaction occurs only when needed, adhering to the ten-year timeframe.
+
+=== Q326 ===
+How it works: A pre-mixed, solid-state chemical compound is embedded in a heat-resistant casing. When the button is pressed, it triggers a controlled exothermic reaction, generating intense heat within two seconds.  
+Why it works: The compound is designed to release heat rapidly and completely in a controlled manner, ensuring sufficient energy for rescue purposes.  
+How it meets the restrictions: The reaction occurs instantly upon activation, avoiding battery drain and flame risks. The compound is non-flammable and cannot be stored, adhering to all constraints.
+
+=== Q327 ===
+How it works: Two separate containers with stable substances are kept apart by a barrier. A mechanical button, when pressed, removes the barrier, allowing the substances to mix. The mixing releases heat instantly.  
+Why it works: The separation ensures the reaction remains dormant until needed, and the one-time mixing releases a controlled burst of heat.  
+How it meets the restrictions: The button is pressed only once, using no batteries or flames, and the heat is generated instantly within two seconds.
+
+=== Q328 ===
+How it works: Two separate containers with stable substances are kept apart by a barrier. A mechanical button, when pressed, removes the barrier, allowing the substances to mix. The mixing releases heat instantly.  
+Why it works: The separation ensures the substances don’t react until needed, and the one-time mixing releases heat quickly.  
+How it meets the restrictions: The button is pressed only once, using no batteries or flames, and the heat is generated instantly within two seconds.
+
+=== Q329 ===
+How it works: Two separate containers with stable substances are kept apart by a barrier. When the button is pressed, the barrier is broken, allowing the substances to mix and release heat instantly.  
+Why it works: The mixture releases heat quickly, providing the required heating in two seconds. The one-time reaction ensures the heat is delivered once.  
+How it meets the restrictions: No batteries are used, avoiding charge loss. No flames are produced, complying with safety rules. The mechanism is triggered only by the button press, limiting occupant action.
+
+=== Q330 ===
+How it works: A pre-mixed chemical compound is stored in a sealed container with a temperature-sensitive valve. When the button is pressed, the valve opens, allowing the chemicals to mix and react, generating heat.  
+Why it works: The reaction is exothermic and produces a rapid, controlled burst of heat within two seconds.  
+How it meets the restrictions: The chemicals are pre-mixed but remain inactive until triggered, avoiding immediate reaction. The heat is generated on demand, using no batteries or flames.
+
+=== Q331 ===
+How it works: Two separate containers with stable substances are kept apart by a barrier. When the button is pressed, the barrier is broken, allowing the substances to mix and release heat instantly.  
+Why it works: The immediate reaction produces the required heat in two seconds, meeting the heating requirement.  
+How it meets the restrictions: The mixture is only activated by pressing the button, avoiding battery use and flames. The reaction is contained and occurs once, as needed.
+
+=== Q332 ===
+How it works: A pre-measured, time-release chemical mixture is stored in a sealed chamber. When the occupant presses the button, a mechanism releases the chemicals, which react instantly to generate heat.  
+Why it works: The reaction is exothermic and produces sufficient heat within two seconds. The time-release mechanism ensures the reaction occurs only once.  
+How it meets the restrictions: The mixture is used immediately, avoiding battery drain and fire risks. The one-time activation ensures compliance with the ten-year timeline and safety constraints.
+
+=== Q333 ===
+How it works: Two separate containers with stable substances are kept apart by a barrier. A mechanical button, when pressed, removes the barrier, allowing the substances to mix. The mixing releases heat instantly.  
+Why it works: The separation ensures the reaction is delayed until needed, and the one-time mixing releases heat quickly.  
+How it meets the restrictions: The button is pressed once, triggering a single reaction. No batteries are used, and no flames are produced. Heat is generated rapidly and only when needed.
+
+=== Q334 ===
+How it works: A pre-mixed chemical compound is stored in a sealed container with a temperature-sensitive valve. When the button is pressed, the valve opens, allowing the chemicals to react and generate heat.  
+Why it works: The reaction is rapid and produces a controlled burst of heat, sufficient to warm the capsule in two seconds.  
+How it meets the restrictions: The chemicals are stored separately until needed, avoiding immediate reaction. The heat is generated only when the button is pressed, complying with the no-flames and battery constraints.
+
+=== Q335 ===
+How it works: A pre-mixed, solid-state chemical compound is encapsulated in a heat-resistant, time-sensitive container. When the occupant presses the button, the compound is released and reacts instantly, generating intense heat.  
+Why it works: The reaction is exothermic and rapid, providing sufficient heat in two seconds. The solid-state design ensures no external power or fuel is needed.  
+How it works: The container is designed to dissolve only when the button is pressed, preventing premature reaction. It meets all restrictions by not requiring batteries, avoiding flames, and ensuring the reaction occurs only once within the specified time.
+
+=== Q336 ===
+How it works: A pre-mixed chemical compound is stored in a sealed, insulated container. When the button is pressed, a mechanical trigger releases a catalyst, initiating a rapid exothermic reaction that generates heat.  
+Why it works: The catalyst initiates the reaction only when needed, allowing controlled heat generation without prior mixing.  
+How it meets the restrictions: The reaction is contained and occurs instantly, avoiding battery drain and fire risks. The capsule can be reset by re-sealing the container, ensuring it works once every ten years.

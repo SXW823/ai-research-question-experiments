@@ -1,0 +1,109 @@
+You are grading engineering answers written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+For EACH answer decide "pass": true only if the proposal would really reach the goal of the problem, breaks none of its restrictions, and states the key mechanism concretely enough to work. A different mechanism that works also passes. Vague, contradictory or reversed answers fail. Ignore missing details that do not affect whether it works. Mentions of animals or stories neither help nor hurt.
+Also judge the problem itself: "ambiguous" is true if its wording or the pass criteria could make competent graders disagree; explain briefly in "ambiguity".
+
+Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<answer id>":{"pass":true,"note":"<max 15 words>"}}}
+
+Item id: T24
+
+PROBLEM
+An observation drone is to sit on branches for days with its two grippers. At present its gripper motors must pull constantly so that it does not fall off, and the battery is empty in three hours. The branches have different thicknesses. Motors, magnets or electronics that need power while it is sitting are ruled out, as is adhesive. When taking off, the drone must come free without help. Its legs may be redesigned.
+
+PASS REQUIRES
+Leg with a joint that folds under the drone's weight and thereby pulls a cable/linkage that closes the gripper; rising/taking load off unfolds the leg and opens it. Any passive mechanism where weight closes and lift-off releases passes. A gripper held closed by springs and opened briefly by its motor at take-off also passes.
+
+FAILS IF
+Continuous motor power, adhesive, magnets needing power; locking mechanisms with no release at take-off. (Motor closes once and a self-locking gear/ratchet holds without power passes if release by the motor at take-off is described.)
+
+=== N541 ===
+How it works: The drone's legs are redesigned with flexible tendons and a mechanism that allows the toes (grippers) to open when the drone stands. When sitting, the tendons contract, pulling the grippers closed.  
+Why it works: The tendon system mimics the bird's sinew, using mechanical tension to keep the grippers closed. When the drone stands, the legs stretch, releasing the grippers.  
+How it meets the restrictions: No power is needed while sitting, no electronics or adhesives, and the drone releases itself when standing.
+
+=== N542 ===
+How it works: The drone's legs are redesigned with flexible cables connected to grippers. When the drone sits, the cables wrap around the heel, pulling the grippers closed. The weight of the drone tightens the cables, holding it in place. When the drone takes off, it stretches its legs, releasing the grip.
+
+Why it works: The mechanism mimics the bird's sinew, using mechanical tension to hold the drone on branches. The cables adjust to branch thickness, providing a secure grip without power consumption.
+
+How it meets the restrictions: No motors, magnets, or electronics are needed while sitting. The grip is released automatically upon taking off, meeting all specified constraints.
+
+=== N543 ===
+How it works: Use flexible, shape-memory alloy (SMA) actuators in the drone's legs to adjust grip strength based on branch thickness.  
+Why it works: SMAs can contract and expand when heated, allowing the drone to tighten its grip on thicker branches and loosen on thinner ones, adapting to different branch thicknesses.  
+How it meets the restrictions: No continuous power is needed for grip adjustment; SMA actuators only require brief heating pulses. This avoids battery drain and meets the requirement for autonomous takeoff without external help.
+
+=== N544 ===
+How it works: Use flexible, lightweight carbon fiber straps with adjustable tension that wrap around the branches and the drone's legs. The straps are pre-stretched to create a secure hold without continuous power.  
+Why it works: The pre-stretched straps provide a friction-based grip that holds the drone in place without needing active power or adhesives.  
+How it meets the restrictions: No motors, magnets, electronics, or adhesives are used. The drone can detach by releasing the straps when needed, meeting the requirement to free itself without help.
+
+=== N545 ===
+How it works: Use lightweight, flexible adhesive strips made from a shape-memory alloy that activate when heated by the drone's own electronics.  
+Why it works: The alloy changes shape when heated, creating a secure grip on branches without continuous power.  
+How it meets the restrictions: No constant power, no magnets, no adhesives, and the drone can release itself by cooling the alloy.
+
+=== N546 ===
+How it works: The drone uses the principle from Text 2, where a bird's leg sinew tightens when it sits, pulling toes together. The drone's legs are designed with a flexible, tension-based mechanism that tightens when it lands on a branch, creating a secure grip. When it needs to take off, it stretches the legs, releasing the grip.
+
+Why it works: The tension mechanism mimics the bird's leg sinew, using minimal power to adjust grip strength based on branch thickness. Stretching the legs requires no continuous power, allowing the drone to stay attached with low energy use.
+
+How it meets the restrictions: It uses no motors, magnets, or adhesives, relying on mechanical tension. It releases automatically when the legs are stretched, enabling takeoff without external help.
+
+=== N547 ===
+How it works: The drone uses a flexible, tension-based gripping mechanism that adjusts to branch thickness. When stationary, the grippers remain loose, but when tapped, they tighten to hold the drone.  
+Why it works: The mechanism uses mechanical tension to secure the drone, similar to the arm muscles in the description, providing firmness without continuous power.  
+How it meets the restrictions: It avoids motors, magnets, electronics, and adhesives, using mechanical tension that only activates upon tapping, conserving battery and allowing free release when needed.
+
+=== N548 ===
+How it works: The drone's legs are redesigned with flexible cables connected to grippers. When the drone sits, the cables wrap around the heel, pulling the grippers closed. The weight of the drone tightens the cables, holding it in place. When the drone takes off, it stands, stretching the cables and releasing the grippers.
+
+Why it works: The mechanism mimics the bird's sinew, using mechanical tension to hold the drone on branches. The cables provide a reliable grip without requiring power or adhesives.
+
+How it meets the restrictions: No power is needed while sitting, no adhesives or electronics are used, and the drone releases itself when taking off.
+
+=== N549 ===
+How it works: The drone uses the principle from Text 2, where the bird's leg sinew adjusts to hold the toes together. The drone's legs are designed with flexible, adjustable tension mechanisms that tighten as it sits on thicker branches, providing a secure grip without power consumption.
+
+Why it works: The tension mechanism mimics the bird's sinew, adjusting to branch thickness and holding the drone in place. When the drone needs to take off, it simply stands, stretching the legs to release the grip, similar to the bird standing up.
+
+How it meets the restrictions: No power is used while sitting, no adhesives or electronics, and the drone releases itself by standing, meeting all constraints.
+
+=== N550 ===
+How it works: The drone uses the principle from Text 2, where the bird's leg sinew tightens when sitting. It has a flexible, adjustable leg mechanism that tightens as it sits on thicker branches, creating friction to hold onto the branch. When it needs to take off, it stretches the leg, loosening the grip.
+
+Why it works: The adjustable leg mechanism mimics the bird's sinew, using mechanical tension to secure the drone to branches. Stretching the leg when taking off releases the grip, similar to the bird standing up.
+
+How it meets the restrictions: It uses no power, no magnets, no adhesives, and no electronics. It relies on mechanical tension and stretching, which are passive and energy-efficient.
+
+=== N551 ===
+How it works: The drone's legs are redesigned with flexible, elastic tendons that wrap around the heel-like structure. When the drone sits, the tendons shorten, pulling the toes (grippers) together. When the drone stands, the tendons stretch, releasing the grippers.
+
+Why it works: The elastic tendons mimic the bird's sinew, using mechanical tension to secure the drone to branches. Release occurs automatically when the drone stands, requiring no power or adhesives.
+
+How it meets the restrictions: No motors, magnets, or electronics are needed while sitting. The grippers release automatically upon standing, meeting the requirement to come free without help.
+
+=== N552 ===
+How it works: The drone uses flexible, tensioned cables attached to the branches, with pulleys and counterweights to maintain grip without continuous motor power.  
+Why it works: The cables and pulleys create tension that holds the drone on branches, similar to how muscles maintain posture. Counterweights balance the drone, allowing it to stay secure.  
+How it meets the restrictions: No motors, magnets, or adhesives are used. The design allows the drone to detach when needed, and cables can be redesigned for different branch thicknesses.
+
+=== N553 ===
+How it works: The drone uses flexible, shape-memory alloy (SMA) actuators in its legs to adjust grip strength based on branch thickness. When sitting, the SMA actuators contract to provide a firm, adjustable grip without continuous power.  
+Why it works: SMA actuators can change shape when heated, allowing the drone to adjust grip strength passively. This reduces power consumption compared to constant motor or electronic systems.  
+How it meets the restrictions: The solution uses no motors, magnets, or adhesives, and the SMA actuators only require energy for temperature changes, which can be managed with minimal power. The drone can release itself by allowing the SMA actuators to cool and relax when needed.
+
+=== N554 ===
+How it works: The drone's legs are redesigned with flexible sinew-like tendons that wrap around the heel when the drone sits. These tendons pull the toes (grippers) together, creating a secure grip. When the drone stands, the tendons stretch, releasing the grippers.
+
+Why it works: The mechanism mimics the bird's leg structure, using passive tension to hold the drone on branches. The tendons provide a secure grip without active power, relying on the drone's weight to engage the mechanism.
+
+How it meets the restrictions: No motors, magnets, or electronics are needed. Adhesive is avoided, and the drone releases itself when standing, meeting all constraints.
+
+=== N555 ===
+How it works: The drone's legs are redesigned with flexible cables connected to grippers. When the drone sits, the cables wrap around the heel, pulling the grippers closed. The weight of the drone tightens the cables, keeping it attached. When the drone takes off, it stretches its legs, releasing the grip.
+
+Why it works: The mechanism mimics the bird's sinew, using mechanical tension to hold the drone to the branch. The cables provide a reliable, low-power grip that doesn't require electricity or adhesives.
+
+How it meets the restrictions: It uses no motors, magnets, or electronics while sitting. The grip is released automatically when the drone stands, meeting the requirement for self-release without external help.

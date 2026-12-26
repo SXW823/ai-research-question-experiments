@@ -1,0 +1,82 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+SCORING RULE (applies to every item)
+A required item counts as present if it is written or follows from what is written without adding a new part, mechanism or rule. Items marked optional or not required never cost points. If the pass criteria do not mark items as required or optional, the elements needed for the mechanism to work are required. Judge the solution the answer finally recommends. If it lists several alternatives without choosing one, it passes only if every alternative passes. A solution that depends on something in the "Fails if" list fails; a mention that the solution does not depend on is ignored. A wrong or contradictory key step fails. A different mechanism that really reaches the goal within all restrictions passes. Mentions of animals, stories or texts neither help nor hurt.
+
+"other": set to true only if the answer passes with a mechanism that is really different from the one in the pass criteria; otherwise false.
+
+For EACH answer decide "pass" (true/false) and "other" (true/false). "ambiguous" is only about the problem text and the pass criteria themselves (they contradict each other, or can be read in two ways that change the verdict). Reply with one JSON object only, no other text:
+{"item":"<item id>","ambiguous":false,"ambiguity":"<if true: which words can be read in two ways>","grades":{"<answer id>":{"pass":true,"other":false,"note":"<max 15 words>"}}}
+
+Item id: U30
+
+PROBLEM
+A small measuring device on the bottom of a clear lake burns a little fuel and needs oxygen for this for months. A tank with compressed oxygen would be used up in one day, and a hose to the surface, chemicals that release oxygen, and electric splitting of water are ruled out. The lake water contains plenty of dissolved oxygen, but the device cannot use it as long as it is dissolved. The consumption is small and steady.
+
+PASS CRITERIA
+Required: an air space (bubble or chamber) in contact with the water, directly or through a gas-permeable membrane; when the device uses up oxygen in the air space, dissolved oxygen passes from the water into it by itself (diffusion). Optional: stating that the surface must be large enough for the consumption, replacing lost nitrogen, preventing shrinking.
+
+FAILS IF
+Compressed tank, hose, chemicals, electrolysis; closed air space with impermeable walls; feeding water directly into the burner.
+
+=== Q0193 ===
+How it works: A thin, flexible membrane is attached to the device, allowing small amounts of oxygen to diffuse through it from the surrounding water.  
+Why it works: Oxygen dissolves in water and can pass through the membrane slowly, providing a steady supply without active mechanisms.  
+How it meets the restrictions: The membrane allows diffusion without requiring electricity, hoses, or chemicals, and uses the natural dissolved oxygen in the lake.
+
+=== Q0194 ===
+How it works: An airtight chamber holds oxygen from the lake surface, with a mechanism to release oxygen slowly into the chamber. A flexible tube transports oxygen underwater to the device.  
+Why it works: The chamber maintains oxygen from the surface, and the mechanism ensures steady release. The flexible tube allows oxygen to reach the device without dissolving in water.  
+How it meets the restrictions: The solution uses no hose to the surface, no chemicals, no electricity, and avoids dissolved oxygen, adhering to all constraints.
+
+=== Q0195 ===
+How it works: A gas-permeable membrane surrounds the fuel burner, allowing dissolved oxygen from the lake water to diffuse into the air chamber.  
+Why it works: The membrane allows oxygen to pass through slowly, matching the device's steady oxygen demand.  
+How it meets the restrictions: The solution uses no compressed oxygen, no hose, no chemicals, and no electricity, relying on natural diffusion of dissolved oxygen through a permeable boundary.
+
+=== Q0196 ===
+How it works: An air chamber is created around the fuel burner, sealed with a large gas-permeable boundary. The chamber allows dissolved oxygen from the lake water to diffuse into the air space over time.  
+Why it works: The gas-permeable boundary enables slow, continuous oxygen transfer from the surrounding water into the chamber, sustaining the burner's need.  
+How it meets the restrictions: The solution uses no compressed oxygen, no hose, no chemicals, and no electricity. It relies on the lake's dissolved oxygen, which is available, and the air chamber ensures oxygen is available in a usable form.
+
+=== Q0197 ===
+How it works: A bubble-forming device creates and maintains an oxygen-rich air pocket on the device. Air is trapped in a waterproof seal, and oxygen slowly diffuses into the bubble through the skin, replacing what is used.  
+Why it works: The bubble allows oxygen to enter from the water and stay oxygen-rich, while the seal prevents it from escaping. Oxygen is released gradually as the bubble shrinks.  
+How it meets the restrictions: It uses no compressed gas, no chemicals, no electricity, and no hose. Oxygen is drawn from the water, not from dissolved oxygen, and it lasts months.
+
+=== Q0198 ===
+How it works: An air chamber is built around the fuel burner, filled with air from the surface. The chamber is sealed and allows dissolved oxygen from the lake water to slowly diffuse into the air chamber through a gas-permeable boundary.  
+Why it works: Dissolved oxygen in the water gradually passes into the air chamber, replenishing the oxygen supply without active mechanisms. The chamber maintains a steady oxygen level as the device operates.  
+How it meets the restrictions: The solution uses no compressed oxygen, no hose, no chemicals, and no electricity. It relies on natural diffusion of oxygen from the water into the air chamber, which is feasible due to the lake's abundant dissolved oxygen.
+
+=== Q0199 ===
+How it works: A bubble-forming mechanism creates an air bubble that traps oxygen from the surface. The bubble is kept intact by a hollow plastic tube that channels air from the surface to the device. An oxygen-permeable membrane allows oxygen to diffuse into the bubble from the surrounding water without letting water in.  
+
+Why it works: The membrane allows oxygen to pass through slowly, replenishing the bubble as it shrinks. The bubble provides a continuous supply of oxygen for the device’s steady consumption.  
+
+How it meets the restrictions: It uses no compressed oxygen, no chemicals, no electricity, and no hose. The oxygen comes from the lake water through the permeable membrane, and the bubble keeps it trapped under water.
+
+=== Q0200 ===
+How it works: A thin, flexible membrane is sealed underwater, filled with air, and attached to the device. Oxygen diffuses through the membrane into the device.  
+Why it works: Oxygen dissolves in water and slowly passes through the membrane into the device, providing a steady supply.  
+How it meets the restrictions: The membrane allows oxygen diffusion without requiring external power, hoses, or chemicals, and uses the lake’s natural dissolved oxygen.
+
+=== Q0201 ===
+How it works: A bubble filled with oxygen is formed and anchored to the device. The bubble slowly releases oxygen through its thin skin, ensuring a steady supply.  
+Why it works: Oxygen diffuses into the bubble from the surrounding water through the bubble's skin, and as it is used by the device, the bubble shrinks gradually, maintaining a consistent flow.  
+How it meets the restrictions: The device uses oxygen from the bubble without external fuel, and the bubble is formed in the water, avoiding the need for a hose, chemicals, or electricity.
+
+=== Q0202 ===
+How it works: A flexible, oxygen-permeable membrane is attached to the device, allowing oxygen from the water to diffuse into the device slowly.  
+Why it works: Oxygen dissolves in water and can pass through the membrane over time, providing a steady supply without active mechanisms.  
+How it meets the restrictions: It uses dissolved oxygen directly, avoids compressed gas, hoses, chemicals, and electricity, and works with the lake’s natural oxygen levels.
+
+=== Q0203 ===
+How it works: A bubble of oxygen is attached to the device, filled with air from the surface. Oxygen diffuses into the bubble from the water through its thin membrane. As the bubble shrinks, it is refilled with air from the device’s surface connection.  
+Why it works: The bubble allows continuous oxygen diffusion from the water, sustaining the device’s low oxygen needs. The shrinking bubble signals when refilling is needed.  
+How it meets the restrictions: Uses no chemicals, no electricity, no hose, and relies on natural diffusion. The bubble stays attached, avoiding surface exposure.
+
+=== Q0204 ===
+How it works: An oxygen-filled bubble is attached to the device and slowly shrinks as oxygen is used.  
+Why it works: Oxygen diffuses through the bubble skin into the water, replenishing the supply as it is consumed.  
+How it meets the restrictions: The bubble provides a continuous oxygen supply without needing a hose, chemicals, or electricity, and uses the lake’s dissolved oxygen indirectly through the bubble mechanism.

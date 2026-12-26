@@ -1,0 +1,114 @@
+You are grading short texts written by a small language model. Grade only from the text below; do not use tools, do not read other files, do not search the web.
+
+GRADING RULE
+Each LIST names up to four elements of an engineering solution to the problem. Judge two things separately.
+(a) "parts": the numbers of the KEY ELEMENTS that the list contains. An element counts if the list states it in any words, or if it follows directly from what is written. A vague phrase that would fit many different solutions ("efficient mechanism", "adaptive control") does not count. A line that only repeats the problem does not count. Several lines together may state one key element.
+(b) "feasible": true if a competent engineer who builds a solution around exactly these elements, adding only routine detail, would reach the goal within all restrictions. This does not have to be the reference route: a different route counts when it really works. False if the decisive idea is missing and the engineer would have to supply it, or if a named element breaks a restriction or contradicts the goal.
+Each STATEMENT describes the mechanism of the SOURCE TEXT in general terms. "right": true if it correctly states what is done in the source and why that works, clearly enough to carry over; general wording is fine. False if the decisive step is missing, wrong or contradictory, or if it describes something other than the mechanism in the source text.
+
+Reply with one JSON object only, no other text. Every LIST gets "parts", "feasible", "note"; every STATEMENT gets "right", "note":
+{"item":"<item id>","ambiguous":false,"ambiguity":"","grades":{"<list id>":{"parts":[1,3],"feasible":true,"note":"<max 12 words>"},"<statement id>":{"right":true,"note":"<max 12 words>"}}}
+"ambiguous" is only about the problem text and the criteria themselves.
+
+Item id: U49
+
+SOURCE TEXT
+The surgeon's explanation with two fingers. Imagine a doorway with a curtain made of thin skin, hung so that it can swing only toward the street. If the crowd pushes from inside, it opens, and everyone gets out. If the crowd on the street pushes back, it is pressed against the frame and is shut, all the more firmly the harder they push. No doorman, no nerve, no muscle. That happens in the veins of your leg with every step, a hundred thousand times a day.
+
+PROBLEM
+Meadows behind a dike collect rain water every winter. They lie higher than the sea at low tide, but lower than the sea at high tide. A simple open pipe through the dike lets sea water in twice a day. Pumps, electricity, windmills, and people who open and close something are ruled out. The solution should also work at night and during storms, for decades, with as little as possible that can wear out.
+
+PASS CRITERIA FOR A FULL SOLUTION
+Required: put a flap/one-way valve on the pipe through the dike (sea side) that opens by the pressure of water from inside at low tide and is pushed shut by the higher sea water at high tide; no drive needed.
+
+FAILS IF
+Pumps, electricity, people; open pipe; gate opened by a motor or time switch; flap that opens in the wrong direction.
+
+KEY ELEMENTS
+1. high tide pressing the flap shut
+2. hinged flap on the sea side
+
+--- LISTS ---
+
+=== Q1186 ===
+1. Open pipe aligned with dike's lowest point to allow water flow.  
+2. Pipe extends into the sea to capture tidal movement.  
+3. Pipe is positioned to open with high tide and close with low tide.  
+4. Pipe remains unobstructed and maintenance-free over time.
+
+=== Q1187 ===
+1. Tide gate that opens and closes with the tide.  
+2. Dike with a narrow opening to control water flow.  
+3. Mechanism to automatically open and close the gate.  
+4. Regular maintenance to ensure the gate functions properly.
+
+=== Q1188 ===
+1. Tide gate that opens and closes with the tide.  
+2. Dike with a narrow opening to control water flow.  
+3. Natural slope to direct water away from the land.  
+4. Regular maintenance to ensure gate function.
+
+=== Q1189 ===
+1. Open channel aligned with tidal rhythms to let water in and out.  
+2. Dike with a sloped entrance to control water level changes.  
+3. Natural silt buildup to form a barrier against high tides.  
+4. Regular maintenance to clear sediment and ensure flow.
+
+=== Q1190 ===
+1. Open pipe through dike allows seawater to flow in and out.  
+2. Water level differences create natural pressure for flow.  
+3. Dike acts as a barrier that opens with pressure from sea.  
+4. Pipe remains functional without mechanical or electrical parts.
+
+=== Q1191 ===
+1. Open pipe through the dike allows seawater to flow in and out.  
+2. Rising tide pushes water through the pipe when pressure is greater.  
+3. Falling tide creates lower pressure, drawing water back.  
+4. Pipe remains unobstructed and functional without mechanical parts.
+
+=== Q1192 ===
+1. Open pipe through the dike to allow water flow  
+2. Natural tidal cycle to control water entry  
+3. Sloped ground to direct water away from the meadow  
+4. No moving parts to ensure long-term durability
+
+=== Q1193 ===
+1. Open pipe through the dike to allow water flow  
+2. Natural tide cycles to control water entry  
+3. Flexible dike structure to accommodate water levels  
+4. No mechanical systems required for operation
+
+=== Q1194 ===
+1. Open pipe through the dike to allow seawater in and out  
+2. Natural tide cycles to regulate water level  
+3. Flexible dike structure to accommodate water movement  
+4. No mechanical components to ensure long-term durability
+
+=== Q1195 ===
+1. Open channel aligned with tidal flow direction.  
+2. Sluice gate controlled by tidal pressure difference.  
+3. Worn-resistant material for gate and channel.  
+4. Regular maintenance to prevent clogging.
+
+=== Q1196 ===
+1. Open sluice gate at high tide to let seawater in.  
+2. Close gate at low tide to prevent water from flowing back.  
+3. Use tidal cycles to naturally control water level.  
+4. Maintain gate mechanism to ensure reliable operation.
+
+=== Q1197 ===
+1. Tide gate that opens and closes with the tide.  
+2. Dike with a narrow opening to control water flow.  
+3. Mechanism to automatically open and close the gate.  
+4. Regular maintenance to ensure the gate functions properly.
+
+--- STATEMENTS OF THE SOURCE MECHANISM ---
+
+=== Q1198 ===
+A barrier allows controlled movement based on pressure differences. When pressure is applied on one side, it pushes through the barrier, while pressure on the other side resists, creating a natural, continuous flow without external power. This works because the barrier opens with force from one side and closes with force from the other.
+
+=== Q1199 ===
+A barrier allows controlled movement based on pressure differences. When pressure is applied on one side, it pushes through the barrier, while pressure on the other side resists, creating a natural, self-regulating system that works continuously with minimal maintenance.
+
+=== Q1200 ===
+A barrier allows controlled movement based on pressure differences. When pressure is applied on one side, it opens the barrier, letting fluid through. The force of the fluid itself drives the process, requiring no external power or mechanical parts. This natural mechanism works continuously and reliably over time.

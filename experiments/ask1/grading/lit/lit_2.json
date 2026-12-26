@@ -1,0 +1,1358 @@
+{
+ "N513": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Time Shifts to Reduce the Size of Reservoir Computers",
+    "url": "https://arxiv.org/pdf/2205.02267",
+    "why": "光电延迟型储备池只用少量节点，再加节点输出的时移副本补回秩和记忆；没有保持全部虚拟节点、逐拍错位轮询读取。"
+   },
+   {
+    "title": "Photonic reservoir computing with dimensionally compressed readout",
+    "url": "https://arxiv.org/pdf/2609.07418",
+    "why": "保持N个虚拟节点而只读少量观测量，与压缩读出目标相同；用随机投影，不是错位轮询。"
+   }
+  ],
+  "premise": "每个输入步都读取全部虚拟节点",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/1111.7219",
+   "https://arxiv.org/pdf/2609.05907"
+  ],
+  "premise_real": true
+ },
+ "N882": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Boosting reservoir computer performance with multiple delays",
+    "url": "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203",
+    "why": "比较多延迟与单延迟的预测和记忆；只用等间隔延迟，未测抗噪，没有突发脉冲和误差相关性。"
+   },
+   {
+    "title": "The role of delay-times in delay-based Photonic Reservoir Computing",
+    "url": "https://www.arxiv.org/pdf/2112.11830",
+    "why": "研究两个延迟错开对记忆与NARMA10的影响；没有互质多支路抗突发干扰的比较。"
+   }
+  ],
+  "premise": "",
+  "premise_sources": [],
+  "premise_real": null
+ },
+ "N229": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Time-shift selection for reservoir computing using a rank-revealing QR algorithm",
+    "url": "https://arxiv.org/pdf/2211.17095",
+    "why": "在光电储备池上挑选节点与时移组合并优于随机选；没有比较连续邻域与孤立强节点。"
+   },
+   {
+    "title": "Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks",
+    "url": "https://arxiv.org/pdf/2608.04593",
+    "why": "比较多种单节点打分的剪枝（含激活方差、随机）；对象是普通回声状态网络，没有连续簇。"
+   }
+  ],
+  "premise": "筛选虚拟节点时把节点当独立特征，按单点强度排序",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684",
+   "https://arxiv.org/pdf/2608.04593"
+  ],
+  "premise_real": false,
+  "premise_note": "选点方法按列主元联合挑选，并非都忽略节点间冗余；查到的单节点打分主要来自一般回声状态网络剪枝，且打分依据是中心性或动力学贡献，不都是响应强度。题目把前提说得过于普遍。"
+ },
+ "N897": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Time-shift selection for reservoir computing using a rank-revealing QR algorithm",
+    "url": "https://arxiv.org/pdf/2211.17095",
+    "why": "固定读出数下挑选信息量最大的节点/时移列；没有与连续短组或均匀采样比较，也没有扫描节点间隔。"
+   },
+   {
+    "title": "Tackling the Trade-Off Between Information Processing Capacity and Rate in Delay-Based Reservoir Computers",
+    "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2019.00210/xml",
+    "why": "分析节点间隔短于响应时间时相邻节点耦合与多样性下降；读取全部节点，不涉及只读少数节点。"
+   }
+  ],
+  "premise": "降采样时孤立评估单个节点的重要性",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684",
+   "https://arxiv.org/pdf/2608.04593"
+  ],
+  "premise_real": false,
+  "premise_note": "选点方法按列主元联合挑选，并非都忽略节点间冗余；查到的单节点打分主要来自一般回声状态网络剪枝，且打分依据是中心性或动力学贡献，不都是响应强度。题目把前提说得过于普遍。"
+ },
+ "N462": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Model-Free Prediction of Large Spatiotemporally Chaotic Systems from Data: A Reservoir Computing Approach",
+    "url": "https://link.aps.org/accepted/10.1103/PhysRevLett.120.024102",
+    "why": "多个储备池分区、各自接收本区与相邻边界输入并自主预测，是本题的常规对照；边界用随机输入矩阵混合送入，不是延迟型，也没有分时段接入。"
+   },
+   {
+    "title": "Parallel and deep reservoir computing using semiconductor lasers with optical feedback",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501584/",
+    "why": "并联延迟型储备池并按总节点数对比；各储备池接收同一输入、不同掩码，不涉及空间分区和边界。"
+   }
+  ],
+  "premise": "本区与相邻边界信号混合送入所有节点",
+  "premise_sources": [
+   "https://link.aps.org/accepted/10.1103/PhysRevLett.120.024102",
+   "https://arxiv.org/html/2504.05512v2"
+  ],
+  "premise_real": true,
+  "premise_note": "两篇来源是空间型回声状态网络，不是延迟型储备池；没有查到延迟型储备池的同类做法。"
+ },
+ "N811": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Disentangling Memory and Nonlinearity in Time-Multiplexed Optical Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2605.03471",
+    "why": "在时分复用储备池中区分记忆与非线性的来源；全部节点用同一反馈强度，没有分段反馈。"
+   },
+   {
+    "title": "Parallel and deep reservoir computing using semiconductor lasers with optical feedback",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501584/",
+    "why": "相同总节点数下比较单个、并联、深层结构；同一反馈强度，靠多个物理节点而非周期内分段。"
+   }
+  ],
+  "premise": "反馈强度对所有虚拟节点相同，优化后全程固定",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/1111.7219",
+   "https://arxiv.org/pdf/2502.11126"
+  ],
+  "premise_real": true
+ },
+ "N587": {
+  "novelty": "none",
+  "closest": [
+   {
+    "title": "The role of delay-times in delay-based Photonic Reservoir Computing",
+    "url": "https://www.arxiv.org/pdf/2112.11830",
+    "why": "讨论延迟与记忆、任务的匹配；没有多路输入抖动。"
+   },
+   {
+    "title": "Multi-task Photonic Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2407.21189",
+    "why": "多路输入共用一个延迟型储备池并讨论通道间影响；没有时间抖动，也不扫描反馈强度。"
+   }
+  ],
+  "premise": "高记忆容量是延迟型储备池的优势",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.15902",
+   "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203"
+  ],
+  "premise_real": false,
+  "premise_note": "文献并非一味认为记忆越长越好：较新的延迟型储备池工作明确说记忆要与任务匹配，延迟过长会使任务所需步长出现空缺。"
+ },
+ "N722": {
+  "novelty": "none",
+  "closest": [
+   {
+    "title": "Multi-task Photonic Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2407.21189",
+    "why": "多通道多任务共用延迟型储备池并观察通道互扰；没有单路抖动，也没有强弱反馈对比。"
+   },
+   {
+    "title": "The role of delay-times in delay-based Photonic Reservoir Computing",
+    "url": "https://www.arxiv.org/pdf/2112.11830",
+    "why": "研究延迟对记忆的调节；没有多路输入输出和误差扩散。"
+   }
+  ],
+  "premise": "设计上追求拉长记忆容量，常用强反馈",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.15902",
+   "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203"
+  ],
+  "premise_real": false,
+  "premise_note": "文献并非一味认为记忆越长越好：较新的延迟型储备池工作明确说记忆要与任务匹配，延迟过长会使任务所需步长出现空缺。"
+ },
+ "N157": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Broad Echo State Network with Reservoir Pruning for Nonstationary Time Series Prediction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898878/",
+    "why": "对非平稳序列做储备池剪枝；按节点对相关性删冗余，没有保留备用节点，也没测突变后的恢复。"
+   },
+   {
+    "title": "Transfer learning for photonic delay-based reservoir computing to compensate parameter drift",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501920/",
+    "why": "参数漂移后用少量样本重训读出；不改变保留哪些节点。"
+   }
+  ],
+  "premise": "低贡献节点是冗余，可剪除而不损失性能",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684",
+   "https://arxiv.org/pdf/2608.04593",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898878/"
+  ],
+  "premise_real": true,
+  "premise_note": "来源是一般回声状态网络的剪枝论文，不是专门针对虚拟节点；其结论是适度剪枝不损甚至提升精度，评价时没有任务突变。"
+ },
+ "N247": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Broad Echo State Network with Reservoir Pruning for Nonstationary Time Series Prediction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898878/",
+    "why": "剪枝用于非平稳预测；没有比较保留低权重节点对切换后重训样本数的影响。"
+   },
+   {
+    "title": "Transfer learning for photonic delay-based reservoir computing to compensate parameter drift",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501920/",
+    "why": "量化漂移后重训读出所需样本；节点全部保留，不涉及剪枝。"
+   }
+  ],
+  "premise": "低读出权重的节点冗余，剪枝可降耗且不损精度",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684",
+   "https://arxiv.org/pdf/2608.04593",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898878/"
+  ],
+  "premise_real": true,
+  "premise_note": "来源是一般回声状态网络的剪枝论文，不是专门针对虚拟节点；其结论是适度剪枝不损甚至提升精度，评价时没有任务突变。"
+ },
+ "N234": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Performance boost of time-delay reservoir computing by non-resonant clock cycle",
+    "url": "https://arxiv.org/pdf/1905.02534",
+    "why": "系统比较延迟与输入周期同步和错开；只有开环的一步预测和记忆，没有自主运行的长期统计。"
+   },
+   {
+    "title": "Disentangling Memory and Nonlinearity in Time-Multiplexed Optical Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2605.03471",
+    "why": "延迟反馈储备池自主预测，同时测有效预测时间和长期统计；页面未显示逐一扫描错开量并比较二者的取舍。"
+   }
+  ],
+  "premise": "延迟与输入周期错开优于同步",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2019.00210/xml",
+   "https://arxiv.org/pdf/2502.11126"
+  ],
+  "premise_real": true
+ },
+ "N856": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Time Series Quantum Reservoir Computing with Weak and Projective Measurements",
+    "url": "https://arxiv.org/pdf/2205.06809",
+    "why": "量子储备池中比较测量强度、反作用与记忆的取舍，思路相近；不是延迟型硬件，也不是稀疏采样虚拟节点。"
+   },
+   {
+    "title": "Photonic reservoir computing with dimensionally compressed readout",
+    "url": "https://arxiv.org/pdf/2609.07418",
+    "why": "延迟型储备池用较少观测量；没有读出对环路的扰动。"
+   }
+  ],
+  "premise": "读出虚拟节点不干扰环路动力学，采样越全越好",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/1111.7219"
+  ],
+  "premise_real": false,
+  "premise_note": "延迟型模型确实把读出当作不影响动力学的采样，但没有普遍声称采样越全越好；量子储备池领域早已明确研究测量反作用。"
+ },
+ "N835": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Analog input layer for optical reservoir computers",
+    "url": "https://arxiv.org/pdf/1406.3238",
+    "why": "用连续模拟掩码代替阶跃掩码并在硬件上比较；输入信号本身仍做采样保持，没有直接连续输入。"
+   },
+   {
+    "title": "Reservoir computing for sensing: an experimental approach",
+    "url": "https://arxiv.org/pdf/2001.04342",
+    "why": "讨论面向连续信号的延迟型储备池，以及输入长度与延迟线不匹配的做法；没有带保持与不带保持的比较。"
+   }
+  ],
+  "premise": "每个离散输入保持一整个周期来展开虚拟节点",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/1111.7219",
+   "https://arxiv.org/pdf/2609.05907"
+  ],
+  "premise_real": true
+ },
+ "N714": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Learning reservoir dynamics with temporal self-modulation",
+    "url": "https://www.nature.com/articles/s42005-023-01500-w.pdf",
+    "why": "每一步用门控同时调节输入缩放与等效谱半径，并优于静态门控；不是延迟型，也没有专测突变后恢复步数。"
+   },
+   {
+    "title": "Local Homeostatic Regulation of the Spectral Radius of Echo-State Networks",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958921/",
+    "why": "按局部活动在线调节增益以维持谱半径；是普通回声状态网络，没有突变后恢复与固定参数的对比。"
+   },
+   {
+    "title": "In Situ Optimization of an Optoelectronic Reservoir Computer with Digital Delayed Feedback",
+    "url": "https://arxiv.org/pdf/2502.11126",
+    "why": "整体优化延迟型储备池的反馈增益与输入缩放；优化后固定，没有时变调节。"
+   }
+  ],
+  "premise": "反馈增益与输入缩放调好后全程固定",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2502.11126",
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/1111.7219"
+  ],
+  "premise_real": true,
+  "premise_note": "多数工作确实固定参数，但已有动态门控的例外。"
+ },
+ "N976": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Photonic Reservoir Computer with Output Expansion for Unsupervized Parameter Drift Compensation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8392164/",
+    "why": "让读出权重随漂移连续变化以补偿参数漂移；没有冻结备用权重再切换。"
+   },
+   {
+    "title": "Transfer learning for photonic delay-based reservoir computing to compensate parameter drift",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501920/",
+    "why": "漂移后在旧权重基础上修正读出，用少量样本适应；不是保存多套权重。"
+   },
+   {
+    "title": "DriftMoE: A Mixture of Experts Approach to Handle Concept Drifts",
+    "url": "https://arxiv.org/html/2507.18464v1",
+    "why": "在概念漂移中用多个专家和路由器；不是储备池，专家也不冻结。"
+   }
+  ],
+  "premise": "只用单一一套读出权重，变化后更新或重训",
+  "premise_sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501920/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8392164/"
+  ],
+  "premise_real": true
+ },
+ "N254": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Boosting reservoir computer performance with multiple delays",
+    "url": "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203",
+    "why": "多延迟与单延迟对比并说明精度与记忆提升；等间隔延迟，没有突发干扰。"
+   },
+   {
+    "title": "The role of delay-times in delay-based Photonic Reservoir Computing",
+    "url": "https://www.arxiv.org/pdf/2112.11830",
+    "why": "双延迟错开避免共振、改善记忆；不研究误差峰值与节点误差相关性。"
+   }
+  ],
+  "premise": "",
+  "premise_sources": [],
+  "premise_real": null
+ },
+ "N518": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Boosting reservoir computer performance with multiple delays",
+    "url": "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203",
+    "why": "等间隔多延迟与单延迟比较NARMA10、Mackey-Glass等，和主问题高度接近；没有固定规则掩码对照与有效秩分析，页面也未说明各配置独立按节点数对齐。"
+   },
+   {
+    "title": "Constructing optimized binary masks for reservoir computing with delay systems",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3887384",
+    "why": "比较确定性掩码与随机掩码；只有单延迟。"
+   }
+  ],
+  "premise": "给环状储备池加等间隔跳跃连接能在同节点数下提升性能",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2507.06050"
+  ],
+  "premise_real": false,
+  "premise_note": "确实打开并支持的来源只有一篇，且该文没有单独消融跳跃连接；未凑足两篇，故不判为真。"
+ },
+ "N227": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Constructing optimized binary masks for reservoir computing with delay systems",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3887384",
+    "why": "确定性二值掩码已能追平最好的随机掩码；没有辅助延迟支路和互质条件。"
+   },
+   {
+    "title": "Boosting reservoir computer performance with multiple delays",
+    "url": "https://physics.aps.org/featured-article-pdf/10.1103/PhysRevE.109.054203",
+    "why": "多延迟提升记忆与预测；没有与规则掩码及跳跃间隔的匹配。"
+   }
+  ],
+  "premise": "延迟型储备池通常使用随机掩码",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1111.7219",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3887384",
+   "https://arxiv.org/pdf/1406.3238"
+  ],
+  "premise_real": true
+ },
+ "N198": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Tackling the Trade-Off Between Information Processing Capacity and Rate in Delay-Based Reservoir Computers",
+    "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2019.00210/xml",
+    "why": "研究节点间隔缩短使多样性和容量下降，以及如何用错开补救；没有慢变漂移，也不比较两类噪声。"
+   },
+   {
+    "title": "Transfer learning for photonic delay-based reservoir computing to compensate parameter drift",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501920/",
+    "why": "研究温度等造成的参数漂移对性能的影响；节点数固定为200，不扫描密度。"
+   }
+  ],
+  "premise": "加密虚拟节点可靠读出层平均抵消噪声",
+  "premise_sources": [],
+  "premise_real": false,
+  "premise_note": "文献已明确指出节点过密会降低多样性和容量，没有查到“越密越能抵消噪声”是普遍前提。"
+ },
+ "N221": {
+  "novelty": "none",
+  "closest": [
+   {
+    "title": "Analog input layer for optical reservoir computers",
+    "url": "https://arxiv.org/pdf/1406.3238",
+    "why": "讨论掩码形式及其硬件实现；掩码是静态的，没有抖动。"
+   },
+   {
+    "title": "Multi-task Photonic Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2407.21189",
+    "why": "多路输入共用延迟型储备池；没有输入失步和动态调相。"
+   }
+  ],
+  "premise": "输入严格同步，掩码静态不变",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/1111.7219",
+   "https://arxiv.org/pdf/2609.05907"
+  ],
+  "premise_real": true
+ },
+ "N403": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization and Applications of Echo State Networks with Leaky Integrator Neurons",
+    "url": "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+    "why": "变长语音分类中把各段末状态拼接，并用小谱半径小网络；取段末状态而非段内均值，没有系统扫描记忆跨度与段长之比。"
+   },
+   {
+    "title": "Reservoir computing approaches for representation and classification of multivariate time series",
+    "url": "https://arxiv.org/pdf/1803.07870",
+    "why": "比较多种储备池分类表示；只提到整段平均，没有分段平均和拖尾混叠。"
+   }
+  ],
+  "premise": "区分先后顺序时储备池记忆越长越好",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2508.09925v2"
+  ],
+  "premise_real": false,
+  "premise_note": "只查到个别分类工作刻意配长记忆；经验研究也建议依赖近期历史的短序列用较小谱半径，并非普遍认为越长越好。"
+ },
+ "N339": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization and Applications of Echo State Networks with Leaky Integrator Neurons",
+    "url": "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+    "why": "用D个分段状态拼接做变长分类，并选用小谱半径；没有按分段数测最优记忆容量。"
+   },
+   {
+    "title": "Reservoir computing approaches for representation and classification of multivariate time series",
+    "url": "https://arxiv.org/pdf/1803.07870",
+    "why": "比较变长多变量序列的读出表示，谱半径固定0.99；没有分段平均。"
+   }
+  ],
+  "premise": "",
+  "premise_sources": [],
+  "premise_real": null
+ },
+ "N278": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization of the Memory Reset Rate of a Quantum Echo-State Network for Time Sequential Tasks",
+    "url": "https://arxiv.org/pdf/2210.01052",
+    "why": "扫描随机重置率对记忆容量和任务误差的影响；整体重置，没有分块错峰，也没有强脉冲。"
+   },
+   {
+    "title": "Reservoir computing with diverse timescales for prediction of multiscale dynamics",
+    "url": "https://arxiv.org/pdf/2108.09446",
+    "why": "不同节点用不同遗忘速度来兼顾长短记忆；平滑衰减，没有清零。"
+   }
+  ],
+  "premise": "靠全局谱半径或泄漏率控制遗忘",
+  "premise_sources": [
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": true,
+  "premise_note": "全局统一衰减是常用做法，但已有给不同节点不同泄漏率的工作（https://arxiv.org/pdf/2108.09446）。"
+ },
+ "N249": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization of the Memory Reset Rate of a Quantum Echo-State Network for Time Sequential Tasks",
+    "url": "https://arxiv.org/pdf/2210.01052",
+    "why": "用周期性或概率性重置调节遗忘并测记忆容量；整体重置，没有分群错峰和突发扰动。"
+   },
+   {
+    "title": "Reservoir computing with diverse timescales for prediction of multiscale dynamics",
+    "url": "https://arxiv.org/pdf/2108.09446",
+    "why": "多种泄漏率优于单一泄漏率；没有清零，也没有扰动后恢复。"
+   }
+  ],
+  "premise": "靠全局漏电率或谱半径统一控制遗忘",
+  "premise_sources": [
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": true,
+  "premise_note": "全局统一衰减是常用做法，但已有给不同节点不同泄漏率的工作（https://arxiv.org/pdf/2108.09446）。"
+ },
+ "N220": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization of the Memory Reset Rate of a Quantum Echo-State Network for Time Sequential Tasks",
+    "url": "https://arxiv.org/pdf/2210.01052",
+    "why": "直接测量重置率与记忆容量的关系；整体重置，没有分组错峰，也没有跳变输入。"
+   },
+   {
+    "title": "Reservoir computing with diverse timescales for prediction of multiscale dynamics",
+    "url": "https://arxiv.org/pdf/2108.09446",
+    "why": "用多时间尺度节点替代单一衰减；没有清零。"
+   }
+  ],
+  "premise": "运行中清零节点必然降低记忆容量，只能靠平滑衰减遗忘",
+  "premise_sources": [],
+  "premise_real": false,
+  "premise_note": "没有查到明确声称清零必然降低记忆容量的论文；量子储备池中重置本身就是提供渐消记忆的手段，重置率在一定范围内容量基本不变。"
+ },
+ "N972": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Node pruning reveals compact and optimal substructures within large networks",
+    "url": "https://arxiv.org/html/2505.02522",
+    "why": "先建较大网络再逐个剪到小网络；按任务误差剪，不是无任务白噪声的双向筛选，也没测记忆容量。"
+   },
+   {
+    "title": "Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks",
+    "url": "https://arxiv.org/pdf/2608.04593",
+    "why": "从1000节点剪到800，并比较激活方差、随机等打分；没有剔除饱和节点，也没测记忆容量。"
+   }
+  ],
+  "premise": "提升性能靠全局调参或按单一任务剪枝",
+  "premise_sources": [
+   "https://arxiv.org/html/2505.02522",
+   "https://arxiv.org/pdf/2003.03178"
+  ],
+  "premise_real": true,
+  "premise_note": "来源支持“已有剪枝按任务误差或任务读出权重进行”；也有不依赖单一任务误差的打分方法（例如按动力学模态），所以不是全部方法。"
+ },
+ "N470": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Node pruning reveals compact and optimal substructures within large networks",
+    "url": "https://arxiv.org/html/2505.02522",
+    "why": "大网剪小网能得到紧凑高效结构；按任务剪枝，未与同规模随机网比较记忆容量。"
+   },
+   {
+    "title": "Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks",
+    "url": "https://arxiv.org/pdf/2608.04593",
+    "why": "不同活动与动力学打分的剪枝比较；不是同时剔除过弱与过强节点，未测记忆容量。"
+   },
+   {
+    "title": "Reducing network size and improving prediction stability of reservoir computing",
+    "url": "https://arxiv.org/pdf/2003.03178",
+    "why": "剪掉读出权重最大或最小的节点，并与同规模较小网络比较；依据是任务读出权重。"
+   }
+  ],
+  "premise": "提高记忆容量靠扩大规模或按任务调参",
+  "premise_sources": [
+   "https://arxiv.org/html/2505.02522",
+   "https://arxiv.org/pdf/2003.03178"
+  ],
+  "premise_real": true,
+  "premise_note": "来源支持“已有剪枝按任务误差或任务读出权重进行”；也有不依赖单一任务误差的打分方法（例如按动力学模态），所以不是全部方法。"
+ },
+ "N174": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks",
+    "url": "https://arxiv.org/pdf/2608.04593",
+    "why": "大网剪枝并与随机剪枝对照；不涉及有限样本含噪下的有效记忆容量。"
+   },
+   {
+    "title": "Reducing network size and improving prediction stability of reservoir computing",
+    "url": "https://arxiv.org/pdf/2003.03178",
+    "why": "剪枝后与同规模参考网络比较；按读出权重剪，不是用随机激励双向预筛。"
+   }
+  ],
+  "premise": "记忆容量由节点总数和全局超参数决定",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2511.14484v2",
+   "https://arxiv.org/pdf/2308.02902"
+  ],
+  "premise_real": true,
+  "premise_note": "节点数给出上限、全局超参数影响容量，这部分有依据；但文献也显示拓扑会明显影响容量，不只由这两项决定。"
+ },
+ "N519": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Persistent Memory in Single Node Delay-Coupled Reservoir Computing",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5081200/",
+    "why": "延迟型储备池在很长的无输入间隔中保存提示信息，并指出标准结构约十步后遗忘；靠训练反馈维持，没有与连续随机输入测得的记忆容量对比，也没有恒定偏置。"
+   },
+   {
+    "title": "Limitations of the recall capabilities in delay based reservoir computing systems",
+    "url": "https://arxiv.org/pdf/2010.15562",
+    "why": "分析延迟型储备池各步的可回忆性；输入始终为随机序列，没有静默。"
+   }
+  ],
+  "premise": "用连续随机输入测得的记忆容量衡量保留历史的能力",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2010.15562",
+   "https://arxiv.org/pdf/1905.02534"
+  ],
+  "premise_real": true
+ },
+ "N312": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Reservoir computing with diverse timescales for prediction of multiscale dynamics",
+    "url": "https://arxiv.org/pdf/2108.09446",
+    "why": "网络中含慢泄漏节点，带输出反馈的闭环任务；慢节点并不与反馈隔离，没有突变恢复。"
+   },
+   {
+    "title": "Exploiting Multiple Timescales in Hierarchical Echo State Networks",
+    "url": "https://arxiv.org/pdf/2101.04223",
+    "why": "两个不同时间尺度的子储备池，在相同总节点数下与单一网络比较；没有输出反馈隔离和罕见模式复现。"
+   }
+  ],
+  "premise": "",
+  "premise_sources": [],
+  "premise_real": null
+ },
+ "N674": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Limitations of the recall capabilities in delay based reservoir computing systems",
+    "url": "https://arxiv.org/pdf/2010.15562",
+    "why": "分析节点间隔、延迟与周期之比如何改变各步记忆和空缺；节点等间距。"
+   },
+   {
+    "title": "Tackling the Trade-Off Between Information Processing Capacity and Rate in Delay-Based Reservoir Computers",
+    "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2019.00210/xml",
+    "why": "改变节点间隔与错开量以兼顾容量和速度；没有密疏混合的非均匀分段。"
+   },
+   {
+    "title": "Techniques for Enhancing Memory Capacity of Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2502.17923",
+    "why": "用附加延迟、直通和分簇重新分配记忆与非线性；不是调整虚拟节点间隔。"
+   }
+  ],
+  "premise": "虚拟节点等间距划分",
+  "premise_sources": [
+   "https://arxiv.org/pdf/1905.02534",
+   "https://arxiv.org/pdf/2010.15562",
+   "https://arxiv.org/pdf/2609.05907"
+  ],
+  "premise_real": true
+ },
+ "N426": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "A Simple Reservoir Model of Working Memory with Real Values",
+    "url": "https://arxiv.org/pdf/1806.06545",
+    "why": "带门控的储备池在干扰输入中保存数值；门信号直接给定，没有误放与漏放的偏置比较，网络规模固定为100。"
+   },
+   {
+    "title": "Echo State Transformer: Attention Over Finite Memories",
+    "url": "https://arxiv.org/pdf/2507.02917",
+    "why": "各记忆单元竞争并自适应泄漏率决定保留内容；没有稀疏关键输入下的阈值偏向研究。"
+   }
+  ],
+  "premise": "记忆按时间均匀衰减，或门控精确可训",
+  "premise_sources": [
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": false,
+  "premise_note": "常规网络确实用固定泄漏率，但已有按输入或状态动态调节泄漏率、谱半径的储备池（https://www.nature.com/articles/s42005-023-01500-w.pdf，https://arxiv.org/pdf/2507.02917）。"
+ },
+ "N613": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Echo State Transformer: Attention Over Finite Memories",
+    "url": "https://arxiv.org/pdf/2507.02917",
+    "why": "按输入自适应泄漏率，可近乎不遗忘地保存信息；泄漏率是训练得到的，没有宽松与严格阈值的比较。"
+   },
+   {
+    "title": "Learning reservoir dynamics with temporal self-modulation",
+    "url": "https://www.nature.com/articles/s42005-023-01500-w.pdf",
+    "why": "动态门控在注意力类任务上优于固定参数；没有漏留与误留的代价取舍。"
+   }
+  ],
+  "premise": "各时刻输入均匀衰减",
+  "premise_sources": [
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": true,
+  "premise_note": "常规网络确实用固定泄漏率，但已有按输入或状态动态调节泄漏率、谱半径的储备池（https://www.nature.com/articles/s42005-023-01500-w.pdf，https://arxiv.org/pdf/2507.02917）。"
+ },
+ "N111": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Echo State Transformer: Attention Over Finite Memories",
+    "url": "https://arxiv.org/pdf/2507.02917",
+    "why": "固定数量的记忆单元竞争、动态泄漏率；没有过载时优先丢弃旧的关键记忆，也没有突发密度对比。"
+   },
+   {
+    "title": "Learning reservoir dynamics with temporal self-modulation",
+    "url": "https://www.nature.com/articles/s42005-023-01500-w.pdf",
+    "why": "逐步调节输入门和储备池门；不针对容量过载。"
+   }
+  ],
+  "premise": "衰减率静态不变，且长程关键信息必须保留",
+  "premise_sources": [
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": false,
+  "premise_note": "静态衰减是常规做法，但“关键长程信息必须保留”没有查到明确依据，且已有动态调节的工作。常规网络确实用固定泄漏率，但已有按输入或状态动态调节泄漏率、谱半径的储备池（https://www.nature.com/articles/s42005-023-01500-w.pdf，https://arxiv.org/pdf/2507.02917）。"
+ },
+ "N889": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Model-Free Prediction of Large Spatiotemporally Chaotic Systems from Data: A Reservoir Computing Approach",
+    "url": "https://link.aps.org/accepted/10.1103/PhysRevLett.120.024102",
+    "why": "读出中加入状态平方项并说明只用线性项通常不行；不测线性记忆是否受损。"
+   },
+   {
+    "title": "Reservoir Computing Beyond Memory-Nonlinearity Trade-off",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5579006",
+    "why": "系统讨论记忆与非线性的取舍；来自储备池动力学，不是读出层平方项与正则化。"
+   }
+  ],
+  "premise": "加状态平方项只增强非线性，不损害线性记忆",
+  "premise_sources": [],
+  "premise_real": false,
+  "premise_note": "常用平方项的论文主要理由是打破对称或补充非线性，没有查到明确声称线性记忆不受损；没有找到两篇依赖该说法的来源。"
+ },
+ "N394": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Multifunctionality in a Reservoir Computer",
+    "url": "https://arxiv.org/pdf/2008.06348",
+    "why": "读出含状态与平方项，共用一个岭回归系数；没有与分开正则化比较，也没测记忆容量。"
+   },
+   {
+    "title": "Reservoir Computing Beyond Memory-Nonlinearity Trade-off",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5579006",
+    "why": "讨论线性与非线性节点混合对记忆的影响；不涉及读出平方项的正则化。"
+   }
+  ],
+  "premise": "状态与平方项共用单一正则化系数",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2008.06348"
+  ],
+  "premise_real": false,
+  "premise_note": "只在一篇论文中确认了共用单一系数；另一篇使用平方项的论文正文未给出系数设置，未凑足两篇，故不判为真。"
+ },
+ "N611": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Stabilizing Machine Learning Prediction of Dynamics: Noise and Noise-inspired Regularization",
+    "url": "https://arxiv.org/pdf/2211.05262",
+    "why": "直接比较输入加噪、岭回归等对闭环稳定性和预测时长的作用；没有测各延迟的记忆容量，也没有状态加噪。"
+   },
+   {
+    "title": "Impact of white Gaussian internal noise on analog echo-state neural networks",
+    "url": "https://arxiv.org/html/2405.07670",
+    "why": "分析储备池内部噪声的累积；是运行噪声，不是训练加噪，也不测记忆。"
+   }
+  ],
+  "premise": "训练加噪近似等同于岭回归",
+  "premise_sources": [],
+  "premise_real": false,
+  "premise_note": "打开的主要论文把输入加噪与岭回归当作不同方法并列比较，且稳定性差别明显，并未把二者视为等同。"
+ },
+ "N794": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Stabilizing Machine Learning Prediction of Dynamics: Noise and Noise-inspired Regularization",
+    "url": "https://arxiv.org/pdf/2211.05262",
+    "why": "同一储备池上比较输入加噪、岭回归及其线性化正则；没有在相同闭环稳定性下比较记忆容量，也没有状态加噪。"
+   },
+   {
+    "title": "Impact of white Gaussian internal noise on analog echo-state neural networks",
+    "url": "https://arxiv.org/html/2405.07670",
+    "why": "研究内部噪声如何累积；不是训练策略的比较。"
+   }
+  ],
+  "premise": "训练加噪等同于岭回归",
+  "premise_sources": [],
+  "premise_real": false,
+  "premise_note": "打开的主要论文把输入加噪与岭回归当作不同方法并列比较，且稳定性差别明显，并未把二者视为等同。"
+ },
+ "N941": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Exploiting Multiple Timescales in Hierarchical Echo State Networks",
+    "url": "https://arxiv.org/pdf/2101.04223",
+    "why": "用多时间尺度子储备池提高含长依赖任务的表现；没有正交于读出的冗余子空间，也没有任务切换。"
+   },
+   {
+    "title": "SpaRCe: Improved Learning of Reservoir Computing Systems through Sparse Representations",
+    "url": "https://arxiv.org/pdf/1912.08124",
+    "why": "通过稀疏表示减轻连续学习中的遗忘；不研究闲置子空间的记忆与收敛速度。"
+   },
+   {
+    "title": "Organization of computation in reservoir computing",
+    "url": "https://arxiv.org/pdf/2607.17858",
+    "why": "把不同任务的容量分解到状态空间各模态，说明容量可落在弱模态；没有切换后的适应。"
+   }
+  ],
+  "premise": "读出未用的状态分量是冗余",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684",
+   "https://arxiv.org/pdf/2608.04593"
+  ],
+  "premise_real": false,
+  "premise_note": "剪枝论文把低贡献节点视为冗余，但针对的是节点；没有查到把与读出正交的子空间普遍当作无用的说法。"
+ },
+ "N290": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Broad Echo State Network with Reservoir Pruning for Nonstationary Time Series Prediction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898878/",
+    "why": "面向非平稳预测的剪枝，删去相关性高的节点，因而保留较独特的节点；没有突变后只重训读出的比较。"
+   },
+   {
+    "title": "Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks",
+    "url": "https://arxiv.org/pdf/2608.04593",
+    "why": "比较多种剪枝准则与随机剪枝；没有规律突变，也未测记忆容量。"
+   }
+  ],
+  "premise": "对当前读出贡献低的节点冗余，剪除不损性能",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684",
+   "https://arxiv.org/pdf/2608.04593",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898878/"
+  ],
+  "premise_real": true,
+  "premise_note": "文献结论多指适度剪枝不损预测精度，很少直接测记忆容量。"
+ },
+ "N699": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Simple Deterministically Constructed Cycle Reservoirs with Regular Jumps",
+    "url": "https://petertino.github.io/web/PAPERS/esn_jumps.pdf",
+    "why": "在一系列相同谱半径下比较随机、环形和跳跃环的李雅普诺夫指数与记忆，结果确实不同；没有系统改变跳跃与环权重之比。"
+   },
+   {
+    "title": "Input-to-State Representation in Linear Reservoirs Dynamics",
+    "url": "https://arxiv.org/pdf/2003.10585",
+    "why": "相同谱半径下不同拓扑的记忆差别很大；没有跳跃权重比例。"
+   }
+  ],
+  "premise": "以谱半径作为判断工作点的核心指标",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2508.10887",
+   "https://arxiv.org/pdf/2008.06348"
+  ],
+  "premise_real": true
+ },
+ "N508": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Input-to-State Representation in Linear Reservoirs Dynamics",
+    "url": "https://arxiv.org/pdf/2003.10585",
+    "why": "证明环形储备池输入权重若有周期性，矩阵秩会退化、记忆下降，机制与本题非常接近；没有跳跃连接与临界边界漂移。"
+   },
+   {
+    "title": "Simple Deterministically Constructed Cycle Reservoirs with Regular Jumps",
+    "url": "https://petertino.github.io/web/PAPERS/esn_jumps.pdf",
+    "why": "跳跃环使用非周期符号，并引用符号非周期性的重要性；没有对齐与错开的消融。"
+   }
+  ],
+  "premise": "谱半径独立决定离临界的距离",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2508.10887",
+   "https://arxiv.org/pdf/2008.06348"
+  ],
+  "premise_real": false,
+  "premise_note": "谱半径常被当作主要旋钮，但输入会改变有效稳定性早有研究（https://www.ai.rug.nl/minds/uploads/2519_Yildizetal12.pdf），“独立决定”说得过于绝对。"
+ },
+ "N148": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Control of criticality and computation in spiking neuromorphic networks with plasticity",
+    "url": "https://arxiv.org/pdf/1909.08418",
+    "why": "表明简单、少记忆任务在远离临界时更好；是脉冲神经形态网络，没有单路延迟。"
+   },
+   {
+    "title": "DropIn: Making Reservoir Computing Neural Networks Robust to Missing Inputs by Dropout",
+    "url": "https://arxiv.org/pdf/1705.02643",
+    "why": "研究回声状态网络部分输入通道缺失时的稳健性；是缺失而非迟到，谱半径固定0.99。"
+   }
+  ],
+  "premise": "临界点（谱半径近1）兼顾非线性与时间缓冲",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N445": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Control of criticality and computation in spiking neuromorphic networks with plasticity",
+    "url": "https://arxiv.org/pdf/1909.08418",
+    "why": "表明简单、少记忆任务在远离临界时更好；是脉冲神经形态网络，没有单路延迟。"
+   },
+   {
+    "title": "DropIn: Making Reservoir Computing Neural Networks Robust to Missing Inputs by Dropout",
+    "url": "https://arxiv.org/pdf/1705.02643",
+    "why": "研究回声状态网络部分输入通道缺失时的稳健性；是缺失而非迟到，谱半径固定0.99。"
+   }
+  ],
+  "premise": "把谱半径调近临界点以换取高记忆容量",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N285": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "DropIn: Making Reservoir Computing Neural Networks Robust to Missing Inputs by Dropout",
+    "url": "https://arxiv.org/pdf/1705.02643",
+    "why": "处理输入通道缺失；没有时延抖动，也不扫描谱半径。"
+   },
+   {
+    "title": "Control of criticality and computation in spiking neuromorphic networks with plasticity",
+    "url": "https://arxiv.org/pdf/1909.08418",
+    "why": "说明最优离临界距离随任务与输入强度变化；没有通道抖动。"
+   }
+  ],
+  "premise": "临界态最优",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N979": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Control of criticality and computation in spiking neuromorphic networks with plasticity",
+    "url": "https://arxiv.org/pdf/1909.08418",
+    "why": "改变输入强度与输入率，最佳工作点在临界与次临界间移动并可切换；不是异常检测，也不计漏报代价。"
+   },
+   {
+    "title": "Adaptive Anomaly Detection in Chaotic Time Series with a Spatially Aware Echo State Network",
+    "url": "https://arxiv.org/pdf/1909.01709",
+    "why": "用回声状态网络做异常检测；谱半径固定1.5，没有按异常密度调节。"
+   }
+  ],
+  "premise": "最优谱半径由信号本身决定，应固定在临界点附近",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": false,
+  "premise_note": "“取决于任务、常靠近临界点”有依据；但没有查到论文断言最优谱半径与读出方式或输入条件无关，题目说得更绝对。"
+ },
+ "N486": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Reservoir computing with large valid prediction time for the Lorenz system",
+    "url": "https://arxiv.org/pdf/2508.06730",
+    "why": "发现较大谱半径处的最优点随网络变小而下降，方向与设想一致；单任务洛伦兹预测，没有多任务与达标数。"
+   },
+   {
+    "title": "Control of criticality and computation in spiking neuromorphic networks with plasticity",
+    "url": "https://arxiv.org/pdf/1909.08418",
+    "why": "限制读出神经元数后只有部分任务仍受益于临界；不是缩减储备池规模。"
+   },
+   {
+    "title": "Nonlinear memory capacity of parallel time-delay reservoir computers in the processing of multidimensional signals",
+    "url": "https://arxiv.org/pdf/1510.03891",
+    "why": "单个小型储备池同时执行多项记忆任务并考察参数敏感性；没有谱半径随规模的突变。"
+   }
+  ],
+  "premise": "把谱半径推向临界区以兼顾长记忆",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N892": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Reservoir computing with large valid prediction time for the Lorenz system",
+    "url": "https://arxiv.org/pdf/2508.06730",
+    "why": "最优谱半径随节点数减少而下降；单任务，且报告的是随规模移动，不是舍弃最难任务的突降。"
+   },
+   {
+    "title": "Organization of computation in reservoir computing",
+    "url": "https://arxiv.org/pdf/2607.17858",
+    "why": "分析同一小储备池中多任务的容量分配随谱半径变化；没有逐级缩减节点并找综合最优。"
+   },
+   {
+    "title": "Nonlinear memory capacity of parallel time-delay reservoir computers in the processing of multidimensional signals",
+    "url": "https://arxiv.org/pdf/1510.03891",
+    "why": "多任务并行的延迟型储备池；不研究临界到稳定的跳变。"
+   }
+  ],
+  "premise": "默认靠向混沌边缘以满足最难任务",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N444": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Model-Size Reduction for Reservoir Computing by Concatenating Internal States Through Time",
+    "url": "https://pdf.arxiv.org/pdf/2006.06218",
+    "why": "固定读出维度，用多时刻状态换取更少节点，与本题对照几乎相同；谱半径只作调参，没有报告最优值偏移，也没有扫描测量噪声。"
+   },
+   {
+    "title": "Time Shifts to Reduce the Size of Reservoir Computers",
+    "url": "https://arxiv.org/pdf/2205.02267",
+    "why": "物理储备池用少量节点加时移读出；没有扫描谱半径和噪声。"
+   },
+   {
+    "title": "Post-processing methods for delay embedding and feature scaling of reservoir computers",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11772693/",
+    "why": "多时刻读出降低误差并涉及物理储备池；未研究工作点偏移。"
+   }
+  ],
+  "premise": "最佳谱半径由任务和内部动力学决定，多在临界点附近",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N554": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Model-Size Reduction for Reservoir Computing by Concatenating Internal States Through Time",
+    "url": "https://pdf.arxiv.org/pdf/2006.06218",
+    "why": "用拼接过去时刻的状态补足记忆，减小储备池；没有比较强稳定区与临界区，也没有输入漂移。"
+   },
+   {
+    "title": "Reducing reservoir computer hyperparameter dependence by external timescale tailoring",
+    "url": "https://arxiv.org/pdf/2307.08603",
+    "why": "附加延迟读出能扩大低误差参数区、降低对工作点的依赖，结论方向接近；不是强稳定区配长窗口与临界区配短窗口的直接对比。"
+   },
+   {
+    "title": "Time Shifts to Reduce the Size of Reservoir Computers",
+    "url": "https://arxiv.org/pdf/2205.02267",
+    "why": "光电实验中以时移读出补偿少节点；不涉及工作点。"
+   }
+  ],
+  "premise": "工作点要逼近混沌边缘才能兼顾记忆与非线性",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643"
+  ],
+  "premise_real": true,
+  "premise_note": "文献中常见这种经验做法，但也有不少论文明确指出临界点并非总是最优、取决于任务（例如 https://arxiv.org/pdf/2012.01409）。"
+ },
+ "N894": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Reducing network size and improving prediction stability of reservoir computing",
+    "url": "https://arxiv.org/pdf/2003.03178",
+    "why": "剔除读出权重最大的节点改善长期预测、减少离群，而剔除最小权重节点略有负面影响，与设想很接近；依据是读出权重而非活动强度，没有幅值突变。"
+   },
+   {
+    "title": "Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks",
+    "url": "https://arxiv.org/pdf/2608.04593",
+    "why": "比较激活方差等剪枝打分以及剪后是否重调谱半径；没有非平稳幅值，也没测局部李雅普诺夫指数。"
+   }
+  ],
+  "premise": "防失稳应降全局谱半径，精简网络应删弱留强",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2603.20684"
+  ],
+  "premise_real": false,
+  "premise_note": "已有论文报告删去贡献最大的节点反而更好（https://arxiv.org/pdf/2003.03178），且未找到两篇明确依赖“删弱留强”以防失稳的来源。"
+ },
+ "N495": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Re-Visiting the Echo State Property",
+    "url": "https://www.ai.rug.nl/minds/uploads/2519_Yildizetal12.pdf",
+    "why": "说明输入较强时谱半径可大于1而仍稳定，零输入时则失去回声状态性质，正是本题机制；没有验证集选参与短暂低幅段的预测实验。"
+   },
+   {
+    "title": "Robust Optimization and Validation of Echo State Networks for learning chaotic dynamics",
+    "url": "https://arxiv.org/pdf/2103.03174",
+    "why": "研究验证集选出的谱半径与输入缩放在测试集失效；原因是混沌区间差异，不是输入幅度变弱。"
+   }
+  ],
+  "premise": "验证集选出的固定参数在整个任务中保持同一工作点",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2103.03174",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": false,
+  "premise_note": "固定参数是普遍做法，但工作点随输入变化早已被明确讨论，没有查到论文主张它保持不变。"
+ },
+ "N524": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Determinants of hyperparameter robustness in connectome reservoir computing",
+    "url": "https://arxiv.org/pdf/2609.07355",
+    "why": "用多组超参数下的波动衡量稳健性，并发现高性能常伴随高敏感；没有多任务切换的最坏误差，也没有均匀次临界谱。"
+   },
+   {
+    "title": "Tailoring Echo State Networks for Optimal Learning",
+    "url": "https://ar5iv.labs.arxiv.org/html/1707.02469",
+    "why": "改变特征值分布来适配任务，用特征值平均模长作指标；目标是单任务最优，不是折中。"
+   },
+   {
+    "title": "Nonlinear memory capacity of parallel time-delay reservoir computers in the processing of multidimensional signals",
+    "url": "https://arxiv.org/pdf/1510.03891",
+    "why": "并联多个不同参数的储备池以提高对任务变化的稳健性；没有幅值切换瞬态。"
+   }
+  ],
+  "premise": "把谱半径调近临界点或按平均误差寻优最通用",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1705.02643"
+  ],
+  "premise_real": false,
+  "premise_note": "调近临界是常见经验，但物理储备池文献已明确承认单一工作点难以通用于不同任务（https://arxiv.org/pdf/2209.06962）。"
+ },
+ "N335": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Task-adaptive physical reservoir computing",
+    "url": "https://arxiv.org/pdf/2209.06962",
+    "why": "指出固定物理储备池难兼顾不同任务，且中间相态在组合任务上最好；没有按各任务相对退化均匀分摊来选谱半径。"
+   },
+   {
+    "title": "Determinants of hyperparameter robustness in connectome reservoir computing",
+    "url": "https://arxiv.org/pdf/2609.07355",
+    "why": "比较性能与超参数敏感性的取舍；不是多任务最差误差。"
+   },
+   {
+    "title": "Multi-task Photonic Reservoir Computing",
+    "url": "https://arxiv.org/pdf/2407.21189",
+    "why": "多任务共用一个硬件储备池，联合工作点需折中；不是谱半径，也不是最差误差准则。"
+   }
+  ],
+  "premise": "追求单任务最优或通用临界点",
+  "premise_sources": [
+   "https://petertino.github.io/web/PAPERS/esn_jumps.pdf",
+   "https://arxiv.org/pdf/2508.10887",
+   "https://arxiv.org/pdf/2103.03174"
+  ],
+  "premise_real": true
+ },
+ "N194": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Exploiting Multiple Timescales in Hierarchical Echo State Networks",
+    "url": "https://arxiv.org/pdf/2101.04223",
+    "why": "把储备池分为不同时间尺度的子池并与同规模单池比较；谱半径相同而泄漏率不同，按任务调优，没有等比错开。"
+   },
+   {
+    "title": "Nonlinear memory capacity of parallel time-delay reservoir computers in the processing of multidimensional signals",
+    "url": "https://arxiv.org/pdf/1510.03891",
+    "why": "并联不同参数的子储备池，任务变化时退化更少；延迟型，没有等比错开局部谱半径。"
+   },
+   {
+    "title": "Reservoir computing with diverse timescales for prediction of multiscale dynamics",
+    "url": "https://arxiv.org/pdf/2108.09446",
+    "why": "泄漏率对数均匀分布可免去细调；错开的是泄漏率而非子块谱半径。"
+   }
+  ],
+  "premise": "把谱半径调至单任务最优",
+  "premise_sources": [
+   "https://petertino.github.io/web/PAPERS/esn_jumps.pdf",
+   "https://arxiv.org/pdf/2508.10887",
+   "https://arxiv.org/pdf/2103.03174"
+  ],
+  "premise_real": true
+ },
+ "N479": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization and Applications of Echo State Networks with Leaky Integrator Neurons",
+    "url": "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+    "why": "同一变长分类任务上比较逐时刻输出平均与分段状态拼接；谱半径固定，没有扫描最优值，也没有状态均值。"
+   },
+   {
+    "title": "Nonlinear Neural Dynamics and Classification Accuracy in Reservoir Computing",
+    "url": "https://arxiv.org/html/2411.10047v1",
+    "why": "研究分类准确率随动力学状态变化；只有一种线性读出，没有比较汇总方式。"
+   }
+  ],
+  "premise": "同一任务的最优谱半径由信号决定，应靠近临界点",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": false,
+  "premise_note": "“取决于任务、常靠近临界点”有依据；但没有查到论文断言最优谱半径与读出方式或输入条件无关，题目说得更绝对。"
+ },
+ "N989": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Optimization and Applications of Echo State Networks with Leaky Integrator Neurons",
+    "url": "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+    "why": "逐时刻输出平均与D段状态拼接均被用于变长分类，后者使用很小的谱半径；没有扫描谱半径，也没有随分段数的变化规律。"
+   },
+   {
+    "title": "Nonlinear Neural Dynamics and Classification Accuracy in Reservoir Computing",
+    "url": "https://arxiv.org/html/2411.10047v1",
+    "why": "扫描动力学状态测分类准确率；没有分段读出。"
+   }
+  ],
+  "premise": "临界区最优，最佳工作点与读出方式无关",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2308.02902",
+   "https://arxiv.org/pdf/1803.07870"
+  ],
+  "premise_real": false,
+  "premise_note": "“取决于任务、常靠近临界点”有依据；但没有查到论文断言最优谱半径与读出方式或输入条件无关，题目说得更绝对。"
+ },
+ "N138": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Learning reservoir dynamics with temporal self-modulation",
+    "url": "https://www.nature.com/articles/s42005-023-01500-w.pdf",
+    "why": "逐步在线调节等效谱半径与输入缩放并优于固定参数；调节依据是储备池状态反馈且门控经训练，没有测试幅值偏移。"
+   },
+   {
+    "title": "Local Homeostatic Regulation of the Spectral Radius of Echo-State Networks",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958921/",
+    "why": "在不同输入强度下用局部规则在线把谱半径维持在目标附近；随后训练读出，没有不重训读出的测试。"
+   },
+   {
+    "title": "Reservoir Self-Control for Achieving Invariance Against Slow Input Distortions",
+    "url": "https://www.ai.rug.nl/minds/uploads/ReservoirSelfControl_Techrep.pdf",
+    "why": "在线控制储备池状态以抵消输入缓慢平移畸变；调的是状态而非谱半径，且受控后重算读出。"
+   }
+  ],
+  "premise": "谱半径在验证集选定后全程不变",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2103.03174",
+   "https://petertino.github.io/web/PAPERS/esn_jumps.pdf",
+   "https://arxiv.org/pdf/2508.10887"
+  ],
+  "premise_real": true
+ },
+ "N481": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Controlling extended criticality via modular connectivity",
+    "url": "https://arxiv.org/pdf/2104.07939",
+    "why": "模块间连接可移动网络临界点；是一般网络动力学，不是固定核心加可换子网的储备池，也没有任务误差。"
+   },
+   {
+    "title": "Exploiting Multiple Timescales in Hierarchical Echo State Networks",
+    "url": "https://arxiv.org/pdf/2101.04223",
+    "why": "两个耦合子储备池各有时间尺度；二者一起调优，没有固定核心，也不以调整整体临界性为目标。"
+   }
+  ],
+  "premise": "靠全局缩放连接矩阵来设定谱半径",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2008.06348",
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://petertino.github.io/web/PAPERS/esn_jumps.pdf"
+  ],
+  "premise_real": true
+ },
+ "N838": {
+  "novelty": "partial",
+  "closest": [
+   {
+    "title": "Exploiting Multiple Timescales in Hierarchical Echo State Networks",
+    "url": "https://arxiv.org/pdf/2101.04223",
+    "why": "两子储备池不同参数共同适配多时间尺度任务并与单池对比；没有固定核心只调辅助谱半径。"
+   },
+   {
+    "title": "Controlling extended criticality via modular connectivity",
+    "url": "https://arxiv.org/pdf/2104.07939",
+    "why": "模块间耦合可调节临界点；没有储备池任务与噪声。"
+   }
+  ],
+  "premise": "靠全局缩放单一谱半径兼顾抗噪与记忆",
+  "premise_sources": [
+   "https://arxiv.org/pdf/2008.06348",
+   "https://www.ai.rug.nl/minds/uploads/leakyESN.pdf",
+   "https://petertino.github.io/web/PAPERS/esn_jumps.pdf"
+  ],
+  "premise_real": true
+ }
+}
