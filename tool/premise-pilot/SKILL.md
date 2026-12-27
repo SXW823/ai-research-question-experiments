@@ -42,6 +42,16 @@ Cite only papers you actually opened, and say whether you read the full text, pa
 
 For each idea, list the closest papers and what they leave unanswered. If a paper already answers the same main question, mark the idea "already done". A different dataset or node count alone does not make a new question.
 
+**Finish this step before writing any pilot code.** Keep a novelty record for each idea, with all three rows filled in:
+
+| Novelty record | What to write |
+| --- | --- |
+| Where you searched | Besides the open web and arXiv, at least one index for the field (such as IEEE Xplore, PubMed or ACL Anthology), with the keywords. If you cannot search one, write "not searched" and why |
+| Classical theory | Can the expected result be derived in a few steps from a textbook or a classic paper? Give the closest condition and its source. If it can, revise or drop the idea instead of running it |
+| Paper most likely to overlap | How much of it you read. If you cannot get the full text of the key paper, ask the user for it before deciding whether to run a pilot |
+
+Directions that appear along the way (rewritten ideas, questions raised by a pilot, extensions of the user's existing projects) go back to step 2. Do not take them straight to a pilot.
+
 Then write which judgement each of three outcomes would change: as expected, opposite to expected, and no visible difference. Drop any idea for which none of the three changes a judgement.
 
 ## Step 4: Minimal experiments
@@ -51,10 +61,21 @@ Choose the top 1 to 3 ideas whose premise is "used but rarely tested" or "holds 
 **Write PLAN.md before running, and do not change its criteria afterwards:**
 
 - The main question and a single primary metric.
-- The controls. Include an existing, cheap alternative that uses a comparable amount of information, and give it the same tuning opportunity.
+- The controls. Include an existing, cheap alternative that uses a comparable amount of information, and give it the same tuning opportunity. Use the full standard textbook version of the control, not a cut-down one.
+- The data source: real, public or synthetic. For synthetic data, name the real or public data you will use to recheck the result.
+- Exit conditions: which results end this idea, including "it only reproduces a classical result".
 - What counts as an independent sample (for example, models with different random seeds, not different time points of one model), and how many there are.
 - Numerical criteria for "supported", "rejected" and "insufficient evidence", including the smallest difference that matters in practice and a 95% interval.
 - Conditions that would invalidate the result.
+
+**Audit the code before the real run, and record the outcome in PLAN.md:**
+
+- Cases with a known answer: with zero input or zero disturbance, the error should be close to zero; given the true model or the reference answer, the method should do best.
+- Compute the primary metric a second, independent way and confirm that the two agree.
+- Quantities being compared come from the same time step and pass through the same filtering, delay and preprocessing.
+- Every control goes through the same pipeline, and no side is handicapped by the setup.
+
+If any check fails, fix the code first, then do the real run on seeds you have not looked at.
 
 **Running:**
 
@@ -64,6 +85,8 @@ Choose the top 1 to 3 ideas whose premise is "used but rarely tested" or "holds 
 4. Check whether the selected parameters fall at the edge of the search range. If they often do, state that the tuning range was too narrow.
 5. Judge by the criteria set in advance. If the interval is too wide, write "insufficient evidence". Do not write "no effect", and do not drop the idea for that reason.
 6. Any new claim you think of after seeing the results is only a lead. Write new criteria first, then test it once with fresh seeds or data.
+7. Treat a positive result as awaiting a recheck. If it came from synthetic data, test it again on real or public data with the same criteria. Until that is done, the strongest recommendation allowed is "gather evidence first".
+8. When you find an error in the code or setup, list every earlier claim that depends on it, mark each one "withdrawn" or "still holds after rerun", and tell the user.
 
 ## Step 5: Output
 
@@ -73,6 +96,10 @@ Start with one or two sentences saying which ideas are most worth doing and why.
 | --- | --- | --- | --- | --- | --- | --- |
 
 Use only these recommendations: do it, revise then do it, gather evidence first, drop. Every drop needs a specific paper or a specific reason, not just "seems low value".
+
+Before writing "do it", all four must be true: the novelty record is complete, the code audit passed, the pilot met the "supported" criteria, and the result came from real or public data or was rechecked on it. If any is missing, write "gather evidence first" and say which one. If no idea qualifies, say "no idea in this batch is ready to pursue" instead of forcing a recommendation.
+
+Include a "Corrections" section in the report that lists withdrawn claims and the reasons. If there are none, write "none".
 
 After the table, write for each idea: the revised question, the next experiment and the main risks. State the settings in which the pilot holds. Save PLAN.md, the code, the raw results and the report so that others can rerun them.
 

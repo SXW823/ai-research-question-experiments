@@ -15,6 +15,7 @@ The approach we tried was cross-domain borrowing: giving a model knowledge from 
 - In a question-generation test on reservoir computing, cross-domain material did not help: those groups produced 16–24 percentage points fewer usable, non-duplicate questions. They also received no in-domain material, so this does not show that cross-domain borrowing is useless.
 - Asking the model directly to question a premise raised the rate of effective challenges by 21–29 points (exploratory).
 - An AI's claims about "what the field assumes" are unreliable. Of 96 questions built on such a claim, only 50 had a premise supported by the literature we checked. Check the premise against papers before choosing a topic.
+- In one full run of our screening tool for a robotics conference, none of the four directions we piloted was worth continuing. Two early positive results disappeared after we fixed the simulation or switched from synthetic data to the outputs of public robot policies. This is a single case, not an estimate of how often AI-proposed directions fail; see the [case study](experiments/aim2027/README.md).
 
 Numbers, controls and limitations are in [RESULTS.md](RESULTS.md).
 
@@ -26,7 +27,7 @@ To use it, put the `premise-pilot` folder in the skills directory of a tool that
 
 > Follow these instructions. Topic: the call for papers of workshop X. Constraints: one ordinary computer, simulation only, first results within two weeks.
 
-The full workflow has been used only a few times and has not been compared systematically with other tools. The English version is a translation of the Chinese original (`SKILL.zh.md`), which is the version we actually ran.
+The full workflow has been used only a few times and has not been compared systematically with other tools. After the [AIM 2027 case](experiments/aim2027/README.md) we added a novelty record before any pilot, a code audit before the real run, and a recheck on real or public data before recommending an idea. The revised version has not yet been tested on a new topic. The English version is a translation of the Chinese original (`SKILL.zh.md`). All runs so far used the Chinese version, before this revision.
 
 ## Contents
 
@@ -38,6 +39,7 @@ The full workflow has been used only a few times and has not been compared syste
 | `experiments/round2` to `round7` | Six rounds on cross-domain problem solving |
 | `experiments/ask1` | Question-generation test on reservoir computing, 240 questions |
 | `experiments/aris_trial` | ARIS trial and small experiments on reservoir noise |
+| `experiments/aim2027` | Case study: screening ideas for a robotics conference with premise-pilot |
 
 Most rounds contain `bank` (problem sets), `code`, `raw` (model outputs) and `grading` (grades and statistics).
 
