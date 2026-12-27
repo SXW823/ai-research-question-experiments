@@ -66,6 +66,15 @@ Of 96 questions that challenged a premise, 50 had a premise supported by the lit
   - At equal variance, time-correlated internal noise shortened the valid prediction time by 31% [26, 35].
   - Training with noise and ridge regression differed by about 4%, within the 10% margin set in advance.
 
+## Case study: using premise-pilot to pick a topic for AIM 2027
+
+- Of 10 candidate ideas, 3 were dropped because papers already answered them, 3 needed rewriting, 2 lacked evidence for their premise, and 2 were piloted and later dropped.
+- Two further directions, which grew out of the researcher's existing projects, were also piloted. Neither met its criteria for continuing.
+- The first idea passed its first pilot (regret ratio 1.42 [1.32, 1.54], synthetic action chunks) and failed on chunks from two public robot policies (1.00 on both tasks).
+- For the second idea, a misaligned error calculation and an unfair controller produced claims that we later withdrew.
+
+This is one case with one workflow. Details are in [experiments/aim2027](experiments/aim2027/README.md).
+
 ## Limitations
 
 - AI did most of the grading, and blinding was incomplete. Some graders could automatically see project background.
